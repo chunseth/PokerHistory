@@ -199,8 +199,31 @@ export class Table {
       for (const i of dealOrder) players.get(i).hole.push(h.deck.pop());
     }
 
+    if (this.rig) this.applyRig(this.rig);
+    this.rig = null;
+
     this.advance(bb);
     return true;
+  }
+
+  /**
+   * Testing only: fix the next hand's cards. rig = { holes: { seat: [cards] },
+   * board: [5 cards] }. Seats not listed get random cards from what's left.
+   */
+  applyRig({ holes = {}, board = [] }) {
+    const h = this.hand;
+    const used = new Set([...Object.values(holes).flat(), ...board]);
+    let rest = makeDeck({ shortDeck: h.variant.shortDeck }).filter((c) => !used.has(c));
+    rest = shuffle(rest, this.rng);
+    for (const p of h.players.values()) {
+      p.hole = holes[p.seat] ? holes[p.seat].slice() : rest.splice(0, h.variant.holeCards);
+    }
+    const b = board.slice();
+    while (b.length < 5) b.push(rest.pop());
+    const burn = () => rest.pop();
+    // Cards are popped from the end: burn, flop x3, burn, turn, burn, river.
+    const tail = [b[4], burn(), b[3], burn(), b[2], b[1], b[0], burn()];
+    h.deck = rest.concat(tail);
   }
 
   clockwiseFrom(start, seats) {
@@ -453,27 +476,40 @@ export class Table {
 
   /**
    * Split total contributions into main and side pots. Each pot lists the
-   * live players who can win it. A pot only one player is eligible for is an
-   * uncalled bet and goes back to them.
+   * live players who can win it. Chips one player put in beyond what anyone
+   * else matched (folded players included) come back as an uncalled bet,
+   * listed last with `uncalled: true`.
    */
   computePots() {
     const h = this.hand;
     const all = [...h.players.values()];
+    const contrib = new Map(all.map((p) => [p.seat, p.totalBet]));
+
+    let uncalled = null;
+    const sorted = [...all].sort((a, b) => b.totalBet - a.totalBet);
+    if (sorted.length > 1 && sorted[0].totalBet > sorted[1].totalBet) {
+      const top = sorted[0];
+      const amount = top.totalBet - sorted[1].totalBet;
+      contrib.set(top.seat, sorted[1].totalBet);
+      uncalled = { amount, eligible: [top.seat], uncalled: true };
+    }
+
     const live = all.filter((p) => !p.folded);
-    const levels = [...new Set(live.map((p) => p.totalBet))].sort((a, b) => a - b);
+    const levels = [...new Set(live.map((p) => contrib.get(p.seat)))].sort((a, b) => a - b);
     const pots = [];
     let prev = 0;
     for (const level of levels) {
       let amount = 0;
-      for (const p of all) amount += Math.max(0, Math.min(p.totalBet, level) - prev);
-      const eligible = live.filter((p) => p.totalBet >= level).map((p) => p.seat);
+      for (const p of all) amount += Math.max(0, Math.min(contrib.get(p.seat), level) - prev);
+      const eligible = live.filter((p) => contrib.get(p.seat) >= level).map((p) => p.seat);
       if (amount > 0) pots.push({ amount, eligible });
       prev = level;
     }
-    // Chips from folded players above the top live level (rare) join the last pot.
+    // Chips from folded players above the top live level join the last pot.
     let extra = 0;
-    for (const p of all) extra += Math.max(0, p.totalBet - prev);
+    for (const p of all) extra += Math.max(0, contrib.get(p.seat) - prev);
     if (extra && pots.length) pots[pots.length - 1].amount += extra;
+    if (uncalled) pots.push(uncalled);
     return pots;
   }
 
@@ -516,9 +552,15 @@ export class Table {
       }
       pots.forEach((pot, idx) => {
         const label = idx === 0 ? 'Main pot' : `Side pot ${idx}`;
-        if (pot.eligible.length === 1) {
+        if (pot.uncalled) {
           pay(pot.eligible[0], pot.amount);
           potResults.push({ label: 'Uncalled bet', amount: pot.amount, winners: [{ seat: pot.eligible[0], amount: pot.amount, side: 'return' }] });
+          return;
+        }
+        if (pot.eligible.length === 1) {
+          // Everyone else in this pot folded: it's won without a showdown.
+          pay(pot.eligible[0], pot.amount);
+          potResults.push({ label, amount: pot.amount, winners: [{ seat: pot.eligible[0], amount: pot.amount, side: 'fold' }] });
           return;
         }
         const bestHiScore = Math.max(...pot.eligible.map((s) => evals.get(s).hi.score));

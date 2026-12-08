@@ -49,10 +49,12 @@ export default function ActionBar({ state, mySeat, send, onAddChips }) {
 
   if (!legal) {
     let msg = '';
-    if (mySeat.stack === 0 && !mySeat.inHand) msg = "You're out of chips. Add more to keep playing.";
+    const liveInHand = hand && !hand.ended && mySeat.inHand && !mySeat.folded;
+    if (mySeat.stack === 0 && !liveInHand) msg = "You're out of chips. Add more to keep playing.";
     else if (mySeat.sittingOut) msg = "You're sitting out. Untick Sit out to be dealt in.";
     else if (hand && !hand.ended && !mySeat.inHand) msg = "You'll be dealt in next hand.";
     else if (hand && !hand.ended && mySeat.folded) msg = 'Folded.';
+    else if (liveInHand && mySeat.allIn) msg = "You're all in.";
     else if (hand && !hand.ended) msg = `Waiting for ${state.seats[hand.toAct]?.name || 'the board'}…`;
     return (
       <div className="action-bar idle">
