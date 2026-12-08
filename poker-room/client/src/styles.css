@@ -455,3 +455,20 @@ legend { color: var(--muted); font-size: 0.88rem; font-weight: 500; padding: 0 6
 .game-picker .game-group { display: flex; flex-direction: column; gap: 6px; }
 .pill:disabled { opacity: 0.35; cursor: not-allowed; }
 .pill .pill-amt { opacity: .7; font-size: .85em; margin-left: .25em; }
+
+/* ---------- polish for the round-2 pieces ---------- */
+.settings-section h4 { font-size: 0.92rem; letter-spacing: 0; text-transform: none; color: var(--text); }
+.presets { flex-wrap: nowrap; }
+.action-bar .sizing { flex: 1 1 100%; order: 3; }
+.action-bar .seat-controls { order: 2; }
+.presets .pill { display: inline-flex; flex-direction: column; align-items: center; justify-content: center; gap: 1px; min-width: 46px; padding: 5px 9px; border-radius: 10px; line-height: 1.1; white-space: nowrap; }
+.presets .pill .pill-amt { margin-left: 0; font-size: 0.72rem; font-weight: 500; }
+/* Chips and the dealer button sit above hole cards so bets stay readable. */
+.bet, .dealer, .straddle-tag { z-index: 3; }
+@media (max-width: 700px) {
+  .room-title { flex: 1 1 150px; }
+  .room-title .muted.small { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .head-actions { width: 100%; }
+  .head-actions .ghost { flex: 1; }
+  .felt-wrap { padding-bottom: 64px; }
+}
