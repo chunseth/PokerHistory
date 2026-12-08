@@ -15,10 +15,15 @@ const app = express();
 app.use(express.json({ limit: '20kb' }));
 
 // When the page is hosted elsewhere (Vercel), allow it to call the API.
+// Comma-separated; '*' matches any run of characters (for Vercel preview URLs).
 const allowedOrigins = (process.env.CORS_ORIGIN || '').split(',').map((s) => s.trim()).filter(Boolean);
+const originPatterns = allowedOrigins.map(
+  (o) => new RegExp('^' + o.replace(/[.+?^${}()|[\]\\]/g, '\\$&').replace(/\*/g, '[a-z0-9-]*') + '$', 'i'),
+);
+const originAllowed = (origin) => originPatterns.some((re) => re.test(origin));
 app.use('/api', (req, res, next) => {
   const origin = req.headers.origin;
-  if (origin && allowedOrigins.includes(origin)) {
+  if (origin && originAllowed(origin)) {
     res.set('Access-Control-Allow-Origin', origin);
     res.set('Vary', 'Origin');
     res.set('Access-Control-Allow-Headers', 'content-type');
@@ -29,7 +34,7 @@ app.use('/api', (req, res, next) => {
 });
 const server = createServer(app);
 const io = new Server(server, {
-  cors: allowedOrigins.length ? { origin: allowedOrigins } : undefined,
+  cors: allowedOrigins.length ? { origin: (origin, cb) => cb(null, !origin || originAllowed(origin)) } : undefined,
 });
 
 const rooms = new Map();

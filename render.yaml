@@ -11,6 +11,6 @@ services:
     healthCheckPath: /healthz
     envVars:
       - key: CORS_ORIGIN
-        value: https://chunkford.us,https://www.chunkford.us
+        value: https://chunkford.us,https://www.chunkford.us,https://chunkford-*.vercel.app
       - key: NODE_VERSION
         value: "22"
