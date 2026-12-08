@@ -48,3 +48,23 @@ export async function createRoom(body) {
   if (!r.ok) throw new Error(data.error || 'Could not create the room');
   return data;
 }
+
+// Games whose rules this browser has already been shown.
+export function rulesSeen() {
+  try {
+    return JSON.parse(localStorage.getItem('felt.rulesSeen') || '[]');
+  } catch {
+    return [];
+  }
+}
+export function addRulesSeen(id) {
+  const s = new Set(rulesSeen());
+  s.add(id);
+  localStorage.setItem('felt.rulesSeen', JSON.stringify([...s]));
+}
+
+export const GAME_GROUPS = [
+  { label: "Hold'em", ids: ['nlh', 'pineapple', 'crazypineapple', 'lazypineapple', 'irish', 'superholdem', 'royal', 'doubleboard'] },
+  { label: 'Omaha', ids: ['plo', 'plo5', 'plo6', 'courchevel', 'nlo', 'doubleboardplo'] },
+  { label: 'Omaha Hi-Lo', ids: ['plo8', 'plo58'] },
+];

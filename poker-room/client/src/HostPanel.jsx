@@ -1,32 +1,16 @@
 import React, { useState } from 'react';
+import TableSettingsForm, { settingsFromState, settingsPayload } from './TableSettingsForm.jsx';
 
 export default function HostPanel({ state, variants, send, onClose }) {
-  const c = state.config;
-  const [f, setF] = useState({
-    roomName: state.name,
-    variant: c.variant,
-    smallBlind: c.smallBlind,
-    bigBlind: c.bigBlind,
-    ante: c.ante,
-    minBuyIn: c.minBuyIn,
-    maxBuyIn: c.maxBuyIn,
-    maxSeats: c.maxSeats,
-    actionSeconds: state.actionSeconds,
-  });
+  const [f, setF] = useState(() => settingsFromState(state));
+  const [roomName, setRoomName] = useState(state.name);
   const [msg, setMsg] = useState('');
-  const set = (k) => (e) => setF({ ...f, [k]: e.target.value });
-  const v = variants.find((x) => x.id === f.variant);
   const others = [...state.seats.filter((s) => !s.empty && s.playerId !== state.you.id), ...state.spectators.filter((s) => s.id !== state.you.id)];
 
   async function save(e) {
     e.preventDefault();
-    const res = await send('settings', {
-      ...f,
-      maxSeats: Math.min(Number(f.maxSeats), v?.maxSeats ?? 10),
-    });
-    if (!res?.error) {
-      setMsg(state.hand && !state.hand.ended ? 'Saved. Changes start next hand.' : 'Saved.');
-    }
+    const res = await send('settings', { roomName, ...settingsPayload(f) });
+    if (!res?.error) setMsg(state.hand && !state.hand.ended ? 'Saved. Game changes start next hand.' : 'Saved.');
   }
 
   return (
@@ -46,52 +30,11 @@ export default function HostPanel({ state, variants, send, onClose }) {
         </div>
         <label>
           Table name
-          <input value={f.roomName} onChange={set('roomName')} maxLength={40} />
+          <input value={roomName} onChange={(e) => setRoomName(e.target.value)} maxLength={40} />
         </label>
-        <label>
-          Game
-          <select value={f.variant} onChange={set('variant')}>
-            {variants.map((x) => (
-              <option key={x.id} value={x.id}>
-                {x.name}
-              </option>
-            ))}
-          </select>
-        </label>
-        <div className="row3">
-          <label>
-            Small blind
-            <input type="number" min="0" value={f.smallBlind} onChange={set('smallBlind')} />
-          </label>
-          <label>
-            Big blind
-            <input type="number" min="1" value={f.bigBlind} onChange={set('bigBlind')} />
-          </label>
-          <label>
-            Ante
-            <input type="number" min="0" value={f.ante} onChange={set('ante')} />
-          </label>
-        </div>
-        <div className="row3">
-          <label>
-            Min buy-in
-            <input type="number" min="1" value={f.minBuyIn} onChange={set('minBuyIn')} />
-          </label>
-          <label>
-            Max buy-in
-            <input type="number" min="1" value={f.maxBuyIn} onChange={set('maxBuyIn')} />
-          </label>
-          <label>
-            Seats (max {v?.maxSeats ?? 10})
-            <input type="number" min="2" max={v?.maxSeats ?? 10} value={f.maxSeats} onChange={set('maxSeats')} />
-          </label>
-        </div>
-        <label>
-          Seconds to act
-          <input type="number" min="5" max="300" value={f.actionSeconds} onChange={set('actionSeconds')} />
-        </label>
+        <TableSettingsForm f={f} setF={setF} variants={variants} />
         {msg && <div className="ok">{msg}</div>}
-        <div className="modal-actions">
+        <div className="modal-actions sticky-actions">
           <button type="button" className="ghost" onClick={onClose}>
             Close
           </button>

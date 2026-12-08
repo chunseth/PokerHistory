@@ -1,8 +1,27 @@
 import { makeDeck, shuffle } from './cards.js';
 import { bestHigh, bestLow } from './evaluator.js';
-import { VARIANTS, maxSeatsFor } from './variants.js';
+import { VARIANTS, DEFAULT_VARIANT, maxPlayersFor } from './variants.js';
 
 const STREETS = ['preflop', 'flop', 'turn', 'river'];
+const BOARD_SIZE = { preflop: 0, flop: 3, turn: 4, river: 5 };
+export const MAX_SEATS = 10;
+
+export const DEFAULT_CONFIG = {
+  variant: DEFAULT_VARIANT,
+  dealersChoice: true, // player left of the big blind picks the game
+  smallBlind: 1,
+  bigBlind: 2,
+  ante: 0,
+  straddle: false, // UTG may post a 2x big blind straddle
+  maxSeats: 9,
+  minBuyIn: 40,
+  maxBuyIn: 400,
+  runItTwice: false, // all-in before the river: deal the rest twice, split each pot
+  bombPotEvery: 0, // every N hands (0 = off)
+  bombPotBB: 2, // each player puts in this many big blinds
+  bombPotDoubleBoard: false,
+  sevenDeuce: 0, // bounty in chips from each dealt player for winning with 7-2 offsuit (0 = off)
+};
 
 /**
  * One poker table. Pure game logic: no sockets and no timers. The room layer
@@ -14,25 +33,12 @@ const STREETS = ['preflop', 'flop', 'turn', 'river'];
 export class Table {
   constructor(config = {}, { rng } = {}) {
     this.rng = rng;
-    this.config = {
-      variant: 'nlhe',
-      smallBlind: 1,
-      bigBlind: 2,
-      ante: 0,
-      maxSeats: 9,
-      minBuyIn: 40,
-      maxBuyIn: 200,
-      ...config,
-    };
-    this.clampSeats();
-    this.seats = Array(10).fill(null);
+    this.config = { ...DEFAULT_CONFIG };
+    this.seats = Array(MAX_SEATS).fill(null);
     this.button = -1;
     this.hand = null;
     this.handNumber = 0;
-  }
-
-  clampSeats() {
-    this.config.maxSeats = Math.max(2, Math.min(this.config.maxSeats, maxSeatsFor(this.config.variant)));
+    this.updateConfig(config);
   }
 
   get variant() {
@@ -42,14 +48,24 @@ export class Table {
   // ---------------------------------------------------------------- seating
 
   sit(seatIdx, playerId, name, buyIn) {
-    if (seatIdx < 0 || seatIdx >= this.config.maxSeats) throw new Error('No such seat');
-    if (this.seats[seatIdx]) throw new Error('Seat is taken');
+    if (!(seatIdx >= 0 && seatIdx < this.config.maxSeats)) throw new Error('No such seat');
+    if (this.seats[seatIdx]) throw new Error('That seat is taken');
     if (this.seatOf(playerId) !== -1) throw new Error('You are already seated');
     buyIn = Math.floor(buyIn);
     if (!(buyIn >= this.config.minBuyIn && buyIn <= this.config.maxBuyIn)) {
-      throw new Error(`Buy-in must be between ${this.config.minBuyIn} and ${this.config.maxBuyIn}`);
+      throw new Error(`Stack must be between ${this.config.minBuyIn} and ${this.config.maxBuyIn}`);
     }
-    this.seats[seatIdx] = { playerId, name, stack: buyIn, sittingOut: false, leaving: false, pendingChips: 0, buyIns: buyIn };
+    this.seats[seatIdx] = {
+      playerId,
+      name,
+      stack: buyIn,
+      sittingOut: false,
+      leaving: false,
+      pendingChips: 0,
+      buyIns: buyIn,
+      straddleNext: false,
+      choice: null, // game this player will pick when it's their turn to choose
+    };
   }
 
   seatOf(playerId) {
@@ -65,19 +81,20 @@ export class Table {
   stand(seatIdx) {
     const seat = this.seats[seatIdx];
     if (!seat) return;
-    if (this.inHand(seatIdx)) {
-      this.foldOutOfTurn(seatIdx);
-    }
+    if (this.inHand(seatIdx)) this.foldOutOfTurn(seatIdx);
     if (this.hand && !this.hand.ended && this.hand.players.has(seatIdx)) {
-      seat.leaving = true; // remove once the hand is over
+      seat.leaving = true; // removed once the hand is over
     } else {
       this.seats[seatIdx] = null;
     }
   }
 
+  // Sitting out folds your hand right away.
   setSittingOut(seatIdx, value) {
     const seat = this.seats[seatIdx];
-    if (seat) seat.sittingOut = Boolean(value);
+    if (!seat) return;
+    seat.sittingOut = Boolean(value);
+    if (seat.sittingOut && this.inHand(seatIdx)) this.foldOutOfTurn(seatIdx);
   }
 
   // Add chips. Applied right away between hands, otherwise after the hand.
@@ -85,10 +102,11 @@ export class Table {
     const seat = this.seats[seatIdx];
     if (!seat) throw new Error('Not seated');
     amount = Math.floor(amount);
-    const current = seat.stack + seat.pendingChips + (this.hand && !this.hand.ended ? this.hand.players.get(seatIdx)?.totalBet || 0 : 0);
+    const inHand = this.hand && !this.hand.ended && this.hand.players.has(seatIdx);
+    const current = seat.stack + seat.pendingChips + (inHand ? this.hand.players.get(seatIdx).totalBet : 0);
     const room = this.config.maxBuyIn - current;
-    if (amount <= 0 || amount > room) throw new Error(`You can add up to ${Math.max(0, room)} chips`);
-    if (this.hand && !this.hand.ended && this.hand.players.has(seatIdx)) seat.pendingChips += amount;
+    if (!(amount > 0 && amount <= room)) throw new Error(`You can add up to ${Math.max(0, room)} chips`);
+    if (inHand) seat.pendingChips += amount;
     else seat.stack += amount;
     seat.buyIns += amount;
   }
@@ -108,40 +126,64 @@ export class Table {
     return (!this.hand || this.hand.ended) && this.eligibleSeats().length >= 2;
   }
 
-  startHand() {
-    if (!this.canStartHand()) return false;
-    const eligible = this.eligibleSeats();
-    const v = this.variant;
-    const cfg = { ...this.config };
+  nextEligibleFrom(from, eligible) {
+    for (let k = 1; k <= this.config.maxSeats; k++) {
+      const i = (from + k) % this.config.maxSeats;
+      if (eligible.includes(i)) return i;
+    }
+    return -1;
+  }
 
-    // Move the button clockwise to the next eligible seat.
-    const nextEligible = (from) => {
-      for (let k = 1; k <= this.config.maxSeats; k++) {
-        const i = (from + k) % this.config.maxSeats;
-        if (eligible.includes(i)) return i;
-      }
-      return -1;
-    };
-    this.button = nextEligible(this.button < 0 ? this.config.maxSeats - 1 : this.button);
-
+  /** Where the button and blinds will be next hand, without changing anything. */
+  previewPositions(eligible = this.eligibleSeats()) {
+    if (eligible.length < 2) return null;
+    const button = this.nextEligibleFrom(this.button < 0 ? this.config.maxSeats - 1 : this.button, eligible);
     let sb;
     let bb;
     if (eligible.length === 2) {
-      sb = this.button; // heads-up: button posts the small blind
-      bb = nextEligible(sb);
+      sb = button; // heads-up: button posts the small blind
+      bb = this.nextEligibleFrom(sb, eligible);
     } else {
-      sb = nextEligible(this.button);
-      bb = nextEligible(sb);
+      sb = this.nextEligibleFrom(button, eligible);
+      bb = this.nextEligibleFrom(sb, eligible);
     }
+    const utg = this.nextEligibleFrom(bb, eligible); // left of the big blind
+    return { button, sb, bb, utg };
+  }
+
+  /**
+   * Deal a new hand. opts.variant overrides the table game for this hand
+   * (dealer's choice); opts.bomb makes it a bomb pot.
+   */
+  startHand(opts = {}) {
+    if (!this.canStartHand()) return false;
+    const eligible = this.eligibleSeats();
+    const cfg = { ...this.config };
+    const bomb = Boolean(opts.bomb);
+    const boardsWanted = bomb && cfg.bombPotDoubleBoard ? 2 : null;
+
+    let variantId = opts.variant && VARIANTS[opts.variant] ? opts.variant : cfg.variant;
+    let note = null;
+    if (eligible.length > maxPlayersFor(variantId, { boards: boardsWanted || undefined })) {
+      note = `${VARIANTS[variantId].name} can't deal ${eligible.length} players, so this hand is ${VARIANTS[DEFAULT_VARIANT].name}`;
+      variantId = DEFAULT_VARIANT;
+    }
+    const v = VARIANTS[variantId];
+    const nBoards = boardsWanted || v.boards || 1;
+
+    const pos = this.previewPositions(eligible);
+    this.button = pos.button;
+    const { sb, bb } = pos;
 
     this.handNumber += 1;
-    const deck = shuffle(makeDeck({ shortDeck: v.shortDeck }), this.rng);
+    const deck = shuffle(makeDeck({ royal: v.deck === 'royal' }), this.rng);
     const players = new Map();
     for (const i of eligible) {
       players.set(i, {
         seat: i,
         name: this.seats[i].name,
         hole: [],
+        discarded: [],
         folded: false,
         allIn: false,
         streetBet: 0,
@@ -155,20 +197,24 @@ export class Table {
 
     this.hand = {
       number: this.handNumber,
-      variantId: cfg.variant,
+      variantId,
       variant: v,
       cfg,
+      bomb,
+      note,
       deck,
-      board: [],
+      boards: Array.from({ length: nBoards }, () => []),
       street: 'preflop',
+      phase: 'betting', // betting | discard
+      pendingDiscard: new Set(),
+      discardDone: false,
       button: this.button,
-      sb,
-      bb,
+      sb: bomb ? -1 : sb,
+      bb: bomb ? -1 : bb,
+      straddle: -1,
       players,
-      order: this.clockwiseFrom(this.button, eligible), // button first
       currentBet: 0,
       minRaise: cfg.bigBlind,
-      betsThisStreet: 0,
       toAct: -1,
       ended: false,
       results: null,
@@ -176,71 +222,90 @@ export class Table {
       startedAt: Date.now(),
     };
     const h = this.hand;
-    h.log.push(`Hand #${h.number}: ${v.name} ${cfg.smallBlind}/${cfg.bigBlind}${cfg.ante ? ` ante ${cfg.ante}` : ''}`);
+    h.board = h.boards[0];
+    h.log.push(`Hand #${h.number}: ${v.name}${bomb ? ' (bomb pot)' : ''} ${cfg.smallBlind}/${cfg.bigBlind}${cfg.ante ? ` ante ${cfg.ante}` : ''}`);
+    if (note) h.log.push(note);
 
-    // Antes go straight into the pot, not into the street bet.
-    if (cfg.ante > 0) {
-      for (const i of eligible) {
-        const amt = Math.min(cfg.ante, this.seats[i].stack);
-        this.seats[i].stack -= amt;
-        players.get(i).totalBet += amt;
-        if (this.seats[i].stack === 0) players.get(i).allIn = true;
+    const forced = (seatIdx, amount, label, live) => {
+      const hp = players.get(seatIdx);
+      const seat = this.seats[seatIdx];
+      const amt = Math.min(amount, seat.stack);
+      seat.stack -= amt;
+      if (live) hp.streetBet += amt;
+      hp.totalBet += amt;
+      if (seat.stack === 0) hp.allIn = true;
+      h.log.push(`${hp.name} posts ${label} ${amt}${hp.allIn ? ' and is all-in' : ''}`);
+      return amt;
+    };
+
+    if (bomb) {
+      for (const i of eligible) forced(i, cfg.bombPotBB * cfg.bigBlind, 'bomb pot', false);
+    } else {
+      // Antes go straight into the pot, not into the street bet.
+      if (cfg.ante > 0) for (const i of eligible) forced(i, cfg.ante, 'ante', false);
+      forced(sb, cfg.smallBlind, 'small blind', true);
+      forced(bb, cfg.bigBlind, 'big blind', true);
+      h.currentBet = cfg.bigBlind;
+      h.minRaise = cfg.bigBlind;
+      // Optional UTG straddle: a blind raise to 2x the big blind.
+      const utg = pos.utg;
+      if (cfg.straddle && eligible.length >= 3 && this.seats[utg].straddleNext && this.seats[utg].stack > 0) {
+        const amt = forced(utg, cfg.bigBlind * 2, 'straddle', true);
+        h.straddle = utg;
+        if (amt > h.currentBet) {
+          // The straddle acts as the biggest blind: raises are at least its size.
+          h.minRaise = amt;
+          h.currentBet = amt;
+        }
       }
     }
-    this.post(sb, cfg.smallBlind, 'small blind');
-    this.post(bb, cfg.bigBlind, 'big blind');
-    h.currentBet = cfg.bigBlind;
-    h.minRaise = cfg.bigBlind;
-    h.betsThisStreet = 1;
 
     // Deal one card at a time starting left of the button.
-    const dealOrder = this.clockwiseFrom(nextEligible(this.button), eligible);
+    const dealOrder = this.clockwiseFrom(this.nextEligibleFrom(this.button, eligible), eligible);
     for (let c = 0; c < v.holeCards; c++) {
       for (const i of dealOrder) players.get(i).hole.push(h.deck.pop());
+    }
+    // Courchevel: part of the flop shows before anyone bets.
+    if (v.preflopBoardCards) {
+      h.deck.pop(); // burn
+      for (let c = 0; c < v.preflopBoardCards; c++) h.boards[0].push(h.deck.pop());
     }
 
     if (this.rig) this.applyRig(this.rig);
     this.rig = null;
 
-    this.advance(bb);
+    if (bomb) {
+      this.endStreet(); // no preflop betting: straight to the flop
+    } else {
+      this.advance(h.straddle !== -1 ? h.straddle : bb);
+    }
     return true;
   }
 
   /**
    * Testing only: fix the next hand's cards. rig = { holes: { seat: [cards] },
-   * board: [5 cards] }. Seats not listed get random cards from what's left.
+   * board: [up to 5], boards: [[...], [...]] }. Unlisted cards are random.
+   * Boards are dealt in order, so a run-it-twice second board comes from
+   * boards[1] as well.
    */
-  applyRig({ holes = {}, board = [] }) {
+  applyRig({ holes = {}, board, boards }) {
     const h = this.hand;
-    const used = new Set([...Object.values(holes).flat(), ...board]);
-    let rest = makeDeck({ shortDeck: h.variant.shortDeck }).filter((c) => !used.has(c));
-    rest = shuffle(rest, this.rng);
+    const want = (boards || [board || []]).map((b) => b.slice());
+    const used = new Set([...Object.values(holes).flat(), ...want.flat()]);
+    const rest = shuffle(makeDeck({ royal: h.variant.deck === 'royal' }).filter((c) => !used.has(c)), this.rng);
     for (const p of h.players.values()) {
       p.hole = holes[p.seat] ? holes[p.seat].slice() : rest.splice(0, h.variant.holeCards);
     }
-    const b = board.slice();
-    while (b.length < 5) b.push(rest.pop());
-    const burn = () => rest.pop();
-    // Cards are popped from the end: burn, flop x3, burn, turn, burn, river.
-    const tail = [b[4], burn(), b[3], burn(), b[2], b[1], b[0], burn()];
-    h.deck = rest.concat(tail);
+    // Courchevel's early card was dealt from the old deck: redo it.
+    h.boards[0] = h.boards[0].map((_, k) => want[0][k] || rest.pop());
+    h.board = h.boards[0];
+    h.deck = rest;
+    h.rigBoards = want;
   }
 
   clockwiseFrom(start, seats) {
     const n = this.config.maxSeats;
     return [...seats].sort((a, b) => ((a - start + n) % n) - ((b - start + n) % n));
-  }
-
-  post(seatIdx, amount, label) {
-    const h = this.hand;
-    const hp = h.players.get(seatIdx);
-    const seat = this.seats[seatIdx];
-    const amt = Math.min(amount, seat.stack);
-    seat.stack -= amt;
-    hp.streetBet += amt;
-    hp.totalBet += amt;
-    if (seat.stack === 0) hp.allIn = true;
-    h.log.push(`${hp.name} posts ${label} ${amt}${hp.allIn ? ' and is all-in' : ''}`);
   }
 
   livePlayers() {
@@ -275,16 +340,21 @@ export class Table {
     return t;
   }
 
-  betSize() {
-    const h = this.hand;
-    const big = h.street === 'turn' || h.street === 'river';
-    return big ? h.cfg.bigBlind * 2 : h.cfg.bigBlind;
-  }
-
-  // What the player to act may do right now.
+  /**
+   * What this player may do right now: a betting decision when it's their
+   * turn, or a discard during a Pineapple-style discard round.
+   *
+   * Bet sizes are "raise to" totals. Pot-fraction sizes count the call first:
+   * a pot-size raise is call, then raise by the pot after that call.
+   */
   legalActions(seatIdx) {
     const h = this.hand;
-    if (!h || h.ended || h.toAct !== seatIdx) return null;
+    if (!h || h.ended) return null;
+    if (h.phase === 'discard') {
+      if (!h.pendingDiscard.has(seatIdx)) return null;
+      return { seat: seatIdx, discard: h.variant.discard.count, hole: h.players.get(seatIdx).hole };
+    }
+    if (h.toAct !== seatIdx) return null;
     const p = h.players.get(seatIdx);
     const stack = this.seats[seatIdx].stack;
     const toCall = Math.max(0, h.currentBet - p.streetBet);
@@ -300,41 +370,53 @@ export class Table {
       maxRaiseTo: 0,
       isBet: h.currentBet === 0,
       structure: h.variant.structure,
+      pot: this.potTotal(),
+      sizes: [],
     };
 
     const othersCanRespond = this.activePlayers().some((o) => o.seat !== seatIdx);
-    const capped = h.variant.structure === 'fl' && h.betsThisStreet >= 4;
-    if (stack > toCall && !p.actedSinceFullRaise && othersCanRespond && !capped) {
+    if (stack > toCall && !p.actedSinceFullRaise && othersCanRespond) {
       const allInTo = p.streetBet + stack;
-      let minTo;
-      let maxTo;
-      if (h.variant.structure === 'fl') {
-        minTo = maxTo = h.currentBet + this.betSize();
-      } else {
-        minTo = h.currentBet + Math.max(h.minRaise, h.cfg.bigBlind);
-        if (h.variant.structure === 'pl') {
-          maxTo = h.currentBet + this.potTotal() + toCall;
-        } else {
-          maxTo = allInTo;
-        }
-      }
+      const potAfterCall = this.potTotal() + toCall;
+      const potTo = h.currentBet + potAfterCall;
+      let minTo = h.currentBet + Math.max(h.minRaise, h.cfg.bigBlind);
+      let maxTo = h.variant.structure === 'pl' ? potTo : allInTo;
       maxTo = Math.min(maxTo, allInTo);
       minTo = Math.min(minTo, maxTo);
       out.canRaise = true;
       out.minRaiseTo = minTo;
       out.maxRaiseTo = maxTo;
-      out.potRaiseTo = Math.min(allInTo, h.currentBet + this.potTotal() + toCall);
+      out.potRaiseTo = Math.min(allInTo, potTo);
+
+      // Preset sizes, computed here so every screen shows the same numbers.
+      const add = (label, to) => {
+        const v = Math.round(Math.min(maxTo, Math.max(minTo, to)));
+        // Keep every fraction button, even when two land on the same chips,
+        // so ½ never vanishes just because it equals the minimum.
+        out.sizes.push({ label, to: v });
+      };
+      add('Min', minTo);
+      for (const [label, f] of [['⅓', 1 / 3], ['½', 1 / 2], ['⅔', 2 / 3], ['¾', 3 / 4], ['Pot', 1]]) {
+        add(label, h.currentBet + f * potAfterCall);
+      }
+      if (h.variant.structure === 'nl') add('All in', allInTo);
     }
     return out;
   }
 
   /**
-   * Apply an action from the player to act. action: fold | check | call | raise
-   * (bet counts as raise). For raise, `amount` is the total the player's
-   * street bet becomes ("raise to").
+   * Apply an action. Betting: fold | check | call | raise | bet | allin, from
+   * the player to act; for raise, `amount` is the total street bet ("raise
+   * to"). Discard rounds: action 'discard' with `amount` = the cards to throw.
    */
   act(seatIdx, action, amount) {
     const h = this.hand;
+    if (!h || h.ended) throw new Error('No hand in progress');
+    if (h.phase === 'discard') {
+      if (action === 'fold') return this.foldOutOfTurn(seatIdx);
+      if (action !== 'discard') throw new Error('Choose cards to discard first');
+      return this.discard(seatIdx, amount);
+    }
     const legal = this.legalActions(seatIdx);
     if (!legal) throw new Error('It is not your turn');
     const p = h.players.get(seatIdx);
@@ -358,13 +440,12 @@ export class Table {
         p.lastAction = 'check';
         h.log.push(`${p.name} checks`);
         break;
-      case 'call': {
+      case 'call':
         if (!legal.canCall) throw new Error('Nothing to call');
         this.putIn(p, legal.callAmount);
         p.lastAction = 'call';
         h.log.push(`${p.name} calls ${legal.callAmount}${p.allIn ? ' and is all-in' : ''}`);
         break;
-      }
       case 'raise': {
         if (!legal.canRaise) throw new Error('You cannot raise');
         amount = Math.floor(Number(amount));
@@ -374,10 +455,9 @@ export class Table {
         const wasBet = h.currentBet === 0;
         const increment = amount - h.currentBet;
         this.putIn(p, amount - p.streetBet);
-        const full = h.variant.structure === 'fl' ? increment >= this.betSize() : increment >= h.minRaise;
-        if (full) {
-          if (h.variant.structure !== 'fl') h.minRaise = increment;
-          h.betsThisStreet += 1;
+        if (increment >= h.minRaise) {
+          // A full raise reopens betting for everyone else.
+          h.minRaise = increment;
           for (const o of h.players.values()) if (o !== p) o.actedSinceFullRaise = false;
         }
         h.currentBet = Math.max(h.currentBet, amount);
@@ -402,25 +482,61 @@ export class Table {
     if (seat.stack === 0) p.allIn = true;
   }
 
-  // Fold a player who isn't necessarily the one to act (leaving the table).
+  discard(seatIdx, cards) {
+    const h = this.hand;
+    if (!h.pendingDiscard.has(seatIdx)) throw new Error('Nothing to discard');
+    const p = h.players.get(seatIdx);
+    const n = h.variant.discard.count;
+    cards = Array.isArray(cards) ? cards.map(String) : [];
+    if (cards.length !== n || new Set(cards).size !== n || !cards.every((c) => p.hole.includes(c))) {
+      throw new Error(`Pick ${n} of your cards to throw away`);
+    }
+    p.hole = p.hole.filter((c) => !cards.includes(c));
+    p.discarded.push(...cards);
+    h.pendingDiscard.delete(seatIdx);
+    if (h.pendingDiscard.size === 0) this.finishDiscard();
+  }
+
+  // Timeout or disconnect during a discard round: throw away the last cards.
+  autoDiscard(seatIdx) {
+    const p = this.hand.players.get(seatIdx);
+    this.discard(seatIdx, p.hole.slice(-this.hand.variant.discard.count));
+  }
+
+  finishDiscard() {
+    const h = this.hand;
+    h.phase = 'betting';
+    h.discardDone = true;
+    h.log.push('Everyone has discarded');
+    this.endStreet();
+  }
+
+  // Fold a player who isn't necessarily the one to act (leaving, sitting out).
   foldOutOfTurn(seatIdx) {
     const h = this.hand;
     const p = h.players.get(seatIdx);
     if (!p || p.folded) return;
-    if (h.toAct === seatIdx) {
+    if (h.phase === 'betting' && h.toAct === seatIdx) {
       this.act(seatIdx, 'fold');
       return;
     }
     p.folded = true;
     p.lastAction = 'fold';
     h.log.push(`${p.name} folds`);
-    if (this.livePlayers().length === 1) this.finish();
+    if (this.livePlayers().length === 1) {
+      this.finish();
+      return;
+    }
+    if (h.phase === 'discard' && h.pendingDiscard.delete(seatIdx) && h.pendingDiscard.size === 0) {
+      this.finishDiscard();
+    }
   }
 
-  // Timeout or disconnect: check if free, otherwise fold.
+  // Timeout: check if free, otherwise fold. Discard rounds discard for you.
   autoAct(seatIdx) {
     const legal = this.legalActions(seatIdx);
     if (!legal) return;
+    if (legal.discard) return this.autoDiscard(seatIdx);
     this.act(seatIdx, legal.canCheck ? 'check' : 'fold');
   }
 
@@ -438,40 +554,82 @@ export class Table {
     this.endStreet();
   }
 
+  dealStreet(street) {
+    const h = this.hand;
+    for (const board of h.boards) {
+      const need = BOARD_SIZE[street] - board.length;
+      if (need <= 0) continue;
+      h.deck.pop(); // burn
+      const b = h.boards.indexOf(board);
+      for (let c = 0; c < need; c++) board.push(h.rigBoards?.[b]?.[board.length] || h.deck.pop());
+    }
+    h.log.push(`*** ${street.toUpperCase()} *** ${h.boards.map((b) => `[${b.join(' ')}]`).join(' ')}`);
+  }
+
   endStreet() {
     const h = this.hand;
+    h.toAct = -1;
     for (;;) {
       for (const p of h.players.values()) {
         p.streetBet = 0;
         p.acted = false;
         p.actedSinceFullRaise = false;
-        if (!p.folded && p.lastAction !== 'fold') p.lastAction = null;
+        if (!p.folded) p.lastAction = null;
       }
       h.currentBet = 0;
-      h.betsThisStreet = 0;
+
+      // Pineapple-style games: everyone discards once this street's betting is done.
+      const d = h.variant.discard;
+      if (d && d.after === h.street && !h.discardDone) {
+        h.phase = 'discard';
+        h.pendingDiscard = new Set(this.livePlayers().map((p) => p.seat));
+        h.log.push(`Discard ${d.count} card${d.count > 1 ? 's' : ''}`);
+        return;
+      }
 
       const idx = STREETS.indexOf(h.street);
       if (idx === STREETS.length - 1) {
         this.finish();
         return;
       }
-      h.street = STREETS[idx + 1];
-      h.minRaise = h.variant.structure === 'fl' ? this.betSize() : h.cfg.bigBlind;
-      const count = h.street === 'flop' ? 3 : 1;
-      h.deck.pop(); // burn
-      for (let c = 0; c < count; c++) h.board.push(h.deck.pop());
-      h.log.push(`*** ${h.street.toUpperCase()} *** [${h.board.join(' ')}]`);
 
-      if (this.activePlayers().length >= 2) {
+      const canBet = this.activePlayers().length >= 2;
+      if (!canBet && !h.runout) {
+        h.runout = true;
+        // Show everyone's cards once nobody can bet any more.
+        h.revealed = true;
+        if (this.tryRunItTwice()) return;
+      }
+
+      h.street = STREETS[idx + 1];
+      h.minRaise = h.cfg.bigBlind;
+      this.dealStreet(h.street);
+
+      if (canBet) {
         const next = this.nextToAct(h.button);
         if (next !== -1) {
           h.toAct = next;
           return;
         }
       }
-      // Fewer than two players can bet: run the board out.
-      h.runout = true;
     }
+  }
+
+  // All-in with cards to come and run it twice on: deal the rest twice.
+  tryRunItTwice() {
+    const h = this.hand;
+    if (!h.cfg.runItTwice || h.boards.length !== 1 || h.street === 'river') return false;
+    if (h.variant.discard && !h.discardDone) return false;
+    const common = h.boards[0].slice();
+    const need = (5 - common.length) * 2 + 3 * 2;
+    if (h.deck.length < need) return false;
+    h.boards.push(common.slice());
+    h.runItTwice = true;
+    h.log.push('Running it twice');
+    for (let i = STREETS.indexOf(h.street) + 1; i < STREETS.length; i++) this.dealStreet(STREETS[i]);
+    h.street = 'river';
+    this.finish();
+    return true;
   }
 
   /**
@@ -532,6 +690,7 @@ export class Table {
   finish() {
     const h = this.hand;
     h.toAct = -1;
+    h.phase = 'betting';
     const live = this.livePlayers();
     const pots = this.computePots();
     const payouts = new Map();
@@ -539,52 +698,72 @@ export class Table {
     const potResults = [];
     const shown = {};
     const showdown = live.length > 1;
+    const nBoards = h.boards.length;
 
     if (showdown) {
-      const opts = { family: h.variant.family, shortDeck: h.variant.shortDeck };
+      const opts = { use: h.variant.use, family: h.variant.family };
+      // evals[seat][board] = { hi, lo }
       const evals = new Map();
       for (const p of live) {
-        const hi = bestHigh(p.hole, h.board, opts);
-        const lo = h.variant.hiLo ? bestLow(p.hole, h.board, opts) : null;
-        evals.set(p.seat, { hi, lo });
-        shown[p.seat] = { hole: p.hole, hi: hi.name, hiCards: hi.cards, lo: lo?.name || null, loCards: lo?.cards || null };
-        h.log.push(`${p.name} shows [${p.hole.join(' ')}] ${hi.name}${lo ? `, ${lo.name}` : ''}`);
+        const perBoard = h.boards.map((board) => ({
+          hi: bestHigh(p.hole, board, opts),
+          lo: h.variant.hiLo ? bestLow(p.hole, board, opts) : null,
+        }));
+        evals.set(p.seat, perBoard);
+        shown[p.seat] = {
+          hole: p.hole,
+          hi: perBoard[0].hi.name,
+          hiCards: perBoard[0].hi.cards,
+          lo: perBoard[0].lo?.name || null,
+          loCards: perBoard[0].lo?.cards || null,
+          boards: perBoard.map((e) => ({ hi: e.hi.name, hiCards: e.hi.cards, lo: e.lo?.name || null, loCards: e.lo?.cards || null })),
+        };
+        h.log.push(`${p.name} shows [${p.hole.join(' ')}] ${perBoard.map((e) => e.hi.name + (e.lo ? `, ${e.lo.name}` : '')).join(' | ')}`);
       }
-      pots.forEach((pot, idx) => {
-        const label = idx === 0 ? 'Main pot' : `Side pot ${idx}`;
+      let label = 0;
+      for (const pot of pots) {
         if (pot.uncalled) {
           pay(pot.eligible[0], pot.amount);
           potResults.push({ label: 'Uncalled bet', amount: pot.amount, winners: [{ seat: pot.eligible[0], amount: pot.amount, side: 'return' }] });
-          return;
+          continue;
         }
+        const potLabel = label === 0 ? 'Main pot' : `Side pot ${label}`;
+        label += 1;
         if (pot.eligible.length === 1) {
-          // Everyone else in this pot folded: it's won without a showdown.
+          // Everyone else in this pot folded: won without a showdown.
           pay(pot.eligible[0], pot.amount);
-          potResults.push({ label, amount: pot.amount, winners: [{ seat: pot.eligible[0], amount: pot.amount, side: 'fold' }] });
-          return;
+          potResults.push({ label: potLabel, amount: pot.amount, winners: [{ seat: pot.eligible[0], amount: pot.amount, side: 'fold' }] });
+          continue;
         }
-        const bestHiScore = Math.max(...pot.eligible.map((s) => evals.get(s).hi.score));
-        const hiWinners = pot.eligible.filter((s) => evals.get(s).hi.score === bestHiScore);
-        let loWinners = [];
-        if (h.variant.hiLo) {
-          const withLow = pot.eligible.filter((s) => evals.get(s).lo);
-          if (withLow.length) {
-            const bestLo = Math.min(...withLow.map((s) => evals.get(s).lo.score));
-            loWinners = withLow.filter((s) => evals.get(s).lo.score === bestLo);
+        // Split between boards; the first board gets any odd chip.
+        const perBoard = Math.floor(pot.amount / nBoards);
+        const winners = [];
+        for (let b = 0; b < nBoards; b++) {
+          const share = b === 0 ? pot.amount - perBoard * (nBoards - 1) : perBoard;
+          const ev = (s) => evals.get(s)[b];
+          const bestHi = Math.max(...pot.eligible.map((s) => ev(s).hi.score));
+          const hiWinners = pot.eligible.filter((s) => ev(s).hi.score === bestHi);
+          let loWinners = [];
+          if (h.variant.hiLo) {
+            const withLow = pot.eligible.filter((s) => ev(s).lo);
+            if (withLow.length) {
+              const bestLo = Math.min(...withLow.map((s) => ev(s).lo.score));
+              loWinners = withLow.filter((s) => ev(s).lo.score === bestLo);
+            }
+          }
+          const tag = nBoards > 1 ? { board: b } : {};
+          if (loWinners.length) {
+            const loHalf = Math.floor(share / 2);
+            const hiHalf = share - loHalf; // odd chip goes high
+            for (const w of this.split(hiHalf, hiWinners)) winners.push({ ...w, ...tag, side: 'hi', hand: ev(w.seat).hi.name });
+            for (const w of this.split(loHalf, loWinners)) winners.push({ ...w, ...tag, side: 'lo', hand: ev(w.seat).lo.name });
+          } else {
+            for (const w of this.split(share, hiWinners)) winners.push({ ...w, ...tag, side: 'hi', hand: ev(w.seat).hi.name });
           }
         }
-        const winners = [];
-        if (loWinners.length) {
-          const loHalf = Math.floor(pot.amount / 2);
-          const hiHalf = pot.amount - loHalf; // odd chip goes high
-          for (const w of this.split(hiHalf, hiWinners)) winners.push({ ...w, side: 'hi', hand: evals.get(w.seat).hi.name });
-          for (const w of this.split(loHalf, loWinners)) winners.push({ ...w, side: 'lo', hand: evals.get(w.seat).lo.name });
-        } else {
-          for (const w of this.split(pot.amount, hiWinners)) winners.push({ ...w, side: 'hi', hand: evals.get(w.seat).hi.name });
-        }
         for (const w of winners) pay(w.seat, w.amount);
-        potResults.push({ label, amount: pot.amount, winners });
-      });
+        potResults.push({ label: potLabel, amount: pot.amount, winners });
+      }
     } else {
       const winner = live[0];
       const total = pots.reduce((a, p) => a + p.amount, 0);
@@ -598,9 +777,35 @@ export class Table {
       const net = amt - p.totalBet;
       h.log.push(`${p.name} collects ${amt}${net !== amt ? ` (net ${net >= 0 ? '+' : ''}${net})` : ''}`);
     }
+
+    // 7-2 game: winning a pot with seven-deuce offsuit collects a bounty.
+    let bounty = null;
+    if (h.cfg.sevenDeuce > 0 && h.variant.holeCards === 2) {
+      const winnersInOrder = potResults.flatMap((pr) => pr.winners).filter((w) => w.side !== 'return');
+      const w = winnersInOrder.find((x) => {
+        const hole = h.players.get(x.seat).hole;
+        const ranks = hole.map((c) => c[0]).sort().join('');
+        return ranks === '27' && hole[0][1] !== hole[1][1];
+      });
+      if (w) {
+        let total = 0;
+        for (const p of h.players.values()) {
+          if (p.seat === w.seat) continue;
+          const seat = this.seats[p.seat];
+          const amt = Math.min(h.cfg.sevenDeuce, seat.stack);
+          seat.stack -= amt;
+          total += amt;
+        }
+        this.seats[w.seat].stack += total;
+        bounty = { seat: w.seat, amount: total };
+        if (!shown[w.seat]) shown[w.seat] = { hole: h.players.get(w.seat).hole, hi: '7-2 offsuit', hiCards: [], lo: null, loCards: null, boards: [] };
+        h.log.push(`${h.players.get(w.seat).name} wins with 7-2 and collects a ${total} bounty`);
+      }
+    }
+
     h.ended = true;
     h.endedAt = Date.now();
-    h.results = { pots: potResults, shown, showdown };
+    h.results = { pots: potResults, shown, showdown, bounty, runItTwice: Boolean(h.runItTwice) };
 
     // Housekeeping between hands.
     for (let i = 0; i < this.seats.length; i++) {
@@ -622,19 +827,22 @@ export class Table {
     return t;
   }
 
-  // Change settings between hands.
-  updateConfig(patch) {
-    const allowed = ['variant', 'smallBlind', 'bigBlind', 'ante', 'maxSeats', 'minBuyIn', 'maxBuyIn'];
+  /** Change settings. Game settings apply from the next hand. */
+  updateConfig(patch = {}) {
     const next = { ...this.config };
-    for (const k of allowed) if (patch[k] !== undefined) next[k] = k === 'variant' ? patch[k] : Math.floor(Number(patch[k]));
+    const ints = ['smallBlind', 'bigBlind', 'ante', 'maxSeats', 'minBuyIn', 'maxBuyIn', 'bombPotEvery', 'bombPotBB', 'sevenDeuce'];
+    const bools = ['dealersChoice', 'straddle', 'runItTwice', 'bombPotDoubleBoard'];
+    for (const k of ints) if (patch[k] !== undefined && patch[k] !== '') next[k] = Math.floor(Number(patch[k]));
+    for (const k of bools) if (patch[k] !== undefined) next[k] = Boolean(patch[k]);
+    if (patch.variant !== undefined) next.variant = String(patch.variant);
     if (!VARIANTS[next.variant]) throw new Error('Unknown game');
     if (!(next.smallBlind >= 0 && next.bigBlind >= 1 && next.smallBlind <= next.bigBlind)) throw new Error('Check the blinds');
     if (!(next.ante >= 0)) throw new Error('Check the ante');
     if (!(next.minBuyIn >= 1 && next.maxBuyIn >= next.minBuyIn)) throw new Error('Check the buy-in range');
-    const cap = maxSeatsFor(next.variant);
-    next.maxSeats = Math.max(2, Math.min(next.maxSeats || cap, cap));
-    // Can't shrink the table under someone sitting there.
-    for (let i = next.maxSeats; i < 10; i++) {
+    if (!(next.maxSeats >= 2 && next.maxSeats <= MAX_SEATS)) throw new Error(`Seats must be 2 to ${MAX_SEATS}`);
+    if (!(next.bombPotEvery >= 0 && next.bombPotBB >= 1)) throw new Error('Check the bomb pot settings');
+    if (!(next.sevenDeuce >= 0)) throw new Error('Check the 7-2 bounty');
+    for (let i = next.maxSeats; i < MAX_SEATS; i++) {
       if (this.seats[i]) throw new Error(`Seat ${i + 1} is occupied, so the table can't shrink to ${next.maxSeats} seats`);
     }
     this.config = next;

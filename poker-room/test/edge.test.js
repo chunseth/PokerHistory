@@ -299,21 +299,6 @@ test('pot-limit: pot-size re-raise after a bet postflop', () => {
   assert.equal(t.legalActions(1).maxRaiseTo, 52);
 });
 
-test('limit: capped after bet + 3 raises, cap does not stop calling', () => {
-  const t = table([500, 500, 500], { variant: 'o8' });
-  t.startHand();
-  t.act(0, 'call');
-  t.act(1, 'call');
-  t.act(2, 'check');
-  t.act(1, 'raise', 2);
-  t.act(2, 'raise', 4);
-  t.act(0, 'raise', 6);
-  t.act(1, 'raise', 8);
-  const l = t.legalActions(2);
-  assert.equal(l.canRaise, false);
-  assert.equal(l.callAmount, 4);
-});
-
 test('everyone all-in preflop: board runs out, stacks sum unchanged', () => {
   for (let k = 0; k < 200; k++) {
     const t = table([10 + k, 50, 80, 5]);

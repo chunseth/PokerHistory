@@ -2,18 +2,21 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { randomBytes } from 'node:crypto';
 import { io as ioc } from 'socket.io-client';
+import { VARIANTS } from '../server/engine/variants.js';
 
 process.env.PORT = '0';
 const { server, io, rooms } = await import('../server/index.js');
 await new Promise((r) => (server.listening ? r() : server.once('listening', r)));
 const base = `http://localhost:${server.address().port}`;
 
-function client(roomId, name) {
+const HOST_TOKEN = randomBytes(16).toString('hex');
+
+function client(roomId, name, token) {
   const socket = ioc(base, { transports: ['websocket'], forceNew: true });
-  const c = { socket, state: null, name, token: randomBytes(16).toString('hex') };
+  const c = { socket, state: null, name, token: token || randomBytes(16).toString('hex') };
   socket.on('state', (s) => (c.state = s));
   c.emit = (ev, payload = {}) => new Promise((res) => socket.emit(ev, payload, res));
-  c.join = () => c.emit('join', { roomId, token: c.token, name });
+  c.join = () => c.emit('join', { roomId, token: c.token, name, rulesSeen: Object.keys(VARIANTS) });
   return c;
 }
 
@@ -23,14 +26,25 @@ test('three players play 40 hands of PLO over sockets without seeing each other\
   const res = await fetch(`${base}/api/rooms`, {
     method: 'POST',
     headers: { 'content-type': 'application/json' },
-    body: JSON.stringify({ name: 'Test room', variant: 'plo', smallBlind: 1, bigBlind: 2, actionSeconds: 30 }),
+    body: JSON.stringify({ name: 'Test room', variant: 'plo', dealersChoice: false, smallBlind: 1, bigBlind: 2, actionSeconds: 30, token: HOST_TOKEN }),
   });
   const { id } = await res.json();
   assert.ok(id);
-  const players = ['Ann', 'Bo', 'Cy'].map((n) => client(id, n));
+  const players = ['Ann', 'Bo', 'Cy'].map((n, i) => client(id, n, i === 0 ? HOST_TOKEN : undefined));
   const watcher = client(id, 'Spec');
   for (const p of [...players, watcher]) assert.ok((await p.join()).ok);
-  for (let i = 0; i < 3; i++) assert.ok((await players[i].emit('sit', { seat: i * 2, buyIn: 200 })).ok);
+  // Watching needs no name; a seat needs a name and the host's approval.
+  assert.equal(watcher.state?.you.seat ?? -1, -1);
+  assert.ok((await players[0].emit('requestSeat', { seat: 0, name: 'Ann', buyIn: 200 })).seated, 'host sits straight away');
+  for (let i = 1; i < 3; i++) {
+    const r = await players[i].emit('requestSeat', { seat: i * 2, name: players[i].name, buyIn: 200 });
+    assert.ok(r.pending, 'others wait for approval');
+  }
+  assert.match((await players[1].emit('approveSeat', { id: 'x' })).error, /host/);
+  await wait(50);
+  assert.equal(players[0].state.requests.length, 2, 'host sees both requests');
+  assert.equal(players[1].state.requests.length, 0, 'non-hosts do not');
+  for (const r of players[0].state.requests) assert.ok((await players[0].emit('approveSeat', { id: r.id })).ok);
   // Non-host can't start.
   assert.match((await players[1].emit('start')).error, /host/);
   assert.ok((await players[0].emit('start')).ok);

@@ -1,6 +1,7 @@
 import React, { useEffect, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
-import { SERVER, createRoom, fetchVariants, saveName, savedName } from './api.js';
+import { SERVER, createRoom, fetchVariants, playerToken, saveName, savedName } from './api.js';
+import TableSettingsForm, { DEFAULT_SETTINGS, settingsPayload } from './TableSettingsForm.jsx';
 import Card from './Card.jsx';
 import CardBackPicker from './CardBackPicker.jsx';
 
@@ -11,25 +12,11 @@ function roomCode(input) {
   return (m ? m[1] : t).replace(/[^A-Za-z0-9_-]/g, '');
 }
 
-const GROUPS = [
-  { label: "Hold'em", ids: ['nlhe', 'plhe', 'lhe', 'shortdeck'] },
-  { label: 'Omaha', ids: ['plo', 'plo5', 'plo6', 'nlo'] },
-  { label: 'Omaha Hi-Lo', ids: ['plo8', 'plo58', 'o8'] },
-];
-
 export default function Home() {
   const nav = useNavigate();
   const [variants, setVariants] = useState([]);
-  const [form, setForm] = useState({
-    name: savedName(),
-    roomName: '',
-    variant: 'nlhe',
-    smallBlind: 1,
-    bigBlind: 2,
-    ante: 0,
-    actionSeconds: 30,
-    seats: 6,
-  });
+  const [form, setForm] = useState({ name: savedName(), roomName: '' });
+  const [settings, setSettings] = useState(DEFAULT_SETTINGS);
   const [error, setError] = useState('');
   const [busy, setBusy] = useState(false);
   const [mode, setMode] = useState('create');
@@ -42,7 +29,6 @@ export default function Home() {
   }, []);
 
   const set = (k) => (e) => setForm({ ...form, [k]: e.target.value });
-  const v = variants.find((x) => x.id === form.variant);
 
   async function submit(e) {
     e.preventDefault();
@@ -51,17 +37,10 @@ export default function Home() {
     setError('');
     try {
       saveName(form.name.trim());
-      const bb = Number(form.bigBlind);
       const { id } = await createRoom({
         name: form.roomName || `${form.name.trim()}'s table`,
-        variant: form.variant,
-        smallBlind: Number(form.smallBlind),
-        bigBlind: bb,
-        ante: Number(form.ante),
-        minBuyIn: bb * 20,
-        maxBuyIn: bb * 100,
-        maxSeats: Math.min(Number(form.seats), v?.maxSeats ?? 9),
-        actionSeconds: Number(form.actionSeconds),
+        token: playerToken(), // makes you the host
+        ...settingsPayload(settings),
       });
       nav(`/r/${id}`);
     } catch (err) {
@@ -74,14 +53,12 @@ export default function Home() {
     e.preventDefault();
     const code = roomCode(joinCode);
     if (!code) return setJoinError('Paste the invite link or the table code.');
-    if (!form.name.trim()) return setJoinError('Pick a name first');
     setJoinError('');
     setBusy(true);
     try {
       const r = await fetch(`${SERVER}/api/rooms/${encodeURIComponent(code)}`);
       if (r.status === 404) throw new Error('No open table has that code. Check the link with whoever invited you.');
       if (!r.ok) throw new Error('Cannot reach the server');
-      saveName(form.name.trim());
       nav(`/r/${code}`);
     } catch (err) {
       setJoinError(err.message === 'Failed to fetch' ? 'Cannot reach the server' : err.message);
@@ -112,10 +89,7 @@ export default function Home() {
 
       {mode === 'join' && (
         <form className="panel" onSubmit={join}>
-          <label>
-            Your name
-            <input value={form.name} onChange={set('name')} maxLength={20} placeholder="e.g. Seth" />
-          </label>
+          <p className="muted small">You can watch right away. Pick your name and stack when you take a seat.</p>
           <label>
             Invite link or table code
             <input value={joinCode} onChange={(e) => setJoinCode(e.target.value)} placeholder="chunkford.us/poker/r/…" autoFocus spellCheck={false} />
@@ -140,70 +114,8 @@ export default function Home() {
           <input value={form.roomName} onChange={set('roomName')} maxLength={40} placeholder="Friday home game" />
         </label>
 
-        <fieldset className="games">
-          <legend>Game</legend>
-          {GROUPS.map((g) => (
-            <div key={g.label} className="game-group">
-              <div className="group-label">{g.label}</div>
-              <div className="chips-row">
-                {g.ids.map((id) => {
-                  const vv = variants.find((x) => x.id === id);
-                  if (!vv) return null;
-                  return (
-                    <button
-                      type="button"
-                      key={id}
-                      className={`pill ${form.variant === id ? 'on' : ''}`}
-                      onClick={() => setForm({ ...form, variant: id })}
-                      title={vv.name}
-                    >
-                      {vv.short}
-                    </button>
-                  );
-                })}
-              </div>
-            </div>
-          ))}
-          {v && (
-            <p className="muted small">
-              {v.name}: {v.holeCards} hole cards, {v.structure === 'nl' ? 'no-limit' : v.structure === 'pl' ? 'pot-limit' : 'fixed-limit'}
-              {v.hiLo ? ', high and 8-or-better low split the pot' : ''}
-              {v.shortDeck ? ', 36-card deck, flush beats full house, trips beat a straight' : ''}. Up to {v.maxSeats} seats.
-            </p>
-          )}
-        </fieldset>
-
-        <div className="row3">
-          <label>
-            Small blind
-            <input type="number" min="0" value={form.smallBlind} onChange={set('smallBlind')} />
-          </label>
-          <label>
-            Big blind
-            <input type="number" min="1" value={form.bigBlind} onChange={set('bigBlind')} />
-          </label>
-          <label>
-            Ante
-            <input type="number" min="0" value={form.ante} onChange={set('ante')} />
-          </label>
-        </div>
-        <div className="row3">
-          <label>
-            Seats
-            <select value={form.seats} onChange={set('seats')}>
-              {Array.from({ length: (v?.maxSeats ?? 9) - 1 }, (_, i) => i + 2).map((k) => (
-                <option key={k} value={k}>
-                  {k === 2 ? 'Heads-up (2)' : k}
-                </option>
-              ))}
-            </select>
-          </label>
-          <label>
-            Seconds to act
-            <input type="number" min="5" max="300" value={form.actionSeconds} onChange={set('actionSeconds')} />
-          </label>
-        </div>
-        <p className="muted small">Buy-ins run from 20 to 100 big blinds. You can change all of this from the table later.</p>
+        <TableSettingsForm f={settings} setF={setSettings} variants={variants} />
+        <p className="muted small">You're the host: you can change any of this from the table later.</p>
         {error && <div className="error">{error}</div>}
         <button className="primary big" disabled={busy}>
           {busy ? 'Opening table…' : 'Create table'}

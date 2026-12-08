@@ -126,31 +126,34 @@ export function describeLow({ ranks }) {
   return ranks.map((r) => (r === 1 ? 'A' : String(r))).join('-') + ' low';
 }
 
-// All 5-card hands a player may use for the given game family.
-function candidateHands(hole, board, family) {
-  if (family === 'omaha') {
-    // Omaha: exactly two hole cards and three board cards.
-    const out = [];
-    const holeCombos = combinations(hole, 2);
-    const boardCombos = combinations(board, 3);
+// All 5-card hands a player may make. `use` is [min, max] hole cards that
+// may play: Hold'em [0, 2], Omaha [2, 2], Super Hold'em [0, 3].
+function candidateHands(hole, board, use) {
+  const [min, max] = use;
+  const out = [];
+  for (let k = min; k <= Math.min(max, hole.length, 5); k++) {
+    if (5 - k > board.length) continue;
+    const holeCombos = combinations(hole, k);
+    const boardCombos = combinations(board, 5 - k);
     for (const h of holeCombos) for (const b of boardCombos) out.push([...h, ...b]);
-    return out;
   }
-  return combinations([...hole, ...board], 5);
+  return out;
 }
 
-export function bestHigh(hole, board, { family = 'holdem', shortDeck = false } = {}) {
+const useFor = ({ family, use }) => use || (family === 'omaha' ? [2, 2] : [0, 2]);
+
+export function bestHigh(hole, board, opts = {}) {
   let best = null;
-  for (const five of candidateHands(hole, board, family)) {
-    const e = eval5(five, { shortDeck });
+  for (const five of candidateHands(hole, board, useFor(opts))) {
+    const e = eval5(five, { shortDeck: opts.shortDeck });
     if (!best || e.score > best.score) best = { ...e, cards: five };
   }
   return best && { ...best, name: describeHigh(best) };
 }
 
-export function bestLow(hole, board, { family = 'holdem' } = {}) {
+export function bestLow(hole, board, opts = {}) {
   let best = null;
-  for (const five of candidateHands(hole, board, family)) {
+  for (const five of candidateHands(hole, board, useFor(opts))) {
     const e = evalLow8(five);
     if (e && (!best || e.score < best.score)) best = { ...e, cards: five };
   }

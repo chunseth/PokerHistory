@@ -29,7 +29,7 @@ test('Omaha must use exactly two hole cards', () => {
   const hole = ['As', 'Ks', 'Qs', 'Js'];
   const board = ['2s', '7d', '8c', '9h', '3d'];
   assert.notEqual(bestHigh(hole, board, { family: 'omaha' }).name.startsWith('Flush'), true);
-  assert.equal(bestHigh(hole, board, { family: 'holdem' }).name, 'Flush, Ace high');
+  assert.equal(bestHigh(hole, board, { use: [0, 4] }).name, 'Flush, Ace high');
   // Board quads do not play in Omaha the way they do in Hold'em.
   const h2 = bestHigh(['2c', '3d', '4h', '5s'], ['Ks', 'Kd', 'Kh', 'Kc', 'Qs'], { family: 'omaha' });
   assert.equal(h2.name, 'Three Kings');

@@ -1,6 +1,9 @@
 import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { Link, useParams } from 'react-router-dom';
-import { connect, emit, fetchVariants, playerToken, saveName, savedName } from './api.js';
+import { addRulesSeen, connect, emit, fetchVariants, playerToken, rulesSeen, saveName, savedName } from './api.js';
+import RulesModal from './RulesModal.jsx';
+import SeatRequest from './SeatRequest.jsx';
+import GamePicker from './GamePicker.jsx';
 import TableView from './TableView.jsx';
 import ActionBar from './ActionBar.jsx';
 import HostPanel from './HostPanel.jsx';
@@ -10,8 +13,6 @@ import CardBackPicker from './CardBackPicker.jsx';
 export default function Room() {
   const { roomId } = useParams();
   const [state, setState] = useState(null);
-  const [name, setName] = useState(savedName());
-  const [askName, setAskName] = useState(!savedName());
   const [status, setStatus] = useState('connecting');
   const [fatal, setFatal] = useState('');
   const [toast, setToast] = useState('');
@@ -21,19 +22,20 @@ export default function Room() {
   const [showBacks, setShowBacks] = useState(false);
   const [variants, setVariants] = useState([]);
   const [clockOffset, setClockOffset] = useState(0);
+  const [showRules, setShowRules] = useState(null); // variant id
+  const [showPicker, setShowPicker] = useState(false);
   const socketRef = useRef(null);
 
   useEffect(() => {
     fetchVariants().then(setVariants).catch(() => {});
   }, []);
 
-  // Connect once we have a name; rejoin automatically after reconnects.
+  // Watch straight away, no name needed; rejoin automatically after reconnects.
   useEffect(() => {
-    if (askName) return undefined;
     const socket = connect();
     socketRef.current = socket;
     const join = async () => {
-      const res = await emit(socket, 'join', { roomId, token: playerToken(), name });
+      const res = await emit(socket, 'join', { roomId, token: playerToken(), name: savedName() || undefined, rulesSeen: rulesSeen() });
       if (res.error) {
         setFatal(res.error);
         setStatus('error');
@@ -46,7 +48,7 @@ export default function Room() {
       setState(s);
     });
     return () => socket.close();
-  }, [roomId, askName]); // eslint-disable-line react-hooks/exhaustive-deps
+  }, [roomId]);
 
   const send = useCallback(async (event, payload) => {
     const res = await emit(socketRef.current, event, payload);
@@ -59,32 +61,8 @@ export default function Room() {
 
   const mySeat = state?.seats.find((s) => s.index === state.you.seat);
   const link = typeof window !== 'undefined' ? window.location.href : '';
-  const variant = useMemo(() => variants.find((v) => v.id === state?.config.variant), [variants, state?.config.variant]);
-
-  if (askName) {
-    return (
-      <div className="center-screen">
-        <form
-          className="panel narrow"
-          onSubmit={(e) => {
-            e.preventDefault();
-            if (!name.trim()) return;
-            saveName(name.trim());
-            setAskName(false);
-          }}
-        >
-          <div className="logo small">Felt</div>
-          <h2>You're invited to a table</h2>
-          <p className="muted small">Pick the name other players will see. No account needed.</p>
-          <label>
-            Your name at the table
-            <input value={name} onChange={(e) => setName(e.target.value)} maxLength={20} autoFocus />
-          </label>
-          <button className="primary big">Join table</button>
-        </form>
-      </div>
-    );
-  }
+  const vById = useMemo(() => Object.fromEntries(variants.map((v) => [v.id, v])), [variants]);
+  const variant = vById[state?.hand && !state.hand.ended ? state.hand.variant : state?.nextGame?.variant || state?.config.variant];
 
   if (fatal) {
     return (
@@ -121,12 +99,17 @@ export default function Room() {
         </Link>
         <div className="room-title">
           <div className="room-name">{state.name}</div>
-          <div className="muted small">
-            {variant?.name || state.config.variant} · {state.config.smallBlind}/{state.config.bigBlind}
+          <div className="muted small game-line">
+            <button className="text-btn" onClick={() => setShowRules(variant?.id)} title="How to play">
+              {hand && !hand.ended ? variant?.name : `Next: ${variant?.name || ''}`}
+              {hand && !hand.ended && hand.bomb ? ' · bomb pot' : ''}
+            </button>
+            {' · '}
+            {state.config.smallBlind}/{state.config.bigBlind}
             {state.config.ante ? ` · ante ${state.config.ante}` : ''}
-            {hand && !hand.ended && (hand.variant !== state.config.variant || hand.bigBlind !== state.config.bigBlind)
-              ? ' (from next hand)'
-              : ''}
+            {state.config.dealersChoice && state.nextGame?.chooserName && (!hand || hand.ended) && (
+              <span> · {state.nextGame.chooserName}'s pick</span>
+            )}
           </div>
         </div>
         <div className="head-actions">
@@ -157,7 +140,9 @@ export default function Room() {
           <TableView
             state={state}
             clockOffset={clockOffset}
-            onSit={(seat) => (state.you.seat === -1 ? setBuyInSeat(seat) : null)}
+            onSit={(seat) => (state.you.seat === -1 && !state.myRequest ? setBuyInSeat(seat) : null)}
+            onPickGame={() => setShowPicker(true)}
+            variants={vById}
             onKick={state.you.isHost ? (seat) => send('kick', { seat }) : null}
           />
           <div className="under-table">
@@ -178,7 +163,34 @@ export default function Room() {
             {state.running && state.waitingForPlayers && (
               <div className="banner">Waiting for at least two players with chips who aren't sitting out.</div>
             )}
-            {state.you.seat === -1 && <div className="banner subtle">You're watching. Click an empty seat to sit down.</div>}
+            {state.waitingOnRules.length > 0 && !state.rulesPrompt && (
+              <div className="banner subtle">Waiting for {state.waitingOnRules.join(', ')} to read the rules for {vById[state.nextGame?.variant]?.name}.</div>
+            )}
+            {state.you.isHost &&
+              state.requests.map((r) => (
+                <div key={r.id} className="banner request">
+                  <span>
+                    <b>{r.name}</b> wants seat {r.seat + 1} with {r.buyIn.toLocaleString()}
+                  </span>
+                  <span className="request-actions">
+                    <button className="ghost small" onClick={() => send('denySeat', { id: r.id })}>
+                      Decline
+                    </button>
+                    <button className="primary" onClick={() => send('approveSeat', { id: r.id })}>
+                      Approve
+                    </button>
+                  </span>
+                </div>
+              ))}
+            {state.myRequest && (
+              <div className="banner subtle">
+                Waiting for the host to approve you for seat {state.myRequest.seat + 1}.
+                <button className="ghost small" onClick={() => send('cancelRequest')}>
+                  Cancel
+                </button>
+              </div>
+            )}
+            {state.you.seat === -1 && !state.myRequest && <div className="banner subtle">You're watching. Tap an empty seat to play.</div>}
 
             {mySeat && (
               <ActionBar
@@ -187,6 +199,8 @@ export default function Room() {
                 send={send}
                 variant={variant}
                 onAddChips={() => setShowAddChips(true)}
+                onPickGame={() => setShowPicker(true)}
+                vById={vById}
               />
             )}
           </div>
@@ -195,14 +209,15 @@ export default function Room() {
       </main>
 
       {buyInSeat !== null && (
-        <BuyIn
-          title={`Sit in seat ${buyInSeat + 1}`}
-          min={state.config.minBuyIn}
-          max={state.config.maxBuyIn}
-          cta="Sit down"
+        <SeatRequest
+          seat={buyInSeat}
+          config={state.config}
+          defaultName={savedName()}
+          needsApproval={state.settings.seatApproval && !state.you.isHost}
           onCancel={() => setBuyInSeat(null)}
-          onConfirm={async (amount) => {
-            const res = await send('sit', { seat: buyInSeat, buyIn: amount });
+          onSubmit={async ({ name, buyIn }) => {
+            saveName(name);
+            const res = await send('requestSeat', { seat: buyInSeat, name, buyIn });
             if (!res?.error) setBuyInSeat(null);
           }}
         />
@@ -223,6 +238,30 @@ export default function Room() {
       )}
       {showHost && <HostPanel state={state} variants={variants} send={send} onClose={() => setShowHost(false)} />}
       {showBacks && <CardBackPicker onClose={() => setShowBacks(false)} />}
+      {state.rulesPrompt && vById[state.rulesPrompt] && (
+        <RulesModal
+          gate
+          variant={vById[state.rulesPrompt]}
+          onClose={() => {
+            addRulesSeen(state.rulesPrompt);
+            send('rulesSeen', { variants: [state.rulesPrompt] });
+          }}
+        />
+      )}
+      {!state.rulesPrompt && showRules && vById[showRules] && <RulesModal variant={vById[showRules]} onClose={() => setShowRules(null)} />}
+      {showPicker && mySeat && (
+        <GamePicker
+          variants={variants}
+          current={mySeat.choice}
+          players={state.seats.filter((s) => !s.empty && !s.sittingOut).length}
+          onPick={(v) => send('chooseGame', { variant: v })}
+          onRules={(v) => {
+            setShowPicker(false);
+            setShowRules(v);
+          }}
+          onClose={() => setShowPicker(false)}
+        />
+      )}
       {toast && <div className="toast" role="status">{toast}</div>}
     </div>
   );

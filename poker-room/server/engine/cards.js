@@ -12,10 +12,11 @@ export function suitOf(card) {
   return card[1];
 }
 
-export function makeDeck({ shortDeck = false } = {}) {
+export function makeDeck({ shortDeck = false, royal = false } = {}) {
   const deck = [];
   for (const r of RANKS) {
     if (shortDeck && '2345'.includes(r)) continue;
+    if (royal && !'TJQKA'.includes(r)) continue;
     for (const s of SUITS) deck.push(r + s);
   }
   return deck;
