@@ -155,6 +155,13 @@ io.on('connection', (socket) => {
   on('kick', ({ seat }, room) => room.kick(me(), seat));
   on('transferHost', ({ to }, room) => room.transferHost(me(), to));
 
+  // Test-only: stack the next hand's cards. Never enabled in production.
+  if (process.env.FELT_TEST_HOOKS === '1') {
+    on('testRig', (rig, room) => {
+      room.table.rig = rig;
+    });
+  }
+
   socket.on('disconnect', () => {
     rooms.get(socket.data.roomId)?.disconnect(socket.data.publicId, socket.id);
   });
