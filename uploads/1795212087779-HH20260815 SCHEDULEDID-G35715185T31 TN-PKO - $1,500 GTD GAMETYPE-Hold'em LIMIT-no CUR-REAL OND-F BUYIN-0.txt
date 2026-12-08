@@ -1,0 +1,487 @@
+Game Hand #2801504034 - Tournament #35715185 - Holdem (No Limit) - Level 12 (2500.00/5000.00) - 2026/08/16 04:15:38 UTC
+Table '2' 8-max Seat #6 is the button
+Seat 1: reallybigturn (522020.00)
+Seat 2: sandoe (37075.00)
+Seat 3: grotle (549974.00)
+Seat 4: Wolffriendly (5617.00)
+Seat 5: ToroRosso26 (122694.00)
+Seat 6: mascamp (440146.00)
+Seat 7: iDemonnPk (383496.00)
+reallybigturn posts ante 600.00
+sandoe posts ante 600.00
+grotle posts ante 600.00
+Wolffriendly posts ante 600.00
+ToroRosso26 posts ante 600.00
+mascamp posts ante 600.00
+iDemonnPk posts ante 600.00
+iDemonnPk posts the small blind 2500.00
+reallybigturn posts the big blind 5000.00
+*** HOLE CARDS ***
+Main pot 4200.00
+Dealt to grotle [3c 4h]
+sandoe folds
+grotle folds
+Wolffriendly folds
+ToroRosso26 raises 10000.00 to 10000.00
+mascamp folds
+iDemonnPk calls 7500.00
+reallybigturn calls 5000.00
+*** FLOP *** [5d 9s Qs]
+Main pot 34200.00
+iDemonnPk bets 19600.00
+reallybigturn folds
+ToroRosso26 raises 112094.00 to 112094.00 and is all-in
+iDemonnPk folds
+Uncalled bet (92494.00) returned to ToroRosso26
+ToroRosso26 does not show
+*** SUMMARY ***
+Total pot 73400.00
+Board [5d 9s Qs]
+Seat 1: reallybigturn (big blind) folded on the Flop
+Seat 2: sandoe folded on the Pre-Flop and did not bet
+Seat 3: grotle folded on the Pre-Flop and did not bet
+Seat 4: Wolffriendly folded on the Pre-Flop and did not bet
+Seat 5: ToroRosso26 did not show and won 73400.00
+Seat 6: mascamp (button) folded on the Pre-Flop
+Seat 7: iDemonnPk (small blind) folded on the Flop
+
+Game Hand #2801504877 - Tournament #35715185 - Holdem (No Limit) - Level 12 (2500.00/5000.00) - 2026/08/16 04:17:05 UTC
+Table '31' 8-max Seat #8 is the button
+Seat 1: grotle will be allowed to play after the button
+Seat 2: PatsyRGonzalez7 (280263.00)
+Seat 3: yadiggggg (257252.00)
+Seat 4: Wolffriendly (5017.00)
+Seat 5: badbeat1505 (384031.00) is sitting out
+Seat 6: Procus1 (139859.00)
+Seat 8: ace20004u (132322.00)
+PatsyRGonzalez7 posts ante 600.00
+yadiggggg posts ante 600.00
+Wolffriendly posts ante 600.00
+badbeat1505 posts ante 600.00
+Procus1 posts ante 600.00
+ace20004u posts ante 600.00
+PatsyRGonzalez7 posts the small blind 2500.00
+yadiggggg posts the big blind 5000.00
+*** HOLE CARDS ***
+Main pot 3600.00
+Wolffriendly folds
+badbeat1505 folds
+Procus1 raises 10000.00 to 10000.00
+ace20004u folds
+PatsyRGonzalez7 calls 7500.00
+yadiggggg folds
+*** FLOP *** [2h 7s Ks]
+Main pot 28600.00
+PatsyRGonzalez7 checks
+Procus1 bets 8580.00
+PatsyRGonzalez7 calls 8580.00
+*** TURN *** [2h 7s Ks] [Jc]
+Main pot 45760.00
+PatsyRGonzalez7 checks
+Procus1 bets 31574.00
+PatsyRGonzalez7 folds
+Uncalled bet (31574.00) returned to Procus1
+Procus1 does not show
+*** SUMMARY ***
+Total pot 45760.00
+Board [2h 7s Ks Jc]
+Seat 2: PatsyRGonzalez7 (small blind) folded on the Turn
+Seat 3: yadiggggg (big blind) folded on the Pre-Flop
+Seat 4: Wolffriendly folded on the Pre-Flop and did not bet
+Seat 5: badbeat1505 folded on the Pre-Flop and did not bet
+Seat 6: Procus1 did not show and won 45760.00
+Seat 8: ace20004u (button) folded on the Pre-Flop
+
+Game Hand #2801505366 - Tournament #35715185 - Holdem (No Limit) - Level 13 (3000.00/6000.00) - 2026/08/16 04:17:55 UTC
+Table '31' 8-max Seat #2 is the button
+Seat 1: grotle (549374.00)
+Seat 2: PatsyRGonzalez7 (261083.00)
+Seat 3: yadiggggg (251652.00)
+Seat 4: Wolffriendly (4417.00)
+Seat 5: badbeat1505 (383431.00) is sitting out
+Seat 6: Procus1 (166439.00)
+Seat 8: ace20004u (131722.00)
+grotle posts ante 750.00
+PatsyRGonzalez7 posts ante 750.00
+yadiggggg posts ante 750.00
+Wolffriendly posts ante 750.00
+badbeat1505 posts ante 750.00
+Procus1 posts ante 750.00
+ace20004u posts ante 750.00
+yadiggggg posts the small blind 3000.00
+Wolffriendly posts the big blind 3667.00 and is all-in
+*** HOLE CARDS ***
+Main pot 5250.00
+Dealt to grotle [7c 3s]
+badbeat1505 folds
+Procus1 folds
+ace20004u folds
+grotle folds
+PatsyRGonzalez7 raises 12000.00 to 12000.00
+yadiggggg raises 41917.00 to 44917.00
+PatsyRGonzalez7 folds
+Uncalled bet (49583.00) returned to yadiggggg
+*** FLOP *** [Jd 6d 8s]
+Main pot 16251.00
+*** TURN *** [Jd 6d 8s] [7h]
+Main pot 16251.00
+*** RIVER *** [Jd 6d 8s 7h] [5h]
+Main pot 16251.00
+*** SHOW DOWN ***
+Main pot 16251.00
+yadiggggg shows [Ac Kh] (a high card, Ace high [Ac Kh Jd 8s 7h])
+Wolffriendly shows [4c 5c] (a straight, Eight high [8s 7h 6d 5h 4c])
+Wolffriendly collected 16251.00 from main pot
+*** SUMMARY ***
+Total pot 24584.00
+Board [Jd 6d 8s 7h 5h]
+Seat 1: grotle folded on the Pre-Flop and did not bet
+Seat 2: PatsyRGonzalez7 (button) folded on the Pre-Flop
+Seat 3: yadiggggg (small blind) showed [Ac Kh] and won 8333.00 with a high card, Ace high [Ac Kh Jd 8s 7h]
+Seat 4: Wolffriendly (big blind) showed [4c 5c] and won 16251.00 with a straight, Eight high [8s 7h 6d 5h 4c]
+Seat 5: badbeat1505 folded on the Pre-Flop and did not bet
+Seat 6: Procus1 folded on the Pre-Flop and did not bet
+Seat 8: ace20004u folded on the Pre-Flop and did not bet
+
+Game Hand #2801505804 - Tournament #35715185 - Holdem (No Limit) - Level 13 (3000.00/6000.00) - 2026/08/16 04:18:40 UTC
+Table '31' 8-max Seat #3 is the button
+Seat 1: grotle (548624.00)
+Seat 2: PatsyRGonzalez7 (248333.00)
+Seat 3: yadiggggg (255568.00)
+Seat 4: Wolffriendly (16251.00)
+Seat 5: badbeat1505 (382681.00) is sitting out
+Seat 6: Procus1 (165689.00)
+Seat 7: MarkintheLC (110249.00)
+Seat 8: ace20004u (130972.00)
+grotle posts ante 750.00
+PatsyRGonzalez7 posts ante 750.00
+yadiggggg posts ante 750.00
+Wolffriendly posts ante 750.00
+badbeat1505 posts ante 750.00
+Procus1 posts ante 750.00
+MarkintheLC posts ante 750.00
+ace20004u posts ante 750.00
+Wolffriendly posts the small blind 3000.00
+badbeat1505 posts the big blind 6000.00
+*** HOLE CARDS ***
+Main pot 6000.00
+Dealt to grotle [Kc 4c]
+Procus1 folds
+MarkintheLC calls 6000.00
+ace20004u folds
+grotle folds
+PatsyRGonzalez7 folds
+yadiggggg calls 6000.00
+Wolffriendly calls 3000.00
+badbeat1505 folds
+*** FLOP *** [2d 7c Ts]
+Main pot 30000.00
+Wolffriendly checks
+MarkintheLC checks
+yadiggggg bets 22500.00
+Wolffriendly folds
+MarkintheLC folds
+Uncalled bet (22500.00) returned to yadiggggg
+yadiggggg does not show
+*** SUMMARY ***
+Total pot 30000.00
+Board [2d 7c Ts]
+Seat 1: grotle folded on the Pre-Flop and did not bet
+Seat 2: PatsyRGonzalez7 folded on the Pre-Flop and did not bet
+Seat 3: yadiggggg did not show and won 30000.00
+Seat 4: Wolffriendly (small blind) folded on the Flop
+Seat 5: badbeat1505 (big blind) folded on the Pre-Flop
+Seat 6: Procus1 folded on the Pre-Flop and did not bet
+Seat 7: MarkintheLC folded on the Flop
+Seat 8: ace20004u folded on the Pre-Flop and did not bet
+
+Game Hand #2801506240 - Tournament #35715185 - Holdem (No Limit) - Level 13 (3000.00/6000.00) - 2026/08/16 04:19:24 UTC
+Table '31' 8-max Seat #4 is the button
+Seat 1: grotle (547874.00)
+Seat 2: PatsyRGonzalez7 (247583.00)
+Seat 3: yadiggggg (278818.00)
+Seat 4: Wolffriendly (9501.00)
+Seat 5: badbeat1505 (375931.00) is sitting out
+Seat 6: Procus1 (164939.00)
+Seat 7: MarkintheLC (103499.00)
+Seat 8: ace20004u (130222.00)
+grotle posts ante 750.00
+PatsyRGonzalez7 posts ante 750.00
+yadiggggg posts ante 750.00
+Wolffriendly posts ante 750.00
+badbeat1505 posts ante 750.00
+Procus1 posts ante 750.00
+MarkintheLC posts ante 750.00
+ace20004u posts ante 750.00
+badbeat1505 posts the small blind 3000.00
+Procus1 posts the big blind 6000.00
+*** HOLE CARDS ***
+Main pot 6000.00
+Dealt to grotle [2h Qs]
+MarkintheLC folds
+ace20004u folds
+grotle folds
+PatsyRGonzalez7 raises 12000.00 to 12000.00
+yadiggggg folds
+Wolffriendly calls 8751.00 and is all-in
+badbeat1505 folds
+Procus1 raises 158189.00 to 164189.00 and is all-in
+PatsyRGonzalez7 folds
+Uncalled bet (158687.00) returned to Procus1
+*** FLOP *** [6c Jc 9d]
+Main pot 35253.00
+*** TURN *** [6c Jc 9d] [5h]
+Main pot 35253.00
+*** RIVER *** [6c Jc 9d 5h] [Jd]
+Main pot 35253.00
+*** SHOW DOWN ***
+Main pot 35253.00
+Wolffriendly shows [7h Ah] (a pair of Jacks [Jd Jc Ah 9d 7h])
+Procus1 shows [Ts Td] (two pair, Jacks and Tens [Jd Jc Ts Td 9d])
+Procus1 collected 35253.00 from main pot
+*** SUMMARY ***
+Total pot 38502.00
+Board [6c Jc 9d 5h Jd]
+Seat 1: grotle folded on the Pre-Flop and did not bet
+Seat 2: PatsyRGonzalez7 folded on the Pre-Flop and did not bet
+Seat 3: yadiggggg folded on the Pre-Flop and did not bet
+Seat 4: Wolffriendly (button) showed [7h Ah] and lost with a pair of Jacks [Jd Jc Ah 9d 7h]
+Seat 5: badbeat1505 (small blind) folded on the Pre-Flop
+Seat 6: Procus1 (big blind) showed [Ts Td] and won 38502.00 with two pair, Jacks and Tens [Jd Jc Ts Td 9d]
+Seat 7: MarkintheLC folded on the Pre-Flop and did not bet
+Seat 8: ace20004u folded on the Pre-Flop and did not bet
+
+Game Hand #2801506769 - Tournament #35715185 - Holdem (No Limit) - Level 13 (3000.00/6000.00) - 2026/08/16 04:20:17 UTC
+Table '31' 8-max Seat #5 is the button
+Seat 1: grotle (547124.00)
+Seat 2: PatsyRGonzalez7 (234833.00)
+Seat 3: yadiggggg (278068.00)
+Seat 5: badbeat1505 (372181.00) is sitting out
+Seat 6: Procus1 (193940.00)
+Seat 7: MarkintheLC (102749.00)
+Seat 8: ace20004u (129472.00)
+grotle posts ante 750.00
+PatsyRGonzalez7 posts ante 750.00
+yadiggggg posts ante 750.00
+badbeat1505 posts ante 750.00
+Procus1 posts ante 750.00
+MarkintheLC posts ante 750.00
+ace20004u posts ante 750.00
+Procus1 posts the small blind 3000.00
+MarkintheLC posts the big blind 6000.00
+*** HOLE CARDS ***
+Main pot 5250.00
+Dealt to grotle [5s 2c]
+ace20004u folds
+grotle folds
+PatsyRGonzalez7 folds
+yadiggggg folds
+badbeat1505 folds
+Procus1 raises 190190.00 to 193190.00 and is all-in
+MarkintheLC folds
+Uncalled bet (187190.00) returned to Procus1
+Procus1 does not show
+*** SUMMARY ***
+Total pot 17250.00
+Seat 1: grotle folded on the Pre-Flop and did not bet
+Seat 2: PatsyRGonzalez7 folded on the Pre-Flop and did not bet
+Seat 3: yadiggggg folded on the Pre-Flop and did not bet
+Seat 5: badbeat1505 (button) folded on the Pre-Flop
+Seat 6: Procus1 did not show and won 17250.00
+Seat 7: MarkintheLC (big blind) folded on the Pre-Flop
+Seat 8: ace20004u folded on the Pre-Flop and did not bet
+
+Game Hand #2801506968 - Tournament #35715185 - Holdem (No Limit) - Level 13 (3000.00/6000.00) - 2026/08/16 04:20:37 UTC
+Table '31' 8-max Seat #6 is the button
+Seat 1: grotle (546374.00)
+Seat 2: PatsyRGonzalez7 (234083.00)
+Seat 3: yadiggggg (277318.00)
+Seat 4: Heybraham (229186.00)
+Seat 5: badbeat1505 (371431.00) is sitting out
+Seat 6: Procus1 (204440.00)
+Seat 7: MarkintheLC (95999.00)
+Seat 8: ace20004u (128722.00)
+grotle posts ante 750.00
+PatsyRGonzalez7 posts ante 750.00
+yadiggggg posts ante 750.00
+Heybraham posts ante 750.00
+badbeat1505 posts ante 750.00
+Procus1 posts ante 750.00
+MarkintheLC posts ante 750.00
+ace20004u posts ante 750.00
+MarkintheLC posts the small blind 3000.00
+ace20004u posts the big blind 6000.00
+*** HOLE CARDS ***
+Main pot 6000.00
+Dealt to grotle [Ts 5h]
+grotle folds
+PatsyRGonzalez7 raises 12000.00 to 12000.00
+yadiggggg folds
+Heybraham folds
+badbeat1505 folds
+Procus1 folds
+MarkintheLC folds
+ace20004u folds
+Uncalled bet (6000.00) returned to PatsyRGonzalez7
+PatsyRGonzalez7 does not show
+*** SUMMARY ***
+Total pot 21000.00
+Seat 1: grotle folded on the Pre-Flop and did not bet
+Seat 2: PatsyRGonzalez7 did not show and won 21000.00
+Seat 3: yadiggggg folded on the Pre-Flop and did not bet
+Seat 4: Heybraham folded on the Pre-Flop and did not bet
+Seat 5: badbeat1505 folded on the Pre-Flop and did not bet
+Seat 6: Procus1 (button) folded on the Pre-Flop
+Seat 7: MarkintheLC (small blind) folded on the Pre-Flop
+Seat 8: ace20004u (big blind) folded on the Pre-Flop
+
+Game Hand #2801507232 - Tournament #35715185 - Holdem (No Limit) - Level 13 (3000.00/6000.00) - 2026/08/16 04:21:06 UTC
+Table '31' 8-max Seat #7 is the button
+Seat 1: grotle (545624.00)
+Seat 2: PatsyRGonzalez7 (248333.00)
+Seat 3: yadiggggg (276568.00)
+Seat 4: Heybraham (228436.00)
+Seat 5: badbeat1505 (370681.00) is sitting out
+Seat 6: Procus1 (203690.00)
+Seat 7: MarkintheLC (92249.00)
+Seat 8: ace20004u (121972.00)
+grotle posts ante 750.00
+PatsyRGonzalez7 posts ante 750.00
+yadiggggg posts ante 750.00
+Heybraham posts ante 750.00
+badbeat1505 posts ante 750.00
+Procus1 posts ante 750.00
+MarkintheLC posts ante 750.00
+ace20004u posts ante 750.00
+ace20004u posts the small blind 3000.00
+grotle posts the big blind 6000.00
+*** HOLE CARDS ***
+Main pot 6000.00
+Dealt to grotle [9h Tc]
+PatsyRGonzalez7 raises 12000.00 to 12000.00
+yadiggggg calls 12000.00
+Heybraham calls 12000.00
+badbeat1505 folds
+Procus1 folds
+MarkintheLC folds
+ace20004u folds
+grotle calls 6000.00
+*** FLOP *** [3c 4d Th]
+Main pot 57000.00
+grotle checks
+PatsyRGonzalez7 checks
+yadiggggg checks
+Heybraham checks
+*** TURN *** [3c 4d Th] [Qc]
+Main pot 57000.00
+grotle checks
+PatsyRGonzalez7 bets 12000.00
+yadiggggg calls 12000.00
+Heybraham folds
+grotle folds
+*** RIVER *** [3c 4d Th Qc] [Qh]
+Main pot 81000.00
+PatsyRGonzalez7 bets 40500.00
+yadiggggg folds
+Uncalled bet (40500.00) returned to PatsyRGonzalez7
+PatsyRGonzalez7 does not show
+*** SUMMARY ***
+Total pot 81000.00
+Board [3c 4d Th Qc Qh]
+Seat 1: grotle (big blind) folded on the Turn
+Seat 2: PatsyRGonzalez7 did not show and won 81000.00
+Seat 3: yadiggggg folded on the River
+Seat 4: Heybraham folded on the Turn
+Seat 5: badbeat1505 folded on the Pre-Flop and did not bet
+Seat 6: Procus1 folded on the Pre-Flop and did not bet
+Seat 7: MarkintheLC (button) folded on the Pre-Flop
+Seat 8: ace20004u (small blind) folded on the Pre-Flop
+
+Game Hand #2801508139 - Tournament #35715185 - Holdem (No Limit) - Level 13 (3000.00/6000.00) - 2026/08/16 04:22:42 UTC
+Table '31' 8-max Seat #8 is the button
+Seat 1: grotle (532874.00)
+Seat 2: PatsyRGonzalez7 (304583.00)
+Seat 3: yadiggggg (251818.00)
+Seat 4: Heybraham (215686.00)
+Seat 5: badbeat1505 (369931.00)
+Seat 6: Procus1 (202940.00)
+Seat 7: MarkintheLC (91499.00)
+Seat 8: ace20004u (118222.00)
+grotle posts ante 750.00
+PatsyRGonzalez7 posts ante 750.00
+yadiggggg posts ante 750.00
+Heybraham posts ante 750.00
+badbeat1505 posts ante 750.00
+Procus1 posts ante 750.00
+MarkintheLC posts ante 750.00
+ace20004u posts ante 750.00
+grotle posts the small blind 3000.00
+PatsyRGonzalez7 posts the big blind 6000.00
+*** HOLE CARDS ***
+Main pot 6000.00
+Dealt to grotle [Jc 6d]
+yadiggggg folds
+Heybraham raises 12000.00 to 12000.00
+badbeat1505 folds
+Procus1 folds
+MarkintheLC folds
+ace20004u folds
+grotle folds
+PatsyRGonzalez7 folds
+Uncalled bet (6000.00) returned to Heybraham
+Heybraham does not show
+*** SUMMARY ***
+Total pot 21000.00
+Seat 1: grotle (small blind) folded on the Pre-Flop
+Seat 2: PatsyRGonzalez7 (big blind) folded on the Pre-Flop
+Seat 3: yadiggggg folded on the Pre-Flop and did not bet
+Seat 4: Heybraham did not show and won 21000.00
+Seat 5: badbeat1505 folded on the Pre-Flop and did not bet
+Seat 6: Procus1 folded on the Pre-Flop and did not bet
+Seat 7: MarkintheLC folded on the Pre-Flop and did not bet
+Seat 8: ace20004u (button) folded on the Pre-Flop
+
+Game Hand #2801508429 - Tournament #35715185 - Holdem (No Limit) - Level 13 (3000.00/6000.00) - 2026/08/16 04:23:11 UTC
+Table '31' 8-max Seat #1 is the button
+Seat 1: grotle (529124.00)
+Seat 2: PatsyRGonzalez7 (297833.00)
+Seat 3: yadiggggg (251068.00)
+Seat 4: Heybraham (229936.00)
+Seat 5: badbeat1505 (369181.00)
+Seat 6: Procus1 (202190.00)
+Seat 7: MarkintheLC (90749.00)
+Seat 8: ace20004u (117472.00)
+grotle posts ante 750.00
+PatsyRGonzalez7 posts ante 750.00
+yadiggggg posts ante 750.00
+Heybraham posts ante 750.00
+badbeat1505 posts ante 750.00
+Procus1 posts ante 750.00
+MarkintheLC posts ante 750.00
+ace20004u posts ante 750.00
+PatsyRGonzalez7 posts the small blind 3000.00
+yadiggggg posts the big blind 6000.00
+*** HOLE CARDS ***
+Main pot 6000.00
+Dealt to grotle [7h 2h]
+Heybraham folds
+badbeat1505 folds
+Procus1 raises 12000.00 to 12000.00
+MarkintheLC folds
+ace20004u folds
+grotle folds
+PatsyRGonzalez7 folds
+yadiggggg folds
+Uncalled bet (6000.00) returned to Procus1
+Procus1 does not show
+*** SUMMARY ***
+Total pot 21000.00
+Seat 1: grotle (button) folded on the Pre-Flop
+Seat 2: PatsyRGonzalez7 (small blind) folded on the Pre-Flop
+Seat 3: yadiggggg (big blind) folded on the Pre-Flop
+Seat 4: Heybraham folded on the Pre-Flop and did not bet
+Seat 5: badbeat1505 folded on the Pre-Flop and did not bet
+Seat 6: Procus1 did not show and won 21000.00
+Seat 7: MarkintheLC folded on the Pre-Flop and did not bet
+Seat 8: ace20004u folded on the Pre-Flop and did not bet
+

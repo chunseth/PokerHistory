@@ -1,0 +1,4187 @@
+Hand #2801531631 - Holdem (No Limit) - $0.05/$0.10 - 2026/08/16 05:08:42 UTC
+Allenhurst 9-max Seat #2 is the button
+Seat 2: ikar-2007 ($10.00)
+Seat 7: grotle ($10.00)
+ikar-2007 posts the small blind $0.05
+grotle posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to grotle [Ac Qd]
+ikar-2007 folds
+grotle does not show
+*** SUMMARY ***
+Total pot $0.15
+Seat 2: ikar-2007 (button) folded on the Pre-Flop
+Seat 7: grotle did not show and won $0.15
+
+Hand #2801531734 - Holdem (No Limit) - $0.05/$0.10 - 2026/08/16 05:08:52 UTC
+Allenhurst 9-max Seat #7 is the button
+Seat 2: ikar-2007 ($10.00)
+Seat 7: grotle ($10.05)
+grotle posts the small blind $0.05
+ikar-2007 posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to grotle [Td As]
+grotle raises $0.20 to $0.25
+ikar-2007 folds
+Uncalled bet ($0.15) returned to grotle
+grotle does not show
+*** SUMMARY ***
+Total pot $0.20
+Seat 2: ikar-2007 (big blind) folded on the Pre-Flop
+Seat 7: grotle did not show and won $0.20
+
+Hand #2801536380 - Holdem (No Limit) - $0.05/$0.10 - 2026/08/16 05:17:29 UTC
+Allenhurst 9-max Seat #7 is the button
+Seat 7: grotle ($10.15)
+Seat 8: shameless13 ($9.90)
+grotle posts the small blind $0.05
+shameless13 posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to grotle [5s 4c]
+grotle raises $0.15 to $0.20
+shameless13 calls $0.10
+*** FLOP *** [Ts 9c Kh]
+Main pot $0.38 | Rake $0.02
+shameless13 checks
+grotle checks
+*** TURN *** [Ts 9c Kh] [8d]
+Main pot $0.38 | Rake $0.02
+shameless13 bets $0.47
+grotle folds
+Uncalled bet ($0.47) returned to shameless13
+shameless13 does not show
+*** SUMMARY ***
+Total pot $0.38 | Rake $0.02
+Board [Ts 9c Kh 8d]
+Seat 7: grotle (button) folded on the Turn
+Seat 8: shameless13 did not show and won $0.38
+
+Hand #2801536762 - Holdem (No Limit) - $0.05/$0.10 - 2026/08/16 05:18:14 UTC
+Allenhurst 9-max Seat #8 is the button
+Seat 7: grotle ($9.95)
+Seat 8: shameless13 ($10.08)
+shameless13 posts the small blind $0.05
+grotle posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to grotle [2h 5c]
+shameless13 folds
+grotle does not show
+*** SUMMARY ***
+Total pot $0.15
+Seat 7: grotle did not show and won $0.15
+Seat 8: shameless13 (button) folded on the Pre-Flop
+
+Hand #2801536850 - Holdem (No Limit) - $0.05/$0.10 - 2026/08/16 05:18:24 UTC
+Allenhurst 9-max Seat #7 is the button
+Seat 7: grotle ($10.00)
+Seat 8: shameless13 ($10.03)
+grotle posts the small blind $0.05
+shameless13 posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to grotle [Ad Qd]
+grotle raises $0.20 to $0.25
+shameless13 calls $0.15
+*** FLOP *** [9d Qs 7c]
+Main pot $0.48 | Rake $0.02
+shameless13 checks
+grotle checks
+*** TURN *** [9d Qs 7c] [Qh]
+Main pot $0.48 | Rake $0.02
+shameless13 checks
+grotle bets $0.20
+shameless13 calls $0.20
+*** RIVER *** [9d Qs 7c Qh] [Kd]
+Main pot $0.86 | Rake $0.04
+shameless13 checks
+grotle bets $0.25
+shameless13 folds
+Uncalled bet ($0.25) returned to grotle
+grotle does not show
+*** SUMMARY ***
+Total pot $0.86 | Rake $0.04
+Board [9d Qs 7c Qh Kd]
+Seat 7: grotle did not show and won $0.86
+Seat 8: shameless13 (big blind) folded on the River
+
+Hand #2801537318 - Holdem (No Limit) - $0.05/$0.10 - 2026/08/16 05:19:18 UTC
+Allenhurst 9-max Seat #8 is the button
+Seat 7: grotle ($10.41)
+Seat 8: shameless13 ($9.90)
+shameless13 posts the small blind $0.05
+grotle posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to grotle [9d 4h]
+shameless13 folds
+grotle does not show
+*** SUMMARY ***
+Total pot $0.15
+Seat 7: grotle did not show and won $0.15
+Seat 8: shameless13 (button) folded on the Pre-Flop
+
+Hand #2801537418 - Holdem (No Limit) - $0.05/$0.10 - 2026/08/16 05:19:28 UTC
+Allenhurst 9-max Seat #7 is the button
+Seat 7: grotle ($10.46)
+Seat 8: shameless13 ($9.90)
+grotle posts the small blind $0.05
+shameless13 posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to grotle [Tc Qc]
+grotle raises $0.15 to $0.20
+shameless13 folds
+Uncalled bet ($0.10) returned to grotle
+grotle does not show
+*** SUMMARY ***
+Total pot $0.20
+Seat 7: grotle did not show and won $0.20
+Seat 8: shameless13 (big blind) folded on the Pre-Flop
+
+Hand #2801537513 - Holdem (No Limit) - $0.05/$0.10 - 2026/08/16 05:19:40 UTC
+Allenhurst 9-max Seat #8 is the button
+Seat 7: grotle ($10.56)
+Seat 8: shameless13 ($9.90)
+shameless13 posts the small blind $0.05
+grotle posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to grotle [7c Jh]
+shameless13 raises $0.25 to $0.30
+grotle folds
+Uncalled bet ($0.20) returned to shameless13
+shameless13 does not show
+*** SUMMARY ***
+Total pot $0.20
+Seat 7: grotle (big blind) folded on the Pre-Flop
+Seat 8: shameless13 did not show and won $0.20
+
+Hand #2801537645 - Holdem (No Limit) - $0.05/$0.10 - 2026/08/16 05:19:54 UTC
+Allenhurst 9-max Seat #7 is the button
+Seat 7: grotle ($10.46)
+Seat 8: shameless13 ($10.00)
+grotle posts the small blind $0.05
+shameless13 posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to grotle [As Ah]
+grotle raises $0.15 to $0.20
+shameless13 raises $0.65 to $0.75
+grotle calls $0.55
+*** FLOP *** [Qd 9d 9h]
+Main pot $1.43 | Rake $0.07
+shameless13 checks
+grotle bets $1.12
+shameless13 calls $1.12
+*** TURN *** [Qd 9d 9h] [2h]
+Main pot $3.56 | Rake $0.18
+shameless13 checks
+grotle checks
+*** RIVER *** [Qd 9d 9h 2h] [Ac]
+Main pot $3.56 | Rake $0.18
+shameless13 checks
+grotle bets $1.75
+shameless13 folds
+Uncalled bet ($1.75) returned to grotle
+grotle does not show
+*** SUMMARY ***
+Total pot $3.56 | Rake $0.14 | JP Fee $0.04
+Board [Qd 9d 9h 2h Ac]
+Seat 7: grotle did not show and won $3.56
+Seat 8: shameless13 (big blind) folded on the River
+
+Hand #2801538441 - Holdem (No Limit) - $0.05/$0.10 - 2026/08/16 05:21:26 UTC
+Allenhurst 9-max Seat #8 is the button
+Seat 7: grotle ($12.15)
+Seat 8: shameless13 ($10.00)
+shameless13 posts the small blind $0.05
+grotle posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to grotle [Qd 5h]
+shameless13 raises $0.25 to $0.30
+grotle folds
+Uncalled bet ($0.20) returned to shameless13
+shameless13 does not show
+*** SUMMARY ***
+Total pot $0.20
+Seat 7: grotle (big blind) folded on the Pre-Flop
+Seat 8: shameless13 did not show and won $0.20
+
+Hand #2801538564 - Holdem (No Limit) - $0.05/$0.10 - 2026/08/16 05:21:41 UTC
+Allenhurst 9-max Seat #7 is the button
+Seat 7: grotle ($12.05)
+Seat 8: shameless13 ($10.10)
+grotle posts the small blind $0.05
+shameless13 posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to grotle [7d 7h]
+grotle raises $0.15 to $0.20
+shameless13 calls $0.10
+*** FLOP *** [Td 4h 4s]
+Main pot $0.38 | Rake $0.02
+shameless13 checks
+grotle bets $0.15
+shameless13 folds
+Uncalled bet ($0.15) returned to grotle
+grotle does not show
+*** SUMMARY ***
+Total pot $0.38 | Rake $0.02
+Board [Td 4h 4s]
+Seat 7: grotle did not show and won $0.38
+Seat 8: shameless13 (big blind) folded on the Flop
+
+Hand #2801538824 - Holdem (No Limit) - $0.05/$0.10 - 2026/08/16 05:22:10 UTC
+Allenhurst 9-max Seat #8 is the button
+Seat 7: grotle ($12.23)
+Seat 8: shameless13 ($9.90)
+shameless13 posts the small blind $0.05
+grotle posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to grotle [2c 2h]
+shameless13 folds
+grotle does not show
+*** SUMMARY ***
+Total pot $0.15
+Seat 7: grotle did not show and won $0.15
+Seat 8: shameless13 (button) folded on the Pre-Flop
+
+Hand #2801538913 - Holdem (No Limit) - $0.05/$0.10 - 2026/08/16 05:22:21 UTC
+Allenhurst 9-max Seat #7 is the button
+Seat 7: grotle ($12.28)
+Seat 8: shameless13 ($9.90)
+grotle posts the small blind $0.05
+shameless13 posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to grotle [9c 7c]
+grotle raises $0.15 to $0.20
+shameless13 folds
+Uncalled bet ($0.10) returned to grotle
+grotle does not show
+*** SUMMARY ***
+Total pot $0.20
+Seat 7: grotle did not show and won $0.20
+Seat 8: shameless13 (big blind) folded on the Pre-Flop
+
+Hand #2801539018 - Holdem (No Limit) - $0.05/$0.10 - 2026/08/16 05:22:33 UTC
+Allenhurst 9-max Seat #8 is the button
+Seat 7: grotle ($12.38)
+Seat 8: shameless13 ($9.90)
+shameless13 posts the small blind $0.05
+grotle posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to grotle [Ac 3d]
+shameless13 raises $0.25 to $0.30
+grotle calls $0.20
+*** FLOP *** [4s 4h Kh]
+Main pot $0.57 | Rake $0.03
+grotle checks
+shameless13 bets $0.28
+grotle calls $0.28
+*** TURN *** [4s 4h Kh] [Td]
+Main pot $1.11 | Rake $0.05
+grotle checks
+shameless13 bets $0.88
+grotle folds
+Uncalled bet ($0.88) returned to shameless13
+shameless13 does not show
+*** SUMMARY ***
+Total pot $1.11 | Rake $0.05
+Board [4s 4h Kh Td]
+Seat 7: grotle (big blind) folded on the Turn
+Seat 8: shameless13 did not show and won $1.11
+
+Hand #2801539375 - Holdem (No Limit) - $0.05/$0.10 - 2026/08/16 05:23:16 UTC
+Allenhurst 9-max Seat #7 is the button
+Seat 7: grotle ($11.80)
+Seat 8: shameless13 ($10.43)
+grotle posts the small blind $0.05
+shameless13 posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to grotle [2s Td]
+grotle folds
+shameless13 does not show
+*** SUMMARY ***
+Total pot $0.15
+Seat 7: grotle (button) folded on the Pre-Flop
+Seat 8: shameless13 did not show and won $0.15
+
+Hand #2801539465 - Holdem (No Limit) - $0.05/$0.10 - 2026/08/16 05:23:28 UTC
+Allenhurst 9-max Seat #8 is the button
+Seat 7: grotle ($11.75)
+Seat 8: shameless13 ($10.48)
+shameless13 posts the small blind $0.05
+grotle posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to grotle [Th 8d]
+shameless13 raises $0.25 to $0.30
+grotle calls $0.20
+*** FLOP *** [7c 7s 6h]
+Main pot $0.57 | Rake $0.03
+grotle checks
+shameless13 bets $0.37
+grotle calls $0.37
+*** TURN *** [7c 7s 6h] [3s]
+Main pot $1.28 | Rake $0.06
+grotle checks
+shameless13 bets $0.64
+grotle folds
+Uncalled bet ($0.64) returned to shameless13
+shameless13 does not show
+*** SUMMARY ***
+Total pot $1.28 | Rake $0.04 | JP Fee $0.02
+Board [7c 7s 6h 3s]
+Seat 7: grotle (big blind) folded on the Turn
+Seat 8: shameless13 did not show and won $1.28
+
+Hand #2801539825 - Holdem (No Limit) - $0.05/$0.10 - 2026/08/16 05:24:12 UTC
+Allenhurst 9-max Seat #7 is the button
+Seat 7: grotle ($11.08)
+Seat 8: shameless13 ($11.09)
+grotle posts the small blind $0.05
+shameless13 posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to grotle [Qh Kd]
+grotle raises $0.15 to $0.20
+shameless13 raises $0.65 to $0.75
+grotle calls $0.55
+*** FLOP *** [5d Kh 7c]
+Main pot $1.43 | Rake $0.07
+shameless13 bets $0.47
+grotle calls $0.47
+*** TURN *** [5d Kh 7c] [9d]
+Main pot $2.32 | Rake $0.12
+shameless13 bets $1.84
+grotle calls $1.84
+*** RIVER *** [5d Kh 7c 9d] [5h]
+Main pot $5.82 | Rake $0.30
+shameless13 bets $2.64
+grotle calls $2.64
+*** SHOW DOWN ***
+Main pot $10.90 | Rake $0.50
+grotle shows [Qh Kd] (two pair, Kings and Fives [Kh Kd 5h 5d Qh])
+shameless13 shows [Td 8d] (a pair of Fives [5h 5d Kh Td 9d])
+grotle collected $10.90 from main pot
+*** SUMMARY ***
+Total pot $10.90 | Rake $0.46 | JP Fee $0.04
+Board [5d Kh 7c 9d 5h]
+Seat 7: grotle (button) showed [Qh Kd] and won $10.90 with two pair, Kings and Fives [Kh Kd 5h 5d Qh]
+Seat 8: shameless13 (big blind) showed [Td 8d] and lost with a pair of Fives [5h 5d Kh Td 9d]
+
+Hand #2801540500 - Holdem (No Limit) - $0.05/$0.10 - 2026/08/16 05:25:37 UTC
+Allenhurst 9-max Seat #8 is the button
+Seat 7: grotle ($16.28)
+Seat 8: shameless13 ($9.90)
+shameless13 posts the small blind $0.05
+grotle posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to grotle [4d Qc]
+shameless13 raises $0.30 to $0.35
+grotle folds
+Uncalled bet ($0.25) returned to shameless13
+shameless13 does not show
+*** SUMMARY ***
+Total pot $0.20
+Seat 7: grotle (big blind) folded on the Pre-Flop
+Seat 8: shameless13 did not show and won $0.20
+
+Hand #2801540612 - Holdem (No Limit) - $0.05/$0.10 - 2026/08/16 05:25:51 UTC
+Allenhurst 9-max Seat #7 is the button
+Seat 7: grotle ($16.18)
+Seat 8: shameless13 ($10.00)
+grotle posts the small blind $0.05
+shameless13 posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to grotle [Js Jc]
+grotle raises $0.15 to $0.20
+shameless13 folds
+Uncalled bet ($0.10) returned to grotle
+grotle does not show
+*** SUMMARY ***
+Total pot $0.20
+Seat 7: grotle did not show and won $0.20
+Seat 8: shameless13 (big blind) folded on the Pre-Flop
+
+Hand #2801540714 - Holdem (No Limit) - $0.05/$0.10 - 2026/08/16 05:26:02 UTC
+Allenhurst 9-max Seat #8 is the button
+Seat 7: grotle ($16.28)
+Seat 8: shameless13 ($9.90)
+shameless13 posts the small blind $0.05
+grotle posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to grotle [7c 9d]
+shameless13 raises $0.25 to $0.30
+grotle calls $0.20
+*** FLOP *** [Ac 4c Th]
+Main pot $0.57 | Rake $0.03
+grotle checks
+shameless13 bets $0.37
+grotle folds
+Uncalled bet ($0.37) returned to shameless13
+shameless13 does not show
+*** SUMMARY ***
+Total pot $0.57 | Rake $0.03
+Board [Ac 4c Th]
+Seat 7: grotle (big blind) folded on the Flop
+Seat 8: shameless13 did not show and won $0.57
+
+Hand #2801540947 - Holdem (No Limit) - $0.05/$0.10 - 2026/08/16 05:26:32 UTC
+Allenhurst 9-max Seat #7 is the button
+Seat 7: grotle ($15.98)
+Seat 8: shameless13 ($10.17)
+grotle posts the small blind $0.05
+shameless13 posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to grotle [6c 4s]
+grotle folds
+shameless13 does not show
+*** SUMMARY ***
+Total pot $0.15
+Seat 7: grotle (button) folded on the Pre-Flop
+Seat 8: shameless13 did not show and won $0.15
+
+Hand #2801541045 - Holdem (No Limit) - $0.05/$0.10 - 2026/08/16 05:26:44 UTC
+Allenhurst 9-max Seat #8 is the button
+Seat 7: grotle ($15.93)
+Seat 8: shameless13 ($10.22)
+shameless13 posts the small blind $0.05
+grotle posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to grotle [Qh 9h]
+shameless13 raises $0.30 to $0.35
+grotle calls $0.25
+*** FLOP *** [7s Jd Jh]
+Main pot $0.67 | Rake $0.03
+grotle checks
+shameless13 checks
+*** TURN *** [7s Jd Jh] [Ks]
+Main pot $0.67 | Rake $0.03
+grotle checks
+shameless13 bets $0.65
+grotle folds
+Uncalled bet ($0.65) returned to shameless13
+shameless13 does not show
+*** SUMMARY ***
+Total pot $0.67 | Rake $0.03
+Board [7s Jd Jh Ks]
+Seat 7: grotle (big blind) folded on the Turn
+Seat 8: shameless13 did not show and won $0.67
+
+Hand #2801541401 - Holdem (No Limit) - $0.05/$0.10 - 2026/08/16 05:27:27 UTC
+Allenhurst 9-max Seat #7 is the button
+Seat 7: grotle ($15.58)
+Seat 8: shameless13 ($10.54)
+grotle posts the small blind $0.05
+shameless13 posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to grotle [8s 6d]
+grotle raises $0.15 to $0.20
+shameless13 folds
+Uncalled bet ($0.10) returned to grotle
+grotle does not show
+*** SUMMARY ***
+Total pot $0.20
+Seat 7: grotle did not show and won $0.20
+Seat 8: shameless13 (big blind) folded on the Pre-Flop
+
+Hand #2801541482 - Holdem (No Limit) - $0.05/$0.10 - 2026/08/16 05:27:39 UTC
+Allenhurst 9-max Seat #8 is the button
+Seat 7: grotle ($15.68)
+Seat 8: shameless13 ($10.44)
+shameless13 posts the small blind $0.05
+grotle posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to grotle [9s 6s]
+shameless13 folds
+grotle does not show
+*** SUMMARY ***
+Total pot $0.15
+Seat 7: grotle did not show and won $0.15
+Seat 8: shameless13 (button) folded on the Pre-Flop
+
+Hand #2801541570 - Holdem (No Limit) - $0.05/$0.10 - 2026/08/16 05:27:49 UTC
+Allenhurst 9-max Seat #7 is the button
+Seat 7: grotle ($15.73)
+Seat 8: shameless13 ($10.39)
+grotle posts the small blind $0.05
+shameless13 posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to grotle [Qh 2s]
+grotle folds
+shameless13 does not show
+*** SUMMARY ***
+Total pot $0.15
+Seat 7: grotle (button) folded on the Pre-Flop
+Seat 8: shameless13 did not show and won $0.15
+
+Hand #2801541664 - Holdem (No Limit) - $0.05/$0.10 - 2026/08/16 05:28:01 UTC
+Allenhurst 9-max Seat #8 is the button
+Seat 7: grotle ($15.68)
+Seat 8: shameless13 ($10.44)
+shameless13 posts the small blind $0.05
+grotle posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to grotle [Qh Qd]
+shameless13 raises $0.30 to $0.35
+grotle raises $0.60 to $0.70
+shameless13 calls $0.35
+*** FLOP *** [5h 4s 8c]
+Main pot $1.33 | Rake $0.07
+grotle bets $0.35
+shameless13 calls $0.35
+*** TURN *** [5h 4s 8c] [Qs]
+Main pot $2.00 | Rake $0.10
+grotle checks
+shameless13 bets $1.27
+grotle calls $1.27
+*** RIVER *** [5h 4s 8c Qs] [7d]
+Main pot $4.41 | Rake $0.23
+grotle checks
+shameless13 checks
+*** SHOW DOWN ***
+Main pot $4.41 | Rake $0.23
+grotle shows [Qh Qd] (three of a kind, Set of Queens [Qs Qh Qd 8c 7d])
+shameless13 shows [Tc Kc] (a high card, King high [Kc Qs Tc 8c 7d])
+grotle collected $4.41 from main pot
+*** SUMMARY ***
+Total pot $4.41 | Rake $0.19 | JP Fee $0.04
+Board [5h 4s 8c Qs 7d]
+Seat 7: grotle (big blind) showed [Qh Qd] and won $4.41 with three of a kind, Set of Queens [Qs Qh Qd 8c 7d]
+Seat 8: shameless13 (button) showed [Tc Kc] and lost with a high card, King high [Kc Qs Tc 8c 7d]
+
+Hand #2801542364 - Holdem (No Limit) - $0.05/$0.10 - 2026/08/16 05:29:29 UTC
+Allenhurst 9-max Seat #7 is the button
+Seat 7: grotle ($17.77)
+Seat 8: shameless13 ($9.90)
+grotle posts the small blind $0.05
+shameless13 posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to grotle [3d Td]
+grotle folds
+shameless13 does not show
+*** SUMMARY ***
+Total pot $0.15
+Seat 7: grotle (button) folded on the Pre-Flop
+Seat 8: shameless13 did not show and won $0.15
+
+Hand #2801542460 - Holdem (No Limit) - $0.05/$0.10 - 2026/08/16 05:29:42 UTC
+Allenhurst 9-max Seat #8 is the button
+Seat 7: grotle ($17.72)
+Seat 8: shameless13 ($9.95)
+shameless13 posts the small blind $0.05
+grotle posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to grotle [6h 7d]
+shameless13 raises $0.25 to $0.30
+grotle calls $0.20
+*** FLOP *** [Qs Jd 4c]
+Main pot $0.57 | Rake $0.03
+grotle checks
+shameless13 checks
+*** TURN *** [Qs Jd 4c] [2h]
+Main pot $0.57 | Rake $0.03
+grotle checks
+shameless13 checks
+*** RIVER *** [Qs Jd 4c 2h] [8s]
+Main pot $0.57 | Rake $0.03
+grotle checks
+shameless13 checks
+*** SHOW DOWN ***
+Main pot $0.57 | Rake $0.03
+grotle shows [6h 7d] (a high card, Queen high [Qs Jd 8s 7d 6h])
+shameless13 shows [Kh 2d] (a pair of Deuces [2h 2d Kh Qs Jd])
+shameless13 collected $0.57 from main pot
+*** SUMMARY ***
+Total pot $0.57 | Rake $0.03
+Board [Qs Jd 4c 2h 8s]
+Seat 7: grotle (big blind) showed [6h 7d] and lost with a high card, Queen high [Qs Jd 8s 7d 6h]
+Seat 8: shameless13 (button) showed [Kh 2d] and won $0.57 with a pair of Deuces [2h 2d Kh Qs Jd]
+
+Hand #2801542709 - Holdem (No Limit) - $0.05/$0.10 - 2026/08/16 05:30:14 UTC
+Allenhurst 9-max Seat #7 is the button
+Seat 7: grotle ($17.42)
+Seat 8: shameless13 ($10.22)
+grotle posts the small blind $0.05
+shameless13 posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to grotle [3c Kd]
+grotle raises $0.15 to $0.20
+shameless13 raises $0.65 to $0.75
+grotle folds
+Uncalled bet ($0.55) returned to shameless13
+shameless13 does not show
+*** SUMMARY ***
+Total pot $0.40
+Seat 7: grotle (button) folded on the Pre-Flop
+Seat 8: shameless13 did not show and won $0.40
+
+Hand #2801542839 - Holdem (No Limit) - $0.05/$0.10 - 2026/08/16 05:30:32 UTC
+Allenhurst 9-max Seat #8 is the button
+Seat 7: grotle ($17.22)
+Seat 8: shameless13 ($10.42)
+shameless13 posts the small blind $0.05
+grotle posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to grotle [2s 8d]
+shameless13 raises $0.25 to $0.30
+grotle folds
+Uncalled bet ($0.20) returned to shameless13
+shameless13 does not show
+*** SUMMARY ***
+Total pot $0.20
+Seat 7: grotle (big blind) folded on the Pre-Flop
+Seat 8: shameless13 did not show and won $0.20
+
+Hand #2801542978 - Holdem (No Limit) - $0.05/$0.10 - 2026/08/16 05:30:48 UTC
+Allenhurst 9-max Seat #7 is the button
+Seat 7: grotle ($17.12)
+Seat 8: shameless13 ($10.52)
+grotle posts the small blind $0.05
+shameless13 posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to grotle [8s Qd]
+grotle raises $0.15 to $0.20
+shameless13 folds
+Uncalled bet ($0.10) returned to grotle
+grotle does not show
+*** SUMMARY ***
+Total pot $0.20
+Seat 7: grotle did not show and won $0.20
+Seat 8: shameless13 (big blind) folded on the Pre-Flop
+
+Hand #2801543054 - Holdem (No Limit) - $0.05/$0.10 - 2026/08/16 05:30:59 UTC
+Allenhurst 9-max Seat #8 is the button
+Seat 7: grotle ($17.22)
+Seat 8: shameless13 ($10.42)
+shameless13 posts the small blind $0.05
+grotle posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to grotle [Qs Jd]
+shameless13 folds
+grotle does not show
+*** SUMMARY ***
+Total pot $0.15
+Seat 7: grotle did not show and won $0.15
+Seat 8: shameless13 (button) folded on the Pre-Flop
+
+Hand #2801543121 - Holdem (No Limit) - $0.05/$0.10 - 2026/08/16 05:31:09 UTC
+Allenhurst 9-max Seat #7 is the button
+Seat 7: grotle ($17.27)
+Seat 8: shameless13 ($10.37)
+grotle posts the small blind $0.05
+shameless13 posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to grotle [3c Ts]
+grotle folds
+shameless13 does not show
+*** SUMMARY ***
+Total pot $0.15
+Seat 7: grotle (button) folded on the Pre-Flop
+Seat 8: shameless13 did not show and won $0.15
+
+Hand #2801543222 - Holdem (No Limit) - $0.05/$0.10 - 2026/08/16 05:31:21 UTC
+Allenhurst 9-max Seat #8 is the button
+Seat 7: grotle ($17.22)
+Seat 8: shameless13 ($10.42)
+shameless13 posts the small blind $0.05
+grotle posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to grotle [6s 2s]
+shameless13 raises $0.25 to $0.30
+grotle calls $0.20
+*** FLOP *** [8d 9c Kh]
+Main pot $0.57 | Rake $0.03
+grotle checks
+shameless13 bets $0.37
+grotle folds
+Uncalled bet ($0.37) returned to shameless13
+shameless13 does not show
+*** SUMMARY ***
+Total pot $0.57 | Rake $0.03
+Board [8d 9c Kh]
+Seat 7: grotle (big blind) folded on the Flop
+Seat 8: shameless13 did not show and won $0.57
+
+Hand #2801543419 - Holdem (No Limit) - $0.05/$0.10 - 2026/08/16 05:31:46 UTC
+Allenhurst 9-max Seat #7 is the button
+Seat 7: grotle ($16.92)
+Seat 8: shameless13 ($10.69)
+grotle posts the small blind $0.05
+shameless13 posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to grotle [Qh 4s]
+grotle raises $0.15 to $0.20
+shameless13 folds
+Uncalled bet ($0.10) returned to grotle
+grotle does not show
+*** SUMMARY ***
+Total pot $0.20
+Seat 7: grotle did not show and won $0.20
+Seat 8: shameless13 (big blind) folded on the Pre-Flop
+
+Hand #2801543543 - Holdem (No Limit) - $0.05/$0.10 - 2026/08/16 05:32:01 UTC
+Allenhurst 9-max Seat #8 is the button
+Seat 7: grotle ($17.02)
+Seat 8: shameless13 ($10.59)
+shameless13 posts the small blind $0.05
+grotle posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to grotle [5c 5s]
+shameless13 raises $0.30 to $0.35
+grotle calls $0.25
+*** FLOP *** [7h 9d As]
+Main pot $0.67 | Rake $0.03
+grotle checks
+shameless13 bets $0.22
+grotle raises $0.54 to $0.54
+shameless13 calls $0.32
+*** TURN *** [7h 9d As] [8d]
+Main pot $1.70 | Rake $0.08
+grotle checks
+shameless13 bets $1.12
+grotle calls $1.12
+*** RIVER *** [7h 9d As 8d] [Qd]
+Main pot $3.82 | Rake $0.20
+grotle checks
+shameless13 bets $2.86
+grotle folds
+Uncalled bet ($2.86) returned to shameless13
+shameless13 shows [- Th]
+*** SUMMARY ***
+Total pot $3.82 | Rake $0.16 | JP Fee $0.04
+Board [7h 9d As 8d Qd]
+Seat 7: grotle (big blind) folded on the River
+Seat 8: shameless13 (button) showed [- Th] and won $3.82
+
+Hand #2801544083 - Holdem (No Limit) - $0.05/$0.10 - 2026/08/16 05:33:09 UTC
+Allenhurst 9-max Seat #7 is the button
+Seat 7: grotle ($15.01)
+Seat 8: shameless13 ($12.40)
+grotle posts the small blind $0.05
+shameless13 posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to grotle [2c 3s]
+grotle folds
+shameless13 does not show
+*** SUMMARY ***
+Total pot $0.15
+Seat 7: grotle (button) folded on the Pre-Flop
+Seat 8: shameless13 did not show and won $0.15
+
+Hand #2801544201 - Holdem (No Limit) - $0.05/$0.10 - 2026/08/16 05:33:24 UTC
+Allenhurst 9-max Seat #8 is the button
+Seat 7: grotle ($14.96)
+Seat 8: shameless13 ($12.45)
+shameless13 posts the small blind $0.05
+grotle posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to grotle [Qs 2h]
+shameless13 raises $0.25 to $0.30
+grotle calls $0.20
+*** FLOP *** [7c 5h 4h]
+Main pot $0.57 | Rake $0.03
+grotle checks
+shameless13 bets $0.37
+grotle calls $0.37
+*** TURN *** [7c 5h 4h] [8s]
+Main pot $1.28 | Rake $0.06
+grotle checks
+shameless13 bets $0.84
+grotle calls $0.84
+*** RIVER *** [7c 5h 4h 8s] [Jh]
+Main pot $2.87 | Rake $0.15
+grotle checks
+shameless13 checks
+*** SHOW DOWN ***
+Main pot $2.87 | Rake $0.15
+grotle shows [Qs 2h] (a high card, Queen high [Qs Jh 8s 7c 5h])
+shameless13 shows [Jd 7h] (two pair, Jacks and Sevens [Jh Jd 7h 7c 8s])
+shameless13 collected $2.87 from main pot
+*** SUMMARY ***
+Total pot $2.87 | Rake $0.11 | JP Fee $0.04
+Board [7c 5h 4h 8s Jh]
+Seat 7: grotle (big blind) showed [Qs 2h] and lost with a high card, Queen high [Qs Jh 8s 7c 5h]
+Seat 8: shameless13 (button) showed [Jd 7h] and won $2.87 with two pair, Jacks and Sevens [Jh Jd 7h 7c 8s]
+
+Hand #2801544519 - Holdem (No Limit) - $0.05/$0.10 - 2026/08/16 05:34:08 UTC
+Allenhurst 9-max Seat #7 is the button
+Seat 7: grotle ($13.45)
+Seat 8: shameless13 ($13.81)
+grotle posts the small blind $0.05
+shameless13 posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to grotle [Td 4h]
+grotle folds
+shameless13 does not show
+*** SUMMARY ***
+Total pot $0.15
+Seat 7: grotle (button) folded on the Pre-Flop
+Seat 8: shameless13 did not show and won $0.15
+
+Hand #2801544636 - Holdem (No Limit) - $0.05/$0.10 - 2026/08/16 05:34:22 UTC
+Allenhurst 9-max Seat #8 is the button
+Seat 7: grotle ($13.40)
+Seat 8: shameless13 ($13.86)
+shameless13 posts the small blind $0.05
+grotle posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to grotle [Qs 3d]
+shameless13 raises $0.30 to $0.35
+grotle folds
+Uncalled bet ($0.25) returned to shameless13
+shameless13 does not show
+*** SUMMARY ***
+Total pot $0.20
+Seat 7: grotle (big blind) folded on the Pre-Flop
+Seat 8: shameless13 did not show and won $0.20
+
+Hand #2801544739 - Holdem (No Limit) - $0.05/$0.10 - 2026/08/16 05:34:37 UTC
+Allenhurst 9-max Seat #7 is the button
+Seat 7: grotle ($13.30)
+Seat 8: shameless13 ($13.96)
+grotle posts the small blind $0.05
+shameless13 posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to grotle [Kc 9h]
+grotle raises $0.15 to $0.20
+shameless13 calls $0.10
+*** FLOP *** [Th Qs As]
+Main pot $0.38 | Rake $0.02
+shameless13 checks
+grotle checks
+*** TURN *** [Th Qs As] [2h]
+Main pot $0.38 | Rake $0.02
+shameless13 checks
+grotle bets $0.25
+shameless13 calls $0.25
+*** RIVER *** [Th Qs As 2h] [Qh]
+Main pot $0.86 | Rake $0.04
+shameless13 checks
+grotle bets $0.50
+shameless13 folds
+Uncalled bet ($0.50) returned to grotle
+grotle does not show
+*** SUMMARY ***
+Total pot $0.86 | Rake $0.04
+Board [Th Qs As 2h Qh]
+Seat 7: grotle did not show and won $0.86
+Seat 8: shameless13 (big blind) folded on the River
+
+Hand #2801545251 - Holdem (No Limit) - $0.05/$0.10 - 2026/08/16 05:35:45 UTC
+Allenhurst 9-max Seat #8 is the button
+Seat 7: grotle ($13.71)
+Seat 8: shameless13 ($13.51)
+shameless13 posts the small blind $0.05
+grotle posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to grotle [3d Kc]
+shameless13 raises $0.25 to $0.30
+grotle folds
+Uncalled bet ($0.20) returned to shameless13
+shameless13 does not show
+*** SUMMARY ***
+Total pot $0.20
+Seat 7: grotle (big blind) folded on the Pre-Flop
+Seat 8: shameless13 did not show and won $0.20
+
+Hand #2801545380 - Holdem (No Limit) - $0.05/$0.10 - 2026/08/16 05:36:00 UTC
+Allenhurst 9-max Seat #7 is the button
+Seat 7: grotle ($13.61)
+Seat 8: shameless13 ($13.61)
+grotle posts the small blind $0.05
+shameless13 posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to grotle [9h Ah]
+grotle raises $0.15 to $0.20
+shameless13 calls $0.10
+*** FLOP *** [9d 4s 2s]
+Main pot $0.38 | Rake $0.02
+shameless13 checks
+grotle checks
+*** TURN *** [9d 4s 2s] [7s]
+Main pot $0.38 | Rake $0.02
+shameless13 bets $0.33
+grotle calls $0.33
+*** RIVER *** [9d 4s 2s 7s] [4c]
+Main pot $1.01 | Rake $0.05
+shameless13 checks
+grotle bets $0.79
+shameless13 calls $0.79
+*** SHOW DOWN ***
+Main pot $2.51 | Rake $0.13
+grotle shows [9h Ah] (two pair, Nines and Fours [9h 9d 4s 4c Ah])
+shameless13 shows [Ts 7d] (two pair, Sevens and Fours [7s 7d 4s 4c Ts])
+grotle collected $2.51 from main pot
+*** SUMMARY ***
+Total pot $2.51 | Rake $0.09 | JP Fee $0.04
+Board [9d 4s 2s 7s 4c]
+Seat 7: grotle (button) showed [9h Ah] and won $2.51 with two pair, Nines and Fours [9h 9d 4s 4c Ah]
+Seat 8: shameless13 (big blind) showed [Ts 7d] and lost with two pair, Sevens and Fours [7s 7d 4s 4c Ts]
+
+Hand #2801545756 - Holdem (No Limit) - $0.05/$0.10 - 2026/08/16 05:36:54 UTC
+Allenhurst 9-max Seat #8 is the button
+Seat 7: grotle ($14.80)
+Seat 8: shameless13 ($12.29)
+shameless13 posts the small blind $0.05
+grotle posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to grotle [3h 4d]
+shameless13 raises $0.25 to $0.30
+grotle folds
+Uncalled bet ($0.20) returned to shameless13
+shameless13 does not show
+*** SUMMARY ***
+Total pot $0.20
+Seat 7: grotle (big blind) folded on the Pre-Flop
+Seat 8: shameless13 did not show and won $0.20
+
+Hand #2801545895 - Holdem (No Limit) - $0.05/$0.10 - 2026/08/16 05:37:11 UTC
+Allenhurst 9-max Seat #7 is the button
+Seat 7: grotle ($14.70)
+Seat 8: shameless13 ($12.39)
+grotle posts the small blind $0.05
+shameless13 posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to grotle [Ad 2s]
+grotle raises $0.15 to $0.20
+shameless13 folds
+Uncalled bet ($0.10) returned to grotle
+grotle does not show
+*** SUMMARY ***
+Total pot $0.20
+Seat 7: grotle did not show and won $0.20
+Seat 8: shameless13 (big blind) folded on the Pre-Flop
+
+Hand #2801545993 - Holdem (No Limit) - $0.05/$0.10 - 2026/08/16 05:37:26 UTC
+Allenhurst 9-max Seat #8 is the button
+Seat 7: grotle ($14.80)
+Seat 8: shameless13 ($12.29)
+shameless13 posts the small blind $0.05
+grotle posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to grotle [3c Qd]
+shameless13 raises $0.30 to $0.35
+grotle folds
+Uncalled bet ($0.25) returned to shameless13
+shameless13 does not show
+*** SUMMARY ***
+Total pot $0.20
+Seat 7: grotle (big blind) folded on the Pre-Flop
+Seat 8: shameless13 did not show and won $0.20
+
+Hand #2801546116 - Holdem (No Limit) - $0.05/$0.10 - 2026/08/16 05:37:42 UTC
+Allenhurst 9-max Seat #7 is the button
+Seat 7: grotle ($14.70)
+Seat 8: shameless13 ($12.39)
+grotle posts the small blind $0.05
+shameless13 posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to grotle [2c Qh]
+grotle raises $0.15 to $0.20
+shameless13 raises $0.65 to $0.75
+grotle folds
+Uncalled bet ($0.55) returned to shameless13
+shameless13 does not show
+*** SUMMARY ***
+Total pot $0.40
+Seat 7: grotle (button) folded on the Pre-Flop
+Seat 8: shameless13 did not show and won $0.40
+
+Hand #2801546233 - Holdem (No Limit) - $0.05/$0.10 - 2026/08/16 05:37:58 UTC
+Allenhurst 9-max Seat #8 is the button
+Seat 7: grotle ($14.50)
+Seat 8: shameless13 ($12.59)
+shameless13 posts the small blind $0.05
+grotle posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to grotle [4h Kd]
+shameless13 raises $0.25 to $0.30
+grotle calls $0.20
+*** FLOP *** [6c Qc Kh]
+Main pot $0.57 | Rake $0.03
+grotle checks
+shameless13 bets $0.18
+grotle calls $0.18
+*** TURN *** [6c Qc Kh] [3d]
+Main pot $0.92 | Rake $0.04
+grotle checks
+shameless13 bets $1.14
+grotle calls $1.14
+*** RIVER *** [6c Qc Kh 3d] [8h]
+Main pot $3.08 | Rake $0.16
+grotle checks
+shameless13 bets $3.81
+grotle calls $3.81
+*** SHOW DOWN ***
+Main pot $10.36 | Rake $0.50
+grotle shows [4h Kd] (a pair of Kings [Kh Kd Qc 8h 6c])
+shameless13 shows [3s Ks] (two pair, Kings and Threes [Ks Kh 3s 3d Qc])
+shameless13 collected $10.36 from main pot
+*** SUMMARY ***
+Total pot $10.36 | Rake $0.46 | JP Fee $0.04
+Board [6c Qc Kh 3d 8h]
+Seat 7: grotle (big blind) showed [4h Kd] and lost with a pair of Kings [Kh Kd Qc 8h 6c]
+Seat 8: shameless13 (button) showed [3s Ks] and won $10.36 with two pair, Kings and Threes [Ks Kh 3s 3d Qc]
+
+Hand #2801546784 - Holdem (No Limit) - $0.05/$0.10 - 2026/08/16 05:39:21 UTC
+Allenhurst 9-max Seat #7 is the button
+Seat 7: grotle ($9.07)
+Seat 8: shameless13 ($17.52)
+grotle posts the small blind $0.05
+shameless13 posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to grotle [7s Ts]
+grotle raises $0.15 to $0.20
+shameless13 raises $0.30 to $0.40
+grotle calls $0.20
+*** FLOP *** [3d 4h As]
+Main pot $0.76 | Rake $0.04
+shameless13 checks
+grotle checks
+*** TURN *** [3d 4h As] [9c]
+Main pot $0.76 | Rake $0.04
+shameless13 bets $0.15
+grotle calls $0.15
+*** RIVER *** [3d 4h As 9c] [5h]
+Main pot $1.05 | Rake $0.05
+shameless13 bets $0.10
+grotle folds
+Uncalled bet ($0.10) returned to shameless13
+shameless13 does not show
+*** SUMMARY ***
+Total pot $1.05 | Rake $0.05
+Board [3d 4h As 9c 5h]
+Seat 7: grotle (button) folded on the River
+Seat 8: shameless13 did not show and won $1.05
+
+Hand #2801547044 - Holdem (No Limit) - $0.05/$0.10 - 2026/08/16 05:39:58 UTC
+Allenhurst 9-max Seat #8 is the button
+Seat 7: grotle ($8.52)
+Seat 8: shameless13 ($18.02)
+shameless13 posts the small blind $0.05
+grotle posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to grotle [Kh As]
+shameless13 raises $0.25 to $0.30
+grotle raises $0.65 to $0.75
+shameless13 calls $0.45
+*** FLOP *** [2d 6h 3s]
+Main pot $1.43 | Rake $0.07
+grotle checks
+shameless13 bets $0.25
+grotle calls $0.25
+*** TURN *** [2d 6h 3s] [6d]
+Main pot $1.90 | Rake $0.10
+grotle checks
+shameless13 bets $0.95
+grotle calls $0.95
+*** RIVER *** [2d 6h 3s 6d] [9d]
+Main pot $3.71 | Rake $0.19
+grotle checks
+shameless13 checks
+*** SHOW DOWN ***
+Main pot $3.71 | Rake $0.19
+grotle shows [Kh As] (a pair of Sixs [6h 6d As Kh 9d])
+shameless13 shows [4d 4h] (two pair, Sixs and Fours [6h 6d 4h 4d 9d])
+shameless13 collected $3.71 from main pot
+*** SUMMARY ***
+Total pot $3.71 | Rake $0.15 | JP Fee $0.04
+Board [2d 6h 3s 6d 9d]
+Seat 7: grotle (big blind) showed [Kh As] and lost with a pair of Sixs [6h 6d As Kh 9d]
+Seat 8: shameless13 (button) showed [4d 4h] and won $3.71 with two pair, Sixs and Fours [6h 6d 4h 4d 9d]
+
+Hand #2801547433 - Holdem (No Limit) - $0.05/$0.10 - 2026/08/16 05:40:55 UTC
+Allenhurst 9-max Seat #7 is the button
+Seat 7: grotle ($6.57)
+Seat 8: shameless13 ($19.78)
+grotle posts the small blind $0.05
+shameless13 posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to grotle [5c Ad]
+grotle raises $0.15 to $0.20
+shameless13 raises $0.30 to $0.40
+grotle calls $0.20
+*** FLOP *** [6c Js Qd]
+Main pot $0.76 | Rake $0.04
+shameless13 checks
+grotle bets $0.20
+shameless13 calls $0.20
+*** TURN *** [6c Js Qd] [3h]
+Main pot $1.14 | Rake $0.06
+shameless13 checks
+grotle bets $0.65
+shameless13 folds
+Uncalled bet ($0.65) returned to grotle
+grotle does not show
+*** SUMMARY ***
+Total pot $1.14 | Rake $0.04 | JP Fee $0.02
+Board [6c Js Qd 3h]
+Seat 7: grotle did not show and won $1.14
+Seat 8: shameless13 (big blind) folded on the Turn
+
+Hand #2801547671 - Holdem (No Limit) - $0.05/$0.10 - 2026/08/16 05:41:32 UTC
+Allenhurst 9-max Seat #8 is the button
+Seat 7: grotle ($7.11)
+Seat 8: shameless13 ($19.18)
+shameless13 posts the small blind $0.05
+grotle posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to grotle [6c 3c]
+shameless13 raises $0.25 to $0.30
+grotle folds
+Uncalled bet ($0.20) returned to shameless13
+shameless13 does not show
+*** SUMMARY ***
+Total pot $0.20
+Seat 7: grotle (big blind) folded on the Pre-Flop
+Seat 8: shameless13 did not show and won $0.20
+
+Hand #2801547779 - Holdem (No Limit) - $0.05/$0.10 - 2026/08/16 05:41:47 UTC
+Allenhurst 9-max Seat #7 is the button
+Seat 7: grotle ($7.01)
+Seat 8: shameless13 ($19.28)
+grotle posts the small blind $0.05
+shameless13 posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to grotle [7c Qc]
+grotle raises $0.15 to $0.20
+shameless13 raises $0.65 to $0.75
+grotle calls $0.55
+*** FLOP *** [8d 5h Ah]
+Main pot $1.43 | Rake $0.07
+shameless13 checks
+grotle bets $0.75
+shameless13 calls $0.75
+*** TURN *** [8d 5h Ah] [6s]
+Main pot $2.85 | Rake $0.15
+shameless13 checks
+grotle bets $0.90
+shameless13 calls $0.90
+*** RIVER *** [8d 5h Ah 6s] [2s]
+Main pot $4.56 | Rake $0.24
+shameless13 checks
+grotle checks
+*** SHOW DOWN ***
+Main pot $4.56 | Rake $0.24
+grotle shows [7c Qc] (a high card, Ace high [Ah Qc 8d 7c 6s])
+shameless13 shows [Jh As] (a pair of Aces [As Ah Jh 8d 6s])
+shameless13 collected $4.56 from main pot
+*** SUMMARY ***
+Total pot $4.56 | Rake $0.20 | JP Fee $0.04
+Board [8d 5h Ah 6s 2s]
+Seat 7: grotle (button) showed [7c Qc] and lost with a high card, Ace high [Ah Qc 8d 7c 6s]
+Seat 8: shameless13 (big blind) showed [Jh As] and won $4.56 with a pair of Aces [As Ah Jh 8d 6s]
+
+Hand #2801548119 - Holdem (No Limit) - $0.05/$0.10 - 2026/08/16 05:42:38 UTC
+Allenhurst 9-max Seat #8 is the button
+Seat 7: grotle ($4.61)
+Seat 8: shameless13 ($21.44)
+shameless13 posts the small blind $0.05
+grotle posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to grotle [2d 5s]
+shameless13 folds
+grotle does not show
+*** SUMMARY ***
+Total pot $0.15
+Seat 7: grotle did not show and won $0.15
+Seat 8: shameless13 (button) folded on the Pre-Flop
+
+Hand #2801548192 - Holdem (No Limit) - $0.05/$0.10 - 2026/08/16 05:42:50 UTC
+Allenhurst 9-max Seat #7 is the button
+Seat 7: grotle ($4.66)
+Seat 8: shameless13 ($21.39)
+grotle posts the small blind $0.05
+shameless13 posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to grotle [Jh 7h]
+grotle raises $0.15 to $0.20
+shameless13 raises $0.55 to $0.65
+grotle calls $0.45
+*** FLOP *** [9c 3c Th]
+Main pot $1.24 | Rake $0.06
+shameless13 checks
+grotle bets $0.30
+shameless13 raises $1.68 to $1.68
+grotle calls $1.38
+*** TURN *** [9c 3c Th] [8c]
+Main pot $4.43 | Rake $0.23
+shameless13 bets $3.32
+grotle calls $2.33 and is all-in
+Uncalled bet ($0.99) returned to shameless13
+*** RIVER *** [9c 3c Th 8c] [Ks]
+Main pot $8.86 | Rake $0.46
+*** SHOW DOWN ***
+Main pot $8.86 | Rake $0.46
+grotle shows [Jh 7h] (a straight, Jack high [Jh Th 9c 8c 7h])
+shameless13 shows [Ts Ad] (a pair of Tens [Ts Th Ad Ks 9c])
+grotle collected $8.86 from main pot
+*** SUMMARY ***
+Total pot $8.86 | Rake $0.42 | JP Fee $0.04
+Board [9c 3c Th 8c Ks]
+Seat 7: grotle (button) showed [Jh 7h] and won $8.86 with a straight, Jack high [Jh Th 9c 8c 7h]
+Seat 8: shameless13 (big blind) showed [Ts Ad] and lost with a pair of Tens [Ts Th Ad Ks 9c]
+
+Hand #2801548459 - Holdem (No Limit) - $0.05/$0.10 - 2026/08/16 05:43:28 UTC
+Allenhurst 9-max Seat #8 is the button
+Seat 7: grotle ($8.86)
+Seat 8: shameless13 ($16.73)
+shameless13 posts the small blind $0.05
+grotle posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to grotle [6s 5d]
+shameless13 folds
+grotle does not show
+*** SUMMARY ***
+Total pot $0.15
+Seat 7: grotle did not show and won $0.15
+Seat 8: shameless13 (button) folded on the Pre-Flop
+
+Hand #2801548537 - Holdem (No Limit) - $0.05/$0.10 - 2026/08/16 05:43:40 UTC
+Allenhurst 9-max Seat #7 is the button
+Seat 7: grotle ($8.91)
+Seat 8: shameless13 ($16.68)
+grotle posts the small blind $0.05
+shameless13 posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to grotle [Tc Jh]
+grotle raises $0.15 to $0.20
+shameless13 raises $0.65 to $0.75
+grotle calls $0.55
+*** FLOP *** [Ad Js Qc]
+Main pot $1.43 | Rake $0.07
+shameless13 checks
+grotle bets $1.12
+shameless13 raises $3.54 to $3.54
+grotle calls $2.42
+*** TURN *** [Ad Js Qc] [Jc]
+Main pot $8.16 | Rake $0.42
+shameless13 bets $10.11
+grotle calls $4.62 and is all-in
+Uncalled bet ($5.49) returned to shameless13
+*** RIVER *** [Ad Js Qc Jc] [5d]
+Main pot $17.32 | Rake $0.50
+*** SHOW DOWN ***
+Main pot $17.32 | Rake $0.50
+grotle shows [Tc Jh] (three of a kind, Set of Jacks [Js Jh Jc Ad Qc])
+shameless13 shows [Kh As] (two pair, Aces and Jacks [As Ad Js Jc Kh])
+grotle collected $17.32 from main pot
+*** SUMMARY ***
+Total pot $17.32 | Rake $0.46 | JP Fee $0.04
+Board [Ad Js Qc Jc 5d]
+Seat 7: grotle (button) showed [Tc Jh] and won $17.32 with three of a kind, Set of Jacks [Js Jh Jc Ad Qc]
+Seat 8: shameless13 (big blind) showed [Kh As] and lost with two pair, Aces and Jacks [As Ad Js Jc Kh]
+
+Hand #2801548790 - Holdem (No Limit) - $0.05/$0.10 - 2026/08/16 05:44:19 UTC
+Allenhurst 9-max Seat #8 is the button
+Seat 7: grotle ($17.32)
+Seat 8: shameless13 ($9.90)
+shameless13 posts the small blind $0.05
+grotle posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to grotle [Qd 5d]
+shameless13 folds
+grotle does not show
+*** SUMMARY ***
+Total pot $0.15
+Seat 7: grotle did not show and won $0.15
+Seat 8: shameless13 (button) folded on the Pre-Flop
+
+Hand #2801548868 - Holdem (No Limit) - $0.05/$0.10 - 2026/08/16 05:44:29 UTC
+Allenhurst 9-max Seat #7 is the button
+Seat 7: grotle ($17.37)
+Seat 8: shameless13 ($9.90)
+grotle posts the small blind $0.05
+shameless13 posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to grotle [3d 2s]
+grotle folds
+shameless13 does not show
+*** SUMMARY ***
+Total pot $0.15
+Seat 7: grotle (button) folded on the Pre-Flop
+Seat 8: shameless13 did not show and won $0.15
+
+Hand #2801548957 - Holdem (No Limit) - $0.05/$0.10 - 2026/08/16 05:44:40 UTC
+Allenhurst 9-max Seat #8 is the button
+Seat 7: grotle ($17.32)
+Seat 8: shameless13 ($9.95)
+shameless13 posts the small blind $0.05
+grotle posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to grotle [Ac 9d]
+shameless13 raises $0.25 to $0.30
+grotle calls $0.20
+*** FLOP *** [Jc 5c 7h]
+Main pot $0.57 | Rake $0.03
+grotle checks
+shameless13 bets $0.18
+grotle calls $0.18
+*** TURN *** [Jc 5c 7h] [3h]
+Main pot $0.92 | Rake $0.04
+grotle checks
+shameless13 bets $1.14
+grotle folds
+Uncalled bet ($1.14) returned to shameless13
+shameless13 does not show
+*** SUMMARY ***
+Total pot $0.92 | Rake $0.04
+Board [Jc 5c 7h 3h]
+Seat 7: grotle (big blind) folded on the Turn
+Seat 8: shameless13 did not show and won $0.92
+
+Hand #2801549189 - Holdem (No Limit) - $0.05/$0.10 - 2026/08/16 05:45:16 UTC
+Allenhurst 9-max Seat #7 is the button
+Seat 7: grotle ($16.84)
+Seat 8: shameless13 ($10.39)
+grotle posts the small blind $0.05
+shameless13 posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to grotle [Ks 4s]
+grotle raises $0.15 to $0.20
+shameless13 raises $0.65 to $0.75
+grotle calls $0.55
+*** FLOP *** [6c 5h 8d]
+Main pot $1.43 | Rake $0.07
+shameless13 checks
+grotle bets $0.50
+shameless13 calls $0.50
+*** TURN *** [6c 5h 8d] [2h]
+Main pot $2.38 | Rake $0.12
+shameless13 checks
+grotle checks
+*** RIVER *** [6c 5h 8d 2h] [4h]
+Main pot $2.38 | Rake $0.12
+shameless13 bets $2.95
+grotle calls $2.95
+*** SHOW DOWN ***
+Main pot $7.98 | Rake $0.42
+grotle shows [Ks 4s] (a pair of Fours [4s 4h Ks 8d 6c])
+shameless13 shows [Qc 7d] (a straight, Eight high [8d 7d 6c 5h 4h])
+shameless13 collected $7.98 from main pot
+*** SUMMARY ***
+Total pot $7.98 | Rake $0.38 | JP Fee $0.04
+Board [6c 5h 8d 2h 4h]
+Seat 7: grotle (button) showed [Ks 4s] and lost with a pair of Fours [4s 4h Ks 8d 6c]
+Seat 8: shameless13 (big blind) showed [Qc 7d] and won $7.98 with a straight, Eight high [8d 7d 6c 5h 4h]
+
+Hand #2801549473 - Holdem (No Limit) - $0.05/$0.10 - 2026/08/16 05:45:58 UTC
+Allenhurst 9-max Seat #8 is the button
+Seat 7: grotle ($12.64)
+Seat 8: shameless13 ($14.17)
+shameless13 posts the small blind $0.05
+grotle posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to grotle [6h 5s]
+shameless13 raises $0.25 to $0.30
+grotle calls $0.20
+*** FLOP *** [7s 3h 2d]
+Main pot $0.57 | Rake $0.03
+grotle checks
+shameless13 bets $0.18
+grotle calls $0.18
+*** TURN *** [7s 3h 2d] [4c]
+Main pot $0.92 | Rake $0.04
+grotle checks
+shameless13 checks
+*** RIVER *** [7s 3h 2d 4c] [9c]
+Main pot $0.92 | Rake $0.04
+grotle checks
+shameless13 checks
+*** SHOW DOWN ***
+Main pot $0.92 | Rake $0.04
+grotle shows [6h 5s] (a straight, Seven high [7s 6h 5s 4c 3h])
+shameless13 shows [Qh Td] (a high card, Queen high [Qh Td 9c 7s 4c])
+grotle collected $0.92 from main pot
+*** SUMMARY ***
+Total pot $0.92 | Rake $0.04
+Board [7s 3h 2d 4c 9c]
+Seat 7: grotle (big blind) showed [6h 5s] and won $0.92 with a straight, Seven high [7s 6h 5s 4c 3h]
+Seat 8: shameless13 (button) showed [Qh Td] and lost with a high card, Queen high [Qh Td 9c 7s 4c]
+
+Hand #2801549696 - Holdem (No Limit) - $0.05/$0.10 - 2026/08/16 05:46:31 UTC
+Allenhurst 9-max Seat #7 is the button
+Seat 7: grotle ($13.08)
+Seat 8: shameless13 ($13.69)
+grotle posts the small blind $0.05
+shameless13 posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to grotle [Td Jh]
+grotle raises $0.15 to $0.20
+shameless13 calls $0.10
+*** FLOP *** [9c Jd 3c]
+Main pot $0.38 | Rake $0.02
+shameless13 checks
+grotle bets $0.25
+shameless13 calls $0.25
+*** TURN *** [9c Jd 3c] [3d]
+Main pot $0.86 | Rake $0.04
+shameless13 checks
+grotle checks
+*** RIVER *** [9c Jd 3c 3d] [4c]
+Main pot $0.86 | Rake $0.04
+shameless13 bets $0.56
+grotle raises $1.73 to $1.73
+shameless13 folds
+Uncalled bet ($1.17) returned to grotle
+grotle does not show
+*** SUMMARY ***
+Total pot $1.92 | Rake $0.08 | JP Fee $0.02
+Board [9c Jd 3c 3d 4c]
+Seat 7: grotle did not show and won $1.92
+Seat 8: shameless13 (big blind) folded on the River
+
+Hand #2801550007 - Holdem (No Limit) - $0.05/$0.10 - 2026/08/16 05:47:21 UTC
+Allenhurst 9-max Seat #8 is the button
+Seat 7: grotle ($13.99)
+Seat 8: shameless13 ($12.68)
+shameless13 posts the small blind $0.05
+grotle posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to grotle [3s Qs]
+shameless13 raises $0.25 to $0.30
+grotle calls $0.20
+*** FLOP *** [5h 5d 7c]
+Main pot $0.57 | Rake $0.03
+grotle checks
+shameless13 checks
+*** TURN *** [5h 5d 7c] [Jh]
+Main pot $0.57 | Rake $0.03
+grotle checks
+shameless13 bets $0.70
+grotle calls $0.70
+*** RIVER *** [5h 5d 7c Jh] [9h]
+Main pot $1.90 | Rake $0.10
+grotle checks
+shameless13 bets $1.42
+grotle calls $1.42
+*** SHOW DOWN ***
+Main pot $4.60 | Rake $0.24
+grotle shows [3s Qs] (a pair of Fives [5h 5d Qs Jh 9h])
+shameless13 shows [Jd Ah] (two pair, Jacks and Fives [Jh Jd 5h 5d Ah])
+shameless13 collected $4.60 from main pot
+*** SUMMARY ***
+Total pot $4.60 | Rake $0.20 | JP Fee $0.04
+Board [5h 5d 7c Jh 9h]
+Seat 7: grotle (big blind) showed [3s Qs] and lost with a pair of Fives [5h 5d Qs Jh 9h]
+Seat 8: shameless13 (button) showed [Jd Ah] and won $4.60 with two pair, Jacks and Fives [Jh Jd 5h 5d Ah]
+
+Hand #2801550260 - Holdem (No Limit) - $0.05/$0.10 - 2026/08/16 05:48:02 UTC
+Allenhurst 9-max Seat #7 is the button
+Seat 7: grotle ($11.57)
+Seat 8: shameless13 ($14.86)
+grotle posts the small blind $0.05
+shameless13 posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to grotle [3c 6c]
+grotle folds
+shameless13 does not show
+*** SUMMARY ***
+Total pot $0.15
+Seat 7: grotle (button) folded on the Pre-Flop
+Seat 8: shameless13 did not show and won $0.15
+
+Hand #2801550344 - Holdem (No Limit) - $0.05/$0.10 - 2026/08/16 05:48:14 UTC
+Allenhurst 9-max Seat #8 is the button
+Seat 7: grotle ($11.52)
+Seat 8: shameless13 ($14.91)
+shameless13 posts the small blind $0.05
+grotle posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to grotle [5d 3d]
+shameless13 raises $0.25 to $0.30
+grotle calls $0.20
+*** FLOP *** [4d Jc Ad]
+Main pot $0.57 | Rake $0.03
+grotle checks
+shameless13 bets $0.18
+grotle calls $0.18
+*** TURN *** [4d Jc Ad] [Kd]
+Main pot $0.92 | Rake $0.04
+grotle checks
+shameless13 checks
+*** RIVER *** [4d Jc Ad Kd] [3c]
+Main pot $0.92 | Rake $0.04
+grotle bets $1.12
+shameless13 calls $1.12
+*** SHOW DOWN ***
+Main pot $3.04 | Rake $0.16
+grotle shows [5d 3d] (a flush, Ace high [Ad Kd 5d 4d 3d])
+shameless13 shows [Ac 9h] (a pair of Aces [Ad Ac Kd Jc 9h])
+grotle collected $3.04 from main pot
+*** SUMMARY ***
+Total pot $3.04 | Rake $0.12 | JP Fee $0.04
+Board [4d Jc Ad Kd 3c]
+Seat 7: grotle (big blind) showed [5d 3d] and won $3.04 with a flush, Ace high [Ad Kd 5d 4d 3d]
+Seat 8: shameless13 (button) showed [Ac 9h] and lost with a pair of Aces [Ad Ac Kd Jc 9h]
+
+Hand #2801550572 - Holdem (No Limit) - $0.05/$0.10 - 2026/08/16 05:48:51 UTC
+Allenhurst 9-max Seat #7 is the button
+Seat 7: grotle ($12.96)
+Seat 8: shameless13 ($13.31)
+grotle posts the small blind $0.05
+shameless13 posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to grotle [6d 4s]
+grotle folds
+shameless13 does not show
+*** SUMMARY ***
+Total pot $0.15
+Seat 7: grotle (button) folded on the Pre-Flop
+Seat 8: shameless13 did not show and won $0.15
+
+Hand #2801550654 - Holdem (No Limit) - $0.05/$0.10 - 2026/08/16 05:49:04 UTC
+Allenhurst 9-max Seat #8 is the button
+Seat 7: grotle ($12.91)
+Seat 8: shameless13 ($13.36)
+shameless13 posts the small blind $0.05
+grotle posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to grotle [7c 3d]
+shameless13 raises $0.25 to $0.30
+grotle folds
+Uncalled bet ($0.20) returned to shameless13
+shameless13 does not show
+*** SUMMARY ***
+Total pot $0.20
+Seat 7: grotle (big blind) folded on the Pre-Flop
+Seat 8: shameless13 did not show and won $0.20
+
+Hand #2801550741 - Holdem (No Limit) - $0.05/$0.10 - 2026/08/16 05:49:19 UTC
+Allenhurst 9-max Seat #7 is the button
+Seat 7: grotle ($12.81)
+Seat 8: shameless13 ($13.46)
+grotle posts the small blind $0.05
+shameless13 posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to grotle [2h 8h]
+grotle raises $0.15 to $0.20
+shameless13 calls $0.10
+*** FLOP *** [Qh 4h 7s]
+Main pot $0.38 | Rake $0.02
+shameless13 checks
+grotle bets $0.15
+shameless13 folds
+Uncalled bet ($0.15) returned to grotle
+grotle does not show
+*** SUMMARY ***
+Total pot $0.38 | Rake $0.02
+Board [Qh 4h 7s]
+Seat 7: grotle did not show and won $0.38
+Seat 8: shameless13 (big blind) folded on the Flop
+
+Hand #2801550869 - Holdem (No Limit) - $0.05/$0.10 - 2026/08/16 05:49:43 UTC
+Allenhurst 9-max Seat #7 is the button
+Seat 7: grotle ($12.99)
+Seat 8: shameless13 ($13.26)
+Seat 9: noir13 ($8.10)
+shameless13 posts the small blind $0.05
+noir13 posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to grotle [3s Qd]
+grotle folds
+shameless13 folds
+noir13 does not show
+*** SUMMARY ***
+Total pot $0.15
+Seat 7: grotle (button) folded on the Pre-Flop
+Seat 8: shameless13 (small blind) folded on the Pre-Flop
+Seat 9: noir13 did not show and won $0.15
+
+Hand #2801550956 - Holdem (No Limit) - $0.05/$0.10 - 2026/08/16 05:49:54 UTC
+Allenhurst 9-max Seat #8 is the button
+Seat 7: grotle ($12.99)
+Seat 8: shameless13 ($13.21)
+Seat 9: noir13 ($8.15)
+noir13 posts the small blind $0.05
+grotle posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to grotle [3h 6s]
+shameless13 raises $0.30 to $0.30
+noir13 folds
+grotle folds
+Uncalled bet ($0.20) returned to shameless13
+shameless13 shows [6d 9s]
+*** SUMMARY ***
+Total pot $0.25
+Seat 7: grotle (big blind) folded on the Pre-Flop
+Seat 8: shameless13 (button) showed [6d 9s] and won $0.25
+Seat 9: noir13 (small blind) folded on the Pre-Flop
+
+Hand #2801551112 - Holdem (No Limit) - $0.05/$0.10 - 2026/08/16 05:50:19 UTC
+Allenhurst 9-max Seat #9 is the button
+Seat 7: grotle ($12.89)
+Seat 8: shameless13 ($13.36)
+Seat 9: noir13 ($8.10)
+grotle posts the small blind $0.05
+shameless13 posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to grotle [6h 5h]
+noir13 folds
+grotle raises $0.15 to $0.20
+shameless13 raises $0.65 to $0.75
+grotle calls $0.55
+*** FLOP *** [Qs 5d 5s]
+Main pot $1.43 | Rake $0.07
+grotle checks
+shameless13 bets $0.94
+grotle calls $0.94
+*** TURN *** [Qs 5d 5s] [Ac]
+Main pot $3.22 | Rake $0.16
+grotle checks
+shameless13 checks
+*** RIVER *** [Qs 5d 5s Ac] [Ah]
+Main pot $3.22 | Rake $0.16
+grotle checks
+shameless13 bets $1.61
+grotle calls $1.61
+*** SHOW DOWN ***
+Main pot $6.27 | Rake $0.33
+grotle shows [6h 5h] (a full house, Fives full of Aces [5s 5h 5d Ah Ac])
+shameless13 shows [Qd Ks] (two pair, Aces and Queens [Ah Ac Qs Qd Ks])
+grotle collected $6.27 from main pot
+*** SUMMARY ***
+Total pot $6.27 | Rake $0.25 | JP Fee $0.08
+Board [Qs 5d 5s Ac Ah]
+Seat 7: grotle (small blind) showed [6h 5h] and won $6.27 with a full house, Fives full of Aces [5s 5h 5d Ah Ac]
+Seat 8: shameless13 (big blind) showed [Qd Ks] and lost with two pair, Aces and Queens [Ah Ac Qs Qd Ks]
+Seat 9: noir13 (button) folded on the Pre-Flop
+
+Hand #2801551492 - Holdem (No Limit) - $0.05/$0.10 - 2026/08/16 05:51:19 UTC
+Allenhurst 9-max Seat #7 is the button
+Seat 7: grotle ($15.86)
+Seat 8: shameless13 ($10.06)
+Seat 9: noir13 ($8.10)
+shameless13 posts the small blind $0.05
+noir13 posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to grotle [6d Qc]
+grotle folds
+shameless13 folds
+noir13 does not show
+*** SUMMARY ***
+Total pot $0.15
+Seat 7: grotle (button) folded on the Pre-Flop
+Seat 8: shameless13 (small blind) folded on the Pre-Flop
+Seat 9: noir13 did not show and won $0.15
+
+Hand #2801551567 - Holdem (No Limit) - $0.05/$0.10 - 2026/08/16 05:51:30 UTC
+Allenhurst 9-max Seat #8 is the button
+Seat 7: grotle ($15.86)
+Seat 8: shameless13 ($10.01)
+Seat 9: noir13 ($8.15)
+noir13 posts the small blind $0.05
+grotle posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to grotle [3s 7s]
+shameless13 raises $0.30 to $0.30
+noir13 folds
+grotle folds
+Uncalled bet ($0.20) returned to shameless13
+shameless13 does not show
+*** SUMMARY ***
+Total pot $0.25
+Seat 7: grotle (big blind) folded on the Pre-Flop
+Seat 8: shameless13 did not show and won $0.25
+Seat 9: noir13 (small blind) folded on the Pre-Flop
+
+Hand #2801551698 - Holdem (No Limit) - $0.05/$0.10 - 2026/08/16 05:51:51 UTC
+Allenhurst 9-max Seat #9 is the button
+Seat 7: grotle ($15.76)
+Seat 8: shameless13 ($10.16)
+Seat 9: noir13 ($8.10)
+grotle posts the small blind $0.05
+shameless13 posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to grotle [Td 7d]
+noir13 raises $0.31 to $0.31
+grotle calls $0.26
+shameless13 calls $0.21
+*** FLOP *** [Th Kh 4s]
+Main pot $0.89 | Rake $0.04
+grotle checks
+shameless13 bets $0.15
+noir13 folds
+grotle calls $0.15
+*** TURN *** [Th Kh 4s] [Ah]
+Main pot $1.17 | Rake $0.06
+grotle checks
+shameless13 checks
+*** RIVER *** [Th Kh 4s Ah] [7s]
+Main pot $1.17 | Rake $0.06
+grotle bets $1.32
+shameless13 folds
+Uncalled bet ($1.32) returned to grotle
+grotle does not show
+*** SUMMARY ***
+Total pot $1.17 | Rake $0.04 | JP Fee $0.02
+Board [Th Kh 4s Ah 7s]
+Seat 7: grotle did not show and won $1.17
+Seat 8: shameless13 (big blind) folded on the River
+Seat 9: noir13 (button) folded on the Flop
+
+Hand #2801552007 - Holdem (No Limit) - $0.05/$0.10 - 2026/08/16 05:52:42 UTC
+Allenhurst 9-max Seat #7 is the button
+Seat 7: grotle ($16.47)
+Seat 8: shameless13 ($9.90)
+Seat 9: noir13 ($8.10)
+shameless13 posts the small blind $0.05
+noir13 posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to grotle [3d Qs]
+grotle folds
+shameless13 raises $0.25 to $0.30
+noir13 calls $0.20
+*** FLOP *** [3s Th 4s]
+Main pot $0.57 | Rake $0.03
+shameless13 checks
+noir13 checks
+*** TURN *** [3s Th 4s] [8c]
+Main pot $0.57 | Rake $0.03
+shameless13 checks
+noir13 checks
+*** RIVER *** [3s Th 4s 8c] [9d]
+Main pot $0.57 | Rake $0.03
+shameless13 checks
+noir13 checks
+*** SHOW DOWN ***
+Main pot $0.57 | Rake $0.03
+shameless13 shows [2s 2h] (a pair of Deuces [2s 2h Th 9d 8c])
+noir13 shows [Kh Js] (a high card, King high [Kh Js Th 9d 8c])
+shameless13 collected $0.57 from main pot
+*** SUMMARY ***
+Total pot $0.57 | Rake $0.03
+Board [3s Th 4s 8c 9d]
+Seat 7: grotle (button) folded on the Pre-Flop
+Seat 8: shameless13 (small blind) showed [2s 2h] and won $0.57 with a pair of Deuces [2s 2h Th 9d 8c]
+Seat 9: noir13 (big blind) showed [Kh Js] and lost with a high card, King high [Kh Js Th 9d 8c]
+
+Hand #2801552364 - Holdem (No Limit) - $0.05/$0.10 - 2026/08/16 05:53:39 UTC
+Allenhurst 9-max Seat #8 is the button
+Seat 7: grotle ($16.47)
+Seat 8: shameless13 ($10.17)
+Seat 9: noir13 ($8.10)
+noir13 posts the small blind $0.05
+grotle posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to grotle [Qs 9s]
+shameless13 folds
+noir13 raises $0.26 to $0.31
+grotle calls $0.21
+*** FLOP *** [8h 5c 3h]
+Main pot $0.59 | Rake $0.03
+noir13 checks
+grotle bets $0.35
+noir13 raises $1.01 to $1.01
+grotle folds
+Uncalled bet ($0.66) returned to noir13
+noir13 does not show
+*** SUMMARY ***
+Total pot $1.26 | Rake $0.04 | JP Fee $0.02
+Board [8h 5c 3h]
+Seat 7: grotle (big blind) folded on the Flop
+Seat 8: shameless13 (button) folded on the Pre-Flop
+Seat 9: noir13 did not show and won $1.26
+
+Hand #2801552639 - Holdem (No Limit) - $0.05/$0.10 - 2026/08/16 05:54:24 UTC
+Allenhurst 9-max Seat #9 is the button
+Seat 7: grotle ($15.81)
+Seat 8: shameless13 ($10.17)
+Seat 9: noir13 ($8.70)
+grotle posts the small blind $0.05
+shameless13 posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to grotle [Td 5s]
+noir13 raises $0.31 to $0.31
+grotle folds
+shameless13 folds
+Uncalled bet ($0.21) returned to noir13
+noir13 does not show
+*** SUMMARY ***
+Total pot $0.25
+Seat 7: grotle (small blind) folded on the Pre-Flop
+Seat 8: shameless13 (big blind) folded on the Pre-Flop
+Seat 9: noir13 did not show and won $0.25
+
+Hand #2801552774 - Holdem (No Limit) - $0.05/$0.10 - 2026/08/16 05:54:45 UTC
+Allenhurst 9-max Seat #7 is the button
+Seat 7: grotle ($15.76)
+Seat 8: shameless13 ($10.07)
+Seat 9: noir13 ($8.85)
+shameless13 posts the small blind $0.05
+noir13 posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to grotle [6d Tc]
+grotle folds
+shameless13 raises $0.25 to $0.30
+noir13 calls $0.20
+*** FLOP *** [Ks 7d Ah]
+Main pot $0.57 | Rake $0.03
+shameless13 bets $0.18
+noir13 calls $0.18
+*** TURN *** [Ks 7d Ah] [8d]
+Main pot $0.92 | Rake $0.04
+shameless13 checks
+noir13 bets $0.72
+shameless13 folds
+Uncalled bet ($0.72) returned to noir13
+noir13 does not show
+*** SUMMARY ***
+Total pot $0.92 | Rake $0.04
+Board [Ks 7d Ah 8d]
+Seat 7: grotle (button) folded on the Pre-Flop
+Seat 8: shameless13 (small blind) folded on the Turn
+Seat 9: noir13 did not show and won $0.92
+
+Hand #2801553055 - Holdem (No Limit) - $0.05/$0.10 - 2026/08/16 05:55:52 UTC
+Allenhurst 9-max Seat #8 is the button
+Seat 1: GameOver.JPG ($10.00)
+Seat 7: grotle ($15.76)
+Seat 8: shameless13 ($9.90)
+Seat 9: noir13 ($9.29)
+noir13 posts the small blind $0.05
+GameOver.JPG posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to grotle [Qd Qc]
+grotle raises $0.20 to $0.20
+shameless13 raises $0.75 to $0.75
+noir13 folds
+GameOver.JPG folds
+grotle raises $1.78 to $1.98
+shameless13 calls $1.23
+*** FLOP *** [9c Jh Ac]
+Main pot $3.91 | Rake $0.20
+grotle checks
+shameless13 checks
+*** TURN *** [9c Jh Ac] [7d]
+Main pot $3.91 | Rake $0.20
+grotle bets $1.40
+shameless13 folds
+Uncalled bet ($1.40) returned to grotle
+grotle does not show
+*** SUMMARY ***
+Total pot $3.91 | Rake $0.14 | JP Fee $0.06
+Board [9c Jh Ac 7d]
+Seat 1: GameOver.JPG (big blind) folded on the Pre-Flop
+Seat 7: grotle did not show and won $3.91
+Seat 8: shameless13 (button) folded on the Turn
+Seat 9: noir13 (small blind) folded on the Pre-Flop
+
+Hand #2801553272 - Holdem (No Limit) - $0.05/$0.10 - 2026/08/16 05:56:45 UTC
+Allenhurst 9-max Seat #9 is the button
+Seat 1: GameOver.JPG ($10.00)
+Seat 2: Graselani ($10.00)
+Seat 7: grotle ($17.69)
+Seat 8: shameless13 ($9.90)
+Seat 9: noir13 ($9.24)
+GameOver.JPG posts the small blind $0.05
+Graselani posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to grotle [2h Kh]
+grotle raises $0.20 to $0.20
+shameless13 folds
+noir13 folds
+GameOver.JPG folds
+Graselani folds
+Uncalled bet ($0.10) returned to grotle
+grotle does not show
+*** SUMMARY ***
+Total pot $0.25
+Seat 1: GameOver.JPG (small blind) folded on the Pre-Flop
+Seat 2: Graselani (big blind) folded on the Pre-Flop
+Seat 7: grotle did not show and won $0.25
+Seat 8: shameless13 folded on the Pre-Flop and did not bet
+Seat 9: noir13 (button) folded on the Pre-Flop
+
+Hand #2801553349 - Holdem (No Limit) - $0.05/$0.10 - 2026/08/16 05:57:03 UTC
+Allenhurst 9-max Seat #1 is the button
+Seat 1: GameOver.JPG ($10.00)
+Seat 2: Graselani ($10.00)
+Seat 7: grotle ($17.84)
+Seat 8: shameless13 ($10.00)
+Seat 9: noir13 ($9.24) is sitting out
+Graselani posts the small blind $0.05
+grotle posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to grotle [5d 4h]
+shameless13 folds
+GameOver.JPG folds
+Graselani raises $0.25 to $0.30
+grotle calls $0.20
+*** FLOP *** [Kc 2d 2c]
+Main pot $0.57 | Rake $0.03
+Graselani bets $0.21
+grotle calls $0.21
+*** TURN *** [Kc 2d 2c] [Ah]
+Main pot $0.97 | Rake $0.05
+Graselani checks
+grotle bets $0.25
+Graselani calls $0.25
+*** RIVER *** [Kc 2d 2c Ah] [7d]
+Main pot $1.45 | Rake $0.07
+Graselani checks
+grotle checks
+*** SHOW DOWN ***
+Main pot $1.45 | Rake $0.07
+Graselani shows [Jc Jd] (two pair, Jacks and Deuces [Jd Jc 2d 2c Ah])
+grotle shows [5d 4h] (a pair of Deuces [2d 2c Ah Kc 7d])
+Graselani collected $1.45 from main pot
+*** SUMMARY ***
+Total pot $1.45 | Rake $0.05 | JP Fee $0.02
+Board [Kc 2d 2c Ah 7d]
+Seat 1: GameOver.JPG (button) folded on the Pre-Flop
+Seat 2: Graselani (small blind) showed [Jc Jd] and won $1.45 with two pair, Jacks and Deuces [Jd Jc 2d 2c Ah]
+Seat 7: grotle (big blind) showed [5d 4h] and lost with a pair of Deuces [2d 2c Ah Kc 7d]
+Seat 8: shameless13 folded on the Pre-Flop and did not bet
+
+Hand #2801553612 - Holdem (No Limit) - $0.05/$0.10 - 2026/08/16 05:58:06 UTC
+Allenhurst 9-max Seat #2 is the button
+Seat 1: GameOver.JPG ($10.00)
+Seat 2: Graselani ($10.69)
+Seat 7: grotle ($17.08)
+Seat 8: shameless13 ($10.00)
+Seat 9: noir13 ($9.24) is sitting out
+grotle posts the small blind $0.05
+shameless13 posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to grotle [Ah Kc]
+GameOver.JPG folds
+Graselani folds
+grotle raises $0.15 to $0.20
+shameless13 raises $0.30 to $0.40
+grotle raises $0.80 to $1.00
+shameless13 calls $0.60
+*** FLOP *** [Qh 9c 4c]
+Main pot $1.90 | Rake $0.10
+grotle bets $1.00
+shameless13 calls $1.00
+*** TURN *** [Qh 9c 4c] [6d]
+Main pot $3.80 | Rake $0.20
+grotle checks
+shameless13 checks
+*** RIVER *** [Qh 9c 4c 6d] [Qs]
+Main pot $3.80 | Rake $0.20
+grotle bets $1.73
+shameless13 calls $1.73
+*** SHOW DOWN ***
+Main pot $7.09 | Rake $0.37
+grotle shows [Ah Kc] (a pair of Queens [Qs Qh Ah Kc 9c])
+shameless13 shows [2h 2s] (two pair, Queens and Deuces [Qs Qh 2s 2h 9c])
+shameless13 collected $7.09 from main pot
+*** SUMMARY ***
+Total pot $7.09 | Rake $0.25 | JP Fee $0.12
+Board [Qh 9c 4c 6d Qs]
+Seat 1: GameOver.JPG folded on the Pre-Flop and did not bet
+Seat 2: Graselani (button) folded on the Pre-Flop
+Seat 7: grotle (small blind) showed [Ah Kc] and lost with a pair of Queens [Qs Qh Ah Kc 9c]
+Seat 8: shameless13 (big blind) showed [2h 2s] and won $7.09 with two pair, Queens and Deuces [Qs Qh 2s 2h 9c]
+
+Hand #2801553932 - Holdem (No Limit) - $0.05/$0.10 - 2026/08/16 05:59:16 UTC
+Allenhurst 9-max Seat #7 is the button
+Seat 1: GameOver.JPG ($10.00)
+Seat 2: Graselani ($10.69)
+Seat 7: grotle ($13.35)
+Seat 8: shameless13 ($13.36)
+Seat 9: noir13 ($9.24) is sitting out
+shameless13 posts the small blind $0.05
+GameOver.JPG posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to grotle [Td Ac]
+Graselani folds
+grotle raises $0.20 to $0.20
+shameless13 folds
+GameOver.JPG folds
+Uncalled bet ($0.10) returned to grotle
+grotle does not show
+*** SUMMARY ***
+Total pot $0.25
+Seat 1: GameOver.JPG (big blind) folded on the Pre-Flop
+Seat 2: Graselani folded on the Pre-Flop and did not bet
+Seat 7: grotle did not show and won $0.25
+Seat 8: shameless13 (small blind) folded on the Pre-Flop
+
+Hand #2801553999 - Holdem (No Limit) - $0.05/$0.10 - 2026/08/16 05:59:32 UTC
+Allenhurst 9-max Seat #8 is the button
+Seat 1: GameOver.JPG ($10.00)
+Seat 2: Graselani ($10.69)
+Seat 7: grotle ($13.50)
+Seat 8: shameless13 ($13.31)
+Seat 9: noir13 ($9.24) is sitting out
+GameOver.JPG posts the small blind $0.05
+Graselani posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to grotle [3d Ts]
+grotle folds
+shameless13 raises $0.25 to $0.25
+GameOver.JPG folds
+Graselani calls $0.15
+*** FLOP *** [Qc Ac Kc]
+Main pot $0.53 | Rake $0.02
+Graselani checks
+shameless13 checks
+*** TURN *** [Qc Ac Kc] [7d]
+Main pot $0.53 | Rake $0.02
+Graselani checks
+shameless13 checks
+*** RIVER *** [Qc Ac Kc 7d] [5h]
+Main pot $0.53 | Rake $0.02
+Graselani checks
+shameless13 checks
+*** SHOW DOWN ***
+Main pot $0.53 | Rake $0.02
+Graselani shows [4s As] (a pair of Aces [As Ac Kc Qc 7d])
+shameless13 shows [Th Ks] (a pair of Kings [Ks Kc Ac Qc Th])
+Graselani collected $0.53 from main pot
+*** SUMMARY ***
+Total pot $0.53 | Rake $0.02
+Board [Qc Ac Kc 7d 5h]
+Seat 1: GameOver.JPG (small blind) folded on the Pre-Flop
+Seat 2: Graselani (big blind) showed [4s As] and won $0.53 with a pair of Aces [As Ac Kc Qc 7d]
+Seat 7: grotle folded on the Pre-Flop and did not bet
+Seat 8: shameless13 (button) showed [Th Ks] and lost with a pair of Kings [Ks Kc Ac Qc Th]
+
+Hand #2801554151 - Holdem (No Limit) - $0.05/$0.10 - 2026/08/16 06:00:08 UTC
+Allenhurst 9-max Seat #1 is the button
+Seat 1: GameOver.JPG ($10.00)
+Seat 2: Graselani ($10.97)
+Seat 7: grotle ($13.50)
+Seat 8: shameless13 ($13.06)
+Seat 9: noir13 ($9.24) is sitting out
+Graselani posts the small blind $0.05
+grotle posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to grotle [Ks 2s]
+shameless13 raises $0.25 to $0.25
+GameOver.JPG folds
+Graselani folds
+grotle calls $0.15
+*** FLOP *** [3c Kh 5h]
+Main pot $0.53 | Rake $0.02
+grotle checks
+shameless13 checks
+*** TURN *** [3c Kh 5h] [6c]
+Main pot $0.53 | Rake $0.02
+grotle checks
+shameless13 checks
+*** RIVER *** [3c Kh 5h 6c] [3d]
+Main pot $0.53 | Rake $0.02
+grotle bets $0.30
+shameless13 folds
+Uncalled bet ($0.30) returned to grotle
+grotle does not show
+*** SUMMARY ***
+Total pot $0.53 | Rake $0.02
+Board [3c Kh 5h 6c 3d]
+Seat 1: GameOver.JPG (button) folded on the Pre-Flop
+Seat 2: Graselani (small blind) folded on the Pre-Flop
+Seat 7: grotle did not show and won $0.53
+Seat 8: shameless13 folded on the River
+
+Hand #2801554443 - Holdem (No Limit) - $0.05/$0.10 - 2026/08/16 06:01:02 UTC
+Allenhurst 9-max Seat #2 is the button
+Seat 1: GameOver.JPG ($10.00)
+Seat 2: Graselani ($10.92)
+Seat 6: CatchMeSLiPPiN will be allowed to play after the button
+Seat 7: grotle ($13.78)
+Seat 8: shameless13 ($12.81)
+Seat 9: noir13 ($9.24)
+grotle posts the small blind $0.05
+shameless13 posts the big blind $0.10
+noir13 waits for big blind
+*** HOLE CARDS ***
+Dealt to grotle [4c 7c]
+GameOver.JPG folds
+Graselani folds
+grotle raises $0.15 to $0.20
+shameless13 calls $0.10
+*** FLOP *** [Qh 4s 8c]
+Main pot $0.38 | Rake $0.02
+grotle bets $0.15
+shameless13 calls $0.15
+*** TURN *** [Qh 4s 8c] [7s]
+Main pot $0.67 | Rake $0.03
+grotle bets $0.30
+shameless13 calls $0.30
+*** RIVER *** [Qh 4s 8c 7s] [8s]
+Main pot $1.24 | Rake $0.06
+grotle checks
+shameless13 checks
+*** SHOW DOWN ***
+Main pot $1.24 | Rake $0.06
+grotle shows [4c 7c] (two pair, Eights and Sevens [8s 8c 7s 7c Qh])
+shameless13 shows [5d 3c] (a pair of Eights [8s 8c Qh 7s 5d])
+grotle collected $1.24 from main pot
+*** SUMMARY ***
+Total pot $1.24 | Rake $0.04 | JP Fee $0.02
+Board [Qh 4s 8c 7s 8s]
+Seat 1: GameOver.JPG folded on the Pre-Flop and did not bet
+Seat 2: Graselani (button) folded on the Pre-Flop
+Seat 7: grotle (small blind) showed [4c 7c] and won $1.24 with two pair, Eights and Sevens [8s 8c 7s 7c Qh]
+Seat 8: shameless13 (big blind) showed [5d 3c] and lost with a pair of Eights [8s 8c Qh 7s 5d]
+
+Hand #2801554686 - Holdem (No Limit) - $0.05/$0.10 - 2026/08/16 06:01:42 UTC
+Allenhurst 9-max Seat #7 is the button
+Seat 1: GameOver.JPG ($10.00)
+Seat 2: Graselani ($10.92)
+Seat 3: willhunting777 ($10.00)
+Seat 6: CatchMeSLiPPiN ($10.00)
+Seat 7: grotle ($14.37)
+Seat 8: shameless13 ($12.16)
+Seat 9: noir13 ($9.24)
+shameless13 posts the small blind $0.05
+noir13 posts the big blind $0.10
+willhunting777 waits for big blind
+CatchMeSLiPPiN waits for big blind
+*** HOLE CARDS ***
+Dealt to grotle [7s Jd]
+GameOver.JPG raises $0.20 to $0.20
+Graselani folds
+grotle folds
+shameless13 folds
+noir13 folds
+Uncalled bet ($0.10) returned to GameOver.JPG
+GameOver.JPG does not show
+*** SUMMARY ***
+Total pot $0.25
+Seat 1: GameOver.JPG did not show and won $0.25
+Seat 2: Graselani folded on the Pre-Flop and did not bet
+Seat 7: grotle (button) folded on the Pre-Flop
+Seat 8: shameless13 (small blind) folded on the Pre-Flop
+Seat 9: noir13 (big blind) folded on the Pre-Flop
+
+Hand #2801554842 - Holdem (No Limit) - $0.05/$0.10 - 2026/08/16 06:02:09 UTC
+Allenhurst 9-max Seat #8 is the button
+Seat 1: GameOver.JPG ($10.15)
+Seat 2: Graselani ($10.92)
+Seat 3: willhunting777 ($10.00)
+Seat 6: CatchMeSLiPPiN ($10.00)
+Seat 7: grotle ($14.37)
+Seat 8: shameless13 ($12.11)
+Seat 9: noir13 ($9.14)
+noir13 posts the small blind $0.05
+GameOver.JPG posts the big blind $0.10
+willhunting777 waits for big blind
+CatchMeSLiPPiN waits for big blind
+*** HOLE CARDS ***
+Dealt to grotle [3h 2c]
+Graselani raises $0.25 to $0.25
+grotle folds
+shameless13 folds
+noir13 folds
+GameOver.JPG folds
+Uncalled bet ($0.15) returned to Graselani
+Graselani does not show
+*** SUMMARY ***
+Total pot $0.25
+Seat 1: GameOver.JPG (big blind) folded on the Pre-Flop
+Seat 2: Graselani did not show and won $0.25
+Seat 7: grotle folded on the Pre-Flop and did not bet
+Seat 8: shameless13 (button) folded on the Pre-Flop
+Seat 9: noir13 (small blind) folded on the Pre-Flop
+
+Hand #2801554952 - Holdem (No Limit) - $0.05/$0.10 - 2026/08/16 06:02:30 UTC
+Allenhurst 9-max Seat #9 is the button
+Seat 1: GameOver.JPG ($10.05)
+Seat 2: Graselani ($11.07)
+Seat 3: willhunting777 ($10.00)
+Seat 6: CatchMeSLiPPiN ($10.00)
+Seat 7: grotle ($14.37)
+Seat 8: shameless13 ($12.11)
+Seat 9: noir13 ($9.09)
+GameOver.JPG posts the small blind $0.05
+Graselani sits out
+willhunting777 posts the big blind $0.10
+CatchMeSLiPPiN waits for big blind
+*** HOLE CARDS ***
+Dealt to grotle [2d Td]
+grotle folds
+shameless13 raises $0.25 to $0.25
+noir13 folds
+GameOver.JPG folds
+willhunting777 folds
+Uncalled bet ($0.15) returned to shameless13
+shameless13 does not show
+*** SUMMARY ***
+Total pot $0.25
+Seat 1: GameOver.JPG (small blind) folded on the Pre-Flop
+Seat 3: willhunting777 (big blind) folded on the Pre-Flop
+Seat 7: grotle folded on the Pre-Flop and did not bet
+Seat 8: shameless13 did not show and won $0.25
+Seat 9: noir13 (button) folded on the Pre-Flop
+
+Hand #2801555083 - Holdem (No Limit) - $0.05/$0.10 - 2026/08/16 06:02:50 UTC
+Allenhurst 9-max Seat #1 is the button
+Seat 1: GameOver.JPG ($10.00)
+Seat 3: willhunting777 ($10.00)
+Seat 6: CatchMeSLiPPiN ($10.00)
+Seat 7: grotle ($14.37)
+Seat 8: shameless13 ($12.26)
+Seat 9: noir13 ($9.09)
+willhunting777 posts the small blind $0.05
+CatchMeSLiPPiN posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to grotle [Kd 3c]
+grotle folds
+shameless13 folds
+noir13 folds
+GameOver.JPG raises $0.25 to $0.25
+willhunting777 raises $0.95 to $1.00
+CatchMeSLiPPiN folds
+GameOver.JPG folds
+Uncalled bet ($0.75) returned to willhunting777
+willhunting777 does not show
+*** SUMMARY ***
+Total pot $0.60
+Seat 1: GameOver.JPG (button) folded on the Pre-Flop
+Seat 3: willhunting777 did not show and won $0.60
+Seat 6: CatchMeSLiPPiN (big blind) folded on the Pre-Flop
+Seat 7: grotle folded on the Pre-Flop and did not bet
+Seat 8: shameless13 folded on the Pre-Flop and did not bet
+Seat 9: noir13 folded on the Pre-Flop and did not bet
+
+Hand #2801555265 - Holdem (No Limit) - $0.05/$0.10 - 2026/08/16 06:03:20 UTC
+Allenhurst 9-max Seat #3 is the button
+Seat 1: GameOver.JPG ($10.00)
+Seat 3: willhunting777 ($10.35)
+Seat 6: CatchMeSLiPPiN ($9.90)
+Seat 7: grotle ($14.37)
+Seat 8: shameless13 ($12.26)
+Seat 9: noir13 ($9.09)
+CatchMeSLiPPiN posts the small blind $0.05
+grotle posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to grotle [6d 5d]
+shameless13 folds
+noir13 folds
+GameOver.JPG raises $0.25 to $0.25
+willhunting777 folds
+CatchMeSLiPPiN folds
+grotle calls $0.15
+*** FLOP *** [3d Jh 8h]
+Main pot $0.53 | Rake $0.02
+grotle checks
+GameOver.JPG checks
+*** TURN *** [3d Jh 8h] [4d]
+Main pot $0.53 | Rake $0.02
+grotle bets $0.27
+GameOver.JPG folds
+Uncalled bet ($0.27) returned to grotle
+grotle does not show
+*** SUMMARY ***
+Total pot $0.53 | Rake $0.02
+Board [3d Jh 8h 4d]
+Seat 1: GameOver.JPG folded on the Turn
+Seat 3: willhunting777 (button) folded on the Pre-Flop
+Seat 6: CatchMeSLiPPiN (small blind) folded on the Pre-Flop
+Seat 7: grotle did not show and won $0.53
+Seat 8: shameless13 folded on the Pre-Flop and did not bet
+Seat 9: noir13 folded on the Pre-Flop and did not bet
+
+Hand #2801555621 - Holdem (No Limit) - $0.05/$0.10 - 2026/08/16 06:04:21 UTC
+Allenhurst 9-max Seat #6 is the button
+Seat 1: GameOver.JPG ($10.00)
+Seat 3: willhunting777 ($10.35)
+Seat 6: CatchMeSLiPPiN ($9.85)
+Seat 7: grotle ($14.65)
+Seat 8: shameless13 ($12.26)
+Seat 9: noir13 ($9.09)
+grotle posts the small blind $0.05
+shameless13 posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to grotle [5h Ah]
+noir13 folds
+GameOver.JPG raises $0.20 to $0.20
+willhunting777 folds
+CatchMeSLiPPiN folds
+grotle raises $0.52 to $0.57
+shameless13 folds
+GameOver.JPG folds
+Uncalled bet ($0.37) returned to grotle
+grotle does not show
+*** SUMMARY ***
+Total pot $0.50
+Seat 1: GameOver.JPG folded on the Pre-Flop and did not bet
+Seat 3: willhunting777 folded on the Pre-Flop and did not bet
+Seat 6: CatchMeSLiPPiN (button) folded on the Pre-Flop
+Seat 7: grotle did not show and won $0.50
+Seat 8: shameless13 (big blind) folded on the Pre-Flop
+Seat 9: noir13 folded on the Pre-Flop and did not bet
+
+Hand #2801555972 - Holdem (No Limit) - $0.05/$0.10 - 2026/08/16 06:05:21 UTC
+Allenhurst 9-max Seat #7 is the button
+Seat 1: GameOver.JPG ($10.00)
+Seat 3: willhunting777 ($10.35)
+Seat 5: Cizif2 ($10.00)
+Seat 6: CatchMeSLiPPiN ($9.85)
+Seat 7: grotle ($14.95)
+Seat 8: shameless13 ($12.16)
+Seat 9: noir13 ($9.09)
+shameless13 posts the small blind $0.05
+noir13 posts the big blind $0.10
+Cizif2 waits for big blind
+*** HOLE CARDS ***
+Dealt to grotle [6c 9s]
+GameOver.JPG folds
+willhunting777 folds
+CatchMeSLiPPiN folds
+grotle raises $0.20 to $0.20
+shameless13 raises $0.70 to $0.75
+noir13 folds
+grotle folds
+Uncalled bet ($0.55) returned to shameless13
+shameless13 does not show
+*** SUMMARY ***
+Total pot $0.50
+Seat 1: GameOver.JPG folded on the Pre-Flop and did not bet
+Seat 3: willhunting777 folded on the Pre-Flop and did not bet
+Seat 6: CatchMeSLiPPiN folded on the Pre-Flop and did not bet
+Seat 7: grotle (button) folded on the Pre-Flop
+Seat 8: shameless13 did not show and won $0.50
+Seat 9: noir13 (big blind) folded on the Pre-Flop
+
+Hand #2801556192 - Holdem (No Limit) - $0.05/$0.10 - 2026/08/16 06:05:58 UTC
+Allenhurst 9-max Seat #8 is the button
+Seat 1: GameOver.JPG ($10.00)
+Seat 3: willhunting777 ($10.35)
+Seat 5: Cizif2 ($10.00)
+Seat 6: CatchMeSLiPPiN ($9.85)
+Seat 7: grotle ($14.75)
+Seat 8: shameless13 ($12.46)
+Seat 9: noir13 ($8.99)
+noir13 posts the small blind $0.05
+GameOver.JPG posts the big blind $0.10
+Cizif2 waits for big blind
+*** HOLE CARDS ***
+Dealt to grotle [Jh Kd]
+willhunting777 folds
+CatchMeSLiPPiN folds
+grotle raises $0.20 to $0.20
+shameless13 raises $0.40 to $0.40
+noir13 folds
+GameOver.JPG folds
+grotle calls $0.20
+*** FLOP *** [9d As 4c]
+Main pot $0.91 | Rake $0.04
+grotle checks
+shameless13 bets $0.30
+grotle folds
+Uncalled bet ($0.30) returned to shameless13
+shameless13 does not show
+*** SUMMARY ***
+Total pot $0.91 | Rake $0.04
+Board [9d As 4c]
+Seat 1: GameOver.JPG (big blind) folded on the Pre-Flop
+Seat 3: willhunting777 folded on the Pre-Flop and did not bet
+Seat 6: CatchMeSLiPPiN folded on the Pre-Flop and did not bet
+Seat 7: grotle folded on the Flop
+Seat 8: shameless13 did not show and won $0.91
+Seat 9: noir13 (small blind) folded on the Pre-Flop
+
+Hand #2801556526 - Holdem (No Limit) - $0.05/$0.10 - 2026/08/16 06:06:55 UTC
+Allenhurst 9-max Seat #9 is the button
+Seat 1: GameOver.JPG ($10.00)
+Seat 3: willhunting777 ($10.35)
+Seat 5: Cizif2 ($10.00)
+Seat 6: CatchMeSLiPPiN ($9.85)
+Seat 7: grotle ($14.35)
+Seat 8: shameless13 ($12.97)
+Seat 9: noir13 ($8.94)
+GameOver.JPG posts the small blind $0.05
+willhunting777 posts the big blind $0.10
+Cizif2 waits for big blind
+*** HOLE CARDS ***
+Dealt to grotle [Kh 8c]
+CatchMeSLiPPiN folds
+grotle raises $0.20 to $0.20
+shameless13 calls $0.20
+noir13 calls $0.20
+GameOver.JPG folds
+willhunting777 folds
+*** FLOP *** [4d 5s Tc]
+Main pot $0.72 | Rake $0.03
+grotle checks
+shameless13 bets $0.23
+noir13 calls $0.23
+grotle folds
+*** TURN *** [4d 5s Tc] [2d]
+Main pot $1.15 | Rake $0.06
+shameless13 bets $0.37
+noir13 calls $0.37
+*** RIVER *** [4d 5s Tc 2d] [Ts]
+Main pot $1.86 | Rake $0.09
+shameless13 checks
+noir13 bets $1.95
+shameless13 calls $1.95
+*** SHOW DOWN ***
+Main pot $5.56 | Rake $0.29
+shameless13 shows [3h Th] (three of a kind, Set of Tens [Ts Th Tc 5s 4d])
+noir13 shows [Td As] (three of a kind, Set of Tens [Ts Td Tc As 5s])
+noir13 collected $5.56 from main pot
+*** SUMMARY ***
+Total pot $5.56 | Rake $0.21 | JP Fee $0.08
+Board [4d 5s Tc 2d Ts]
+Seat 1: GameOver.JPG (small blind) folded on the Pre-Flop
+Seat 3: willhunting777 (big blind) folded on the Pre-Flop
+Seat 6: CatchMeSLiPPiN folded on the Pre-Flop and did not bet
+Seat 7: grotle folded on the Flop
+Seat 8: shameless13 showed [3h Th] and lost with three of a kind, Set of Tens [Ts Th Tc 5s 4d]
+Seat 9: noir13 (button) showed [Td As] and won $5.56 with three of a kind, Set of Tens [Ts Td Tc As 5s] with the kicker Ace
+
+Hand #2801557118 - Holdem (No Limit) - $0.05/$0.10 - 2026/08/16 06:08:28 UTC
+Allenhurst 9-max Seat #1 is the button
+Seat 1: GameOver.JPG ($10.00)
+Seat 3: willhunting777 ($10.25)
+Seat 5: Cizif2 ($10.00)
+Seat 6: CatchMeSLiPPiN ($9.85)
+Seat 7: grotle ($14.15)
+Seat 8: shameless13 ($10.22)
+Seat 9: noir13 ($11.75)
+willhunting777 posts the small blind $0.05
+Cizif2 posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to grotle [Kd Ah]
+CatchMeSLiPPiN folds
+grotle raises $0.20 to $0.20
+shameless13 raises $0.75 to $0.75
+noir13 folds
+GameOver.JPG folds
+willhunting777 folds
+Cizif2 folds
+grotle calls $0.55
+*** FLOP *** [2h 7h 5h]
+Main pot $1.57 | Rake $0.08
+grotle checks
+shameless13 checks
+*** TURN *** [2h 7h 5h] [Th]
+Main pot $1.57 | Rake $0.08
+grotle checks
+shameless13 checks
+*** RIVER *** [2h 7h 5h Th] [Qs]
+Main pot $1.57 | Rake $0.08
+grotle bets $1.00
+shameless13 folds
+Uncalled bet ($1.00) returned to grotle
+grotle does not show
+*** SUMMARY ***
+Total pot $1.57 | Rake $0.06 | JP Fee $0.02
+Board [2h 7h 5h Th Qs]
+Seat 1: GameOver.JPG (button) folded on the Pre-Flop
+Seat 3: willhunting777 (small blind) folded on the Pre-Flop
+Seat 5: Cizif2 (big blind) folded on the Pre-Flop
+Seat 6: CatchMeSLiPPiN folded on the Pre-Flop and did not bet
+Seat 7: grotle did not show and won $1.57
+Seat 8: shameless13 folded on the River
+Seat 9: noir13 folded on the Pre-Flop and did not bet
+
+Hand #2801557490 - Holdem (No Limit) - $0.05/$0.10 - 2026/08/16 06:09:32 UTC
+Allenhurst 9-max Seat #3 is the button
+Seat 1: GameOver.JPG ($10.00)
+Seat 2: MobySick ($10.00)
+Seat 3: willhunting777 ($10.20)
+Seat 4: kiIbil will be allowed to play after the button
+Seat 5: Cizif2 ($10.00)
+Seat 6: CatchMeSLiPPiN ($9.85)
+Seat 7: grotle ($14.97)
+Seat 8: shameless13 ($9.90)
+Seat 9: noir13 ($11.75)
+Cizif2 posts the small blind $0.05
+CatchMeSLiPPiN posts the big blind $0.10
+MobySick waits for big blind
+*** HOLE CARDS ***
+Dealt to grotle [Qs 8s]
+grotle folds
+shameless13 raises $0.25 to $0.25
+noir13 folds
+GameOver.JPG folds
+willhunting777 folds
+Cizif2 calls $0.20
+CatchMeSLiPPiN folds
+*** FLOP *** [Td 8c Kc]
+Main pot $0.57 | Rake $0.03
+Cizif2 checks
+shameless13 bets $0.37
+Cizif2 calls $0.37
+*** TURN *** [Td 8c Kc] [Qc]
+Main pot $1.28 | Rake $0.06
+Cizif2 checks
+shameless13 checks
+*** RIVER *** [Td 8c Kc Qc] [2c]
+Main pot $1.28 | Rake $0.06
+Cizif2 checks
+shameless13 checks
+*** SHOW DOWN ***
+Main pot $1.28 | Rake $0.06
+Cizif2 shows [Ad Jd] (a straight, Ace high [Ad Kc Qc Jd Td])
+shameless13 shows [As Kd] (a pair of Kings [Kd Kc As Qc Td])
+Cizif2 collected $1.28 from main pot
+*** SUMMARY ***
+Total pot $1.28 | Rake $0.04 | JP Fee $0.02
+Board [Td 8c Kc Qc 2c]
+Seat 1: GameOver.JPG folded on the Pre-Flop and did not bet
+Seat 3: willhunting777 (button) folded on the Pre-Flop
+Seat 5: Cizif2 (small blind) showed [Ad Jd] and won $1.28 with a straight, Ace high [Ad Kc Qc Jd Td]
+Seat 6: CatchMeSLiPPiN (big blind) folded on the Pre-Flop
+Seat 7: grotle folded on the Pre-Flop and did not bet
+Seat 8: shameless13 showed [As Kd] and lost with a pair of Kings [Kd Kc As Qc Td]
+Seat 9: noir13 folded on the Pre-Flop and did not bet
+
+Hand #2801557846 - Holdem (No Limit) - $0.05/$0.10 - 2026/08/16 06:10:31 UTC
+Allenhurst 9-max Seat #5 is the button
+Seat 1: GameOver.JPG ($10.00)
+Seat 2: MobySick ($10.00)
+Seat 3: willhunting777 ($10.20)
+Seat 4: kiIbil ($10.00)
+Seat 5: Cizif2 ($10.66)
+Seat 6: CatchMeSLiPPiN ($9.75)
+Seat 7: grotle ($14.97)
+Seat 8: shameless13 ($9.90)
+Seat 9: noir13 ($11.75)
+CatchMeSLiPPiN posts the small blind $0.05
+grotle posts the big blind $0.10
+MobySick waits for big blind
+kiIbil waits for big blind
+*** HOLE CARDS ***
+Dealt to grotle [Ks 9d]
+shameless13 raises $0.25 to $0.25
+noir13 calls $0.25
+GameOver.JPG folds
+willhunting777 folds
+Cizif2 folds
+CatchMeSLiPPiN folds
+grotle calls $0.15
+*** FLOP *** [8d 4d 2h]
+Main pot $0.76 | Rake $0.04
+grotle checks
+shameless13 checks
+noir13 bets $0.35
+grotle calls $0.35
+shameless13 calls $0.35
+*** TURN *** [8d 4d 2h] [Js]
+Main pot $1.76 | Rake $0.09
+grotle checks
+shameless13 checks
+noir13 bets $1.85
+grotle folds
+shameless13 folds
+Uncalled bet ($1.85) returned to noir13
+noir13 does not show
+*** SUMMARY ***
+Total pot $1.76 | Rake $0.07 | JP Fee $0.02
+Board [8d 4d 2h Js]
+Seat 1: GameOver.JPG folded on the Pre-Flop and did not bet
+Seat 3: willhunting777 folded on the Pre-Flop and did not bet
+Seat 5: Cizif2 (button) folded on the Pre-Flop
+Seat 6: CatchMeSLiPPiN (small blind) folded on the Pre-Flop
+Seat 7: grotle (big blind) folded on the Turn
+Seat 8: shameless13 folded on the Turn
+Seat 9: noir13 did not show and won $1.76
+
+Hand #2801558366 - Holdem (No Limit) - $0.05/$0.10 - 2026/08/16 06:11:56 UTC
+Allenhurst 9-max Seat #6 is the button
+Seat 1: GameOver.JPG ($10.00)
+Seat 2: MobySick ($10.00)
+Seat 3: willhunting777 ($10.20)
+Seat 4: kiIbil ($10.00)
+Seat 5: Cizif2 ($10.66)
+Seat 6: CatchMeSLiPPiN ($9.70)
+Seat 7: grotle ($14.37)
+Seat 8: shameless13 ($9.90)
+Seat 9: noir13 ($12.91)
+grotle posts the small blind $0.05
+shameless13 posts the big blind $0.10
+MobySick waits for big blind
+kiIbil waits for big blind
+*** HOLE CARDS ***
+Dealt to grotle [Qs 2c]
+noir13 folds
+GameOver.JPG folds
+willhunting777 raises $0.25 to $0.25
+Cizif2 folds
+CatchMeSLiPPiN folds
+grotle folds
+shameless13 folds
+Uncalled bet ($0.15) returned to willhunting777
+willhunting777 does not show
+*** SUMMARY ***
+Total pot $0.25
+Seat 1: GameOver.JPG folded on the Pre-Flop and did not bet
+Seat 3: willhunting777 did not show and won $0.25
+Seat 5: Cizif2 folded on the Pre-Flop and did not bet
+Seat 6: CatchMeSLiPPiN (button) folded on the Pre-Flop
+Seat 7: grotle (small blind) folded on the Pre-Flop
+Seat 8: shameless13 (big blind) folded on the Pre-Flop
+Seat 9: noir13 folded on the Pre-Flop and did not bet
+
+Hand #2801558527 - Holdem (No Limit) - $0.05/$0.10 - 2026/08/16 06:12:26 UTC
+Allenhurst 9-max Seat #7 is the button
+Seat 1: GameOver.JPG ($10.00)
+Seat 2: MobySick ($10.00)
+Seat 3: willhunting777 ($10.35)
+Seat 4: kiIbil ($10.00)
+Seat 5: Cizif2 ($10.66)
+Seat 6: CatchMeSLiPPiN ($9.70)
+Seat 7: grotle ($14.32)
+Seat 8: shameless13 ($9.90)
+Seat 9: noir13 ($12.91)
+shameless13 posts the small blind $0.05
+noir13 posts the big blind $0.10
+MobySick waits for big blind
+kiIbil waits for big blind
+*** HOLE CARDS ***
+Dealt to grotle [Qc 7c]
+GameOver.JPG folds
+willhunting777 folds
+Cizif2 raises $0.25 to $0.25
+CatchMeSLiPPiN folds
+grotle calls $0.25
+shameless13 folds
+noir13 calls $0.15
+*** FLOP *** [9h Qd 6s]
+Main pot $0.76 | Rake $0.04
+noir13 checks
+Cizif2 checks
+grotle bets $0.50
+noir13 folds
+Cizif2 folds
+Uncalled bet ($0.50) returned to grotle
+grotle does not show
+*** SUMMARY ***
+Total pot $0.76 | Rake $0.04
+Board [9h Qd 6s]
+Seat 1: GameOver.JPG folded on the Pre-Flop and did not bet
+Seat 3: willhunting777 folded on the Pre-Flop and did not bet
+Seat 5: Cizif2 folded on the Flop
+Seat 6: CatchMeSLiPPiN folded on the Pre-Flop and did not bet
+Seat 7: grotle did not show and won $0.76
+Seat 8: shameless13 (small blind) folded on the Pre-Flop
+Seat 9: noir13 (big blind) folded on the Flop
+
+Hand #2801559038 - Holdem (No Limit) - $0.05/$0.10 - 2026/08/16 06:13:54 UTC
+Allenhurst 9-max Seat #8 is the button
+Seat 1: Badpandat ($10.00)
+Seat 2: MobySick ($10.00)
+Seat 3: willhunting777 ($10.35)
+Seat 4: kiIbil ($10.00)
+Seat 5: Cizif2 ($10.41)
+Seat 6: CatchMeSLiPPiN ($9.70)
+Seat 7: grotle ($14.83)
+Seat 8: shameless13 ($9.90)
+Seat 9: noir13 ($12.66)
+noir13 posts the small blind $0.05
+Badpandat posts the big blind $0.10
+MobySick waits for big blind
+kiIbil waits for big blind
+*** HOLE CARDS ***
+Dealt to grotle [9d 3c]
+willhunting777 folds
+Cizif2 folds
+CatchMeSLiPPiN folds
+grotle folds
+shameless13 raises $0.25 to $0.25
+noir13 folds
+Badpandat folds
+Uncalled bet ($0.15) returned to shameless13
+shameless13 does not show
+*** SUMMARY ***
+Total pot $0.25
+Seat 1: Badpandat (big blind) folded on the Pre-Flop
+Seat 3: willhunting777 folded on the Pre-Flop and did not bet
+Seat 5: Cizif2 folded on the Pre-Flop and did not bet
+Seat 6: CatchMeSLiPPiN folded on the Pre-Flop and did not bet
+Seat 7: grotle folded on the Pre-Flop and did not bet
+Seat 8: shameless13 did not show and won $0.25
+Seat 9: noir13 (small blind) folded on the Pre-Flop
+
+Hand #2801559162 - Holdem (No Limit) - $0.05/$0.10 - 2026/08/16 06:14:18 UTC
+Allenhurst 9-max Seat #9 is the button
+Seat 1: Badpandat ($10.00)
+Seat 2: MobySick ($10.00)
+Seat 3: willhunting777 ($10.35)
+Seat 4: kiIbil ($10.00)
+Seat 5: Cizif2 ($10.41)
+Seat 6: CatchMeSLiPPiN ($9.70)
+Seat 7: grotle ($14.83)
+Seat 8: shameless13 ($10.05)
+Seat 9: noir13 ($12.61)
+Badpandat posts the small blind $0.05
+MobySick posts the big blind $0.10
+kiIbil waits for big blind
+*** HOLE CARDS ***
+Dealt to grotle [2c 7d]
+willhunting777 folds
+Cizif2 folds
+CatchMeSLiPPiN folds
+grotle folds
+shameless13 raises $0.25 to $0.25
+noir13 folds
+Badpandat folds
+MobySick calls $0.15
+*** FLOP *** [Th Tc 6d]
+Main pot $0.53 | Rake $0.02
+MobySick checks
+shameless13 checks
+*** TURN *** [Th Tc 6d] [8c]
+Main pot $0.53 | Rake $0.02
+MobySick bets $0.41
+shameless13 folds
+Uncalled bet ($0.41) returned to MobySick
+MobySick does not show
+*** SUMMARY ***
+Total pot $0.53 | Rake $0.02
+Board [Th Tc 6d 8c]
+Seat 1: Badpandat (small blind) folded on the Pre-Flop
+Seat 2: MobySick did not show and won $0.53
+Seat 3: willhunting777 folded on the Pre-Flop and did not bet
+Seat 5: Cizif2 folded on the Pre-Flop and did not bet
+Seat 6: CatchMeSLiPPiN folded on the Pre-Flop and did not bet
+Seat 7: grotle folded on the Pre-Flop and did not bet
+Seat 8: shameless13 folded on the Turn
+Seat 9: noir13 (button) folded on the Pre-Flop
+
+Hand #2801559417 - Holdem (No Limit) - $0.05/$0.10 - 2026/08/16 06:15:02 UTC
+Allenhurst 9-max Seat #1 is the button
+Seat 1: Badpandat ($10.00)
+Seat 2: MobySick ($10.28)
+Seat 3: willhunting777 ($10.35)
+Seat 4: kiIbil ($10.00)
+Seat 5: Cizif2 ($10.41)
+Seat 6: CatchMeSLiPPiN ($9.70)
+Seat 7: grotle ($14.83)
+Seat 8: shameless13 ($9.90)
+Seat 9: noir13 ($12.61)
+MobySick posts the small blind $0.05
+willhunting777 posts the big blind $0.10
+kiIbil waits for big blind
+*** HOLE CARDS ***
+Dealt to grotle [8d Tc]
+Cizif2 folds
+CatchMeSLiPPiN folds
+grotle folds
+shameless13 folds
+noir13 raises $0.20 to $0.20
+Badpandat folds
+MobySick folds
+willhunting777 calls $0.10
+*** FLOP *** [8h 7s 3h]
+Main pot $0.43 | Rake $0.02
+willhunting777 checks
+noir13 checks
+*** TURN *** [8h 7s 3h] [Ad]
+Main pot $0.43 | Rake $0.02
+willhunting777 checks
+noir13 bets $0.60
+willhunting777 calls $0.60
+*** RIVER *** [8h 7s 3h Ad] [8c]
+Main pot $1.57 | Rake $0.08
+willhunting777 checks
+noir13 bets $1.23
+willhunting777 calls $1.23
+*** SHOW DOWN ***
+Main pot $3.91 | Rake $0.20
+willhunting777 shows [As Ts] (two pair, Aces and Eights [As Ad 8h 8c Ts])
+noir13 shows [Ac Jc] (two pair, Aces and Eights [Ad Ac 8h 8c Jc])
+noir13 collected $3.91 from main pot
+*** SUMMARY ***
+Total pot $3.91 | Rake $0.14 | JP Fee $0.06
+Board [8h 7s 3h Ad 8c]
+Seat 1: Badpandat (button) folded on the Pre-Flop
+Seat 2: MobySick (small blind) folded on the Pre-Flop
+Seat 3: willhunting777 (big blind) showed [As Ts] and lost with two pair, Aces and Eights [As Ad 8h 8c Ts]
+Seat 5: Cizif2 folded on the Pre-Flop and did not bet
+Seat 6: CatchMeSLiPPiN folded on the Pre-Flop and did not bet
+Seat 7: grotle folded on the Pre-Flop and did not bet
+Seat 8: shameless13 folded on the Pre-Flop and did not bet
+Seat 9: noir13 showed [Ac Jc] and won $3.91 with two pair, Aces and Eights [Ad Ac 8h 8c Jc] with the kicker Jack
+
+Hand #2801559734 - Holdem (No Limit) - $0.05/$0.10 - 2026/08/16 06:16:00 UTC
+Allenhurst 9-max Seat #2 is the button
+Seat 1: Badpandat ($10.00)
+Seat 2: MobySick ($10.23)
+Seat 3: willhunting777 ($10.00)
+Seat 4: kiIbil ($10.00)
+Seat 5: Cizif2 ($10.41)
+Seat 6: CatchMeSLiPPiN ($9.70)
+Seat 7: grotle ($14.83)
+Seat 8: shameless13 ($9.90)
+Seat 9: noir13 ($14.49)
+willhunting777 posts the small blind $0.05
+kiIbil posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to grotle [Jc 3s]
+Cizif2 folds
+CatchMeSLiPPiN folds
+grotle folds
+shameless13 folds
+noir13 folds
+Badpandat folds
+MobySick raises $0.30 to $0.30
+willhunting777 folds
+kiIbil folds
+Uncalled bet ($0.20) returned to MobySick
+MobySick does not show
+*** SUMMARY ***
+Total pot $0.25
+Seat 1: Badpandat folded on the Pre-Flop and did not bet
+Seat 2: MobySick did not show and won $0.25
+Seat 3: willhunting777 (small blind) folded on the Pre-Flop
+Seat 4: kiIbil (big blind) folded on the Pre-Flop
+Seat 5: Cizif2 folded on the Pre-Flop and did not bet
+Seat 6: CatchMeSLiPPiN folded on the Pre-Flop and did not bet
+Seat 7: grotle folded on the Pre-Flop and did not bet
+Seat 8: shameless13 folded on the Pre-Flop and did not bet
+Seat 9: noir13 folded on the Pre-Flop and did not bet
+
+Hand #2801559888 - Holdem (No Limit) - $0.05/$0.10 - 2026/08/16 06:16:26 UTC
+Allenhurst 9-max Seat #3 is the button
+Seat 1: Badpandat ($10.00)
+Seat 2: MobySick ($10.38)
+Seat 3: willhunting777 ($10.00)
+Seat 4: kiIbil ($10.00)
+Seat 5: Cizif2 ($10.41)
+Seat 6: CatchMeSLiPPiN ($9.70)
+Seat 7: grotle ($14.83)
+Seat 8: shameless13 ($9.90)
+Seat 9: noir13 ($14.49)
+kiIbil posts the small blind $0.05
+Cizif2 posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to grotle [Td Kd]
+CatchMeSLiPPiN calls $0.10
+grotle raises $0.40 to $0.40
+shameless13 folds
+noir13 folds
+Badpandat folds
+MobySick folds
+willhunting777 folds
+kiIbil folds
+Cizif2 folds
+CatchMeSLiPPiN calls $0.30
+*** FLOP *** [Js Ah 2d]
+Main pot $0.91 | Rake $0.04
+CatchMeSLiPPiN checks
+grotle bets $0.57
+CatchMeSLiPPiN folds
+Uncalled bet ($0.57) returned to grotle
+grotle does not show
+*** SUMMARY ***
+Total pot $0.91 | Rake $0.04
+Board [Js Ah 2d]
+Seat 1: Badpandat folded on the Pre-Flop and did not bet
+Seat 2: MobySick folded on the Pre-Flop and did not bet
+Seat 3: willhunting777 (button) folded on the Pre-Flop
+Seat 4: kiIbil (small blind) folded on the Pre-Flop
+Seat 5: Cizif2 (big blind) folded on the Pre-Flop
+Seat 6: CatchMeSLiPPiN folded on the Flop
+Seat 7: grotle did not show and won $0.91
+Seat 8: shameless13 folded on the Pre-Flop and did not bet
+Seat 9: noir13 folded on the Pre-Flop and did not bet
+
+Hand #2801560171 - Holdem (No Limit) - $0.05/$0.10 - 2026/08/16 06:17:19 UTC
+Allenhurst 9-max Seat #4 is the button
+Seat 1: Badpandat ($10.00)
+Seat 2: MobySick ($10.38)
+Seat 3: willhunting777 ($10.00)
+Seat 4: kiIbil ($10.00)
+Seat 5: Cizif2 ($10.31)
+Seat 6: CatchMeSLiPPiN ($9.30)
+Seat 7: grotle ($15.34)
+Seat 8: shameless13 ($9.90)
+Seat 9: noir13 ($14.49)
+Cizif2 posts the small blind $0.05
+CatchMeSLiPPiN posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to grotle [Qh 6d]
+grotle folds
+shameless13 raises $0.25 to $0.25
+noir13 folds
+Badpandat folds
+MobySick calls $0.25
+willhunting777 folds
+kiIbil calls $0.25
+Cizif2 folds
+CatchMeSLiPPiN folds
+*** FLOP *** [4h Ad 9s]
+Main pot $0.86 | Rake $0.04
+shameless13 checks
+MobySick bets $0.67
+kiIbil calls $0.67
+shameless13 calls $0.67
+*** TURN *** [4h Ad 9s] [Ks]
+Main pot $2.77 | Rake $0.14
+shameless13 checks
+MobySick bets $1.45
+kiIbil calls $1.45
+shameless13 raises $3.25 to $3.25
+MobySick calls $1.80
+kiIbil folds
+*** RIVER *** [4h Ad 9s Ks] [2d]
+Main pot $10.32 | Rake $0.54
+shameless13 bets $5.73 and is all-in
+MobySick folds
+Uncalled bet ($5.73) returned to shameless13
+shameless13 does not show
+*** SUMMARY ***
+Total pot $10.32 | Rake $0.36 | JP Fee $0.18
+Board [4h Ad 9s Ks 2d]
+Seat 1: Badpandat folded on the Pre-Flop and did not bet
+Seat 2: MobySick folded on the River
+Seat 3: willhunting777 folded on the Pre-Flop and did not bet
+Seat 4: kiIbil (button) folded on the Turn
+Seat 5: Cizif2 (small blind) folded on the Pre-Flop
+Seat 6: CatchMeSLiPPiN (big blind) folded on the Pre-Flop
+Seat 7: grotle folded on the Pre-Flop and did not bet
+Seat 8: shameless13 did not show and won $10.32
+Seat 9: noir13 folded on the Pre-Flop and did not bet
+
+Hand #2801561110 - Holdem (No Limit) - $0.05/$0.10 - 2026/08/16 06:20:02 UTC
+Allenhurst 9-max Seat #5 is the button
+Seat 1: Badpandat ($10.00)
+Seat 2: MobySick ($6.21)
+Seat 3: willhunting777 ($10.00)
+Seat 4: kiIbil ($10.00)
+Seat 5: Cizif2 ($10.26)
+Seat 6: CatchMeSLiPPiN ($9.20)
+Seat 7: grotle ($15.34)
+Seat 8: shameless13 ($16.05)
+Seat 9: noir13 ($14.49)
+CatchMeSLiPPiN posts the small blind $0.05
+grotle posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to grotle [Qc 5h]
+shameless13 folds
+noir13 folds
+Badpandat folds
+MobySick folds
+willhunting777 folds
+kiIbil folds
+Cizif2 folds
+CatchMeSLiPPiN folds
+grotle does not show
+*** SUMMARY ***
+Total pot $0.15
+Seat 1: Badpandat folded on the Pre-Flop and did not bet
+Seat 2: MobySick folded on the Pre-Flop and did not bet
+Seat 3: willhunting777 folded on the Pre-Flop and did not bet
+Seat 4: kiIbil folded on the Pre-Flop and did not bet
+Seat 5: Cizif2 (button) folded on the Pre-Flop
+Seat 6: CatchMeSLiPPiN (small blind) folded on the Pre-Flop
+Seat 7: grotle did not show and won $0.15
+Seat 8: shameless13 folded on the Pre-Flop and did not bet
+Seat 9: noir13 folded on the Pre-Flop and did not bet
+
+Hand #2801561274 - Holdem (No Limit) - $0.05/$0.10 - 2026/08/16 06:20:32 UTC
+Allenhurst 9-max Seat #6 is the button
+Seat 1: Badpandat ($10.00)
+Seat 2: MobySick ($6.21)
+Seat 3: willhunting777 ($10.00)
+Seat 4: kiIbil ($10.00)
+Seat 5: Cizif2 ($10.26)
+Seat 6: CatchMeSLiPPiN ($9.15)
+Seat 7: grotle ($15.39)
+Seat 8: shameless13 ($16.05)
+Seat 9: noir13 ($14.49)
+grotle posts the small blind $0.05
+shameless13 posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to grotle [8h 4d]
+noir13 folds
+Badpandat folds
+MobySick folds
+willhunting777 folds
+kiIbil raises $0.25 to $0.25
+Cizif2 folds
+CatchMeSLiPPiN calls $0.25
+grotle folds
+shameless13 folds
+*** FLOP *** [9c 6c Jd]
+Main pot $0.62 | Rake $0.03
+kiIbil checks
+CatchMeSLiPPiN checks
+*** TURN *** [9c 6c Jd] [Ts]
+Main pot $0.62 | Rake $0.03
+kiIbil checks
+CatchMeSLiPPiN bets $0.32
+kiIbil folds
+Uncalled bet ($0.32) returned to CatchMeSLiPPiN
+CatchMeSLiPPiN does not show
+*** SUMMARY ***
+Total pot $0.62 | Rake $0.03
+Board [9c 6c Jd Ts]
+Seat 1: Badpandat folded on the Pre-Flop and did not bet
+Seat 2: MobySick folded on the Pre-Flop and did not bet
+Seat 3: willhunting777 folded on the Pre-Flop and did not bet
+Seat 4: kiIbil folded on the Turn
+Seat 5: Cizif2 folded on the Pre-Flop and did not bet
+Seat 6: CatchMeSLiPPiN did not show and won $0.62
+Seat 7: grotle (small blind) folded on the Pre-Flop
+Seat 8: shameless13 (big blind) folded on the Pre-Flop
+Seat 9: noir13 folded on the Pre-Flop and did not bet
+
+Hand #2801561825 - Holdem (No Limit) - $0.05/$0.10 - 2026/08/16 06:22:04 UTC
+Allenhurst 9-max Seat #7 is the button
+Seat 1: Badpandat ($10.00)
+Seat 2: MobySick ($9.72)
+Seat 3: willhunting777 ($10.00)
+Seat 4: kiIbil ($10.00)
+Seat 5: Cizif2 ($10.26)
+Seat 6: CatchMeSLiPPiN ($9.52)
+Seat 7: grotle ($15.34)
+Seat 8: shameless13 ($15.95)
+Seat 9: noir13 ($14.49)
+shameless13 posts the small blind $0.05
+noir13 posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to grotle [2h 4c]
+Badpandat folds
+MobySick folds
+willhunting777 folds
+kiIbil raises $0.25 to $0.25
+Cizif2 folds
+CatchMeSLiPPiN calls $0.25
+grotle folds
+shameless13 folds
+noir13 folds
+*** FLOP *** [Tc Jd Qs]
+Main pot $0.62 | Rake $0.03
+kiIbil bets $0.48
+CatchMeSLiPPiN calls $0.48
+*** TURN *** [Tc Jd Qs] [9d]
+Main pot $1.53 | Rake $0.08
+kiIbil checks
+CatchMeSLiPPiN bets $1.20
+kiIbil folds
+Uncalled bet ($1.20) returned to CatchMeSLiPPiN
+CatchMeSLiPPiN does not show
+*** SUMMARY ***
+Total pot $1.53 | Rake $0.06 | JP Fee $0.02
+Board [Tc Jd Qs 9d]
+Seat 1: Badpandat folded on the Pre-Flop and did not bet
+Seat 2: MobySick folded on the Pre-Flop and did not bet
+Seat 3: willhunting777 folded on the Pre-Flop and did not bet
+Seat 4: kiIbil folded on the Turn
+Seat 5: Cizif2 folded on the Pre-Flop and did not bet
+Seat 6: CatchMeSLiPPiN did not show and won $1.53
+Seat 7: grotle (button) folded on the Pre-Flop
+Seat 8: shameless13 (small blind) folded on the Pre-Flop
+Seat 9: noir13 (big blind) folded on the Pre-Flop
+
+Hand #2801562141 - Holdem (No Limit) - $0.05/$0.10 - 2026/08/16 06:23:00 UTC
+Allenhurst 9-max Seat #8 is the button
+Seat 1: Badpandat ($10.00)
+Seat 2: MobySick ($9.72)
+Seat 3: willhunting777 ($10.00)
+Seat 4: kiIbil ($10.00)
+Seat 5: Cizif2 ($10.26)
+Seat 6: CatchMeSLiPPiN ($10.32)
+Seat 7: grotle ($15.34)
+Seat 8: shameless13 ($15.90)
+Seat 9: noir13 ($14.39)
+noir13 posts the small blind $0.05
+Badpandat posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to grotle [2h 2c]
+MobySick folds
+willhunting777 raises $0.25 to $0.25
+kiIbil folds
+Cizif2 folds
+CatchMeSLiPPiN folds
+grotle calls $0.25
+shameless13 folds
+noir13 folds
+Badpandat calls $0.15
+*** FLOP *** [5h 5c 8s]
+Main pot $0.76 | Rake $0.04
+Badpandat bets $0.26
+willhunting777 calls $0.26
+grotle calls $0.26
+*** TURN *** [5h 5c 8s] [4h]
+Main pot $1.51 | Rake $0.07
+Badpandat checks
+willhunting777 bets $0.94
+grotle folds
+Badpandat folds
+Uncalled bet ($0.94) returned to willhunting777
+willhunting777 does not show
+*** SUMMARY ***
+Total pot $1.51 | Rake $0.05 | JP Fee $0.02
+Board [5h 5c 8s 4h]
+Seat 1: Badpandat (big blind) folded on the Turn
+Seat 2: MobySick folded on the Pre-Flop and did not bet
+Seat 3: willhunting777 did not show and won $1.51
+Seat 4: kiIbil folded on the Pre-Flop and did not bet
+Seat 5: Cizif2 folded on the Pre-Flop and did not bet
+Seat 6: CatchMeSLiPPiN folded on the Pre-Flop and did not bet
+Seat 7: grotle folded on the Turn
+Seat 8: shameless13 (button) folded on the Pre-Flop
+Seat 9: noir13 (small blind) folded on the Pre-Flop
+
+Hand #2801562607 - Holdem (No Limit) - $0.05/$0.10 - 2026/08/16 06:24:20 UTC
+Allenhurst 9-max Seat #9 is the button
+Seat 1: Badpandat ($10.00)
+Seat 2: MobySick ($9.72)
+Seat 3: willhunting777 ($11.00)
+Seat 4: kiIbil ($10.00)
+Seat 5: Cizif2 ($10.26)
+Seat 6: CatchMeSLiPPiN ($10.32)
+Seat 7: grotle ($14.83)
+Seat 8: shameless13 ($15.90)
+Seat 9: noir13 ($14.34)
+Badpandat posts the small blind $0.05
+MobySick posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to grotle [6s 5s]
+willhunting777 folds
+kiIbil folds
+Cizif2 raises $0.25 to $0.25
+CatchMeSLiPPiN folds
+grotle calls $0.25
+shameless13 calls $0.25
+noir13 folds
+Badpandat folds
+MobySick folds
+*** FLOP *** [Tc 4s Jc]
+Main pot $0.86 | Rake $0.04
+Cizif2 checks
+grotle checks
+shameless13 bets $0.74
+Cizif2 folds
+grotle calls $0.74
+*** TURN *** [Tc 4s Jc] [7s]
+Main pot $2.27 | Rake $0.11
+grotle checks
+shameless13 checks
+*** RIVER *** [Tc 4s Jc 7s] [6h]
+Main pot $2.27 | Rake $0.11
+grotle checks
+shameless13 checks
+*** SHOW DOWN ***
+Main pot $2.27 | Rake $0.11
+grotle shows [6s 5s] (a pair of Sixs [6s 6h Jc Tc 7s])
+shameless13 shows [7c 3c] (a pair of Sevens [7s 7c Jc Tc 6h])
+shameless13 collected $2.27 from main pot
+*** SUMMARY ***
+Total pot $2.27 | Rake $0.09 | JP Fee $0.02
+Board [Tc 4s Jc 7s 6h]
+Seat 1: Badpandat (small blind) folded on the Pre-Flop
+Seat 2: MobySick (big blind) folded on the Pre-Flop
+Seat 3: willhunting777 folded on the Pre-Flop and did not bet
+Seat 4: kiIbil folded on the Pre-Flop and did not bet
+Seat 5: Cizif2 folded on the Flop
+Seat 6: CatchMeSLiPPiN folded on the Pre-Flop and did not bet
+Seat 7: grotle showed [6s 5s] and lost with a pair of Sixs [6s 6h Jc Tc 7s]
+Seat 8: shameless13 showed [7c 3c] and won $2.27 with a pair of Sevens [7s 7c Jc Tc 6h]
+Seat 9: noir13 (button) folded on the Pre-Flop
+
+Hand #2801562987 - Holdem (No Limit) - $0.05/$0.10 - 2026/08/16 06:25:27 UTC
+Allenhurst 9-max Seat #1 is the button
+Seat 1: Badpandat ($10.00)
+Seat 2: MobySick ($9.62)
+Seat 3: willhunting777 ($11.00)
+Seat 4: kiIbil ($10.00)
+Seat 5: Cizif2 ($10.01)
+Seat 6: CatchMeSLiPPiN ($10.32)
+Seat 7: grotle ($13.84)
+Seat 8: shameless13 ($17.18)
+Seat 9: noir13 ($14.34)
+MobySick posts the small blind $0.05
+willhunting777 posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to grotle [5c 2c]
+kiIbil folds
+Cizif2 folds
+CatchMeSLiPPiN folds
+grotle raises $0.20 to $0.20
+shameless13 folds
+noir13 folds
+Badpandat folds
+MobySick calls $0.15
+willhunting777 raises $1.15 to $1.25
+grotle folds
+MobySick folds
+Uncalled bet ($1.05) returned to willhunting777
+willhunting777 does not show
+*** SUMMARY ***
+Total pot $0.60
+Seat 1: Badpandat (button) folded on the Pre-Flop
+Seat 2: MobySick (small blind) folded on the Pre-Flop
+Seat 3: willhunting777 did not show and won $0.60
+Seat 4: kiIbil folded on the Pre-Flop and did not bet
+Seat 5: Cizif2 folded on the Pre-Flop and did not bet
+Seat 6: CatchMeSLiPPiN folded on the Pre-Flop and did not bet
+Seat 7: grotle folded on the Pre-Flop and did not bet
+Seat 8: shameless13 folded on the Pre-Flop and did not bet
+Seat 9: noir13 folded on the Pre-Flop and did not bet
+
+Hand #2801563297 - Holdem (No Limit) - $0.05/$0.10 - 2026/08/16 06:26:24 UTC
+Allenhurst 9-max Seat #2 is the button
+Seat 1: Badpandat ($10.00)
+Seat 2: MobySick ($9.42)
+Seat 3: willhunting777 ($11.40)
+Seat 4: kiIbil ($10.00)
+Seat 5: Cizif2 ($10.01)
+Seat 6: CatchMeSLiPPiN ($10.32)
+Seat 7: grotle ($13.64)
+Seat 8: shameless13 ($17.18)
+Seat 9: noir13 ($14.34)
+willhunting777 posts the small blind $0.05
+kiIbil posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to grotle [9s 2d]
+Cizif2 raises $0.25 to $0.25
+CatchMeSLiPPiN folds
+grotle folds
+shameless13 folds
+noir13 calls $0.25
+Badpandat folds
+MobySick folds
+willhunting777 folds
+kiIbil folds
+*** FLOP *** [2h 7d 6s]
+Main pot $0.62 | Rake $0.03
+Cizif2 checks
+noir13 checks
+*** TURN *** [2h 7d 6s] [7s]
+Main pot $0.62 | Rake $0.03
+Cizif2 checks
+noir13 checks
+*** RIVER *** [2h 7d 6s 7s] [Kh]
+Main pot $0.62 | Rake $0.03
+Cizif2 checks
+noir13 bets $0.48
+Cizif2 folds
+Uncalled bet ($0.48) returned to noir13
+noir13 does not show
+*** SUMMARY ***
+Total pot $0.62 | Rake $0.03
+Board [2h 7d 6s 7s Kh]
+Seat 1: Badpandat folded on the Pre-Flop and did not bet
+Seat 2: MobySick (button) folded on the Pre-Flop
+Seat 3: willhunting777 (small blind) folded on the Pre-Flop
+Seat 4: kiIbil (big blind) folded on the Pre-Flop
+Seat 5: Cizif2 folded on the River
+Seat 6: CatchMeSLiPPiN folded on the Pre-Flop and did not bet
+Seat 7: grotle folded on the Pre-Flop and did not bet
+Seat 8: shameless13 folded on the Pre-Flop and did not bet
+Seat 9: noir13 did not show and won $0.62
+
+Hand #2801563706 - Holdem (No Limit) - $0.05/$0.10 - 2026/08/16 06:27:37 UTC
+Allenhurst 9-max Seat #3 is the button
+Seat 1: Badpandat ($10.00)
+Seat 2: MobySick ($9.42)
+Seat 3: willhunting777 ($11.35)
+Seat 4: kiIbil ($10.00)
+Seat 5: Cizif2 ($10.00)
+Seat 6: CatchMeSLiPPiN ($10.32)
+Seat 7: grotle ($13.64)
+Seat 8: shameless13 ($17.18)
+Seat 9: noir13 ($14.71)
+kiIbil posts the small blind $0.05
+Cizif2 posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to grotle [5s Jc]
+CatchMeSLiPPiN folds
+grotle folds
+shameless13 raises $0.30 to $0.30
+noir13 calls $0.30
+Badpandat folds
+MobySick folds
+willhunting777 folds
+kiIbil folds
+Cizif2 calls $0.20
+*** FLOP *** [9c 5h 6c]
+Main pot $0.91 | Rake $0.04
+Cizif2 checks
+shameless13 checks
+noir13 checks
+*** TURN *** [9c 5h 6c] [7c]
+Main pot $0.91 | Rake $0.04
+Cizif2 bets $0.30
+shameless13 folds
+noir13 calls $0.30
+*** RIVER *** [9c 5h 6c 7c] [4s]
+Main pot $1.48 | Rake $0.07
+Cizif2 bets $1.11
+noir13 folds
+Uncalled bet ($1.11) returned to Cizif2
+Cizif2 does not show
+*** SUMMARY ***
+Total pot $1.48 | Rake $0.05 | JP Fee $0.02
+Board [9c 5h 6c 7c 4s]
+Seat 1: Badpandat folded on the Pre-Flop and did not bet
+Seat 2: MobySick folded on the Pre-Flop and did not bet
+Seat 3: willhunting777 (button) folded on the Pre-Flop
+Seat 4: kiIbil (small blind) folded on the Pre-Flop
+Seat 5: Cizif2 did not show and won $1.48
+Seat 6: CatchMeSLiPPiN folded on the Pre-Flop and did not bet
+Seat 7: grotle folded on the Pre-Flop and did not bet
+Seat 8: shameless13 folded on the Turn
+Seat 9: noir13 folded on the River
+
+Hand #2801564275 - Holdem (No Limit) - $0.05/$0.10 - 2026/08/16 06:29:24 UTC
+Allenhurst 9-max Seat #4 is the button
+Seat 1: Badpandat ($10.00)
+Seat 2: MobySick ($9.42)
+Seat 3: willhunting777 ($11.35)
+Seat 4: kiIbil ($10.00)
+Seat 5: Cizif2 ($10.88)
+Seat 6: CatchMeSLiPPiN ($10.32)
+Seat 7: grotle ($13.64)
+Seat 8: shameless13 ($16.88)
+Seat 9: noir13 ($14.11)
+Cizif2 posts the small blind $0.05
+CatchMeSLiPPiN posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to grotle [2d 9d]
+grotle folds
+shameless13 raises $0.25 to $0.25
+noir13 folds
+Badpandat folds
+MobySick folds
+willhunting777 folds
+kiIbil folds
+Cizif2 folds
+CatchMeSLiPPiN folds
+Uncalled bet ($0.15) returned to shameless13
+shameless13 does not show
+*** SUMMARY ***
+Total pot $0.25
+Seat 1: Badpandat folded on the Pre-Flop and did not bet
+Seat 2: MobySick folded on the Pre-Flop and did not bet
+Seat 3: willhunting777 folded on the Pre-Flop and did not bet
+Seat 4: kiIbil (button) folded on the Pre-Flop
+Seat 5: Cizif2 (small blind) folded on the Pre-Flop
+Seat 6: CatchMeSLiPPiN (big blind) folded on the Pre-Flop
+Seat 7: grotle folded on the Pre-Flop and did not bet
+Seat 8: shameless13 did not show and won $0.25
+Seat 9: noir13 folded on the Pre-Flop and did not bet
+
+Hand #2801564542 - Holdem (No Limit) - $0.05/$0.10 - 2026/08/16 06:30:12 UTC
+Allenhurst 9-max Seat #5 is the button
+Seat 1: Badpandat ($10.00)
+Seat 2: MobySick ($9.42)
+Seat 3: willhunting777 ($11.35)
+Seat 4: kiIbil ($10.00)
+Seat 5: Cizif2 ($10.83)
+Seat 6: CatchMeSLiPPiN ($10.22)
+Seat 7: grotle ($13.64)
+Seat 8: shameless13 ($17.03)
+Seat 9: noir13 ($14.11)
+CatchMeSLiPPiN posts the small blind $0.05
+grotle posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to grotle [4s Th]
+shameless13 raises $0.25 to $0.25
+noir13 folds
+Badpandat folds
+MobySick folds
+willhunting777 raises $1.00 to $1.00
+kiIbil folds
+Cizif2 folds
+CatchMeSLiPPiN folds
+grotle folds
+shameless13 folds
+Uncalled bet ($0.75) returned to willhunting777
+willhunting777 does not show
+*** SUMMARY ***
+Total pot $0.65
+Seat 1: Badpandat folded on the Pre-Flop and did not bet
+Seat 2: MobySick folded on the Pre-Flop and did not bet
+Seat 3: willhunting777 did not show and won $0.65
+Seat 4: kiIbil folded on the Pre-Flop and did not bet
+Seat 5: Cizif2 (button) folded on the Pre-Flop
+Seat 6: CatchMeSLiPPiN (small blind) folded on the Pre-Flop
+Seat 7: grotle (big blind) folded on the Pre-Flop
+Seat 8: shameless13 folded on the Pre-Flop and did not bet
+Seat 9: noir13 folded on the Pre-Flop and did not bet
+
+Hand #2801564805 - Holdem (No Limit) - $0.05/$0.10 - 2026/08/16 06:31:00 UTC
+Allenhurst 9-max Seat #6 is the button
+Seat 1: Badpandat ($10.00)
+Seat 2: MobySick ($9.42)
+Seat 3: willhunting777 ($11.75)
+Seat 4: kiIbil ($10.00)
+Seat 5: Cizif2 ($10.83)
+Seat 6: CatchMeSLiPPiN ($10.17)
+Seat 7: grotle ($13.54)
+Seat 8: shameless13 ($16.78)
+Seat 9: noir13 ($14.11)
+grotle posts the small blind $0.05
+shameless13 posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to grotle [Qs 5c]
+noir13 folds
+Badpandat folds
+MobySick folds
+willhunting777 folds
+kiIbil folds
+Cizif2 folds
+CatchMeSLiPPiN folds
+grotle folds
+shameless13 does not show
+*** SUMMARY ***
+Total pot $0.15
+Seat 1: Badpandat folded on the Pre-Flop and did not bet
+Seat 2: MobySick folded on the Pre-Flop and did not bet
+Seat 3: willhunting777 folded on the Pre-Flop and did not bet
+Seat 4: kiIbil folded on the Pre-Flop and did not bet
+Seat 5: Cizif2 folded on the Pre-Flop and did not bet
+Seat 6: CatchMeSLiPPiN (button) folded on the Pre-Flop
+Seat 7: grotle (small blind) folded on the Pre-Flop
+Seat 8: shameless13 did not show and won $0.15
+Seat 9: noir13 folded on the Pre-Flop and did not bet
+
+Hand #2801565059 - Holdem (No Limit) - $0.05/$0.10 - 2026/08/16 06:31:51 UTC
+Allenhurst 9-max Seat #7 is the button
+Seat 1: Badpandat ($10.00)
+Seat 2: MobySick ($9.42)
+Seat 3: willhunting777 ($11.75)
+Seat 4: kiIbil ($10.00)
+Seat 5: Cizif2 ($10.83)
+Seat 6: CatchMeSLiPPiN ($10.17)
+Seat 7: grotle ($13.49)
+Seat 8: shameless13 ($16.83)
+Seat 9: noir13 ($14.11)
+shameless13 posts the small blind $0.05
+noir13 posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to grotle [5h 6s]
+Badpandat folds
+MobySick folds
+willhunting777 folds
+kiIbil folds
+Cizif2 folds
+CatchMeSLiPPiN folds
+grotle raises $0.20 to $0.20
+shameless13 raises $0.70 to $0.75
+noir13 folds
+grotle calls $0.55
+*** FLOP *** [2d 4h Jh]
+Main pot $1.52 | Rake $0.08
+shameless13 checks
+grotle bets $0.55
+shameless13 folds
+Uncalled bet ($0.55) returned to grotle
+grotle does not show
+*** SUMMARY ***
+Total pot $1.52 | Rake $0.06 | JP Fee $0.02
+Board [2d 4h Jh]
+Seat 1: Badpandat folded on the Pre-Flop and did not bet
+Seat 2: MobySick folded on the Pre-Flop and did not bet
+Seat 3: willhunting777 folded on the Pre-Flop and did not bet
+Seat 4: kiIbil folded on the Pre-Flop and did not bet
+Seat 5: Cizif2 folded on the Pre-Flop and did not bet
+Seat 6: CatchMeSLiPPiN folded on the Pre-Flop and did not bet
+Seat 7: grotle did not show and won $1.52
+Seat 8: shameless13 (small blind) folded on the Flop
+Seat 9: noir13 (big blind) folded on the Pre-Flop
+
+Hand #2801565331 - Holdem (No Limit) - $0.05/$0.10 - 2026/08/16 06:32:41 UTC
+Allenhurst 9-max Seat #8 is the button
+Seat 1: Badpandat ($10.00)
+Seat 3: willhunting777 ($11.75)
+Seat 4: kiIbil ($10.00)
+Seat 5: Cizif2 ($10.83)
+Seat 6: CatchMeSLiPPiN ($10.17)
+Seat 7: grotle ($14.26)
+Seat 8: shameless13 ($16.08)
+Seat 9: noir13 ($14.01)
+noir13 posts the small blind $0.05
+Badpandat posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to grotle [6d Kc]
+willhunting777 folds
+kiIbil folds
+Cizif2 folds
+CatchMeSLiPPiN folds
+grotle folds
+shameless13 folds
+noir13 raises $0.26 to $0.31
+Badpandat calls $0.21
+*** FLOP *** [Ad 8c Ts]
+Main pot $0.59 | Rake $0.03
+noir13 checks
+Badpandat checks
+*** TURN *** [Ad 8c Ts] [2d]
+Main pot $0.59 | Rake $0.03
+noir13 bets $0.72
+Badpandat folds
+Uncalled bet ($0.72) returned to noir13
+noir13 does not show
+*** SUMMARY ***
+Total pot $0.59 | Rake $0.03
+Board [Ad 8c Ts 2d]
+Seat 1: Badpandat (big blind) folded on the Turn
+Seat 3: willhunting777 folded on the Pre-Flop and did not bet
+Seat 4: kiIbil folded on the Pre-Flop and did not bet
+Seat 5: Cizif2 folded on the Pre-Flop and did not bet
+Seat 6: CatchMeSLiPPiN folded on the Pre-Flop and did not bet
+Seat 7: grotle folded on the Pre-Flop and did not bet
+Seat 8: shameless13 (button) folded on the Pre-Flop
+Seat 9: noir13 did not show and won $0.59
+
+Hand #2801565620 - Holdem (No Limit) - $0.05/$0.10 - 2026/08/16 06:33:35 UTC
+Allenhurst 9-max Seat #9 is the button
+Seat 1: Badpandat ($10.00)
+Seat 2: niiaz ($4.00)
+Seat 3: willhunting777 ($11.75)
+Seat 4: kiIbil ($10.00)
+Seat 5: Cizif2 ($10.83)
+Seat 6: CatchMeSLiPPiN ($10.17)
+Seat 7: grotle ($14.26)
+Seat 8: shameless13 ($16.08)
+Seat 9: noir13 ($14.29)
+Badpandat posts the small blind $0.05
+niiaz posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to grotle [Qc Jc]
+willhunting777 folds
+kiIbil folds
+Cizif2 raises $0.25 to $0.25
+CatchMeSLiPPiN folds
+grotle calls $0.25
+shameless13 folds
+noir13 calls $0.25
+Badpandat folds
+niiaz folds
+*** FLOP *** [Js Ts Jh]
+Main pot $0.86 | Rake $0.04
+Cizif2 checks
+grotle checks
+noir13 checks
+*** TURN *** [Js Ts Jh] [9d]
+Main pot $0.86 | Rake $0.04
+Cizif2 bets $0.64
+grotle calls $0.64
+noir13 folds
+*** RIVER *** [Js Ts Jh 9d] [8c]
+Main pot $2.08 | Rake $0.10
+Cizif2 bets $0.68
+grotle raises $2.17 to $2.17
+Cizif2 calls $1.49
+*** SHOW DOWN ***
+Main pot $6.20 | Rake $0.32
+Cizif2 shows [Jd Qd] (a straight, Queen high [Qd Js Ts 9d 8c])
+grotle shows [Qc Jc] (a straight, Queen high [Qc Js Ts 9d 8c])
+grotle collected $3.10 from main pot
+Cizif2 collected $3.10 from main pot
+*** SUMMARY ***
+Total pot $6.20 | Rake $0.22 | JP Fee $0.10
+Board [Js Ts Jh 9d 8c]
+Seat 1: Badpandat (small blind) folded on the Pre-Flop
+Seat 2: niiaz (big blind) folded on the Pre-Flop
+Seat 3: willhunting777 folded on the Pre-Flop and did not bet
+Seat 4: kiIbil folded on the Pre-Flop and did not bet
+Seat 5: Cizif2 showed [Jd Qd] and won $3.10 with a straight, Queen high [Qd Js Ts 9d 8c]
+Seat 6: CatchMeSLiPPiN folded on the Pre-Flop and did not bet
+Seat 7: grotle showed [Qc Jc] and won $3.10 with a straight, Queen high [Qc Js Ts 9d 8c]
+Seat 8: shameless13 folded on the Pre-Flop and did not bet
+Seat 9: noir13 (button) folded on the Turn
+
+Hand #2801566123 - Holdem (No Limit) - $0.05/$0.10 - 2026/08/16 06:35:11 UTC
+Allenhurst 9-max Seat #1 is the button
+Seat 1: Badpandat ($10.00)
+Seat 2: niiaz ($3.90)
+Seat 3: willhunting777 ($11.75)
+Seat 4: kiIbil ($10.00)
+Seat 5: Cizif2 ($10.87)
+Seat 6: CatchMeSLiPPiN ($10.17)
+Seat 7: grotle ($14.30)
+Seat 8: shameless13 ($16.08)
+Seat 9: noir13 ($14.04)
+niiaz posts the small blind $0.05
+willhunting777 posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to grotle [2d Jc]
+kiIbil folds
+Cizif2 folds
+CatchMeSLiPPiN folds
+grotle folds
+shameless13 folds
+noir13 folds
+Badpandat folds
+niiaz raises $0.25 to $0.30
+willhunting777 folds
+Uncalled bet ($0.20) returned to niiaz
+niiaz does not show
+*** SUMMARY ***
+Total pot $0.20
+Seat 1: Badpandat (button) folded on the Pre-Flop
+Seat 2: niiaz did not show and won $0.20
+Seat 3: willhunting777 (big blind) folded on the Pre-Flop
+Seat 4: kiIbil folded on the Pre-Flop and did not bet
+Seat 5: Cizif2 folded on the Pre-Flop and did not bet
+Seat 6: CatchMeSLiPPiN folded on the Pre-Flop and did not bet
+Seat 7: grotle folded on the Pre-Flop and did not bet
+Seat 8: shameless13 folded on the Pre-Flop and did not bet
+Seat 9: noir13 folded on the Pre-Flop and did not bet
+
+Hand #2801566268 - Holdem (No Limit) - $0.05/$0.10 - 2026/08/16 06:35:40 UTC
+Allenhurst 9-max Seat #2 is the button
+Seat 1: Badpandat ($10.00)
+Seat 2: niiaz ($4.00)
+Seat 3: willhunting777 ($11.65)
+Seat 4: kiIbil ($10.00)
+Seat 5: Cizif2 ($10.87)
+Seat 6: CatchMeSLiPPiN ($10.17)
+Seat 7: grotle ($14.30)
+Seat 8: shameless13 ($16.08)
+Seat 9: noir13 ($14.04)
+willhunting777 posts the small blind $0.05
+kiIbil posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to grotle [9h 6s]
+Cizif2 folds
+CatchMeSLiPPiN folds
+grotle folds
+shameless13 raises $0.25 to $0.25
+noir13 calls $0.25
+Badpandat folds
+niiaz calls $0.25
+willhunting777 folds
+kiIbil folds
+*** FLOP *** [Tc 6h 2c]
+Main pot $0.86 | Rake $0.04
+shameless13 checks
+noir13 checks
+niiaz checks
+*** TURN *** [Tc 6h 2c] [Qs]
+Main pot $0.86 | Rake $0.04
+shameless13 bets $0.28
+noir13 calls $0.28
+niiaz folds
+*** RIVER *** [Tc 6h 2c Qs] [Jc]
+Main pot $1.39 | Rake $0.07
+shameless13 bets $1.04
+noir13 folds
+Uncalled bet ($1.04) returned to shameless13
+shameless13 does not show
+*** SUMMARY ***
+Total pot $1.39 | Rake $0.05 | JP Fee $0.02
+Board [Tc 6h 2c Qs Jc]
+Seat 1: Badpandat folded on the Pre-Flop and did not bet
+Seat 2: niiaz (button) folded on the Turn
+Seat 3: willhunting777 (small blind) folded on the Pre-Flop
+Seat 4: kiIbil (big blind) folded on the Pre-Flop
+Seat 5: Cizif2 folded on the Pre-Flop and did not bet
+Seat 6: CatchMeSLiPPiN folded on the Pre-Flop and did not bet
+Seat 7: grotle folded on the Pre-Flop and did not bet
+Seat 8: shameless13 did not show and won $1.39
+Seat 9: noir13 folded on the River
+
+Hand #2801566755 - Holdem (No Limit) - $0.05/$0.10 - 2026/08/16 06:37:18 UTC
+Allenhurst 9-max Seat #3 is the button
+Seat 1: Badpandat ($10.00)
+Seat 2: niiaz ($3.75)
+Seat 3: willhunting777 ($11.60)
+Seat 4: kiIbil ($10.00)
+Seat 5: Cizif2 ($10.87)
+Seat 6: CatchMeSLiPPiN ($10.17)
+Seat 7: grotle ($14.30)
+Seat 8: shameless13 ($16.94)
+Seat 9: noir13 ($13.51)
+kiIbil posts the small blind $0.05
+Cizif2 posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to grotle [7d Ad]
+CatchMeSLiPPiN raises $0.28 to $0.28
+grotle calls $0.28
+shameless13 folds
+noir13 folds
+Badpandat folds
+niiaz folds
+willhunting777 folds
+kiIbil raises $1.20 to $1.25
+Cizif2 folds
+CatchMeSLiPPiN folds
+grotle calls $0.97
+*** FLOP *** [Qh Jd 9d]
+Main pot $2.74 | Rake $0.14
+kiIbil bets $0.95
+grotle calls $0.95
+*** TURN *** [Qh Jd 9d] [6s]
+Main pot $4.55 | Rake $0.23
+kiIbil checks
+grotle checks
+*** RIVER *** [Qh Jd 9d 6s] [Th]
+Main pot $4.55 | Rake $0.23
+kiIbil bets $3.58
+grotle folds
+Uncalled bet ($3.58) returned to kiIbil
+kiIbil does not show
+*** SUMMARY ***
+Total pot $4.55 | Rake $0.17 | JP Fee $0.06
+Board [Qh Jd 9d 6s Th]
+Seat 1: Badpandat folded on the Pre-Flop and did not bet
+Seat 2: niiaz folded on the Pre-Flop and did not bet
+Seat 3: willhunting777 (button) folded on the Pre-Flop
+Seat 4: kiIbil did not show and won $4.55
+Seat 5: Cizif2 (big blind) folded on the Pre-Flop
+Seat 6: CatchMeSLiPPiN folded on the Pre-Flop and did not bet
+Seat 7: grotle folded on the River
+Seat 8: shameless13 folded on the Pre-Flop and did not bet
+Seat 9: noir13 folded on the Pre-Flop and did not bet
+
+Hand #2801567308 - Holdem (No Limit) - $0.05/$0.10 - 2026/08/16 06:39:09 UTC
+Allenhurst 9-max Seat #4 is the button
+Seat 1: Badpandat ($10.00)
+Seat 2: niiaz ($3.75)
+Seat 3: willhunting777 ($11.60)
+Seat 4: kiIbil ($12.35)
+Seat 5: Cizif2 ($10.77)
+Seat 6: CatchMeSLiPPiN ($9.89)
+Seat 7: grotle ($12.10)
+Seat 8: shameless13 ($16.94)
+Seat 9: noir13 ($13.51)
+Cizif2 posts the small blind $0.05
+CatchMeSLiPPiN posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to grotle [Qc 5h]
+grotle folds
+shameless13 folds
+noir13 folds
+Badpandat raises $0.25 to $0.25
+niiaz folds
+willhunting777 folds
+kiIbil raises $0.80 to $0.80
+Cizif2 folds
+CatchMeSLiPPiN folds
+Badpandat folds
+Uncalled bet ($0.55) returned to kiIbil
+kiIbil does not show
+*** SUMMARY ***
+Total pot $0.65
+Seat 1: Badpandat folded on the Pre-Flop and did not bet
+Seat 2: niiaz folded on the Pre-Flop and did not bet
+Seat 3: willhunting777 folded on the Pre-Flop and did not bet
+Seat 4: kiIbil did not show and won $0.65
+Seat 5: Cizif2 (small blind) folded on the Pre-Flop
+Seat 6: CatchMeSLiPPiN (big blind) folded on the Pre-Flop
+Seat 7: grotle folded on the Pre-Flop and did not bet
+Seat 8: shameless13 folded on the Pre-Flop and did not bet
+Seat 9: noir13 folded on the Pre-Flop and did not bet
+
+Hand #2801567529 - Holdem (No Limit) - $0.05/$0.10 - 2026/08/16 06:39:53 UTC
+Allenhurst 9-max Seat #5 is the button
+Seat 1: Badpandat ($10.00)
+Seat 2: niiaz ($3.75)
+Seat 3: willhunting777 ($11.60)
+Seat 4: kiIbil ($12.75)
+Seat 5: Cizif2 ($10.72)
+Seat 6: CatchMeSLiPPiN ($9.79)
+Seat 7: grotle ($12.10)
+Seat 8: shameless13 ($16.94)
+Seat 9: noir13 ($13.51)
+CatchMeSLiPPiN posts the small blind $0.05
+grotle posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to grotle [9s 9c]
+shameless13 raises $0.25 to $0.25
+noir13 folds
+Badpandat folds
+niiaz folds
+willhunting777 folds
+kiIbil folds
+Cizif2 folds
+CatchMeSLiPPiN calls $0.20
+grotle raises $0.71 to $0.81
+shameless13 calls $0.56
+CatchMeSLiPPiN calls $0.56
+*** FLOP *** [6d 8s Ah]
+Main pot $2.31 | Rake $0.12
+CatchMeSLiPPiN checks
+grotle checks
+shameless13 checks
+*** TURN *** [6d 8s Ah] [Td]
+Main pot $2.31 | Rake $0.12
+CatchMeSLiPPiN checks
+grotle bets $1.32
+shameless13 calls $1.32
+CatchMeSLiPPiN folds
+*** RIVER *** [6d 8s Ah Td] [Kh]
+Main pot $4.82 | Rake $0.25
+grotle checks
+shameless13 checks
+*** SHOW DOWN ***
+Main pot $4.82 | Rake $0.25
+grotle shows [9s 9c] (a pair of Nines [9s 9c Ah Kh Td])
+shameless13 shows [Ad Jh] (a pair of Aces [Ah Ad Kh Jh Td])
+shameless13 collected $4.82 from main pot
+*** SUMMARY ***
+Total pot $4.82 | Rake $0.17 | JP Fee $0.08
+Board [6d 8s Ah Td Kh]
+Seat 1: Badpandat folded on the Pre-Flop and did not bet
+Seat 2: niiaz folded on the Pre-Flop and did not bet
+Seat 3: willhunting777 folded on the Pre-Flop and did not bet
+Seat 4: kiIbil folded on the Pre-Flop and did not bet
+Seat 5: Cizif2 (button) folded on the Pre-Flop
+Seat 6: CatchMeSLiPPiN (small blind) folded on the Turn
+Seat 7: grotle (big blind) showed [9s 9c] and lost with a pair of Nines [9s 9c Ah Kh Td]
+Seat 8: shameless13 showed [Ad Jh] and won $4.82 with a pair of Aces [Ah Ad Kh Jh Td]
+Seat 9: noir13 folded on the Pre-Flop and did not bet
+
+Hand #2801568151 - Holdem (No Limit) - $0.05/$0.10 - 2026/08/16 06:42:00 UTC
+Allenhurst 9-max Seat #6 is the button
+Seat 1: Badpandat ($10.00)
+Seat 2: niiaz ($3.75)
+Seat 3: willhunting777 ($11.60)
+Seat 4: kiIbil ($12.75)
+Seat 5: Cizif2 ($10.72)
+Seat 6: CatchMeSLiPPiN ($8.98)
+Seat 7: grotle ($9.97)
+Seat 8: shameless13 ($19.63)
+Seat 9: noir13 ($13.51)
+grotle posts the small blind $0.05
+shameless13 posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to grotle [Td 8c]
+noir13 raises $0.20 to $0.20
+Badpandat folds
+niiaz folds
+willhunting777 folds
+kiIbil folds
+Cizif2 folds
+CatchMeSLiPPiN folds
+grotle folds
+shameless13 folds
+Uncalled bet ($0.10) returned to noir13
+noir13 does not show
+*** SUMMARY ***
+Total pot $0.25
+Seat 1: Badpandat folded on the Pre-Flop and did not bet
+Seat 2: niiaz folded on the Pre-Flop and did not bet
+Seat 3: willhunting777 folded on the Pre-Flop and did not bet
+Seat 4: kiIbil folded on the Pre-Flop and did not bet
+Seat 5: Cizif2 folded on the Pre-Flop and did not bet
+Seat 6: CatchMeSLiPPiN (button) folded on the Pre-Flop
+Seat 7: grotle (small blind) folded on the Pre-Flop
+Seat 8: shameless13 (big blind) folded on the Pre-Flop
+Seat 9: noir13 did not show and won $0.25
+
+Hand #2801568275 - Holdem (No Limit) - $0.05/$0.10 - 2026/08/16 06:42:27 UTC
+Allenhurst 9-max Seat #7 is the button
+Seat 1: Badpandat ($10.00)
+Seat 2: niiaz ($3.75)
+Seat 3: willhunting777 ($11.60)
+Seat 4: kiIbil ($12.75)
+Seat 5: Cizif2 ($10.72)
+Seat 6: CatchMeSLiPPiN ($8.98)
+Seat 7: grotle ($9.92)
+Seat 8: shameless13 ($19.53)
+Seat 9: noir13 ($13.66)
+shameless13 posts the small blind $0.05
+noir13 posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to grotle [7d 8h]
+Badpandat raises $0.25 to $0.25
+niiaz folds
+willhunting777 folds
+kiIbil raises $0.80 to $0.80
+Cizif2 folds
+CatchMeSLiPPiN folds
+grotle folds
+shameless13 folds
+noir13 folds
+Badpandat folds
+Uncalled bet ($0.55) returned to kiIbil
+kiIbil does not show
+*** SUMMARY ***
+Total pot $0.65
+Seat 1: Badpandat folded on the Pre-Flop and did not bet
+Seat 2: niiaz folded on the Pre-Flop and did not bet
+Seat 3: willhunting777 folded on the Pre-Flop and did not bet
+Seat 4: kiIbil did not show and won $0.65
+Seat 5: Cizif2 folded on the Pre-Flop and did not bet
+Seat 6: CatchMeSLiPPiN folded on the Pre-Flop and did not bet
+Seat 7: grotle (button) folded on the Pre-Flop
+Seat 8: shameless13 (small blind) folded on the Pre-Flop
+Seat 9: noir13 (big blind) folded on the Pre-Flop
+
+Hand #2801568404 - Holdem (No Limit) - $0.05/$0.10 - 2026/08/16 06:42:55 UTC
+Allenhurst 9-max Seat #8 is the button
+Seat 1: Badpandat ($10.00)
+Seat 2: niiaz ($3.75)
+Seat 3: willhunting777 ($11.60)
+Seat 4: kiIbil ($13.15)
+Seat 5: Cizif2 ($10.72)
+Seat 6: CatchMeSLiPPiN ($8.98)
+Seat 7: grotle ($9.92)
+Seat 8: shameless13 ($19.48)
+Seat 9: noir13 ($13.56)
+noir13 posts the small blind $0.05
+Badpandat posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to grotle [7s Qs]
+niiaz folds
+willhunting777 raises $0.25 to $0.25
+kiIbil folds
+Cizif2 folds
+CatchMeSLiPPiN folds
+grotle calls $0.25
+shameless13 folds
+noir13 folds
+Badpandat folds
+*** FLOP *** [Th 2h 3c]
+Main pot $0.62 | Rake $0.03
+willhunting777 checks
+grotle bets $0.40
+willhunting777 folds
+Uncalled bet ($0.40) returned to grotle
+grotle does not show
+*** SUMMARY ***
+Total pot $0.62 | Rake $0.03
+Board [Th 2h 3c]
+Seat 1: Badpandat (big blind) folded on the Pre-Flop
+Seat 2: niiaz folded on the Pre-Flop and did not bet
+Seat 3: willhunting777 folded on the Flop
+Seat 4: kiIbil folded on the Pre-Flop and did not bet
+Seat 5: Cizif2 folded on the Pre-Flop and did not bet
+Seat 6: CatchMeSLiPPiN folded on the Pre-Flop and did not bet
+Seat 7: grotle did not show and won $0.62
+Seat 8: shameless13 (button) folded on the Pre-Flop
+Seat 9: noir13 (small blind) folded on the Pre-Flop
+
+Hand #2801568637 - Holdem (No Limit) - $0.05/$0.10 - 2026/08/16 06:43:40 UTC
+Allenhurst 9-max Seat #9 is the button
+Seat 1: Badpandat ($10.00)
+Seat 2: niiaz ($3.75)
+Seat 3: willhunting777 ($11.35)
+Seat 4: kiIbil ($13.15)
+Seat 5: Cizif2 ($10.72)
+Seat 6: CatchMeSLiPPiN ($8.98)
+Seat 7: grotle ($10.29)
+Seat 8: shameless13 ($19.48)
+Seat 9: noir13 ($13.51)
+Badpandat posts the small blind $0.05
+niiaz posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to grotle [As 4s]
+willhunting777 folds
+kiIbil folds
+Cizif2 folds
+CatchMeSLiPPiN folds
+grotle raises $0.20 to $0.20
+shameless13 folds
+noir13 folds
+Badpandat folds
+niiaz folds
+Uncalled bet ($0.10) returned to grotle
+grotle does not show
+*** SUMMARY ***
+Total pot $0.25
+Seat 1: Badpandat (small blind) folded on the Pre-Flop
+Seat 2: niiaz (big blind) folded on the Pre-Flop
+Seat 3: willhunting777 folded on the Pre-Flop and did not bet
+Seat 4: kiIbil folded on the Pre-Flop and did not bet
+Seat 5: Cizif2 folded on the Pre-Flop and did not bet
+Seat 6: CatchMeSLiPPiN folded on the Pre-Flop and did not bet
+Seat 7: grotle did not show and won $0.25
+Seat 8: shameless13 folded on the Pre-Flop and did not bet
+Seat 9: noir13 (button) folded on the Pre-Flop
+
+Hand #2801568804 - Holdem (No Limit) - $0.05/$0.10 - 2026/08/16 06:44:14 UTC
+Allenhurst 9-max Seat #1 is the button
+Seat 1: Badpandat ($10.00)
+Seat 2: niiaz ($3.65)
+Seat 3: willhunting777 ($11.35)
+Seat 4: kiIbil ($13.15)
+Seat 5: Cizif2 ($10.72)
+Seat 6: CatchMeSLiPPiN ($8.98)
+Seat 7: grotle ($10.44)
+Seat 8: shameless13 ($19.48)
+Seat 9: noir13 ($13.51)
+niiaz posts the small blind $0.05
+willhunting777 posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to grotle [7h 8h]
+kiIbil folds
+Cizif2 raises $0.25 to $0.25
+CatchMeSLiPPiN calls $0.25
+grotle calls $0.25
+shameless13 calls $0.25
+noir13 calls $0.25
+Badpandat folds
+niiaz folds
+willhunting777 folds
+*** FLOP *** [3s 9h Ac]
+Main pot $1.33 | Rake $0.07
+Cizif2 checks
+CatchMeSLiPPiN checks
+grotle checks
+shameless13 checks
+noir13 checks
+*** TURN *** [3s 9h Ac] [5c]
+Main pot $1.33 | Rake $0.07
+Cizif2 checks
+CatchMeSLiPPiN bets $0.70
+grotle calls $0.70
+shameless13 folds
+noir13 calls $0.70
+Cizif2 folds
+*** RIVER *** [3s 9h Ac 5c] [2d]
+Main pot $3.33 | Rake $0.17
+CatchMeSLiPPiN bets $1.75
+grotle folds
+noir13 calls $1.75
+*** SHOW DOWN ***
+Main pot $6.65 | Rake $0.35
+CatchMeSLiPPiN shows [5h Ah] (two pair, Aces and Fives [Ah Ac 5h 5c 9h])
+noir13 shows [3d 5d] (two pair, Fives and Threes [5d 5c 3s 3d Ac])
+CatchMeSLiPPiN collected $6.65 from main pot
+*** SUMMARY ***
+Total pot $6.65 | Rake $0.25 | JP Fee $0.10
+Board [3s 9h Ac 5c 2d]
+Seat 1: Badpandat (button) folded on the Pre-Flop
+Seat 2: niiaz (small blind) folded on the Pre-Flop
+Seat 3: willhunting777 (big blind) folded on the Pre-Flop
+Seat 4: kiIbil folded on the Pre-Flop and did not bet
+Seat 5: Cizif2 folded on the Turn
+Seat 6: CatchMeSLiPPiN showed [5h Ah] and won $6.65 with two pair, Aces and Fives [Ah Ac 5h 5c 9h]
+Seat 7: grotle folded on the River
+Seat 8: shameless13 folded on the Turn
+Seat 9: noir13 showed [3d 5d] and lost with two pair, Fives and Threes [5d 5c 3s 3d Ac]
+
+Hand #2801569401 - Holdem (No Limit) - $0.05/$0.10 - 2026/08/16 06:46:12 UTC
+Allenhurst 9-max Seat #2 is the button
+Seat 1: Badpandat ($10.00)
+Seat 2: niiaz ($3.60)
+Seat 3: willhunting777 ($11.25)
+Seat 4: kiIbil ($13.15)
+Seat 5: Cizif2 ($10.47)
+Seat 6: CatchMeSLiPPiN ($12.93)
+Seat 7: grotle ($9.49)
+Seat 8: shameless13 ($19.23)
+Seat 9: noir13 ($10.81)
+willhunting777 posts the small blind $0.05
+kiIbil posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to grotle [Tc 9h]
+Cizif2 folds
+CatchMeSLiPPiN folds
+grotle raises $0.20 to $0.20
+shameless13 raises $0.30 to $0.30
+noir13 folds
+Badpandat folds
+niiaz folds
+willhunting777 folds
+kiIbil folds
+grotle calls $0.10
+*** FLOP *** [Th 2d 9d]
+Main pot $0.72 | Rake $0.03
+grotle checks
+shameless13 checks
+*** TURN *** [Th 2d 9d] [Kc]
+Main pot $0.72 | Rake $0.03
+grotle bets $0.43
+shameless13 calls $0.43
+*** RIVER *** [Th 2d 9d Kc] [3h]
+Main pot $1.53 | Rake $0.08
+grotle bets $2.00
+shameless13 folds
+Uncalled bet ($2.00) returned to grotle
+grotle does not show
+*** SUMMARY ***
+Total pot $1.53 | Rake $0.06 | JP Fee $0.02
+Board [Th 2d 9d Kc 3h]
+Seat 1: Badpandat folded on the Pre-Flop and did not bet
+Seat 2: niiaz (button) folded on the Pre-Flop
+Seat 3: willhunting777 (small blind) folded on the Pre-Flop
+Seat 4: kiIbil (big blind) folded on the Pre-Flop
+Seat 5: Cizif2 folded on the Pre-Flop and did not bet
+Seat 6: CatchMeSLiPPiN folded on the Pre-Flop and did not bet
+Seat 7: grotle did not show and won $1.53
+Seat 8: shameless13 folded on the River
+Seat 9: noir13 folded on the Pre-Flop and did not bet
+
+Hand #2801569824 - Holdem (No Limit) - $0.05/$0.10 - 2026/08/16 06:47:44 UTC
+Allenhurst 9-max Seat #3 is the button
+Seat 1: Badpandat ($10.00)
+Seat 2: niiaz ($3.60)
+Seat 3: willhunting777 ($11.20)
+Seat 4: kiIbil ($13.05)
+Seat 5: Cizif2 ($10.47)
+Seat 6: CatchMeSLiPPiN ($12.93)
+Seat 7: grotle ($10.29)
+Seat 8: shameless13 ($18.50)
+Seat 9: noir13 ($10.81)
+kiIbil posts the small blind $0.05
+Cizif2 posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to grotle [4h Jd]
+CatchMeSLiPPiN folds
+grotle folds
+shameless13 folds
+noir13 folds
+Badpandat folds
+niiaz folds
+willhunting777 folds
+kiIbil raises $0.25 to $0.30
+Cizif2 folds
+Uncalled bet ($0.20) returned to kiIbil
+kiIbil does not show
+*** SUMMARY ***
+Total pot $0.20
+Seat 1: Badpandat folded on the Pre-Flop and did not bet
+Seat 2: niiaz folded on the Pre-Flop and did not bet
+Seat 3: willhunting777 (button) folded on the Pre-Flop
+Seat 4: kiIbil did not show and won $0.20
+Seat 5: Cizif2 (big blind) folded on the Pre-Flop
+Seat 6: CatchMeSLiPPiN folded on the Pre-Flop and did not bet
+Seat 7: grotle folded on the Pre-Flop and did not bet
+Seat 8: shameless13 folded on the Pre-Flop and did not bet
+Seat 9: noir13 folded on the Pre-Flop and did not bet
+
+Hand #2801570043 - Holdem (No Limit) - $0.05/$0.10 - 2026/08/16 06:48:27 UTC
+Allenhurst 9-max Seat #4 is the button
+Seat 1: Badpandat ($10.00)
+Seat 2: niiaz ($3.60)
+Seat 3: willhunting777 ($11.20)
+Seat 4: kiIbil ($13.15)
+Seat 5: Cizif2 ($10.37)
+Seat 6: CatchMeSLiPPiN ($12.93)
+Seat 7: grotle ($10.29)
+Seat 8: shameless13 ($18.50)
+Seat 9: noir13 ($10.81)
+Cizif2 posts the small blind $0.05
+CatchMeSLiPPiN posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to grotle [Kh 7h]
+grotle raises $0.20 to $0.20
+shameless13 folds
+noir13 folds
+Badpandat folds
+niiaz folds
+willhunting777 raises $0.80 to $0.80
+kiIbil folds
+Cizif2 folds
+CatchMeSLiPPiN calls $0.70
+grotle calls $0.60
+*** FLOP *** [7s 5h Jd]
+Main pot $2.33 | Rake $0.12
+CatchMeSLiPPiN checks
+grotle checks
+willhunting777 bets $0.81
+CatchMeSLiPPiN folds
+grotle calls $0.81
+*** TURN *** [7s 5h Jd] [Ks]
+Main pot $3.87 | Rake $0.20
+grotle checks
+willhunting777 bets $3.05
+grotle calls $3.05
+*** RIVER *** [7s 5h Jd Ks] [6s]
+Main pot $9.67 | Rake $0.50
+grotle checks
+willhunting777 bets $6.54 and is all-in
+grotle calls $5.63 and is all-in
+Uncalled bet ($0.91) returned to willhunting777
+*** SHOW DOWN ***
+Main pot $20.36 | Rake $1.07
+willhunting777 shows [Jc Js] (three of a kind, Set of Jacks [Js Jd Jc Ks 7s])
+grotle shows [Kh 7h] (two pair, Kings and Sevens [Ks Kh 7s 7h Jd])
+willhunting777 collected $20.36 from main pot
+*** SUMMARY ***
+Total pot $20.36 | Rake $0.83 | JP Fee $0.24
+Board [7s 5h Jd Ks 6s]
+Seat 1: Badpandat folded on the Pre-Flop and did not bet
+Seat 2: niiaz folded on the Pre-Flop and did not bet
+Seat 3: willhunting777 showed [Jc Js] and won $20.36 with three of a kind, Set of Jacks [Js Jd Jc Ks 7s]
+Seat 4: kiIbil (button) folded on the Pre-Flop
+Seat 5: Cizif2 (small blind) folded on the Pre-Flop
+Seat 6: CatchMeSLiPPiN (big blind) folded on the Flop
+Seat 7: grotle showed [Kh 7h] and lost with two pair, Kings and Sevens [Ks Kh 7s 7h Jd]
+Seat 8: shameless13 folded on the Pre-Flop and did not bet
+Seat 9: noir13 folded on the Pre-Flop and did not bet
+

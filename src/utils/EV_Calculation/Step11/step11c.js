@@ -7,6 +7,10 @@ const {
     getDrawTypes,
     getComboWeight
 } = require('../opponentRange');
+const { 
+    calculateBoardSpecificHandStrength,
+    calculateHandVsRangeEquity
+} = require('../equityCalculator');
 
 /**
  * Calculates the opponent's current range and its strength analysis at a given action index.
@@ -94,8 +98,15 @@ function calculateOpponentRangeStrength(hand, actions, opponentId, actionIndex, 
         Array.from(knownCards)
     );
     
+    // Get hero's range for equity calculations (if available)
+    let heroRange = null;
+    if (hand.heroHoleCards && Array.isArray(hand.heroHoleCards) && hand.heroHoleCards.length === 2) {
+        // Convert hero's hand to range format for equity calculations
+        heroRange = [{ combo: hand.heroHoleCards, weight: 1.0 }];
+    }
+    
     // Analyze the range strength
-    return assessOpponentRangeStrength(opponentRange, board, playerAction, potOdds);
+    return assessOpponentRangeStrength(opponentRange, board, playerAction, potOdds, heroRange);
 }
 
 /**
@@ -106,9 +117,10 @@ function calculateOpponentRangeStrength(hand, actions, opponentId, actionIndex, 
  * @param {Array} board - Current board cards
  * @param {Object} playerAction - The player's action analysis from step 11a
  * @param {Object} potOdds - Pot odds analysis from step 11b
+ * @param {Array} heroRange - Hero's range for equity calculations (optional)
  * @returns {Object} Range strength analysis object
  */
-function assessOpponentRangeStrength(opponentRange, board, playerAction, potOdds) {
+function assessOpponentRangeStrength(opponentRange, board, playerAction, potOdds, heroRange = null) {
     if (!opponentRange || !Array.isArray(opponentRange) || opponentRange.length === 0) {
         return {
             averageStrength: 0,
@@ -134,14 +146,17 @@ function assessOpponentRangeStrength(opponentRange, board, playerAction, potOdds
         };
     }
 
-    // Calculate hand strength for each combo in the range
-    const rangeWithStrength = calculateRangeHandStrengths(opponentRange, board);
+    // Calculate hand strength for each combo in the range using board-specific analysis
+    const rangeWithStrength = calculateRangeHandStrengths(opponentRange, board, heroRange);
     
     // Calculate average range strength
     const averageStrength = calculateAverageRangeStrength(rangeWithStrength);
     
-    // Analyze strength distribution
+    // Analyze strength distribution with enhanced metrics
     const strengthDistribution = analyzeStrengthDistribution(rangeWithStrength);
+    
+    // Calculate range polarization and distribution metrics
+    const distributionMetrics = calculateRangeDistributionMetrics(rangeWithStrength, averageStrength);
     
     // Calculate percentage breakdowns
     const percentages = calculateStrengthPercentages(rangeWithStrength);
@@ -151,7 +166,7 @@ function assessOpponentRangeStrength(opponentRange, board, playerAction, potOdds
     const bottomHands = getBottomHands(rangeWithStrength, 10);
     
     // Determine overall range strength category
-    const strengthCategory = determineRangeStrengthCategory(averageStrength, percentages);
+    const strengthCategory = determineRangeStrengthCategory(averageStrength, percentages, distributionMetrics);
     
     // Calculate range weight (how much of the total possible range this represents)
     const rangeWeight = calculateRangeWeight(opponentRange);
@@ -181,30 +196,65 @@ function assessOpponentRangeStrength(opponentRange, board, playerAction, potOdds
         drawingPotential: calculateDrawingPotential(rangeWithStrength),
         nuttedHands: countNuttedHands(rangeWithStrength),
         bluffCatchers: countBluffCatchers(rangeWithStrength),
-        valueHands: countValueHands(rangeWithStrength)
+        valueHands: countValueHands(rangeWithStrength),
+        // New: Range distribution metrics
+        polarization: distributionMetrics.polarization,
+        strengthPercentiles: distributionMetrics.percentiles,
+        rangeShape: distributionMetrics.shape
     };
 }
 
-function calculateRangeHandStrengths(opponentRange, board) {
+function calculateRangeHandStrengths(opponentRange, board, heroRange = null) {
+    // Calculate actual equity vs hero's range if available (for better accuracy)
+    // Otherwise use board-specific strength calculations
+    const useActualEquity = heroRange && heroRange.length > 0 && opponentRange.length < 200; // Limit for performance
+    
     return opponentRange.map(({ hand, weight }) => {
         const category = getHandStrengthCategory(hand, board);
         const draws = getDrawTypes(hand, board);
-        const strength = convertCategoryToStrength(category, draws);
-        const equity = calculateSimplifiedEquity(hand, board, category, draws);
+        
+        // Use board-specific hand strength calculation
+        const boardSpecificStrength = calculateBoardSpecificHandStrength(hand, board, heroRange);
+        
+        // Use actual equity if available, otherwise use board-specific strength
+        let equity = boardSpecificStrength.actualEquity;
+        let strength = boardSpecificStrength.strength;
+        
+        // Fallback to category-based if board-specific calculation failed
+        if (!strength || isNaN(strength)) {
+            strength = convertCategoryToStrength(category, draws);
+            equity = calculateSimplifiedEquity(hand, board, category, draws);
+        }
+        
+        // If we have hero range and haven't calculated equity yet, calculate it
+        if (useActualEquity && (!equity || equity === null)) {
+            try {
+                equity = calculateHandVsRangeEquity(hand, board, heroRange, 300); // Reduced samples for performance
+            } catch (e) {
+                // Fallback to simplified equity if calculation fails
+                equity = calculateSimplifiedEquity(hand, board, category, draws);
+            }
+        }
+        
         const drawCompletionProb = calculateDrawCompletionProbability(draws, board, hand);
+        
         return {
             hand,
             weight,
             category,
             draws,
             strength,
-            equity,
+            equity: equity || strength, // Use equity if available, otherwise strength
+            actualEquity: equity, // Store actual equity separately
             drawCompletionProb,
+            boardInteraction: boardSpecificStrength.boardInteraction,
+            kickerQuality: boardSpecificStrength.kickerQuality,
+            nutted: boardSpecificStrength.nutted || isNuttedHand(category, draws),
+            vulnerable: boardSpecificStrength.vulnerable,
             isStrong: strength >= 0.7,
             isMedium: strength >= 0.4 && strength < 0.7,
             isWeak: strength < 0.4,
             isDrawing: draws.length > 0,
-            isNutted: isNuttedHand(category, draws),
             isBluffCatcher: isBluffCatcher(category, strength),
             isValueHand: isValueHand(category, strength)
         };
@@ -386,14 +436,87 @@ function getBottomHands(rangeWithStrength, count) {
         }));
 }
 
-function determineRangeStrengthCategory(averageStrength, percentages) {
+function determineRangeStrengthCategory(averageStrength, percentages, distributionMetrics = {}) {
+    const { polarization = 0, shape = 'balanced' } = distributionMetrics;
+    
+    // Consider polarization in category determination
+    if (polarization > 0.6) {
+        // Highly polarized range
+        if (averageStrength >= 0.6) return 'polarized_strong';
+        if (averageStrength >= 0.4) return 'polarized_balanced';
+        return 'polarized_weak';
+    }
+    
+    // Standard categorization
     if (averageStrength >= 0.7 && percentages.strong >= 60) return 'very_strong';
     if (averageStrength >= 0.6 && percentages.strong >= 40) return 'strong';
     if (averageStrength >= 0.5 && percentages.medium >= 40) return 'medium_strong';
     if (averageStrength >= 0.4 && percentages.medium >= 50) return 'medium';
     if (averageStrength >= 0.3 && percentages.weak >= 40) return 'medium_weak';
     if (averageStrength < 0.3 || percentages.weak >= 60) return 'weak';
-    return 'balanced';
+    return shape || 'balanced';
+}
+
+/**
+ * Calculate range distribution metrics including polarization and percentiles
+ */
+function calculateRangeDistributionMetrics(rangeWithStrength, averageStrength) {
+    if (rangeWithStrength.length === 0) {
+        return {
+            polarization: 0,
+            percentiles: {},
+            shape: 'unknown'
+        };
+    }
+    
+    // Calculate percentiles
+    const strengths = rangeWithStrength.map(r => r.strength).sort((a, b) => a - b);
+    const percentiles = {
+        p10: strengths[Math.floor(strengths.length * 0.1)] || 0,
+        p25: strengths[Math.floor(strengths.length * 0.25)] || 0,
+        p50: strengths[Math.floor(strengths.length * 0.5)] || 0,
+        p75: strengths[Math.floor(strengths.length * 0.75)] || 0,
+        p90: strengths[Math.floor(strengths.length * 0.9)] || 0
+    };
+    
+    // Calculate polarization (how much weight is in strong vs weak hands)
+    const totalWeight = rangeWithStrength.reduce((sum, { weight }) => sum + weight, 0);
+    if (totalWeight === 0) {
+        return { polarization: 0, percentiles, shape: 'unknown' };
+    }
+    
+    const strongWeight = rangeWithStrength
+        .filter(r => r.strength >= 0.7)
+        .reduce((sum, { weight }) => sum + weight, 0);
+    
+    const weakWeight = rangeWithStrength
+        .filter(r => r.strength < 0.4)
+        .reduce((sum, { weight }) => sum + weight, 0);
+    
+    // Polarization is high when we have both strong and weak hands, but few medium
+    const mediumWeight = totalWeight - strongWeight - weakWeight;
+    const polarization = (strongWeight + weakWeight) / totalWeight;
+    
+    // Determine range shape
+    let shape = 'balanced';
+    if (polarization > 0.6) {
+        shape = 'polarized';
+    } else if (strongWeight / totalWeight > 0.5) {
+        shape = 'value_heavy';
+    } else if (weakWeight / totalWeight > 0.5) {
+        shape = 'weak';
+    } else if (mediumWeight / totalWeight > 0.6) {
+        shape = 'balanced';
+    }
+    
+    return {
+        polarization,
+        percentiles,
+        shape,
+        strongWeight: strongWeight / totalWeight,
+        mediumWeight: mediumWeight / totalWeight,
+        weakWeight: weakWeight / totalWeight
+    };
 }
 
 function calculateRangeWeight(opponentRange) {

@@ -1,0 +1,1952 @@
+Hand #2801532675 - Holdem (No Limit) - $0.02/$0.05 - 2026/08/16 05:10:35 UTC
+Dasher 9-max Seat #6 is the button
+Seat 1: Mannyluna ($2.71)
+Seat 2: AFCGator ($4.95)
+Seat 3: Trokaneon ($5.41)
+Seat 4: 1zemun ($5.23)
+Seat 5: Crack Era ($6.97)
+Seat 6: Superdat69 ($8.85)
+Seat 7: mayakido ($11.37)
+Seat 8: grotle ($5.00)
+Seat 9: ThePecker ($4.95)
+mayakido posts the small blind $0.02
+grotle posts the big blind $0.05
+Mannyluna waits for big blind
+*** HOLE CARDS ***
+Dealt to grotle [4c Jd]
+ThePecker folds
+AFCGator folds
+Trokaneon raises $0.14 to $0.14
+1zemun folds
+Crack Era calls $0.14
+Superdat69 calls $0.14
+mayakido folds
+grotle folds
+*** FLOP *** [9c Ks 5h]
+Main pot $0.47 | Rake $0.02
+Trokaneon checks
+Crack Era checks
+Superdat69 bets $0.05
+Trokaneon raises $0.10 to $0.10
+Crack Era folds
+Superdat69 calls $0.05
+*** TURN *** [9c Ks 5h] [9s]
+Main pot $0.66 | Rake $0.03
+Trokaneon checks
+Superdat69 checks
+*** RIVER *** [9c Ks 5h 9s] [Kd]
+Main pot $0.66 | Rake $0.03
+Trokaneon bets $0.34
+Superdat69 folds
+Uncalled bet ($0.34) returned to Trokaneon
+Trokaneon does not show
+*** SUMMARY ***
+Total pot $0.66 | Rake $0.03
+Board [9c Ks 5h 9s Kd]
+Seat 2: AFCGator folded on the Pre-Flop and did not bet
+Seat 3: Trokaneon did not show and won $0.66
+Seat 4: 1zemun folded on the Pre-Flop and did not bet
+Seat 5: Crack Era folded on the Flop
+Seat 6: Superdat69 (button) folded on the River
+Seat 7: mayakido (small blind) folded on the Pre-Flop
+Seat 8: grotle (big blind) folded on the Pre-Flop
+Seat 9: ThePecker folded on the Pre-Flop and did not bet
+
+Hand #2801533491 - Holdem (No Limit) - $0.02/$0.05 - 2026/08/16 05:12:04 UTC
+Dasher 9-max Seat #7 is the button
+Seat 1: Mannyluna ($2.71)
+Seat 2: AFCGator ($4.95)
+Seat 3: Trokaneon ($5.83)
+Seat 4: 1zemun ($5.23)
+Seat 5: Crack Era ($6.83)
+Seat 6: Superdat69 ($8.61)
+Seat 7: mayakido ($11.35)
+Seat 8: grotle ($4.95)
+Seat 9: ThePecker ($4.95)
+grotle posts the small blind $0.02
+ThePecker posts the big blind $0.05
+Mannyluna waits for big blind
+*** HOLE CARDS ***
+Dealt to grotle [5h Td]
+AFCGator folds
+Trokaneon raises $0.11 to $0.11
+1zemun folds
+Crack Era folds
+Superdat69 folds
+mayakido folds
+grotle calls $0.09
+ThePecker calls $0.06
+*** FLOP *** [Ks 6h Kc]
+Main pot $0.32 | Rake $0.01
+grotle checks
+ThePecker checks
+Trokaneon bets $0.10
+grotle folds
+ThePecker calls $0.10
+*** TURN *** [Ks 6h Kc] [6d]
+Main pot $0.51 | Rake $0.02
+ThePecker checks
+Trokaneon bets $0.15
+ThePecker calls $0.15
+*** RIVER *** [Ks 6h Kc 6d] [9h]
+Main pot $0.79 | Rake $0.04
+ThePecker checks
+Trokaneon checks
+*** SHOW DOWN ***
+Main pot $0.79 | Rake $0.04
+Trokaneon shows [Js 9s] (two pair, Kings and Nines [Ks Kc 9s 9h Js])
+ThePecker shows [6c 5c] (a full house, Sixs full of Kings [6h 6d 6c Ks Kc])
+ThePecker collected $0.79 from main pot
+*** SUMMARY ***
+Total pot $0.79 | Rake $0.04
+Board [Ks 6h Kc 6d 9h]
+Seat 2: AFCGator folded on the Pre-Flop and did not bet
+Seat 3: Trokaneon showed [Js 9s] and lost with two pair, Kings and Nines [Ks Kc 9s 9h Js]
+Seat 4: 1zemun folded on the Pre-Flop and did not bet
+Seat 5: Crack Era folded on the Pre-Flop and did not bet
+Seat 6: Superdat69 folded on the Pre-Flop and did not bet
+Seat 7: mayakido (button) folded on the Pre-Flop
+Seat 8: grotle (small blind) folded on the Flop
+Seat 9: ThePecker (big blind) showed [6c 5c] and won $0.79 with a full house, Sixs full of Kings [6h 6d 6c Ks Kc]
+
+Hand #2801534271 - Holdem (No Limit) - $0.02/$0.05 - 2026/08/16 05:13:34 UTC
+Dasher 9-max Seat #8 is the button
+Seat 1: Mannyluna ($2.71)
+Seat 2: AFCGator ($4.95)
+Seat 3: Trokaneon ($5.47)
+Seat 4: 1zemun ($5.23)
+Seat 5: Crack Era ($6.83)
+Seat 6: Superdat69 ($8.61)
+Seat 7: mayakido ($11.35)
+Seat 8: grotle ($4.84)
+Seat 9: ThePecker ($5.38)
+ThePecker posts the small blind $0.02
+Mannyluna posts the big blind $0.05
+*** HOLE CARDS ***
+Dealt to grotle [6c Ad]
+AFCGator folds
+Trokaneon raises $0.11 to $0.11
+1zemun folds
+Crack Era folds
+Superdat69 calls $0.11
+mayakido folds
+grotle calls $0.11
+ThePecker calls $0.09
+Mannyluna folds
+*** FLOP *** [6h 4c Jh]
+Main pot $0.47 | Rake $0.02
+ThePecker checks
+Trokaneon checks
+Superdat69 bets $0.36
+grotle calls $0.36
+ThePecker calls $0.36
+Trokaneon folds
+*** TURN *** [6h 4c Jh] [2h]
+Main pot $1.50 | Rake $0.07
+ThePecker checks
+Superdat69 bets $1.57
+grotle folds
+ThePecker folds
+Uncalled bet ($1.57) returned to Superdat69
+Superdat69 does not show
+*** SUMMARY ***
+Total pot $1.50 | Rake $0.05 | JP Fee $0.02
+Board [6h 4c Jh 2h]
+Seat 1: Mannyluna (big blind) folded on the Pre-Flop
+Seat 2: AFCGator folded on the Pre-Flop and did not bet
+Seat 3: Trokaneon folded on the Flop
+Seat 4: 1zemun folded on the Pre-Flop and did not bet
+Seat 5: Crack Era folded on the Pre-Flop and did not bet
+Seat 6: Superdat69 did not show and won $1.50
+Seat 7: mayakido folded on the Pre-Flop and did not bet
+Seat 8: grotle (button) folded on the Turn
+Seat 9: ThePecker (small blind) folded on the Turn
+
+Hand #2801535431 - Holdem (No Limit) - $0.02/$0.05 - 2026/08/16 05:15:44 UTC
+Dasher 9-max Seat #9 is the button
+Seat 1: Mannyluna ($2.66)
+Seat 2: AFCGator ($4.95)
+Seat 3: Trokaneon ($5.36)
+Seat 4: 1zemun ($5.23)
+Seat 5: niiaz ($2.00)
+Seat 6: Superdat69 ($9.64)
+Seat 7: mayakido ($11.35)
+Seat 8: grotle ($4.37)
+Seat 9: ThePecker ($4.91)
+Mannyluna posts the small blind $0.02
+AFCGator posts the big blind $0.05
+niiaz posts $0.05
+*** HOLE CARDS ***
+Dealt to grotle [9s Qc]
+Trokaneon raises $0.17 to $0.17
+1zemun folds
+niiaz folds
+Superdat69 calls $0.17
+mayakido folds
+grotle folds
+ThePecker calls $0.17
+Mannyluna folds
+AFCGator folds
+*** FLOP *** [Ah Qh 8d]
+Main pot $0.60 | Rake $0.03
+Trokaneon checks
+Superdat69 checks
+ThePecker bets $0.31
+Trokaneon calls $0.31
+Superdat69 folds
+*** TURN *** [Ah Qh 8d] [7d]
+Main pot $1.19 | Rake $0.06
+Trokaneon checks
+ThePecker bets $0.62
+Trokaneon calls $0.62
+*** RIVER *** [Ah Qh 8d 7d] [4c]
+Main pot $2.37 | Rake $0.12
+Trokaneon checks
+ThePecker checks
+*** SHOW DOWN ***
+Main pot $2.37 | Rake $0.12
+Trokaneon shows [Kc Kh] (a pair of Kings [Kh Kc Ah Qh 8d])
+ThePecker shows [As 6s] (a pair of Aces [As Ah Qh 8d 7d])
+ThePecker collected $2.37 from main pot
+*** SUMMARY ***
+Total pot $2.37 | Rake $0.08 | JP Fee $0.04
+Board [Ah Qh 8d 7d 4c]
+Seat 1: Mannyluna (small blind) folded on the Pre-Flop
+Seat 2: AFCGator (big blind) folded on the Pre-Flop
+Seat 3: Trokaneon showed [Kc Kh] and lost with a pair of Kings [Kh Kc Ah Qh 8d]
+Seat 4: 1zemun folded on the Pre-Flop and did not bet
+Seat 5: niiaz folded on the Pre-Flop and did not bet
+Seat 6: Superdat69 folded on the Flop
+Seat 7: mayakido folded on the Pre-Flop and did not bet
+Seat 8: grotle folded on the Pre-Flop and did not bet
+Seat 9: ThePecker (button) showed [As 6s] and won $2.37 with a pair of Aces [As Ah Qh 8d 7d]
+
+Hand #2801536184 - Holdem (No Limit) - $0.02/$0.05 - 2026/08/16 05:17:08 UTC
+Dasher 9-max Seat #1 is the button
+Seat 1: Mannyluna ($2.64)
+Seat 2: AFCGator ($4.90)
+Seat 3: Trokaneon ($4.26)
+Seat 4: 1zemun ($5.23)
+Seat 5: niiaz ($1.95)
+Seat 6: Superdat69 ($9.47)
+Seat 7: mayakido ($11.35)
+Seat 8: grotle ($4.37)
+Seat 9: ThePecker ($6.18)
+AFCGator posts the small blind $0.02
+Trokaneon posts the big blind $0.05
+*** HOLE CARDS ***
+Dealt to grotle [7h 6d]
+1zemun folds
+niiaz folds
+Superdat69 folds
+mayakido raises $0.17 to $0.17
+grotle folds
+ThePecker folds
+Mannyluna folds
+AFCGator folds
+Trokaneon raises $0.45 to $0.50
+mayakido calls $0.33
+*** FLOP *** [Th 6s Kd]
+Main pot $0.97 | Rake $0.05
+Trokaneon checks
+mayakido checks
+*** TURN *** [Th 6s Kd] [Jc]
+Main pot $0.97 | Rake $0.05
+Trokaneon bets $0.25
+mayakido calls $0.25
+*** RIVER *** [Th 6s Kd Jc] [9h]
+Main pot $1.45 | Rake $0.07
+Trokaneon bets $0.50
+mayakido raises $2.39 to $2.39
+Trokaneon folds
+Uncalled bet ($1.89) returned to mayakido
+mayakido does not show
+*** SUMMARY ***
+Total pot $2.40 | Rake $0.08 | JP Fee $0.04
+Board [Th 6s Kd Jc 9h]
+Seat 1: Mannyluna (button) folded on the Pre-Flop
+Seat 2: AFCGator (small blind) folded on the Pre-Flop
+Seat 3: Trokaneon (big blind) folded on the River
+Seat 4: 1zemun folded on the Pre-Flop and did not bet
+Seat 5: niiaz folded on the Pre-Flop and did not bet
+Seat 6: Superdat69 folded on the Pre-Flop and did not bet
+Seat 7: mayakido did not show and won $2.40
+Seat 8: grotle folded on the Pre-Flop and did not bet
+Seat 9: ThePecker folded on the Pre-Flop and did not bet
+
+Hand #2801537267 - Holdem (No Limit) - $0.02/$0.05 - 2026/08/16 05:19:10 UTC
+Dasher 9-max Seat #2 is the button
+Seat 1: Mannyluna ($2.64)
+Seat 3: Trokaneon ($3.01)
+Seat 4: 1zemun ($5.23)
+Seat 5: niiaz ($1.95)
+Seat 6: Superdat69 ($9.47)
+Seat 7: mayakido ($12.50)
+Seat 8: grotle ($4.37)
+Seat 9: ThePecker ($6.18) is sitting out
+Trokaneon posts the small blind $0.02
+1zemun posts the big blind $0.05
+*** HOLE CARDS ***
+Dealt to grotle [4h Qd]
+niiaz raises $0.17 to $0.17
+Superdat69 calls $0.17
+mayakido folds
+grotle folds
+Mannyluna folds
+Trokaneon calls $0.15
+1zemun calls $0.12
+*** FLOP *** [8d 2d Kh]
+Main pot $0.65 | Rake $0.03
+Trokaneon checks
+1zemun checks
+niiaz bets $0.34
+Superdat69 calls $0.34
+Trokaneon calls $0.34
+1zemun folds
+*** TURN *** [8d 2d Kh] [3s]
+Main pot $1.62 | Rake $0.08
+Trokaneon checks
+niiaz bets $0.85
+Superdat69 raises $2.55 to $2.55
+Trokaneon folds
+niiaz calls $0.59 and is all-in
+Uncalled bet ($1.11) returned to Superdat69
+*** RIVER *** [8d 2d Kh 3s] [Ts]
+Main pot $4.36 | Rake $0.22
+*** SHOW DOWN ***
+Main pot $4.36 | Rake $0.22
+niiaz shows [Ac Ks] (a pair of Kings [Ks Kh Ac Ts 8d])
+Superdat69 shows [Kd Jd] (a pair of Kings [Kh Kd Jd Ts 8d])
+niiaz collected $4.36 from main pot
+*** SUMMARY ***
+Total pot $4.36 | Rake $0.16 | JP Fee $0.06
+Board [8d 2d Kh 3s Ts]
+Seat 1: Mannyluna folded on the Pre-Flop and did not bet
+Seat 3: Trokaneon (small blind) folded on the Turn
+Seat 4: 1zemun (big blind) folded on the Flop
+Seat 5: niiaz showed [Ac Ks] and won $4.36 with a pair of Kings [Ks Kh Ac Ts 8d] with the kicker Ace
+Seat 6: Superdat69 showed [Kd Jd] and lost with a pair of Kings [Kh Kd Jd Ts 8d]
+Seat 7: mayakido folded on the Pre-Flop and did not bet
+Seat 8: grotle folded on the Pre-Flop and did not bet
+
+Hand #2801537974 - Holdem (No Limit) - $0.02/$0.05 - 2026/08/16 05:20:32 UTC
+Dasher 9-max Seat #3 is the button
+Seat 1: Mannyluna ($2.64)
+Seat 2: satchmo55 ($5.00)
+Seat 3: Trokaneon ($2.50)
+Seat 4: 1zemun ($5.06)
+Seat 5: niiaz ($4.36)
+Seat 6: Superdat69 ($7.52)
+Seat 8: grotle ($4.37)
+Seat 9: ThePecker ($6.18) is sitting out
+1zemun posts the small blind $0.02
+niiaz sits out
+Superdat69 posts the big blind $0.05
+satchmo55 posts $0.05
+*** HOLE CARDS ***
+Dealt to grotle [Th 9c]
+grotle folds
+Mannyluna folds
+satchmo55 raises $0.09 to $0.14
+Trokaneon calls $0.14
+1zemun folds
+Superdat69 folds
+*** FLOP *** [8s Kd Js]
+Main pot $0.34 | Rake $0.01
+satchmo55 bets $0.17
+Trokaneon calls $0.17
+*** TURN *** [8s Kd Js] [8d]
+Main pot $0.66 | Rake $0.03
+satchmo55 bets $0.32
+Trokaneon raises $0.64 to $0.64
+satchmo55 calls $0.32
+*** RIVER *** [8s Kd Js 8d] [6h]
+Main pot $1.88 | Rake $0.09
+satchmo55 checks
+Trokaneon bets $1.55 and is all-in
+satchmo55 folds
+Uncalled bet ($1.55) returned to Trokaneon
+Trokaneon does not show
+*** SUMMARY ***
+Total pot $1.88 | Rake $0.07 | JP Fee $0.02
+Board [8s Kd Js 8d 6h]
+Seat 1: Mannyluna folded on the Pre-Flop and did not bet
+Seat 2: satchmo55 folded on the River
+Seat 3: Trokaneon did not show and won $1.88
+Seat 4: 1zemun (small blind) folded on the Pre-Flop
+Seat 6: Superdat69 (big blind) folded on the Pre-Flop
+Seat 8: grotle folded on the Pre-Flop and did not bet
+
+Hand #2801538936 - Holdem (No Limit) - $0.02/$0.05 - 2026/08/16 05:22:23 UTC
+Dasher 9-max Seat #4 is the button
+Seat 1: Mannyluna ($2.64)
+Seat 2: satchmo55 ($5.00)
+Seat 3: Trokaneon ($3.43)
+Seat 4: 1zemun ($5.04)
+Seat 8: grotle ($4.37)
+Seat 9: ThePecker ($6.18) is sitting out
+grotle posts the big blind $0.05
+*** HOLE CARDS ***
+Dealt to grotle [Ac 5d]
+Mannyluna folds
+satchmo55 raises $0.14 to $0.14
+Trokaneon folds
+1zemun folds
+grotle calls $0.09
+*** FLOP *** [Kc 2h 3d]
+Main pot $0.27 | Rake $0.01
+grotle checks
+satchmo55 bets $0.14
+grotle calls $0.14
+*** TURN *** [Kc 2h 3d] [5h]
+Main pot $0.54 | Rake $0.02
+grotle checks
+satchmo55 bets $0.28
+grotle calls $0.28
+*** RIVER *** [Kc 2h 3d 5h] [Th]
+Main pot $1.07 | Rake $0.05
+grotle checks
+satchmo55 checks
+*** SHOW DOWN ***
+Main pot $1.07 | Rake $0.05
+satchmo55 shows [7d 7c] (a pair of Sevens [7d 7c Kc Th 5h])
+grotle shows [Ac 5d] (a pair of Fives [5h 5d Ac Kc Th])
+satchmo55 collected $1.07 from main pot
+*** SUMMARY ***
+Total pot $1.07 | Rake $0.05
+Board [Kc 2h 3d 5h Th]
+Seat 1: Mannyluna folded on the Pre-Flop and did not bet
+Seat 2: satchmo55 showed [7d 7c] and won $1.07 with a pair of Sevens [7d 7c Kc Th 5h]
+Seat 3: Trokaneon folded on the Pre-Flop and did not bet
+Seat 4: 1zemun (button) folded on the Pre-Flop
+Seat 8: grotle (big blind) showed [Ac 5d] and lost with a pair of Fives [5h 5d Ac Kc Th]
+
+Hand #2801539480 - Holdem (No Limit) - $0.02/$0.05 - 2026/08/16 05:23:30 UTC
+Dasher 9-max Seat #6 is the button
+Seat 1: Mannyluna ($2.64)
+Seat 2: satchmo55 ($5.51)
+Seat 3: Trokaneon ($3.43)
+Seat 4: 1zemun ($5.04)
+Seat 8: grotle ($3.81)
+Seat 9: ThePecker ($6.18) is sitting out
+grotle posts the small blind $0.02
+Mannyluna posts the big blind $0.05
+*** HOLE CARDS ***
+Dealt to grotle [Kh Ac]
+satchmo55 folds
+Trokaneon folds
+1zemun folds
+grotle raises $0.08 to $0.10
+Mannyluna calls $0.05
+*** FLOP *** [7h 3d Ks]
+Main pot $0.19 | Rake $0.01
+grotle checks
+Mannyluna bets $0.05
+grotle calls $0.05
+*** TURN *** [7h 3d Ks] [Qd]
+Main pot $0.29 | Rake $0.01
+grotle bets $0.11
+Mannyluna calls $0.11
+*** RIVER *** [7h 3d Ks Qd] [8h]
+Main pot $0.50 | Rake $0.02
+grotle bets $0.30
+Mannyluna calls $0.30
+*** SHOW DOWN ***
+Main pot $1.07 | Rake $0.05
+Mannyluna shows [7d Jc] (a pair of Sevens [7h 7d Ks Qd Jc])
+grotle shows [Kh Ac] (a pair of Kings [Ks Kh Ac Qd 8h])
+grotle collected $1.07 from main pot
+*** SUMMARY ***
+Total pot $1.07 | Rake $0.05
+Board [7h 3d Ks Qd 8h]
+Seat 1: Mannyluna (big blind) showed [7d Jc] and lost with a pair of Sevens [7h 7d Ks Qd Jc]
+Seat 2: satchmo55 folded on the Pre-Flop and did not bet
+Seat 3: Trokaneon folded on the Pre-Flop and did not bet
+Seat 4: 1zemun folded on the Pre-Flop and did not bet
+Seat 8: grotle (small blind) showed [Kh Ac] and won $1.07 with a pair of Kings [Ks Kh Ac Qd 8h]
+
+Hand #2801540132 - Holdem (No Limit) - $0.02/$0.05 - 2026/08/16 05:24:50 UTC
+Dasher 9-max Seat #8 is the button
+Seat 1: Mannyluna ($2.08)
+Seat 2: satchmo55 ($5.51)
+Seat 3: Trokaneon ($3.43)
+Seat 4: 1zemun ($5.04)
+Seat 6: niiaz ($4.36)
+Seat 7: adoubles ($3.31)
+Seat 8: grotle ($4.32)
+Seat 9: ThePecker ($6.18) is sitting out
+Mannyluna posts the small blind $0.02
+satchmo55 posts the big blind $0.05
+niiaz waits for big blind
+adoubles waits for big blind
+*** HOLE CARDS ***
+Dealt to grotle [6h 4h]
+Trokaneon folds
+1zemun folds
+grotle raises $0.10 to $0.10
+Mannyluna folds
+satchmo55 folds
+Uncalled bet ($0.05) returned to grotle
+grotle does not show
+*** SUMMARY ***
+Total pot $0.12
+Seat 1: Mannyluna (small blind) folded on the Pre-Flop
+Seat 2: satchmo55 (big blind) folded on the Pre-Flop
+Seat 3: Trokaneon folded on the Pre-Flop and did not bet
+Seat 4: 1zemun folded on the Pre-Flop and did not bet
+Seat 8: grotle did not show and won $0.12
+
+Hand #2801540358 - Holdem (No Limit) - $0.02/$0.05 - 2026/08/16 05:25:18 UTC
+Dasher 9-max Seat #1 is the button
+Seat 1: Mannyluna ($2.06)
+Seat 2: satchmo55 ($5.46)
+Seat 3: Trokaneon ($3.43)
+Seat 4: 1zemun ($5.04)
+Seat 6: niiaz ($4.36)
+Seat 7: adoubles ($3.31)
+Seat 8: grotle ($4.39)
+Seat 9: ThePecker ($6.18) is sitting out
+satchmo55 posts the small blind $0.02
+Trokaneon posts the big blind $0.05
+niiaz waits for big blind
+adoubles waits for big blind
+*** HOLE CARDS ***
+Dealt to grotle [5c 8c]
+1zemun folds
+grotle raises $0.10 to $0.10
+Mannyluna calls $0.10
+satchmo55 folds
+Trokaneon calls $0.05
+*** FLOP *** [6s 7c 5d]
+Main pot $0.31 | Rake $0.01
+Trokaneon checks
+grotle checks
+Mannyluna checks
+*** TURN *** [6s 7c 5d] [7d]
+Main pot $0.31 | Rake $0.01
+Trokaneon bets $0.10
+grotle calls $0.10
+Mannyluna raises $0.23 to $0.23
+Trokaneon calls $0.13
+grotle calls $0.13
+*** RIVER *** [6s 7c 5d 7d] [Tc]
+Main pot $0.96 | Rake $0.05
+Trokaneon checks
+grotle checks
+Mannyluna bets $0.51
+Trokaneon folds
+grotle folds
+Uncalled bet ($0.51) returned to Mannyluna
+Mannyluna does not show
+*** SUMMARY ***
+Total pot $0.96 | Rake $0.05
+Board [6s 7c 5d 7d Tc]
+Seat 1: Mannyluna did not show and won $0.96
+Seat 2: satchmo55 (small blind) folded on the Pre-Flop
+Seat 3: Trokaneon (big blind) folded on the River
+Seat 4: 1zemun folded on the Pre-Flop and did not bet
+Seat 8: grotle folded on the River
+
+Hand #2801541101 - Holdem (No Limit) - $0.02/$0.05 - 2026/08/16 05:26:50 UTC
+Dasher 9-max Seat #2 is the button
+Seat 1: Mannyluna ($2.69)
+Seat 2: satchmo55 ($5.44)
+Seat 3: Trokaneon ($3.10)
+Seat 4: 1zemun ($5.04)
+Seat 5: livinoffthedge ($5.00)
+Seat 6: niiaz ($4.36)
+Seat 7: adoubles ($3.31)
+Seat 8: grotle ($4.06)
+Seat 9: ThePecker ($6.18)
+Trokaneon posts the small blind $0.02
+1zemun posts the big blind $0.05
+livinoffthedge waits for big blind
+niiaz waits for big blind
+adoubles waits for big blind
+ThePecker posts dead $0.07
+*** HOLE CARDS ***
+Dealt to grotle [3s Ah]
+grotle folds
+ThePecker checks
+Mannyluna folds
+satchmo55 raises $0.20 to $0.20
+Trokaneon folds
+1zemun folds
+ThePecker folds
+Uncalled bet ($0.15) returned to satchmo55
+satchmo55 does not show
+*** SUMMARY ***
+Total pot $0.19
+Seat 1: Mannyluna folded on the Pre-Flop and did not bet
+Seat 2: satchmo55 did not show and won $0.19
+Seat 3: Trokaneon (small blind) folded on the Pre-Flop
+Seat 4: 1zemun (big blind) folded on the Pre-Flop
+Seat 8: grotle folded on the Pre-Flop and did not bet
+Seat 9: ThePecker folded on the Pre-Flop and did not bet
+
+Hand #2801541487 - Holdem (No Limit) - $0.02/$0.05 - 2026/08/16 05:27:40 UTC
+Dasher 9-max Seat #3 is the button
+Seat 1: Mannyluna ($2.69)
+Seat 2: satchmo55 ($5.58)
+Seat 3: Trokaneon ($3.08)
+Seat 4: 1zemun ($5.00)
+Seat 5: livinoffthedge ($5.00)
+Seat 6: niiaz ($4.36)
+Seat 7: adoubles ($3.31)
+Seat 8: grotle ($4.06)
+Seat 9: ThePecker ($6.11)
+1zemun posts the small blind $0.02
+livinoffthedge posts the big blind $0.05
+niiaz waits for big blind
+adoubles waits for big blind
+*** HOLE CARDS ***
+Dealt to grotle [4s 6d]
+grotle folds
+ThePecker folds
+Mannyluna folds
+satchmo55 raises $0.14 to $0.14
+Trokaneon calls $0.14
+1zemun folds
+livinoffthedge folds
+*** FLOP *** [8h Jd Ac]
+Main pot $0.34 | Rake $0.01
+satchmo55 bets $0.17
+Trokaneon calls $0.17
+*** TURN *** [8h Jd Ac] [Ad]
+Main pot $0.66 | Rake $0.03
+satchmo55 bets $0.34
+Trokaneon calls $0.34
+*** RIVER *** [8h Jd Ac Ad] [Th]
+Main pot $1.31 | Rake $0.06
+satchmo55 checks
+Trokaneon bets $2.43 and is all-in
+satchmo55 folds
+Uncalled bet ($2.43) returned to Trokaneon
+Trokaneon does not show
+*** SUMMARY ***
+Total pot $1.31 | Rake $0.04 | JP Fee $0.02
+Board [8h Jd Ac Ad Th]
+Seat 1: Mannyluna folded on the Pre-Flop and did not bet
+Seat 2: satchmo55 folded on the River
+Seat 3: Trokaneon did not show and won $1.31
+Seat 4: 1zemun (small blind) folded on the Pre-Flop
+Seat 5: livinoffthedge (big blind) folded on the Pre-Flop
+Seat 8: grotle folded on the Pre-Flop and did not bet
+Seat 9: ThePecker folded on the Pre-Flop and did not bet
+
+Hand #2801542285 - Holdem (No Limit) - $0.02/$0.05 - 2026/08/16 05:29:21 UTC
+Dasher 9-max Seat #4 is the button
+Seat 1: Mannyluna ($2.69)
+Seat 2: satchmo55 ($5.00)
+Seat 3: Trokaneon ($3.74)
+Seat 4: 1zemun ($5.00)
+Seat 5: livinoffthedge ($4.95)
+Seat 6: niiaz ($4.36)
+Seat 7: adoubles ($3.31)
+Seat 8: grotle ($4.06)
+Seat 9: ThePecker ($6.11)
+livinoffthedge posts the small blind $0.02
+niiaz posts the big blind $0.05
+adoubles waits for big blind
+*** HOLE CARDS ***
+Dealt to grotle [Ac 8h]
+grotle folds
+ThePecker folds
+Mannyluna calls $0.05
+satchmo55 folds
+Trokaneon folds
+1zemun folds
+livinoffthedge raises $0.18 to $0.20
+niiaz folds
+Mannyluna calls $0.15
+*** FLOP *** [8d 7c 3s]
+Main pot $0.43 | Rake $0.02
+livinoffthedge bets $0.33
+Mannyluna folds
+Uncalled bet ($0.33) returned to livinoffthedge
+livinoffthedge does not show
+*** SUMMARY ***
+Total pot $0.43 | Rake $0.02
+Board [8d 7c 3s]
+Seat 1: Mannyluna folded on the Flop
+Seat 2: satchmo55 folded on the Pre-Flop and did not bet
+Seat 3: Trokaneon folded on the Pre-Flop and did not bet
+Seat 4: 1zemun (button) folded on the Pre-Flop
+Seat 5: livinoffthedge did not show and won $0.43
+Seat 6: niiaz (big blind) folded on the Pre-Flop
+Seat 8: grotle folded on the Pre-Flop and did not bet
+Seat 9: ThePecker folded on the Pre-Flop and did not bet
+
+Hand #2801542850 - Holdem (No Limit) - $0.02/$0.05 - 2026/08/16 05:30:34 UTC
+Dasher 9-max Seat #5 is the button
+Seat 1: Mannyluna ($2.49)
+Seat 2: satchmo55 ($5.00)
+Seat 3: Trokaneon ($3.74)
+Seat 4: 1zemun ($5.00)
+Seat 5: livinoffthedge ($5.18)
+Seat 6: niiaz ($4.31)
+Seat 7: adoubles ($3.31)
+Seat 8: grotle ($4.06)
+Seat 9: ThePecker ($6.11)
+niiaz posts the small blind $0.02
+adoubles posts the big blind $0.05
+*** HOLE CARDS ***
+Dealt to grotle [9d Kd]
+grotle folds
+ThePecker folds
+Mannyluna calls $0.05
+satchmo55 folds
+Trokaneon folds
+1zemun folds
+livinoffthedge raises $0.10 to $0.10
+niiaz raises $0.38 to $0.40
+adoubles folds
+Mannyluna folds
+livinoffthedge folds
+Uncalled bet ($0.30) returned to niiaz
+niiaz does not show
+*** SUMMARY ***
+Total pot $0.30
+Seat 1: Mannyluna folded on the Pre-Flop and did not bet
+Seat 2: satchmo55 folded on the Pre-Flop and did not bet
+Seat 3: Trokaneon folded on the Pre-Flop and did not bet
+Seat 4: 1zemun folded on the Pre-Flop and did not bet
+Seat 5: livinoffthedge (button) folded on the Pre-Flop
+Seat 6: niiaz did not show and won $0.30
+Seat 7: adoubles (big blind) folded on the Pre-Flop
+Seat 8: grotle folded on the Pre-Flop and did not bet
+Seat 9: ThePecker folded on the Pre-Flop and did not bet
+
+Hand #2801543305 - Holdem (No Limit) - $0.02/$0.05 - 2026/08/16 05:31:32 UTC
+Dasher 9-max Seat #6 is the button
+Seat 1: Mannyluna ($2.44)
+Seat 2: satchmo55 ($5.00)
+Seat 3: Trokaneon ($3.74)
+Seat 4: 1zemun ($5.00)
+Seat 5: livinoffthedge ($5.08)
+Seat 6: niiaz ($4.51)
+Seat 7: adoubles ($3.26)
+Seat 8: grotle ($4.06)
+Seat 9: ThePecker ($6.11)
+adoubles posts the small blind $0.02
+grotle posts the big blind $0.05
+*** HOLE CARDS ***
+Dealt to grotle [6h Ks]
+ThePecker folds
+Mannyluna raises $0.10 to $0.10
+satchmo55 folds
+Trokaneon raises $0.25 to $0.25
+1zemun folds
+livinoffthedge folds
+niiaz folds
+adoubles raises $1.83 to $1.85
+grotle folds
+Mannyluna calls $1.75
+Trokaneon folds
+*** FLOP *** [4h Ac 2s]
+Main pot $3.80 | Rake $0.20
+adoubles checks
+Mannyluna bets $0.59 and is all-in
+adoubles calls $0.59
+*** TURN *** [4h Ac 2s] [7h]
+Main pot $4.93 | Rake $0.25
+*** RIVER *** [4h Ac 2s 7h] [Tc]
+Main pot $4.93 | Rake $0.25
+*** SHOW DOWN ***
+Main pot $4.93 | Rake $0.25
+Mannyluna shows [8d As] (a pair of Aces [As Ac Tc 8d 7h])
+adoubles shows [Ts Td] (three of a kind, Set of Tens [Ts Td Tc Ac 7h])
+adoubles collected $4.93 from main pot
+*** SUMMARY ***
+Total pot $4.93 | Rake $0.17 | JP Fee $0.08
+Board [4h Ac 2s 7h Tc]
+Seat 1: Mannyluna showed [8d As] and lost with a pair of Aces [As Ac Tc 8d 7h]
+Seat 2: satchmo55 folded on the Pre-Flop and did not bet
+Seat 3: Trokaneon folded on the Pre-Flop and did not bet
+Seat 4: 1zemun folded on the Pre-Flop and did not bet
+Seat 5: livinoffthedge folded on the Pre-Flop and did not bet
+Seat 6: niiaz (button) folded on the Pre-Flop
+Seat 7: adoubles (small blind) showed [Ts Td] and won $4.93 with three of a kind, Set of Tens [Ts Td Tc Ac 7h]
+Seat 8: grotle (big blind) folded on the Pre-Flop
+Seat 9: ThePecker folded on the Pre-Flop and did not bet
+
+Hand #2801544020 - Holdem (No Limit) - $0.02/$0.05 - 2026/08/16 05:33:00 UTC
+Dasher 9-max Seat #7 is the button
+Seat 2: satchmo55 ($5.00)
+Seat 3: Trokaneon ($3.49)
+Seat 4: 1zemun ($5.00)
+Seat 5: livinoffthedge ($5.08)
+Seat 6: niiaz ($4.51)
+Seat 7: adoubles ($5.75)
+Seat 8: grotle ($4.01)
+Seat 9: ThePecker ($6.11)
+grotle posts the small blind $0.02
+ThePecker posts the big blind $0.05
+*** HOLE CARDS ***
+Dealt to grotle [9h 4s]
+satchmo55 folds
+Trokaneon folds
+1zemun folds
+livinoffthedge folds
+niiaz raises $0.17 to $0.17
+adoubles calls $0.17
+grotle folds
+ThePecker calls $0.12
+*** FLOP *** [3c 5d Ks]
+Main pot $0.51 | Rake $0.02
+ThePecker checks
+niiaz bets $0.26
+adoubles folds
+ThePecker calls $0.26
+*** TURN *** [3c 5d Ks] [Jd]
+Main pot $1.00 | Rake $0.05
+ThePecker checks
+niiaz checks
+*** RIVER *** [3c 5d Ks Jd] [Kh]
+Main pot $1.00 | Rake $0.05
+ThePecker checks
+niiaz checks
+*** SHOW DOWN ***
+Main pot $1.00 | Rake $0.05
+niiaz shows [9d 9s] (two pair, Kings and Nines [Ks Kh 9s 9d Jd])
+ThePecker shows [8h 5h] (two pair, Kings and Fives [Ks Kh 5h 5d Jd])
+niiaz collected $1.00 from main pot
+*** SUMMARY ***
+Total pot $1.00 | Rake $0.05
+Board [3c 5d Ks Jd Kh]
+Seat 2: satchmo55 folded on the Pre-Flop and did not bet
+Seat 3: Trokaneon folded on the Pre-Flop and did not bet
+Seat 4: 1zemun folded on the Pre-Flop and did not bet
+Seat 5: livinoffthedge folded on the Pre-Flop and did not bet
+Seat 6: niiaz showed [9d 9s] and won $1.00 with two pair, Kings and Nines [Ks Kh 9s 9d Jd]
+Seat 7: adoubles (button) folded on the Flop
+Seat 8: grotle (small blind) folded on the Pre-Flop
+Seat 9: ThePecker (big blind) showed [8h 5h] and lost with two pair, Kings and Fives [Ks Kh 5h 5d Jd]
+
+Hand #2801544802 - Holdem (No Limit) - $0.02/$0.05 - 2026/08/16 05:34:47 UTC
+Dasher 9-max Seat #8 is the button
+Seat 1: Mannyluna ($0.00) is sitting out
+Seat 2: satchmo55 ($5.00)
+Seat 3: Trokaneon ($3.49)
+Seat 4: 1zemun ($5.00)
+Seat 5: livinoffthedge ($5.08)
+Seat 6: niiaz ($5.08)
+Seat 7: adoubles ($5.58)
+Seat 8: grotle ($3.99)
+Seat 9: ThePecker ($5.68)
+ThePecker posts the small blind $0.02
+satchmo55 posts the big blind $0.05
+*** HOLE CARDS ***
+Dealt to grotle [8s Ad]
+Trokaneon folds
+1zemun folds
+livinoffthedge raises $0.12 to $0.12
+niiaz folds
+adoubles calls $0.12
+grotle calls $0.12
+ThePecker folds
+satchmo55 folds
+*** FLOP *** [7h 4c 9c]
+Main pot $0.41 | Rake $0.02
+livinoffthedge checks
+adoubles checks
+grotle checks
+*** TURN *** [7h 4c 9c] [Qh]
+Main pot $0.41 | Rake $0.02
+livinoffthedge bets $0.21
+adoubles folds
+grotle folds
+Uncalled bet ($0.21) returned to livinoffthedge
+livinoffthedge does not show
+*** SUMMARY ***
+Total pot $0.41 | Rake $0.02
+Board [7h 4c 9c Qh]
+Seat 2: satchmo55 (big blind) folded on the Pre-Flop
+Seat 3: Trokaneon folded on the Pre-Flop and did not bet
+Seat 4: 1zemun folded on the Pre-Flop and did not bet
+Seat 5: livinoffthedge did not show and won $0.41
+Seat 6: niiaz folded on the Pre-Flop and did not bet
+Seat 7: adoubles folded on the Turn
+Seat 8: grotle (button) folded on the Turn
+Seat 9: ThePecker (small blind) folded on the Pre-Flop
+
+Hand #2801545418 - Holdem (No Limit) - $0.02/$0.05 - 2026/08/16 05:36:06 UTC
+Dasher 9-max Seat #9 is the button
+Seat 1: Mannyluna ($0.00) is sitting out
+Seat 2: satchmo55 ($5.00)
+Seat 3: Trokaneon ($3.49)
+Seat 4: 1zemun ($5.00)
+Seat 5: livinoffthedge ($5.37)
+Seat 6: niiaz ($5.08)
+Seat 7: adoubles ($5.46)
+Seat 8: grotle ($3.87)
+Seat 9: ThePecker ($5.66)
+satchmo55 posts the small blind $0.02
+Trokaneon posts the big blind $0.05
+*** HOLE CARDS ***
+Dealt to grotle [3d As]
+1zemun folds
+livinoffthedge folds
+niiaz folds
+adoubles folds
+grotle folds
+ThePecker raises $0.10 to $0.10
+satchmo55 folds
+Trokaneon calls $0.05
+*** FLOP *** [Td 2c 7h]
+Main pot $0.21 | Rake $0.01
+Trokaneon checks
+ThePecker bets $0.11
+Trokaneon calls $0.11
+*** TURN *** [Td 2c 7h] [6h]
+Main pot $0.42 | Rake $0.02
+Trokaneon checks
+ThePecker bets $0.22
+Trokaneon folds
+Uncalled bet ($0.22) returned to ThePecker
+ThePecker does not show
+*** SUMMARY ***
+Total pot $0.42 | Rake $0.02
+Board [Td 2c 7h 6h]
+Seat 2: satchmo55 (small blind) folded on the Pre-Flop
+Seat 3: Trokaneon (big blind) folded on the Turn
+Seat 4: 1zemun folded on the Pre-Flop and did not bet
+Seat 5: livinoffthedge folded on the Pre-Flop and did not bet
+Seat 6: niiaz folded on the Pre-Flop and did not bet
+Seat 7: adoubles folded on the Pre-Flop and did not bet
+Seat 8: grotle folded on the Pre-Flop and did not bet
+Seat 9: ThePecker did not show and won $0.42
+
+Hand #2801546105 - Holdem (No Limit) - $0.02/$0.05 - 2026/08/16 05:37:41 UTC
+Dasher 9-max Seat #2 is the button
+Seat 1: Mannyluna ($0.00) is sitting out
+Seat 2: satchmo55 ($5.00)
+Seat 3: Trokaneon ($3.28)
+Seat 4: 1zemun ($5.00)
+Seat 5: livinoffthedge ($5.37)
+Seat 6: niiaz ($5.08)
+Seat 7: adoubles ($5.46)
+Seat 8: grotle ($3.87)
+Seat 9: ThePecker ($5.87)
+Trokaneon posts the small blind $0.02
+1zemun posts the big blind $0.05
+*** HOLE CARDS ***
+Dealt to grotle [4s 3h]
+livinoffthedge calls $0.05
+niiaz folds
+adoubles folds
+grotle folds
+ThePecker folds
+satchmo55 folds
+Trokaneon folds
+1zemun checks
+*** FLOP *** [Qd Qs 9d]
+Main pot $0.12 | Rake $0.00
+1zemun checks
+livinoffthedge bets $0.12
+1zemun folds
+Uncalled bet ($0.12) returned to livinoffthedge
+livinoffthedge does not show
+*** SUMMARY ***
+Total pot $0.12
+Board [Qd Qs 9d]
+Seat 2: satchmo55 (button) folded on the Pre-Flop
+Seat 3: Trokaneon (small blind) folded on the Pre-Flop
+Seat 4: 1zemun (big blind) folded on the Flop
+Seat 5: livinoffthedge did not show and won $0.12
+Seat 6: niiaz folded on the Pre-Flop and did not bet
+Seat 7: adoubles folded on the Pre-Flop and did not bet
+Seat 8: grotle folded on the Pre-Flop and did not bet
+Seat 9: ThePecker folded on the Pre-Flop and did not bet
+
+Hand #2801546509 - Holdem (No Limit) - $0.02/$0.05 - 2026/08/16 05:38:38 UTC
+Dasher 9-max Seat #3 is the button
+Seat 1: Mannyluna ($0.00) is sitting out
+Seat 2: satchmo55 ($5.00)
+Seat 3: Trokaneon ($3.26)
+Seat 4: 1zemun ($5.00)
+Seat 5: livinoffthedge ($5.44)
+Seat 6: niiaz ($5.08)
+Seat 7: adoubles ($5.46)
+Seat 8: grotle ($3.87)
+Seat 9: ThePecker ($5.87) is sitting out
+1zemun posts the small blind $0.02
+livinoffthedge posts the big blind $0.05
+*** HOLE CARDS ***
+Dealt to grotle [5d 4s]
+niiaz raises $0.17 to $0.17
+adoubles calls $0.17
+grotle folds
+satchmo55 folds
+Trokaneon calls $0.17
+1zemun calls $0.15
+livinoffthedge folds
+*** FLOP *** [2d 9d Jd]
+Main pot $0.70 | Rake $0.03
+1zemun checks
+niiaz checks
+adoubles checks
+Trokaneon bets $0.20
+1zemun folds
+niiaz calls $0.20
+adoubles calls $0.20
+*** TURN *** [2d 9d Jd] [8d]
+Main pot $1.27 | Rake $0.06
+niiaz checks
+adoubles bets $1.10
+Trokaneon folds
+niiaz folds
+Uncalled bet ($1.10) returned to adoubles
+adoubles does not show
+*** SUMMARY ***
+Total pot $1.27 | Rake $0.04 | JP Fee $0.02
+Board [2d 9d Jd 8d]
+Seat 2: satchmo55 folded on the Pre-Flop and did not bet
+Seat 3: Trokaneon (button) folded on the Turn
+Seat 4: 1zemun (small blind) folded on the Flop
+Seat 5: livinoffthedge (big blind) folded on the Pre-Flop
+Seat 6: niiaz folded on the Turn
+Seat 7: adoubles did not show and won $1.27
+Seat 8: grotle folded on the Pre-Flop and did not bet
+
+Hand #2801547461 - Holdem (No Limit) - $0.02/$0.05 - 2026/08/16 05:40:59 UTC
+Dasher 9-max Seat #4 is the button
+Seat 1: Mannyluna ($0.00) is sitting out
+Seat 2: satchmo55 ($5.00)
+Seat 3: Trokaneon ($2.89)
+Seat 4: 1zemun ($5.00)
+Seat 5: livinoffthedge ($5.39)
+Seat 6: niiaz ($4.71)
+Seat 7: adoubles ($6.36)
+Seat 8: grotle ($3.87)
+Seat 9: ThePecker ($5.87) is sitting out
+livinoffthedge posts the small blind $0.02
+niiaz posts the big blind $0.05
+*** HOLE CARDS ***
+Dealt to grotle [Js 3d]
+adoubles raises $0.14 to $0.14
+grotle folds
+satchmo55 folds
+Trokaneon raises $0.40 to $0.40
+1zemun folds
+livinoffthedge folds
+niiaz calls $0.35
+adoubles calls $0.26
+*** FLOP *** [Tc Qs 3s]
+Main pot $1.16 | Rake $0.06
+niiaz checks
+adoubles checks
+Trokaneon bets $0.40
+niiaz folds
+adoubles folds
+Uncalled bet ($0.40) returned to Trokaneon
+Trokaneon does not show
+*** SUMMARY ***
+Total pot $1.16 | Rake $0.04 | JP Fee $0.02
+Board [Tc Qs 3s]
+Seat 2: satchmo55 folded on the Pre-Flop and did not bet
+Seat 3: Trokaneon did not show and won $1.16
+Seat 4: 1zemun (button) folded on the Pre-Flop
+Seat 5: livinoffthedge (small blind) folded on the Pre-Flop
+Seat 6: niiaz (big blind) folded on the Flop
+Seat 7: adoubles folded on the Flop
+Seat 8: grotle folded on the Pre-Flop and did not bet
+
+Hand #2801548030 - Holdem (No Limit) - $0.02/$0.05 - 2026/08/16 05:42:26 UTC
+Dasher 9-max Seat #5 is the button
+Seat 2: satchmo55 ($5.00)
+Seat 3: Trokaneon ($3.65)
+Seat 4: 1zemun ($5.00)
+Seat 5: livinoffthedge ($5.37)
+Seat 6: niiaz ($4.31)
+Seat 7: adoubles ($5.96)
+Seat 8: grotle ($3.87)
+Seat 9: ThePecker ($5.87) is sitting out
+niiaz posts the small blind $0.02
+adoubles posts the big blind $0.05
+*** HOLE CARDS ***
+Dealt to grotle [3h Js]
+grotle folds
+satchmo55 folds
+Trokaneon raises $0.10 to $0.10
+1zemun folds
+livinoffthedge folds
+niiaz calls $0.08
+adoubles folds
+*** FLOP *** [7c Qh Jd]
+Main pot $0.24 | Rake $0.01
+niiaz checks
+Trokaneon bets $0.10
+niiaz folds
+Uncalled bet ($0.10) returned to Trokaneon
+Trokaneon does not show
+*** SUMMARY ***
+Total pot $0.24 | Rake $0.01
+Board [7c Qh Jd]
+Seat 2: satchmo55 folded on the Pre-Flop and did not bet
+Seat 3: Trokaneon did not show and won $0.24
+Seat 4: 1zemun folded on the Pre-Flop and did not bet
+Seat 5: livinoffthedge (button) folded on the Pre-Flop
+Seat 6: niiaz (small blind) folded on the Flop
+Seat 7: adoubles (big blind) folded on the Pre-Flop
+Seat 8: grotle folded on the Pre-Flop and did not bet
+
+Hand #2801548472 - Holdem (No Limit) - $0.02/$0.05 - 2026/08/16 05:43:30 UTC
+Dasher 9-max Seat #6 is the button
+Seat 1: nolimitmd ($2.00)
+Seat 2: satchmo55 ($5.00)
+Seat 3: Trokaneon ($3.79)
+Seat 4: 1zemun ($5.00)
+Seat 5: livinoffthedge ($5.37)
+Seat 6: niiaz ($4.21)
+Seat 7: adoubles ($5.91)
+Seat 8: grotle ($3.87)
+Seat 9: ThePecker ($5.87) is sitting out
+adoubles posts the small blind $0.02
+grotle posts the big blind $0.05
+nolimitmd waits for big blind
+*** HOLE CARDS ***
+Dealt to grotle [7d 4s]
+satchmo55 folds
+Trokaneon raises $0.10 to $0.10
+1zemun calls $0.10
+livinoffthedge folds
+niiaz folds
+adoubles folds
+grotle folds
+*** FLOP *** [Kh 3c Ah]
+Main pot $0.26 | Rake $0.01
+Trokaneon checks
+1zemun checks
+*** TURN *** [Kh 3c Ah] [Qh]
+Main pot $0.26 | Rake $0.01
+Trokaneon bets $0.27
+1zemun folds
+Uncalled bet ($0.27) returned to Trokaneon
+Trokaneon does not show
+*** SUMMARY ***
+Total pot $0.26 | Rake $0.01
+Board [Kh 3c Ah Qh]
+Seat 2: satchmo55 folded on the Pre-Flop and did not bet
+Seat 3: Trokaneon did not show and won $0.26
+Seat 4: 1zemun folded on the Turn
+Seat 5: livinoffthedge folded on the Pre-Flop and did not bet
+Seat 6: niiaz (button) folded on the Pre-Flop
+Seat 7: adoubles (small blind) folded on the Pre-Flop
+Seat 8: grotle (big blind) folded on the Pre-Flop
+
+Hand #2801548810 - Holdem (No Limit) - $0.02/$0.05 - 2026/08/16 05:44:21 UTC
+Dasher 9-max Seat #7 is the button
+Seat 1: nolimitmd ($2.00)
+Seat 2: satchmo55 ($5.00)
+Seat 3: Trokaneon ($3.95)
+Seat 4: 1zemun ($5.00)
+Seat 5: livinoffthedge ($5.37)
+Seat 6: niiaz ($4.21)
+Seat 7: adoubles ($5.89)
+Seat 8: grotle ($3.82)
+Seat 9: ThePecker ($5.87)
+grotle posts the small blind $0.02
+ThePecker posts the big blind $0.05
+nolimitmd waits for big blind
+*** HOLE CARDS ***
+Dealt to grotle [5d Ts]
+satchmo55 folds
+Trokaneon folds
+1zemun folds
+livinoffthedge raises $0.12 to $0.12
+niiaz folds
+adoubles folds
+grotle folds
+ThePecker raises $0.22 to $0.27
+livinoffthedge calls $0.15
+*** FLOP *** [Kh 2h 5c]
+Main pot $0.54 | Rake $0.02
+ThePecker bets $0.14
+livinoffthedge raises $0.28 to $0.28
+ThePecker calls $0.14
+*** TURN *** [Kh 2h 5c] [Ah]
+Main pot $1.07 | Rake $0.05
+ThePecker checks
+livinoffthedge checks
+*** RIVER *** [Kh 2h 5c Ah] [8d]
+Main pot $1.07 | Rake $0.05
+ThePecker checks
+livinoffthedge checks
+*** SHOW DOWN ***
+Main pot $1.07 | Rake $0.05
+livinoffthedge shows [Kd Jc] (a pair of Kings [Kh Kd Ah Jc 8d])
+ThePecker shows [Qc Ks] (a pair of Kings [Ks Kh Ah Qc 8d])
+ThePecker collected $1.07 from main pot
+*** SUMMARY ***
+Total pot $1.07 | Rake $0.05
+Board [Kh 2h 5c Ah 8d]
+Seat 2: satchmo55 folded on the Pre-Flop and did not bet
+Seat 3: Trokaneon folded on the Pre-Flop and did not bet
+Seat 4: 1zemun folded on the Pre-Flop and did not bet
+Seat 5: livinoffthedge showed [Kd Jc] and lost with a pair of Kings [Kh Kd Ah Jc 8d]
+Seat 6: niiaz folded on the Pre-Flop and did not bet
+Seat 7: adoubles (button) folded on the Pre-Flop
+Seat 8: grotle (small blind) folded on the Pre-Flop
+Seat 9: ThePecker (big blind) showed [Qc Ks] and won $1.07 with a pair of Kings [Ks Kh Ah Qc 8d] with the kicker Queen
+
+Hand #2801549411 - Holdem (No Limit) - $0.02/$0.05 - 2026/08/16 05:45:47 UTC
+Dasher 9-max Seat #8 is the button
+Seat 2: satchmo55 ($5.00)
+Seat 3: Trokaneon ($3.95)
+Seat 4: 1zemun ($5.00)
+Seat 5: livinoffthedge ($4.82)
+Seat 6: niiaz ($4.21)
+Seat 7: adoubles ($5.89)
+Seat 8: grotle ($3.80)
+Seat 9: ThePecker ($6.39)
+ThePecker posts the small blind $0.02
+satchmo55 posts the big blind $0.05
+*** HOLE CARDS ***
+Dealt to grotle [5h 3d]
+Trokaneon folds
+1zemun folds
+livinoffthedge folds
+niiaz calls $0.05
+adoubles raises $0.22 to $0.22
+grotle folds
+ThePecker folds
+satchmo55 folds
+niiaz calls $0.17
+*** FLOP *** [9c 8c 3h]
+Main pot $0.49 | Rake $0.02
+niiaz checks
+adoubles bets $0.38
+niiaz folds
+Uncalled bet ($0.38) returned to adoubles
+adoubles does not show
+*** SUMMARY ***
+Total pot $0.49 | Rake $0.02
+Board [9c 8c 3h]
+Seat 2: satchmo55 (big blind) folded on the Pre-Flop
+Seat 3: Trokaneon folded on the Pre-Flop and did not bet
+Seat 4: 1zemun folded on the Pre-Flop and did not bet
+Seat 5: livinoffthedge folded on the Pre-Flop and did not bet
+Seat 6: niiaz folded on the Flop
+Seat 7: adoubles did not show and won $0.49
+Seat 8: grotle (button) folded on the Pre-Flop
+Seat 9: ThePecker (small blind) folded on the Pre-Flop
+
+Hand #2801549804 - Holdem (No Limit) - $0.02/$0.05 - 2026/08/16 05:46:49 UTC
+Dasher 9-max Seat #9 is the button
+Seat 1: ChiefMD will be allowed to play after the button
+Seat 2: satchmo55 ($5.00)
+Seat 3: Trokaneon ($3.95)
+Seat 4: 1zemun ($5.00)
+Seat 5: livinoffthedge ($4.82)
+Seat 6: niiaz ($3.99)
+Seat 7: adoubles ($6.16)
+Seat 8: grotle ($3.80)
+Seat 9: ThePecker ($6.37)
+satchmo55 posts the small blind $0.02
+Trokaneon posts the big blind $0.05
+*** HOLE CARDS ***
+Dealt to grotle [2c 7d]
+1zemun folds
+livinoffthedge raises $0.12 to $0.12
+niiaz folds
+adoubles folds
+grotle folds
+ThePecker calls $0.12
+satchmo55 raises $0.51 to $0.53
+Trokaneon folds
+livinoffthedge folds
+ThePecker calls $0.41
+*** FLOP *** [Kc Ks 2s]
+Main pot $1.17 | Rake $0.06
+satchmo55 bets $0.39
+ThePecker raises $1.39 to $1.39
+satchmo55 calls $1.00
+*** TURN *** [Kc Ks 2s] [3c]
+Main pot $3.81 | Rake $0.20
+satchmo55 checks
+ThePecker checks
+*** RIVER *** [Kc Ks 2s 3c] [7c]
+Main pot $3.81 | Rake $0.20
+satchmo55 bets $0.95
+ThePecker folds
+Uncalled bet ($0.95) returned to satchmo55
+satchmo55 does not show
+*** SUMMARY ***
+Total pot $3.81 | Rake $0.14 | JP Fee $0.06
+Board [Kc Ks 2s 3c 7c]
+Seat 2: satchmo55 did not show and won $3.81
+Seat 3: Trokaneon (big blind) folded on the Pre-Flop
+Seat 4: 1zemun folded on the Pre-Flop and did not bet
+Seat 5: livinoffthedge folded on the Pre-Flop and did not bet
+Seat 6: niiaz folded on the Pre-Flop and did not bet
+Seat 7: adoubles folded on the Pre-Flop and did not bet
+Seat 8: grotle folded on the Pre-Flop and did not bet
+Seat 9: ThePecker (button) folded on the River
+
+Hand #2801550835 - Holdem (No Limit) - $0.02/$0.05 - 2026/08/16 05:49:37 UTC
+Dasher 9-max Seat #2 is the button
+Seat 1: ChiefMD ($2.50)
+Seat 2: satchmo55 ($6.89)
+Seat 3: Trokaneon ($3.90)
+Seat 4: 1zemun ($5.00)
+Seat 5: livinoffthedge ($4.70)
+Seat 6: niiaz ($3.99)
+Seat 7: adoubles ($6.16)
+Seat 8: grotle ($3.80)
+Seat 9: ThePecker ($4.45)
+Trokaneon posts the small blind $0.02
+1zemun posts the big blind $0.05
+ChiefMD waits for big blind
+*** HOLE CARDS ***
+Dealt to grotle [2h Qc]
+livinoffthedge folds
+niiaz folds
+adoubles folds
+grotle folds
+ThePecker raises $0.10 to $0.10
+satchmo55 calls $0.10
+Trokaneon folds
+1zemun folds
+*** FLOP *** [3d As 5h]
+Main pot $0.26 | Rake $0.01
+ThePecker checks
+satchmo55 bets $0.13
+ThePecker folds
+Uncalled bet ($0.13) returned to satchmo55
+satchmo55 does not show
+*** SUMMARY ***
+Total pot $0.26 | Rake $0.01
+Board [3d As 5h]
+Seat 2: satchmo55 did not show and won $0.26
+Seat 3: Trokaneon (small blind) folded on the Pre-Flop
+Seat 4: 1zemun (big blind) folded on the Pre-Flop
+Seat 5: livinoffthedge folded on the Pre-Flop and did not bet
+Seat 6: niiaz folded on the Pre-Flop and did not bet
+Seat 7: adoubles folded on the Pre-Flop and did not bet
+Seat 8: grotle folded on the Pre-Flop and did not bet
+Seat 9: ThePecker folded on the Flop
+
+Hand #2801551335 - Holdem (No Limit) - $0.02/$0.05 - 2026/08/16 05:50:55 UTC
+Dasher 9-max Seat #3 is the button
+Seat 1: ChiefMD ($2.50)
+Seat 2: satchmo55 ($7.05)
+Seat 3: Trokaneon ($3.88)
+Seat 4: 1zemun ($5.00)
+Seat 6: niiaz ($3.99)
+Seat 7: adoubles ($6.16)
+Seat 8: grotle ($3.80)
+Seat 9: ThePecker ($4.35) is sitting out
+1zemun posts the small blind $0.02
+niiaz posts the big blind $0.05
+ChiefMD waits for big blind
+*** HOLE CARDS ***
+Dealt to grotle [Jh 6h]
+adoubles folds
+grotle folds
+satchmo55 folds
+Trokaneon raises $0.10 to $0.10
+1zemun folds
+niiaz calls $0.05
+*** FLOP *** [8c Qd 3d]
+Main pot $0.21 | Rake $0.01
+niiaz bets $0.11
+Trokaneon folds
+Uncalled bet ($0.11) returned to niiaz
+niiaz does not show
+*** SUMMARY ***
+Total pot $0.21 | Rake $0.01
+Board [8c Qd 3d]
+Seat 2: satchmo55 folded on the Pre-Flop and did not bet
+Seat 3: Trokaneon (button) folded on the Flop
+Seat 4: 1zemun (small blind) folded on the Pre-Flop
+Seat 6: niiaz did not show and won $0.21
+Seat 7: adoubles folded on the Pre-Flop and did not bet
+Seat 8: grotle folded on the Pre-Flop and did not bet
+
+Hand #2801551538 - Holdem (No Limit) - $0.02/$0.05 - 2026/08/16 05:51:27 UTC
+Dasher 9-max Seat #4 is the button
+Seat 1: ChiefMD ($2.50)
+Seat 2: satchmo55 ($7.05)
+Seat 3: Trokaneon ($3.78)
+Seat 4: 1zemun ($5.00)
+Seat 6: niiaz ($4.10)
+Seat 7: adoubles ($6.16)
+Seat 8: grotle ($3.80)
+niiaz posts the small blind $0.02
+adoubles posts the big blind $0.05
+ChiefMD posts $0.05
+*** HOLE CARDS ***
+Dealt to grotle [8h Qh]
+grotle raises $0.10 to $0.10
+ChiefMD folds
+satchmo55 folds
+Trokaneon folds
+1zemun folds
+niiaz folds
+adoubles raises $0.15 to $0.20
+grotle calls $0.10
+*** FLOP *** [8c 6s 7d]
+Main pot $0.45 | Rake $0.02
+adoubles bets $0.45
+grotle calls $0.45
+*** TURN *** [8c 6s 7d] [6c]
+Main pot $1.31 | Rake $0.06
+adoubles bets $0.95
+grotle calls $0.95
+*** RIVER *** [8c 6s 7d 6c] [7c]
+Main pot $3.11 | Rake $0.16
+adoubles bets $4.56 and is all-in
+grotle calls $2.20 and is all-in
+Uncalled bet ($2.36) returned to adoubles
+*** SHOW DOWN ***
+Main pot $7.29 | Rake $0.38
+adoubles shows [Jh Kh] (two pair, Sevens and Sixs [7d 7c 6s 6c Kh])
+grotle shows [8h Qh] (two pair, Eights and Sevens [8h 8c 7d 7c Qh])
+grotle collected $7.29 from main pot
+*** SUMMARY ***
+Total pot $7.29 | Rake $0.26 | JP Fee $0.12
+Board [8c 6s 7d 6c 7c]
+Seat 1: ChiefMD folded on the Pre-Flop and did not bet
+Seat 2: satchmo55 folded on the Pre-Flop and did not bet
+Seat 3: Trokaneon folded on the Pre-Flop and did not bet
+Seat 4: 1zemun (button) folded on the Pre-Flop
+Seat 6: niiaz (small blind) folded on the Pre-Flop
+Seat 7: adoubles (big blind) showed [Jh Kh] and lost with two pair, Sevens and Sixs [7d 7c 6s 6c Kh]
+Seat 8: grotle showed [8h Qh] and won $7.29 with two pair, Eights and Sevens [8h 8c 7d 7c Qh]
+
+Hand #2801552098 - Holdem (No Limit) - $0.02/$0.05 - 2026/08/16 05:52:56 UTC
+Dasher 9-max Seat #6 is the button
+Seat 1: ChiefMD ($2.45)
+Seat 2: satchmo55 ($7.05)
+Seat 3: Trokaneon ($3.78)
+Seat 4: 1zemun ($5.00)
+Seat 6: niiaz ($4.08)
+Seat 7: adoubles ($2.36)
+Seat 8: grotle ($7.29)
+adoubles posts the small blind $0.02
+grotle posts the big blind $0.05
+*** HOLE CARDS ***
+Dealt to grotle [9s 3c]
+ChiefMD folds
+satchmo55 folds
+Trokaneon folds
+1zemun folds
+niiaz folds
+adoubles raises $2.34 to $2.36 and is all-in
+grotle folds
+Uncalled bet ($2.31) returned to adoubles
+adoubles does not show
+*** SUMMARY ***
+Total pot $0.10
+Seat 1: ChiefMD folded on the Pre-Flop and did not bet
+Seat 2: satchmo55 folded on the Pre-Flop and did not bet
+Seat 3: Trokaneon folded on the Pre-Flop and did not bet
+Seat 4: 1zemun folded on the Pre-Flop and did not bet
+Seat 6: niiaz (button) folded on the Pre-Flop
+Seat 7: adoubles did not show and won $0.10
+Seat 8: grotle (big blind) folded on the Pre-Flop
+
+Hand #2801552263 - Holdem (No Limit) - $0.02/$0.05 - 2026/08/16 05:53:23 UTC
+Dasher 9-max Seat #7 is the button
+Seat 1: ChiefMD ($2.45)
+Seat 2: satchmo55 ($7.05)
+Seat 3: Trokaneon ($3.78)
+Seat 4: 1zemun ($5.00)
+Seat 6: niiaz ($4.08)
+Seat 7: adoubles ($2.41)
+Seat 8: grotle ($7.24)
+grotle posts the small blind $0.02
+ChiefMD posts the big blind $0.05
+*** HOLE CARDS ***
+Dealt to grotle [As 3c]
+satchmo55 folds
+Trokaneon raises $0.11 to $0.11
+1zemun folds
+niiaz folds
+adoubles calls $0.11
+grotle calls $0.09
+ChiefMD folds
+*** FLOP *** [9c 2s Ad]
+Main pot $0.37 | Rake $0.01
+grotle checks
+Trokaneon checks
+adoubles checks
+*** TURN *** [9c 2s Ad] [5c]
+Main pot $0.37 | Rake $0.01
+grotle checks
+Trokaneon bets $0.10
+adoubles folds
+grotle calls $0.10
+*** RIVER *** [9c 2s Ad 5c] [6d]
+Main pot $0.56 | Rake $0.02
+grotle checks
+Trokaneon bets $0.15
+grotle calls $0.15
+*** SHOW DOWN ***
+Main pot $0.84 | Rake $0.04
+Trokaneon shows [Ah 5s] (two pair, Aces and Fives [Ah Ad 5s 5c 9c])
+grotle shows [As 3c] (a pair of Aces [As Ad 9c 6d 5c])
+Trokaneon collected $0.84 from main pot
+*** SUMMARY ***
+Total pot $0.84 | Rake $0.04
+Board [9c 2s Ad 5c 6d]
+Seat 1: ChiefMD (big blind) folded on the Pre-Flop
+Seat 2: satchmo55 folded on the Pre-Flop and did not bet
+Seat 3: Trokaneon showed [Ah 5s] and won $0.84 with two pair, Aces and Fives [Ah Ad 5s 5c 9c]
+Seat 4: 1zemun folded on the Pre-Flop and did not bet
+Seat 6: niiaz folded on the Pre-Flop and did not bet
+Seat 7: adoubles (button) folded on the Turn
+Seat 8: grotle (small blind) showed [As 3c] and lost with a pair of Aces [As Ad 9c 6d 5c]
+
+Hand #2801552770 - Holdem (No Limit) - $0.02/$0.05 - 2026/08/16 05:54:44 UTC
+Dasher 9-max Seat #8 is the button
+Seat 1: ChiefMD ($2.40)
+Seat 2: satchmo55 ($7.05)
+Seat 3: Trokaneon ($4.26)
+Seat 4: 1zemun ($5.00)
+Seat 6: niiaz ($4.08)
+Seat 7: adoubles ($2.30)
+Seat 8: grotle ($6.88)
+Seat 9: shameless13 will be allowed to play after the button
+ChiefMD posts the small blind $0.02
+satchmo55 posts the big blind $0.05
+*** HOLE CARDS ***
+Dealt to grotle [Jc Ah]
+Trokaneon folds
+1zemun folds
+niiaz folds
+adoubles raises $0.17 to $0.17
+grotle calls $0.17
+ChiefMD folds
+satchmo55 calls $0.12
+*** FLOP *** [3c 8h 8c]
+Main pot $0.51 | Rake $0.02
+satchmo55 checks
+adoubles checks
+grotle checks
+*** TURN *** [3c 8h 8c] [3d]
+Main pot $0.51 | Rake $0.02
+satchmo55 checks
+adoubles bets $0.41
+grotle folds
+satchmo55 folds
+Uncalled bet ($0.41) returned to adoubles
+adoubles does not show
+*** SUMMARY ***
+Total pot $0.51 | Rake $0.02
+Board [3c 8h 8c 3d]
+Seat 1: ChiefMD (small blind) folded on the Pre-Flop
+Seat 2: satchmo55 (big blind) folded on the Turn
+Seat 3: Trokaneon folded on the Pre-Flop and did not bet
+Seat 4: 1zemun folded on the Pre-Flop and did not bet
+Seat 6: niiaz folded on the Pre-Flop and did not bet
+Seat 7: adoubles did not show and won $0.51
+Seat 8: grotle (button) folded on the Turn
+
+Hand #2801553032 - Holdem (No Limit) - $0.02/$0.05 - 2026/08/16 05:55:47 UTC
+Dasher 9-max Seat #1 is the button
+Seat 1: ChiefMD ($2.38)
+Seat 2: satchmo55 ($6.88)
+Seat 3: Trokaneon ($4.26)
+Seat 4: 1zemun ($5.00)
+Seat 6: niiaz ($4.08)
+Seat 7: adoubles ($2.64)
+Seat 8: grotle ($6.71)
+Seat 9: shameless13 ($4.95)
+satchmo55 posts the small blind $0.02
+Trokaneon posts the big blind $0.05
+shameless13 waits for big blind
+*** HOLE CARDS ***
+Dealt to grotle [Kd 6d]
+1zemun folds
+niiaz folds
+adoubles raises $0.17 to $0.17
+grotle calls $0.17
+ChiefMD calls $0.17
+satchmo55 calls $0.15
+Trokaneon folds
+*** FLOP *** [Ks 7h Ad]
+Main pot $0.70 | Rake $0.03
+satchmo55 checks
+adoubles checks
+grotle checks
+ChiefMD bets $0.17
+satchmo55 raises $0.97 to $0.97
+adoubles folds
+grotle folds
+ChiefMD calls $0.80
+*** TURN *** [Ks 7h Ad] [Th]
+Main pot $2.54 | Rake $0.13
+satchmo55 bets $2.00
+ChiefMD calls $1.24 and is all-in
+Uncalled bet ($0.76) returned to satchmo55
+*** RIVER *** [Ks 7h Ad Th] [Js]
+Main pot $4.90 | Rake $0.25
+*** SHOW DOWN ***
+Main pot $4.90 | Rake $0.25
+ChiefMD shows [Qh Ac] (a straight, Ace high [Ad Ks Qh Js Th])
+satchmo55 shows [Ah Kh] (two pair, Aces and Kings [Ah Ad Ks Kh Js])
+ChiefMD collected $4.90 from main pot
+*** SUMMARY ***
+Total pot $4.90 | Rake $0.17 | JP Fee $0.08
+Board [Ks 7h Ad Th Js]
+Seat 1: ChiefMD (button) showed [Qh Ac] and won $4.90 with a straight, Ace high [Ad Ks Qh Js Th]
+Seat 2: satchmo55 (small blind) showed [Ah Kh] and lost with two pair, Aces and Kings [Ah Ad Ks Kh Js]
+Seat 3: Trokaneon (big blind) folded on the Pre-Flop
+Seat 4: 1zemun folded on the Pre-Flop and did not bet
+Seat 6: niiaz folded on the Pre-Flop and did not bet
+Seat 7: adoubles folded on the Flop
+Seat 8: grotle folded on the Flop
+
+Hand #2801553392 - Holdem (No Limit) - $0.02/$0.05 - 2026/08/16 05:57:15 UTC
+Dasher 9-max Seat #2 is the button
+Seat 1: ChiefMD ($4.90)
+Seat 2: satchmo55 ($5.00)
+Seat 3: Trokaneon ($4.21)
+Seat 4: 1zemun ($5.00)
+Seat 6: niiaz ($4.08)
+Seat 7: adoubles ($2.47)
+Seat 8: grotle ($6.54)
+Seat 9: shameless13 ($4.95)
+Trokaneon posts the small blind $0.02
+1zemun posts the big blind $0.05
+shameless13 posts $0.05
+*** HOLE CARDS ***
+Dealt to grotle [Ts 9c]
+niiaz folds
+adoubles folds
+grotle raises $0.10 to $0.10
+shameless13 folds
+ChiefMD folds
+satchmo55 folds
+Trokaneon folds
+1zemun folds
+Uncalled bet ($0.05) returned to grotle
+grotle does not show
+*** SUMMARY ***
+Total pot $0.17
+Seat 1: ChiefMD folded on the Pre-Flop and did not bet
+Seat 2: satchmo55 (button) folded on the Pre-Flop
+Seat 3: Trokaneon (small blind) folded on the Pre-Flop
+Seat 4: 1zemun (big blind) folded on the Pre-Flop
+Seat 6: niiaz folded on the Pre-Flop and did not bet
+Seat 7: adoubles folded on the Pre-Flop and did not bet
+Seat 8: grotle did not show and won $0.17
+Seat 9: shameless13 folded on the Pre-Flop and did not bet
+
+Hand #2801553605 - Holdem (No Limit) - $0.02/$0.05 - 2026/08/16 05:58:03 UTC
+Dasher 9-max Seat #3 is the button
+Seat 1: ChiefMD ($4.90)
+Seat 2: satchmo55 ($5.00)
+Seat 3: Trokaneon ($4.19)
+Seat 4: 1zemun ($5.00)
+Seat 6: niiaz ($4.08)
+Seat 7: adoubles ($2.47)
+Seat 8: grotle ($6.66)
+Seat 9: shameless13 ($4.95)
+1zemun posts the small blind $0.02
+niiaz sits out
+adoubles posts the big blind $0.05
+*** HOLE CARDS ***
+Dealt to grotle [Tc 9c]
+grotle raises $0.10 to $0.10
+shameless13 folds
+ChiefMD folds
+satchmo55 folds
+Trokaneon calls $0.10
+1zemun calls $0.08
+adoubles folds
+*** FLOP *** [8h Kc 3h]
+Main pot $0.34 | Rake $0.01
+1zemun checks
+grotle checks
+Trokaneon bets $0.10
+1zemun folds
+grotle calls $0.10
+*** TURN *** [8h Kc 3h] [Qc]
+Main pot $0.53 | Rake $0.02
+grotle checks
+Trokaneon checks
+*** RIVER *** [8h Kc 3h Qc] [7h]
+Main pot $0.53 | Rake $0.02
+grotle checks
+Trokaneon bets $0.20
+grotle folds
+Uncalled bet ($0.20) returned to Trokaneon
+Trokaneon does not show
+*** SUMMARY ***
+Total pot $0.53 | Rake $0.02
+Board [8h Kc 3h Qc 7h]
+Seat 1: ChiefMD folded on the Pre-Flop and did not bet
+Seat 2: satchmo55 folded on the Pre-Flop and did not bet
+Seat 3: Trokaneon did not show and won $0.53
+Seat 4: 1zemun (small blind) folded on the Flop
+Seat 7: adoubles (big blind) folded on the Pre-Flop
+Seat 8: grotle folded on the River
+Seat 9: shameless13 folded on the Pre-Flop and did not bet
+
+Hand #2801554049 - Holdem (No Limit) - $0.02/$0.05 - 2026/08/16 05:59:44 UTC
+Dasher 9-max Seat #4 is the button
+Seat 1: ChiefMD ($4.90)
+Seat 2: satchmo55 ($5.00)
+Seat 3: Trokaneon ($4.52)
+Seat 4: 1zemun ($5.00)
+Seat 7: adoubles ($2.42) is sitting out
+Seat 8: grotle ($6.46)
+Seat 9: shameless13 ($4.95)
+grotle posts the big blind $0.05
+*** HOLE CARDS ***
+Dealt to grotle [3s Th]
+shameless13 raises $0.17 to $0.17
+ChiefMD folds
+satchmo55 folds
+Trokaneon raises $0.45 to $0.45
+1zemun folds
+grotle folds
+shameless13 calls $0.28
+*** FLOP *** [Qd 6d 2s]
+Main pot $0.91 | Rake $0.04
+shameless13 checks
+Trokaneon checks
+*** TURN *** [Qd 6d 2s] [3c]
+Main pot $0.91 | Rake $0.04
+shameless13 bets $0.60
+Trokaneon calls $0.60
+*** RIVER *** [Qd 6d 2s 3c] [6s]
+Main pot $2.05 | Rake $0.10
+shameless13 bets $1.35
+Trokaneon raises $3.47 to $3.47 and is all-in
+shameless13 folds
+Uncalled bet ($2.12) returned to Trokaneon
+Trokaneon does not show
+*** SUMMARY ***
+Total pot $4.61 | Rake $0.16 | JP Fee $0.08
+Board [Qd 6d 2s 3c 6s]
+Seat 1: ChiefMD folded on the Pre-Flop and did not bet
+Seat 2: satchmo55 folded on the Pre-Flop and did not bet
+Seat 3: Trokaneon did not show and won $4.61
+Seat 4: 1zemun (button) folded on the Pre-Flop
+Seat 8: grotle (big blind) folded on the Pre-Flop
+Seat 9: shameless13 folded on the River
+
+Hand #2801554484 - Holdem (No Limit) - $0.02/$0.05 - 2026/08/16 06:01:09 UTC
+Dasher 9-max Seat #7 is the button
+Seat 1: ChiefMD ($4.90)
+Seat 2: satchmo55 ($5.00)
+Seat 3: Trokaneon ($6.73)
+Seat 4: 1zemun ($5.00)
+Seat 5: NPCchimp ($2.00)
+Seat 6: Jlee4life73 ($5.00)
+Seat 7: adoubles will be allowed to play after the button
+Seat 8: grotle ($6.41)
+Seat 9: shameless13 ($5.00)
+grotle posts the small blind $0.02
+shameless13 posts the big blind $0.05
+NPCchimp posts $0.05
+Jlee4life73 posts $0.05
+*** HOLE CARDS ***
+Dealt to grotle [5c 9s]
+ChiefMD folds
+satchmo55 folds
+Trokaneon raises $0.10 to $0.10
+1zemun calls $0.10
+NPCchimp folds
+Jlee4life73 folds
+grotle folds
+shameless13 calls $0.05
+*** FLOP *** [Tc 4s Ah]
+Main pot $0.40 | Rake $0.02
+shameless13 checks
+Trokaneon checks
+1zemun bets $0.25
+shameless13 folds
+Trokaneon folds
+Uncalled bet ($0.25) returned to 1zemun
+1zemun does not show
+*** SUMMARY ***
+Total pot $0.40 | Rake $0.02
+Board [Tc 4s Ah]
+Seat 1: ChiefMD folded on the Pre-Flop and did not bet
+Seat 2: satchmo55 folded on the Pre-Flop and did not bet
+Seat 3: Trokaneon folded on the Flop
+Seat 4: 1zemun did not show and won $0.40
+Seat 5: NPCchimp folded on the Pre-Flop and did not bet
+Seat 6: Jlee4life73 folded on the Pre-Flop and did not bet
+Seat 8: grotle (small blind) folded on the Pre-Flop
+Seat 9: shameless13 (big blind) folded on the Flop
+
+Hand #2801554903 - Holdem (No Limit) - $0.02/$0.05 - 2026/08/16 06:02:21 UTC
+Dasher 9-max Seat #8 is the button
+Seat 1: ChiefMD ($4.90)
+Seat 2: satchmo55 ($5.00)
+Seat 3: Trokaneon ($6.63)
+Seat 4: 1zemun ($5.30)
+Seat 5: NPCchimp ($1.95)
+Seat 6: Jlee4life73 ($4.95)
+Seat 7: adoubles ($2.42)
+Seat 8: grotle ($6.39)
+Seat 9: shameless13 ($4.95)
+shameless13 posts the small blind $0.02
+ChiefMD posts the big blind $0.05
+adoubles posts dead $0.02
+*** HOLE CARDS ***
+Dealt to grotle [Th 9d]
+satchmo55 folds
+Trokaneon raises $0.11 to $0.11
+1zemun folds
+NPCchimp folds
+Jlee4life73 folds
+adoubles folds
+grotle calls $0.11
+shameless13 folds
+ChiefMD calls $0.06
+*** FLOP *** [6h Js 5c]
+Main pot $0.36 | Rake $0.01
+ChiefMD checks
+Trokaneon checks
+grotle checks
+*** TURN *** [6h Js 5c] [7d]
+Main pot $0.36 | Rake $0.01
+ChiefMD checks
+Trokaneon checks
+grotle bets $0.09
+ChiefMD calls $0.09
+Trokaneon calls $0.09
+*** RIVER *** [6h Js 5c 7d] [6c]
+Main pot $0.61 | Rake $0.03
+ChiefMD checks
+Trokaneon checks
+grotle checks
+*** SHOW DOWN ***
+Main pot $0.61 | Rake $0.03
+ChiefMD shows [9c Ac] (a pair of Sixs [6h 6c Ac Js 9c])
+Trokaneon shows [3s 3h] (two pair, Sixs and Threes [6h 6c 3s 3h Js])
+grotle shows [Th 9d] (a pair of Sixs [6h 6c Js Th 9d])
+Trokaneon collected $0.61 from main pot
+*** SUMMARY ***
+Total pot $0.61 | Rake $0.03
+Board [6h Js 5c 7d 6c]
+Seat 1: ChiefMD (big blind) showed [9c Ac] and lost with a pair of Sixs [6h 6c Ac Js 9c]
+Seat 2: satchmo55 folded on the Pre-Flop and did not bet
+Seat 3: Trokaneon showed [3s 3h] and won $0.61 with two pair, Sixs and Threes [6h 6c 3s 3h Js]
+Seat 4: 1zemun folded on the Pre-Flop and did not bet
+Seat 5: NPCchimp folded on the Pre-Flop and did not bet
+Seat 6: Jlee4life73 folded on the Pre-Flop and did not bet
+Seat 7: adoubles folded on the Pre-Flop and did not bet
+Seat 8: grotle (button) showed [Th 9d] and lost with a pair of Sixs [6h 6c Js Th 9d]
+Seat 9: shameless13 (small blind) folded on the Pre-Flop
+
+Hand #2801555482 - Holdem (No Limit) - $0.02/$0.05 - 2026/08/16 06:03:57 UTC
+Dasher 9-max Seat #9 is the button
+Seat 1: ChiefMD ($4.70)
+Seat 2: satchmo55 ($5.00)
+Seat 3: Trokaneon ($7.04)
+Seat 4: 1zemun ($5.30)
+Seat 5: NPCchimp ($1.95)
+Seat 6: Jlee4life73 ($4.95)
+Seat 7: adoubles ($2.40)
+Seat 8: grotle ($6.19)
+Seat 9: shameless13 ($4.95)
+ChiefMD posts the small blind $0.02
+satchmo55 posts the big blind $0.05
+*** HOLE CARDS ***
+Dealt to grotle [Qc 8h]
+Trokaneon folds
+1zemun raises $0.12 to $0.12
+NPCchimp folds
+Jlee4life73 folds
+adoubles folds
+grotle calls $0.12
+shameless13 folds
+ChiefMD calls $0.10
+satchmo55 folds
+*** FLOP *** [9d 4d 4s]
+Main pot $0.39 | Rake $0.02
+ChiefMD checks
+1zemun checks
+grotle checks
+*** TURN *** [9d 4d 4s] [5c]
+Main pot $0.39 | Rake $0.02
+ChiefMD bets $0.13
+1zemun calls $0.13
+grotle folds
+*** RIVER *** [9d 4d 4s 5c] [6d]
+Main pot $0.64 | Rake $0.03
+ChiefMD checks
+1zemun checks
+*** SHOW DOWN ***
+Main pot $0.64 | Rake $0.03
+ChiefMD shows [Th As] (a pair of Fours [4s 4d As Th 9d])
+1zemun shows [Kh Qs] (a pair of Fours [4s 4d Kh Qs 9d])
+ChiefMD collected $0.64 from main pot
+*** SUMMARY ***
+Total pot $0.64 | Rake $0.03
+Board [9d 4d 4s 5c 6d]
+Seat 1: ChiefMD (small blind) showed [Th As] and won $0.64 with a pair of Fours [4s 4d As Th 9d] with the kicker Ace
+Seat 2: satchmo55 (big blind) folded on the Pre-Flop
+Seat 3: Trokaneon folded on the Pre-Flop and did not bet
+Seat 4: 1zemun showed [Kh Qs] and lost with a pair of Fours [4s 4d Kh Qs 9d]
+Seat 5: NPCchimp folded on the Pre-Flop and did not bet
+Seat 6: Jlee4life73 folded on the Pre-Flop and did not bet
+Seat 7: adoubles folded on the Pre-Flop and did not bet
+Seat 8: grotle folded on the Turn
+Seat 9: shameless13 (button) folded on the Pre-Flop
+
+Hand #2801555966 - Holdem (No Limit) - $0.02/$0.05 - 2026/08/16 06:05:20 UTC
+Dasher 9-max Seat #1 is the button
+Seat 1: ChiefMD ($5.09)
+Seat 2: satchmo55 ($5.00)
+Seat 3: Trokaneon ($7.04)
+Seat 4: 1zemun ($5.05)
+Seat 5: NPCchimp ($1.95)
+Seat 6: Jlee4life73 ($4.95)
+Seat 7: adoubles ($2.40)
+Seat 8: grotle ($6.07)
+Seat 9: shameless13 ($4.95)
+satchmo55 posts the small blind $0.02
+Trokaneon posts the big blind $0.05
+*** HOLE CARDS ***
+Dealt to grotle [Kh 9d]
+1zemun folds
+NPCchimp raises $0.12 to $0.12
+Jlee4life73 calls $0.12
+adoubles folds
+grotle calls $0.12
+shameless13 folds
+ChiefMD calls $0.12
+satchmo55 folds
+Trokaneon calls $0.07
+*** FLOP *** [4s 9c 5c]
+Main pot $0.59 | Rake $0.03
+Trokaneon bets $0.15
+NPCchimp raises $1.07 to $1.07
+Jlee4life73 folds
+grotle calls $1.07
+ChiefMD folds
+Trokaneon raises $6.77 to $6.92 and is all-in
+NPCchimp folds
+grotle calls $4.88 and is all-in
+Uncalled bet ($0.97) returned to Trokaneon
+*** TURN *** [4s 9c 5c] [Qc]
+Main pot $12.92 | Rake $0.67
+*** RIVER *** [4s 9c 5c Qc] [3s]
+Main pot $12.92 | Rake $0.67
+*** SHOW DOWN ***
+Main pot $12.92 | Rake $0.67
+Trokaneon shows [5d 4h] (two pair, Fives and Fours [5d 5c 4s 4h Qc])
+grotle shows [Kh 9d] (a pair of Nines [9d 9c Kh Qc 5c])
+Trokaneon collected $12.92 from main pot
+*** SUMMARY ***
+Total pot $12.92 | Rake $0.45 | JP Fee $0.22
+Board [4s 9c 5c Qc 3s]
+Seat 1: ChiefMD (button) folded on the Flop
+Seat 2: satchmo55 (small blind) folded on the Pre-Flop
+Seat 3: Trokaneon (big blind) showed [5d 4h] and won $12.92 with two pair, Fives and Fours [5d 5c 4s 4h Qc]
+Seat 4: 1zemun folded on the Pre-Flop and did not bet
+Seat 5: NPCchimp folded on the Flop
+Seat 6: Jlee4life73 folded on the Flop
+Seat 7: adoubles folded on the Pre-Flop and did not bet
+Seat 8: grotle showed [Kh 9d] and lost with a pair of Nines [9d 9c Kh Qc 5c]
+Seat 9: shameless13 folded on the Pre-Flop and did not bet
+

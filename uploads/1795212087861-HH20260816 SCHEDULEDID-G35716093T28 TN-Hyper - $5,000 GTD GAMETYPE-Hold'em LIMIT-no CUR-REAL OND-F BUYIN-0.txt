@@ -1,0 +1,259 @@
+Game Hand #2801529721 - Tournament #35716093 - Holdem (No Limit) - Level 14 (3500.00/7000.00) - 2026/08/16 05:05:13 UTC
+Table '28' 8-max Seat #1 is the button
+Seat 1: grotle (100000.00)
+Seat 2: Hetheworst (169202.00)
+Seat 3: staselu (346266.00)
+Seat 4: Drudown14 (138450.00)
+Seat 5: AAM1988 (92650.00)
+grotle posts ante 900.00
+Hetheworst posts ante 900.00
+staselu posts ante 900.00
+Drudown14 posts ante 900.00
+AAM1988 posts ante 900.00
+Hetheworst posts the small blind 3500.00
+staselu posts the big blind 7000.00
+*** HOLE CARDS ***
+Main pot 4500.00
+Dealt to grotle [Js 2c]
+Drudown14 raises 14000.00 to 14000.00
+AAM1988 folds
+grotle folds
+Hetheworst folds
+staselu calls 7000.00
+*** FLOP *** [5h 9c 9s]
+Main pot 36000.00
+staselu checks
+Drudown14 checks
+*** TURN *** [5h 9c 9s] [7s]
+Main pot 36000.00
+staselu bets 11880.00
+Drudown14 calls 11880.00
+*** RIVER *** [5h 9c 9s 7s] [Qd]
+Main pot 59760.00
+staselu bets 31500.00
+Drudown14 raises 63000.00 to 63000.00
+staselu calls 31500.00
+*** SHOW DOWN ***
+Main pot 185760.00
+staselu shows [9h Ad] (three of a kind, Set of Nines [9s 9h 9c Ad Qd])
+Drudown14 shows [5s 5d] (a full house, Fives full of Nines [5s 5h 5d 9s 9c])
+Drudown14 collected 185760.00 from main pot
+*** SUMMARY ***
+Total pot 185760.00
+Board [5h 9c 9s 7s Qd]
+Seat 1: grotle (button) folded on the Pre-Flop
+Seat 2: Hetheworst (small blind) folded on the Pre-Flop
+Seat 3: staselu (big blind) showed [9h Ad] and lost with three of a kind, Set of Nines [9s 9h 9c Ad Qd]
+Seat 4: Drudown14 showed [5s 5d] and won 185760.00 with a full house, Fives full of Nines [5s 5h 5d 9s 9c]
+Seat 5: AAM1988 folded on the Pre-Flop and did not bet
+
+Game Hand #2801530195 - Tournament #35716093 - Holdem (No Limit) - Level 14 (3500.00/7000.00) - 2026/08/16 05:06:06 UTC
+Table '28' 8-max Seat #2 is the button
+Seat 1: grotle (99100.00)
+Seat 2: Hetheworst (164802.00)
+Seat 3: staselu (256486.00)
+Seat 4: Drudown14 (234430.00)
+Seat 5: AAM1988 (91750.00)
+Seat 6: Next Great Thing (223863.00)
+Seat 7: tajesh21 (63510.00)
+Seat 8: BeastMode7 (100000.00)
+grotle posts ante 900.00
+Hetheworst posts ante 900.00
+staselu posts ante 900.00
+Drudown14 posts ante 900.00
+AAM1988 posts ante 900.00
+Next Great Thing posts ante 900.00
+tajesh21 posts ante 900.00
+BeastMode7 posts ante 900.00
+staselu posts the small blind 3500.00
+Drudown14 posts the big blind 7000.00
+*** HOLE CARDS ***
+Main pot 7200.00
+Dealt to grotle [4d 9h]
+AAM1988 folds
+Next Great Thing folds
+tajesh21 folds
+BeastMode7 raises 99100.00 to 99100.00 and is all-in
+grotle folds
+Hetheworst folds
+staselu raises 252086.00 to 255586.00 and is all-in
+Drudown14 folds
+Uncalled bet (156486.00) returned to staselu
+*** FLOP *** [6d 4s 8c]
+Main pot 212400.00
+*** TURN *** [6d 4s 8c] [Jc]
+Main pot 212400.00
+*** RIVER *** [6d 4s 8c Jc] [3s]
+Main pot 212400.00
+*** SHOW DOWN ***
+Main pot 212400.00
+staselu shows [Qh Qc] (a pair of Queens [Qh Qc Jc 8c 6d])
+BeastMode7 shows [Jh Ts] (a pair of Jacks [Jh Jc Ts 8c 6d])
+staselu collected 212400.00 from main pot
+*** SUMMARY ***
+Total pot 212400.00
+Board [6d 4s 8c Jc 3s]
+Seat 1: grotle folded on the Pre-Flop and did not bet
+Seat 2: Hetheworst (button) folded on the Pre-Flop
+Seat 3: staselu (small blind) showed [Qh Qc] and won 212400.00 with a pair of Queens [Qh Qc Jc 8c 6d]
+Seat 4: Drudown14 (big blind) folded on the Pre-Flop
+Seat 5: AAM1988 folded on the Pre-Flop and did not bet
+Seat 6: Next Great Thing folded on the Pre-Flop and did not bet
+Seat 7: tajesh21 folded on the Pre-Flop and did not bet
+Seat 8: BeastMode7 showed [Jh Ts] and lost with a pair of Jacks [Jh Jc Ts 8c 6d]
+
+Game Hand #2801530458 - Tournament #35716093 - Holdem (No Limit) - Level 14 (3500.00/7000.00) - 2026/08/16 05:06:35 UTC
+Table '28' 8-max Seat #3 is the button
+Seat 1: grotle (98200.00)
+Seat 2: Hetheworst (163902.00)
+Seat 3: staselu (368886.00)
+Seat 4: Drudown14 (226530.00)
+Seat 5: AAM1988 (90850.00)
+Seat 6: Next Great Thing (222963.00)
+Seat 7: tajesh21 (62610.00)
+grotle posts ante 900.00
+Hetheworst posts ante 900.00
+staselu posts ante 900.00
+Drudown14 posts ante 900.00
+AAM1988 posts ante 900.00
+Next Great Thing posts ante 900.00
+tajesh21 posts ante 900.00
+Drudown14 posts the small blind 3500.00
+AAM1988 posts the big blind 7000.00
+*** HOLE CARDS ***
+Main pot 6300.00
+Dealt to grotle [Qh 2s]
+Next Great Thing folds
+tajesh21 folds
+grotle folds
+Hetheworst folds
+staselu raises 14000.00 to 14000.00
+Drudown14 calls 10500.00
+AAM1988 calls 7000.00
+*** FLOP *** [8s Jd Js]
+Main pot 48300.00
+Drudown14 checks
+AAM1988 checks
+staselu bets 15939.00
+Drudown14 folds
+AAM1988 folds
+Uncalled bet (15939.00) returned to staselu
+staselu does not show
+*** SUMMARY ***
+Total pot 48300.00
+Board [8s Jd Js]
+Seat 1: grotle folded on the Pre-Flop and did not bet
+Seat 2: Hetheworst folded on the Pre-Flop and did not bet
+Seat 3: staselu did not show and won 48300.00
+Seat 4: Drudown14 (small blind) folded on the Flop
+Seat 5: AAM1988 (big blind) folded on the Flop
+Seat 6: Next Great Thing folded on the Pre-Flop and did not bet
+Seat 7: tajesh21 folded on the Pre-Flop and did not bet
+
+Game Hand #2801530850 - Tournament #35716093 - Holdem (No Limit) - Level 14 (3500.00/7000.00) - 2026/08/16 05:07:17 UTC
+Table '28' 8-max Seat #4 is the button
+Seat 1: grotle (97300.00)
+Seat 2: Hetheworst (163002.00)
+Seat 3: staselu (402286.00)
+Seat 4: Drudown14 (211630.00)
+Seat 5: AAM1988 (75950.00)
+Seat 6: Next Great Thing (222063.00)
+Seat 7: tajesh21 (61710.00)
+Seat 8: adam22nojumper (100000.00)
+grotle posts ante 900.00
+Hetheworst posts ante 900.00
+staselu posts ante 900.00
+Drudown14 posts ante 900.00
+AAM1988 posts ante 900.00
+Next Great Thing posts ante 900.00
+tajesh21 posts ante 900.00
+adam22nojumper posts ante 900.00
+AAM1988 posts the small blind 3500.00
+Next Great Thing posts the big blind 7000.00
+*** HOLE CARDS ***
+Main pot 7200.00
+Dealt to grotle [Tc 9h]
+tajesh21 folds
+adam22nojumper folds
+grotle folds
+Hetheworst raises 14000.00 to 14000.00
+staselu folds
+Drudown14 raises 32956.00 to 32956.00
+AAM1988 folds
+Next Great Thing folds
+Hetheworst calls 18956.00
+*** FLOP *** [6d Ks Js]
+Main pot 83612.00
+Hetheworst checks
+Drudown14 bets 41806.00
+Hetheworst folds
+Uncalled bet (41806.00) returned to Drudown14
+Drudown14 does not show
+*** SUMMARY ***
+Total pot 83612.00
+Board [6d Ks Js]
+Seat 1: grotle folded on the Pre-Flop and did not bet
+Seat 2: Hetheworst folded on the Flop
+Seat 3: staselu folded on the Pre-Flop and did not bet
+Seat 4: Drudown14 did not show and won 83612.00
+Seat 5: AAM1988 (small blind) folded on the Pre-Flop
+Seat 6: Next Great Thing (big blind) folded on the Pre-Flop
+Seat 7: tajesh21 folded on the Pre-Flop and did not bet
+Seat 8: adam22nojumper folded on the Pre-Flop and did not bet
+
+Game Hand #2801531204 - Tournament #35716093 - Holdem (No Limit) - Level 15 (4000.00/8000.00) - 2026/08/16 05:07:55 UTC
+Table '28' 8-max Seat #5 is the button
+Seat 1: grotle (96400.00)
+Seat 2: Hetheworst (129146.00)
+Seat 3: staselu (401386.00)
+Seat 4: Drudown14 (261386.00)
+Seat 5: AAM1988 (71550.00)
+Seat 6: Next Great Thing (214163.00)
+Seat 7: tajesh21 (60810.00)
+Seat 8: adam22nojumper (99100.00)
+grotle posts ante 1000.00
+Hetheworst posts ante 1000.00
+staselu posts ante 1000.00
+Drudown14 posts ante 1000.00
+AAM1988 posts ante 1000.00
+Next Great Thing posts ante 1000.00
+tajesh21 posts ante 1000.00
+adam22nojumper posts ante 1000.00
+Next Great Thing posts the small blind 4000.00
+tajesh21 posts the big blind 8000.00
+*** HOLE CARDS ***
+Main pot 8000.00
+Dealt to grotle [4c 4d]
+adam22nojumper folds
+grotle raises 16000.00 to 16000.00
+Hetheworst raises 128146.00 to 128146.00 and is all-in
+staselu folds
+Drudown14 folds
+AAM1988 folds
+Next Great Thing folds
+tajesh21 folds
+grotle calls 79400.00 and is all-in
+Uncalled bet (32746.00) returned to Hetheworst
+*** FLOP *** [7h 3h 5h]
+Main pot 210800.00
+*** TURN *** [7h 3h 5h] [7s]
+Main pot 210800.00
+*** RIVER *** [7h 3h 5h 7s] [As]
+Main pot 210800.00
+*** SHOW DOWN ***
+Main pot 210800.00
+grotle shows [4c 4d] (two pair, Sevens and Fours [7s 7h 4d 4c As])
+Hetheworst shows [Js Ad] (two pair, Aces and Sevens [As Ad 7s 7h Js])
+Hetheworst collected 210800.00 from main pot
+*** SUMMARY ***
+Total pot 210800.00
+Board [7h 3h 5h 7s As]
+Seat 1: grotle showed [4c 4d] and lost with two pair, Sevens and Fours [7s 7h 4d 4c As]
+Seat 2: Hetheworst showed [Js Ad] and won 210800.00 with two pair, Aces and Sevens [As Ad 7s 7h Js]
+Seat 3: staselu folded on the Pre-Flop and did not bet
+Seat 4: Drudown14 folded on the Pre-Flop and did not bet
+Seat 5: AAM1988 (button) folded on the Pre-Flop
+Seat 6: Next Great Thing (small blind) folded on the Pre-Flop
+Seat 7: tajesh21 (big blind) folded on the Pre-Flop
+Seat 8: adam22nojumper folded on the Pre-Flop and did not bet
+

@@ -1,0 +1,1837 @@
+Game Hand #2801508815 - Tournament #35715185 - Holdem (No Limit) - Level 13 (3000.00/6000.00) - 2026/08/16 04:23:54 UTC
+Table '31' 8-max Seat #2 is the button
+Seat 1: grotle (528374.00)
+Seat 2: PatsyRGonzalez7 (294083.00)
+Seat 3: yadiggggg (244318.00)
+Seat 4: Heybraham (229186.00)
+Seat 5: badbeat1505 (368431.00)
+Seat 6: Procus1 (216440.00)
+Seat 7: MarkintheLC (89999.00)
+Seat 8: ace20004u (116722.00)
+grotle posts ante 750.00
+PatsyRGonzalez7 posts ante 750.00
+yadiggggg posts ante 750.00
+Heybraham posts ante 750.00
+badbeat1505 posts ante 750.00
+Procus1 posts ante 750.00
+MarkintheLC posts ante 750.00
+ace20004u posts ante 750.00
+yadiggggg posts the small blind 3000.00
+Heybraham posts the big blind 6000.00
+*** HOLE CARDS ***
+Main pot 6000.00
+Dealt to grotle [3s 9h]
+badbeat1505 folds
+Procus1 folds
+MarkintheLC calls 6000.00
+ace20004u calls 6000.00
+grotle folds
+PatsyRGonzalez7 calls 6000.00
+yadiggggg folds
+Heybraham checks
+*** FLOP *** [9s Th Kd]
+Main pot 33000.00
+Heybraham checks
+MarkintheLC bets 83249.00 and is all-in
+ace20004u raises 109972.00 to 109972.00 and is all-in
+PatsyRGonzalez7 folds
+Heybraham folds
+Uncalled bet (26723.00) returned to ace20004u
+*** TURN *** [9s Th Kd] [3c]
+Main pot 199498.00
+*** RIVER *** [9s Th Kd 3c] [Qc]
+Main pot 199498.00
+*** SHOW DOWN ***
+Main pot 199498.00
+MarkintheLC shows [9d Ts] (two pair, Tens and Nines [Ts Th 9s 9d Kd])
+ace20004u shows [Qs Ks] (two pair, Kings and Queens [Ks Kd Qs Qc Th])
+ace20004u collected 199498.00 from main pot
+*** SUMMARY ***
+Total pot 199498.00
+Board [9s Th Kd 3c Qc]
+Seat 1: grotle folded on the Pre-Flop and did not bet
+Seat 2: PatsyRGonzalez7 (button) folded on the Flop
+Seat 3: yadiggggg (small blind) folded on the Pre-Flop
+Seat 4: Heybraham (big blind) folded on the Flop
+Seat 5: badbeat1505 folded on the Pre-Flop and did not bet
+Seat 6: Procus1 folded on the Pre-Flop and did not bet
+Seat 7: MarkintheLC showed [9d Ts] and lost with two pair, Tens and Nines [Ts Th 9s 9d Kd]
+Seat 8: ace20004u showed [Qs Ks] and won 199498.00 with two pair, Kings and Queens [Ks Kd Qs Qc Th]
+
+Game Hand #2801509610 - Tournament #35715185 - Holdem (No Limit) - Level 14 (4000.00/8000.00) - 2026/08/16 04:25:16 UTC
+Table '16' 8-max Seat #8 is the button
+Seat 1: Matt9999 (42700.00)
+Seat 2: mascamp (393908.00)
+Seat 3: Edmsr10 (400735.00)
+Seat 4: Trypz7 (569942.00)
+Seat 5: 123Royal123 (332611.00)
+Seat 6: EZEROCK (183627.00)
+Seat 7: grotle (527624.00)
+Seat 8: Badboyliltuf (513346.00)
+Matt9999 posts ante 1000.00
+mascamp posts ante 1000.00
+Edmsr10 posts ante 1000.00
+Trypz7 posts ante 1000.00
+123Royal123 posts ante 1000.00
+EZEROCK posts ante 1000.00
+grotle posts ante 1000.00
+Badboyliltuf posts ante 1000.00
+Matt9999 posts the small blind 4000.00
+mascamp posts the big blind 8000.00
+*** HOLE CARDS ***
+Main pot 8000.00
+Dealt to grotle [4c As]
+Edmsr10 folds
+Trypz7 raises 36000.00 to 36000.00
+123Royal123 folds
+EZEROCK folds
+grotle folds
+Badboyliltuf folds
+Matt9999 folds
+mascamp calls 28000.00
+*** FLOP *** [Kh 7s 2d]
+Main pot 84000.00
+mascamp checks
+Trypz7 bets 42000.00
+mascamp folds
+Uncalled bet (42000.00) returned to Trypz7
+Trypz7 does not show
+*** SUMMARY ***
+Total pot 84000.00
+Board [Kh 7s 2d]
+Seat 1: Matt9999 (small blind) folded on the Pre-Flop
+Seat 2: mascamp (big blind) folded on the Flop
+Seat 3: Edmsr10 folded on the Pre-Flop and did not bet
+Seat 4: Trypz7 did not show and won 84000.00
+Seat 5: 123Royal123 folded on the Pre-Flop and did not bet
+Seat 6: EZEROCK folded on the Pre-Flop and did not bet
+Seat 7: grotle folded on the Pre-Flop and did not bet
+Seat 8: Badboyliltuf (button) folded on the Pre-Flop
+
+Game Hand #2801510113 - Tournament #35715185 - Holdem (No Limit) - Level 14 (4000.00/8000.00) - 2026/08/16 04:26:08 UTC
+Table '16' 8-max Seat #1 is the button
+Seat 1: Matt9999 (37700.00)
+Seat 2: mascamp (356908.00)
+Seat 3: Edmsr10 (399735.00)
+Seat 4: Trypz7 (616942.00)
+Seat 5: 123Royal123 (331611.00)
+Seat 6: EZEROCK (182627.00)
+Seat 7: grotle (526624.00)
+Seat 8: Badboyliltuf (512346.00)
+Matt9999 posts ante 1000.00
+mascamp posts ante 1000.00
+Edmsr10 posts ante 1000.00
+Trypz7 posts ante 1000.00
+123Royal123 posts ante 1000.00
+EZEROCK posts ante 1000.00
+grotle posts ante 1000.00
+Badboyliltuf posts ante 1000.00
+mascamp posts the small blind 4000.00
+Edmsr10 posts the big blind 8000.00
+*** HOLE CARDS ***
+Main pot 8000.00
+Dealt to grotle [Th 9c]
+Trypz7 folds
+123Royal123 calls 8000.00
+EZEROCK folds
+grotle folds
+Badboyliltuf raises 30000.00 to 30000.00
+Matt9999 folds
+mascamp folds
+Edmsr10 folds
+123Royal123 calls 22000.00
+*** FLOP *** [Qd Jd 8d]
+Main pot 80000.00
+123Royal123 checks
+Badboyliltuf bets 40000.00
+123Royal123 folds
+Uncalled bet (40000.00) returned to Badboyliltuf
+Badboyliltuf does not show
+*** SUMMARY ***
+Total pot 80000.00
+Board [Qd Jd 8d]
+Seat 1: Matt9999 (button) folded on the Pre-Flop
+Seat 2: mascamp (small blind) folded on the Pre-Flop
+Seat 3: Edmsr10 (big blind) folded on the Pre-Flop
+Seat 4: Trypz7 folded on the Pre-Flop and did not bet
+Seat 5: 123Royal123 folded on the Flop
+Seat 6: EZEROCK folded on the Pre-Flop and did not bet
+Seat 7: grotle folded on the Pre-Flop and did not bet
+Seat 8: Badboyliltuf did not show and won 80000.00
+
+Game Hand #2801510667 - Tournament #35715185 - Holdem (No Limit) - Level 14 (4000.00/8000.00) - 2026/08/16 04:27:08 UTC
+Table '16' 8-max Seat #2 is the button
+Seat 1: Matt9999 (36700.00)
+Seat 2: mascamp (351908.00)
+Seat 3: Edmsr10 (390735.00)
+Seat 4: Trypz7 (615942.00)
+Seat 5: 123Royal123 (300611.00)
+Seat 6: EZEROCK (181627.00)
+Seat 7: grotle (525624.00)
+Seat 8: Badboyliltuf (561346.00)
+Matt9999 posts ante 1000.00
+mascamp posts ante 1000.00
+Edmsr10 posts ante 1000.00
+Trypz7 posts ante 1000.00
+123Royal123 posts ante 1000.00
+EZEROCK posts ante 1000.00
+grotle posts ante 1000.00
+Badboyliltuf posts ante 1000.00
+Edmsr10 posts the small blind 4000.00
+Trypz7 posts the big blind 8000.00
+*** HOLE CARDS ***
+Main pot 8000.00
+Dealt to grotle [Ks Ad]
+123Royal123 folds
+EZEROCK folds
+grotle raises 16000.00 to 16000.00
+Badboyliltuf folds
+Matt9999 folds
+mascamp folds
+Edmsr10 calls 12000.00
+Trypz7 folds
+*** FLOP *** [8c 4s 3s]
+Main pot 48000.00
+Edmsr10 checks
+grotle bets 36000.00
+Edmsr10 calls 36000.00
+*** TURN *** [8c 4s 3s] [As]
+Main pot 120000.00
+Edmsr10 checks
+grotle checks
+*** RIVER *** [8c 4s 3s As] [3h]
+Main pot 120000.00
+Edmsr10 checks
+grotle bets 48000.00
+Edmsr10 folds
+Uncalled bet (48000.00) returned to grotle
+grotle does not show
+*** SUMMARY ***
+Total pot 120000.00
+Board [8c 4s 3s As 3h]
+Seat 1: Matt9999 folded on the Pre-Flop and did not bet
+Seat 2: mascamp (button) folded on the Pre-Flop
+Seat 3: Edmsr10 (small blind) folded on the River
+Seat 4: Trypz7 (big blind) folded on the Pre-Flop
+Seat 5: 123Royal123 folded on the Pre-Flop and did not bet
+Seat 6: EZEROCK folded on the Pre-Flop and did not bet
+Seat 7: grotle did not show and won 120000.00
+Seat 8: Badboyliltuf folded on the Pre-Flop and did not bet
+
+Game Hand #2801511652 - Tournament #35715185 - Holdem (No Limit) - Level 14 (4000.00/8000.00) - 2026/08/16 04:28:53 UTC
+Table '16' 8-max Seat #3 is the button
+Seat 1: Matt9999 (35700.00)
+Seat 2: mascamp (350908.00)
+Seat 3: Edmsr10 (337735.00)
+Seat 4: Trypz7 (606942.00)
+Seat 5: 123Royal123 (299611.00)
+Seat 6: EZEROCK (180627.00)
+Seat 7: grotle (592624.00)
+Matt9999 posts ante 1000.00
+mascamp posts ante 1000.00
+Edmsr10 posts ante 1000.00
+Trypz7 posts ante 1000.00
+123Royal123 posts ante 1000.00
+EZEROCK posts ante 1000.00
+grotle posts ante 1000.00
+Trypz7 posts the small blind 4000.00
+123Royal123 posts the big blind 8000.00
+*** HOLE CARDS ***
+Main pot 7000.00
+Dealt to grotle [5c 7d]
+EZEROCK raises 17600.00 to 17600.00
+grotle folds
+Matt9999 folds
+mascamp folds
+Edmsr10 raises 27200.00 to 27200.00
+Trypz7 folds
+123Royal123 folds
+EZEROCK calls 9600.00
+*** FLOP *** [4s 9s Qh]
+Main pot 73400.00
+EZEROCK checks
+Edmsr10 bets 309535.00 and is all-in
+EZEROCK calls 152427.00 and is all-in
+Uncalled bet (157108.00) returned to Edmsr10
+*** TURN *** [4s 9s Qh] [6d]
+Main pot 378254.00
+*** RIVER *** [4s 9s Qh 6d] [7s]
+Main pot 378254.00
+*** SHOW DOWN ***
+Main pot 378254.00
+Edmsr10 shows [Ah Kh] (a high card, Ace high [Ah Kh Qh 9s 7s])
+EZEROCK shows [3s As] (a flush, Ace high [As 9s 7s 4s 3s])
+EZEROCK collected 378254.00 from main pot
+*** SUMMARY ***
+Total pot 378254.00
+Board [4s 9s Qh 6d 7s]
+Seat 1: Matt9999 folded on the Pre-Flop and did not bet
+Seat 2: mascamp folded on the Pre-Flop and did not bet
+Seat 3: Edmsr10 (button) showed [Ah Kh] and lost with a high card, Ace high [Ah Kh Qh 9s 7s]
+Seat 4: Trypz7 (small blind) folded on the Pre-Flop
+Seat 5: 123Royal123 (big blind) folded on the Pre-Flop
+Seat 6: EZEROCK showed [3s As] and won 378254.00 with a flush, Ace high [As 9s 7s 4s 3s]
+Seat 7: grotle folded on the Pre-Flop and did not bet
+
+Game Hand #2801512187 - Tournament #35715185 - Holdem (No Limit) - Level 14 (4000.00/8000.00) - 2026/08/16 04:29:51 UTC
+Table '16' 8-max Seat #4 is the button
+Seat 1: Matt9999 (34700.00)
+Seat 2: mascamp (349908.00)
+Seat 3: Edmsr10 (157108.00)
+Seat 4: Trypz7 (601942.00)
+Seat 5: 123Royal123 (290611.00)
+Seat 6: EZEROCK (378254.00)
+Seat 7: grotle (591624.00)
+Matt9999 posts ante 1000.00
+mascamp posts ante 1000.00
+Edmsr10 posts ante 1000.00
+Trypz7 posts ante 1000.00
+123Royal123 posts ante 1000.00
+EZEROCK posts ante 1000.00
+grotle posts ante 1000.00
+123Royal123 posts the small blind 4000.00
+EZEROCK posts the big blind 8000.00
+*** HOLE CARDS ***
+Main pot 7000.00
+Dealt to grotle [Ah Kd]
+grotle raises 16000.00 to 16000.00
+Matt9999 folds
+mascamp folds
+Edmsr10 folds
+Trypz7 calls 16000.00
+123Royal123 raises 285611.00 to 289611.00 and is all-in
+EZEROCK raises 369254.00 to 377254.00 and is all-in
+grotle calls 361254.00
+Trypz7 folds
+*** FLOP *** [7h 2c 6c]
+Main pot 891833.00
+Side pot(1) 175286.00
+*** TURN *** [7h 2c 6c] [2s]
+Main pot 891833.00
+Side pot(1) 175286.00
+*** RIVER *** [7h 2c 6c 2s] [5s]
+Main pot 891833.00
+Side pot(1) 175286.00
+*** SHOW DOWN ***
+Main pot 891833.00
+Side pot(1) 175286.00
+123Royal123 shows [5c 5h] (a full house, Fives full of Deuces [5s 5h 5c 2s 2c])
+EZEROCK shows [Jc Js] (two pair, Jacks and Deuces [Js Jc 2s 2c 7h])
+grotle shows [Ah Kd] (a pair of Deuces [2s 2c Ah Kd 7h])
+123Royal123 collected 891833.00 from main pot
+EZEROCK collected 175286.00 from side pot-1
+*** SUMMARY ***
+Total pot 1067119.00
+Board [7h 2c 6c 2s 5s]
+Seat 1: Matt9999 folded on the Pre-Flop and did not bet
+Seat 2: mascamp folded on the Pre-Flop and did not bet
+Seat 3: Edmsr10 folded on the Pre-Flop and did not bet
+Seat 4: Trypz7 (button) folded on the Pre-Flop
+Seat 5: 123Royal123 (small blind) showed [5c 5h] and won 891833.00 with a full house, Fives full of Deuces [5s 5h 5c 2s 2c]
+Seat 6: EZEROCK (big blind) showed [Jc Js] and won 175286.00 with two pair, Jacks and Deuces [Js Jc 2s 2c 7h]
+Seat 7: grotle showed [Ah Kd] and lost with a pair of Deuces [2s 2c Ah Kd 7h]
+
+Game Hand #2801512624 - Tournament #35715185 - Holdem (No Limit) - Level 14 (4000.00/8000.00) - 2026/08/16 04:30:37 UTC
+Table '16' 8-max Seat #5 is the button
+Seat 1: Matt9999 (33700.00)
+Seat 2: mascamp (348908.00)
+Seat 3: Edmsr10 (156108.00)
+Seat 4: Trypz7 (584942.00)
+Seat 5: 123Royal123 (891833.00)
+Seat 6: EZEROCK (175286.00)
+Seat 7: grotle (213370.00)
+Matt9999 posts ante 1000.00
+mascamp posts ante 1000.00
+Edmsr10 posts ante 1000.00
+Trypz7 posts ante 1000.00
+123Royal123 posts ante 1000.00
+EZEROCK posts ante 1000.00
+grotle posts ante 1000.00
+EZEROCK posts the small blind 4000.00
+grotle posts the big blind 8000.00
+*** HOLE CARDS ***
+Main pot 7000.00
+Dealt to grotle [5h Qc]
+Matt9999 folds
+mascamp folds
+Edmsr10 calls 8000.00
+Trypz7 folds
+123Royal123 folds
+EZEROCK raises 170286.00 to 174286.00 and is all-in
+grotle folds
+Edmsr10 calls 147108.00 and is all-in
+Uncalled bet (19178.00) returned to EZEROCK
+*** FLOP *** [Qh 4h 9c]
+Main pot 325216.00
+*** TURN *** [Qh 4h 9c] [5c]
+Main pot 325216.00
+*** RIVER *** [Qh 4h 9c 5c] [Jd]
+Main pot 325216.00
+*** SHOW DOWN ***
+Main pot 325216.00
+Edmsr10 shows [4d Ad] (a pair of Fours [4h 4d Ad Qh Jd])
+EZEROCK shows [Ts Kc] (a straight, King high [Kc Qh Jd Ts 9c])
+EZEROCK collected 325216.00 from main pot
+*** SUMMARY ***
+Total pot 325216.00
+Board [Qh 4h 9c 5c Jd]
+Seat 1: Matt9999 folded on the Pre-Flop and did not bet
+Seat 2: mascamp folded on the Pre-Flop and did not bet
+Seat 3: Edmsr10 showed [4d Ad] and lost with a pair of Fours [4h 4d Ad Qh Jd]
+Seat 4: Trypz7 folded on the Pre-Flop and did not bet
+Seat 5: 123Royal123 (button) folded on the Pre-Flop
+Seat 6: EZEROCK (small blind) showed [Ts Kc] and won 325216.00 with a straight, King high [Kc Qh Jd Ts 9c]
+Seat 7: grotle (big blind) folded on the Pre-Flop
+
+Game Hand #2801512911 - Tournament #35715185 - Holdem (No Limit) - Level 14 (4000.00/8000.00) - 2026/08/16 04:31:09 UTC
+Table '16' 8-max Seat #6 is the button
+Seat 1: Matt9999 (32700.00)
+Seat 2: mascamp (347908.00)
+Seat 4: Trypz7 (583942.00)
+Seat 5: 123Royal123 (890833.00)
+Seat 6: EZEROCK (344394.00)
+Seat 7: grotle (204370.00)
+Matt9999 posts ante 1000.00
+mascamp posts ante 1000.00
+Trypz7 posts ante 1000.00
+123Royal123 posts ante 1000.00
+EZEROCK posts ante 1000.00
+grotle posts ante 1000.00
+grotle posts the small blind 4000.00
+Matt9999 posts the big blind 8000.00
+*** HOLE CARDS ***
+Main pot 6000.00
+Dealt to grotle [6h 4c]
+mascamp folds
+Trypz7 raises 16000.00 to 16000.00
+123Royal123 folds
+EZEROCK calls 16000.00
+grotle folds
+Matt9999 folds
+*** FLOP *** [As Kh Tc]
+Main pot 50000.00
+Trypz7 checks
+EZEROCK bets 20500.00
+Trypz7 raises 111500.00 to 111500.00
+EZEROCK folds
+Uncalled bet (91000.00) returned to Trypz7
+Trypz7 does not show
+*** SUMMARY ***
+Total pot 91000.00
+Board [As Kh Tc]
+Seat 1: Matt9999 (big blind) folded on the Pre-Flop
+Seat 2: mascamp folded on the Pre-Flop and did not bet
+Seat 4: Trypz7 did not show and won 91000.00
+Seat 5: 123Royal123 folded on the Pre-Flop and did not bet
+Seat 6: EZEROCK (button) folded on the Flop
+Seat 7: grotle (small blind) folded on the Pre-Flop
+
+Game Hand #2801513396 - Tournament #35715185 - Holdem (No Limit) - Level 15 (5000.00/10000.00) - 2026/08/16 04:32:04 UTC
+Table '16' 8-max Seat #7 is the button
+Seat 1: Matt9999 (23700.00)
+Seat 2: mascamp (346908.00)
+Seat 3: ElmonoBichi (201843.00)
+Seat 4: Trypz7 (637442.00)
+Seat 5: 123Royal123 (889833.00)
+Seat 6: EZEROCK (306894.00)
+Seat 7: grotle (199370.00)
+Matt9999 posts ante 1250.00
+mascamp posts ante 1250.00
+ElmonoBichi posts ante 1250.00
+Trypz7 posts ante 1250.00
+123Royal123 posts ante 1250.00
+EZEROCK posts ante 1250.00
+grotle posts ante 1250.00
+Matt9999 posts the small blind 5000.00
+mascamp posts the big blind 10000.00
+*** HOLE CARDS ***
+Main pot 8750.00
+Dealt to grotle [Jd 9d]
+ElmonoBichi folds
+Trypz7 raises 20000.00 to 20000.00
+123Royal123 calls 20000.00
+EZEROCK folds
+grotle calls 20000.00
+Matt9999 folds
+mascamp folds
+*** FLOP *** [9s Qs Jc]
+Main pot 83750.00
+Trypz7 checks
+123Royal123 bets 83750.00
+grotle raises 178120.00 to 178120.00 and is all-in
+Trypz7 folds
+123Royal123 calls 94370.00
+*** TURN *** [9s Qs Jc] [Jh]
+Main pot 439990.00
+*** RIVER *** [9s Qs Jc Jh] [9h]
+Main pot 439990.00
+*** SHOW DOWN ***
+Main pot 439990.00
+123Royal123 shows [Ac Tc] (two pair, Jacks and Nines [Jh Jc 9s 9h Ac])
+grotle shows [Jd 9d] (a full house, Jacks full of Nines [Jh Jd Jc 9s 9h])
+grotle collected 439990.00 from main pot
+*** SUMMARY ***
+Total pot 439990.00
+Board [9s Qs Jc Jh 9h]
+Seat 1: Matt9999 (small blind) folded on the Pre-Flop
+Seat 2: mascamp (big blind) folded on the Pre-Flop
+Seat 3: ElmonoBichi folded on the Pre-Flop and did not bet
+Seat 4: Trypz7 folded on the Flop
+Seat 5: 123Royal123 showed [Ac Tc] and lost with two pair, Jacks and Nines [Jh Jc 9s 9h Ac]
+Seat 6: EZEROCK folded on the Pre-Flop and did not bet
+Seat 7: grotle (button) showed [Jd 9d] and won 439990.00 with a full house, Jacks full of Nines [Jh Jd Jc 9s 9h]
+
+Game Hand #2801513839 - Tournament #35715185 - Holdem (No Limit) - Level 15 (5000.00/10000.00) - 2026/08/16 04:32:52 UTC
+Table '16' 8-max Seat #1 is the button
+Seat 1: Matt9999 (17450.00)
+Seat 2: mascamp (335658.00)
+Seat 3: ElmonoBichi (200593.00)
+Seat 4: Trypz7 (616192.00)
+Seat 5: 123Royal123 (690463.00)
+Seat 6: EZEROCK (305644.00)
+Seat 7: grotle (439990.00)
+Seat 8: boney101 (161600.00)
+Matt9999 posts ante 1250.00
+mascamp posts ante 1250.00
+ElmonoBichi posts ante 1250.00
+Trypz7 posts ante 1250.00
+123Royal123 posts ante 1250.00
+EZEROCK posts ante 1250.00
+grotle posts ante 1250.00
+boney101 posts ante 1250.00
+mascamp posts the small blind 5000.00
+ElmonoBichi posts the big blind 10000.00
+*** HOLE CARDS ***
+Main pot 10000.00
+Dealt to grotle [Ah 4h]
+Trypz7 raises 20000.00 to 20000.00
+123Royal123 folds
+EZEROCK folds
+grotle calls 20000.00
+boney101 calls 20000.00
+Matt9999 folds
+mascamp folds
+ElmonoBichi folds
+*** FLOP *** [2s Qs 7s]
+Main pot 85000.00
+Trypz7 bets 594942.00 and is all-in
+grotle folds
+boney101 folds
+Uncalled bet (594942.00) returned to Trypz7
+Trypz7 does not show
+*** SUMMARY ***
+Total pot 85000.00
+Board [2s Qs 7s]
+Seat 1: Matt9999 (button) folded on the Pre-Flop
+Seat 2: mascamp (small blind) folded on the Pre-Flop
+Seat 3: ElmonoBichi (big blind) folded on the Pre-Flop
+Seat 4: Trypz7 did not show and won 85000.00
+Seat 5: 123Royal123 folded on the Pre-Flop and did not bet
+Seat 6: EZEROCK folded on the Pre-Flop and did not bet
+Seat 7: grotle folded on the Flop
+Seat 8: boney101 folded on the Flop
+
+Game Hand #2801514111 - Tournament #35715185 - Holdem (No Limit) - Level 15 (5000.00/10000.00) - 2026/08/16 04:33:20 UTC
+Table '16' 8-max Seat #2 is the button
+Seat 1: Matt9999 (16200.00)
+Seat 2: mascamp (329408.00)
+Seat 3: ElmonoBichi (189343.00)
+Seat 4: Trypz7 (679942.00)
+Seat 5: 123Royal123 (689213.00)
+Seat 6: EZEROCK (304394.00)
+Seat 7: grotle (418740.00)
+Seat 8: boney101 (140350.00)
+Matt9999 posts ante 1250.00
+mascamp posts ante 1250.00
+ElmonoBichi posts ante 1250.00
+Trypz7 posts ante 1250.00
+123Royal123 posts ante 1250.00
+EZEROCK posts ante 1250.00
+grotle posts ante 1250.00
+boney101 posts ante 1250.00
+ElmonoBichi posts the small blind 5000.00
+Trypz7 posts the big blind 10000.00
+*** HOLE CARDS ***
+Main pot 10000.00
+Dealt to grotle [Jc 2d]
+123Royal123 folds
+EZEROCK folds
+grotle folds
+boney101 folds
+Matt9999 folds
+mascamp raises 20000.00 to 20000.00
+ElmonoBichi folds
+Trypz7 calls 10000.00
+*** FLOP *** [8c Kc 4h]
+Main pot 55000.00
+Trypz7 bets 55000.00
+mascamp folds
+Uncalled bet (55000.00) returned to Trypz7
+Trypz7 does not show
+*** SUMMARY ***
+Total pot 55000.00
+Board [8c Kc 4h]
+Seat 1: Matt9999 folded on the Pre-Flop and did not bet
+Seat 2: mascamp (button) folded on the Flop
+Seat 3: ElmonoBichi (small blind) folded on the Pre-Flop
+Seat 4: Trypz7 did not show and won 55000.00
+Seat 5: 123Royal123 folded on the Pre-Flop and did not bet
+Seat 6: EZEROCK folded on the Pre-Flop and did not bet
+Seat 7: grotle folded on the Pre-Flop and did not bet
+Seat 8: boney101 folded on the Pre-Flop and did not bet
+
+Game Hand #2801514364 - Tournament #35715185 - Holdem (No Limit) - Level 15 (5000.00/10000.00) - 2026/08/16 04:33:50 UTC
+Table '16' 8-max Seat #3 is the button
+Seat 1: Matt9999 (14950.00)
+Seat 2: mascamp (308158.00)
+Seat 3: ElmonoBichi (183093.00)
+Seat 4: Trypz7 (713692.00)
+Seat 6: EZEROCK (303144.00)
+Seat 7: grotle (417490.00)
+Seat 8: boney101 (139100.00)
+Matt9999 posts ante 1250.00
+mascamp posts ante 1250.00
+ElmonoBichi posts ante 1250.00
+Trypz7 posts ante 1250.00
+EZEROCK posts ante 1250.00
+grotle posts ante 1250.00
+boney101 posts ante 1250.00
+Trypz7 posts the small blind 5000.00
+EZEROCK posts the big blind 10000.00
+*** HOLE CARDS ***
+Main pot 8750.00
+Dealt to grotle [Kd 8s]
+grotle folds
+boney101 folds
+Matt9999 raises 13700.00 to 13700.00 and is all-in
+mascamp folds
+ElmonoBichi folds
+Trypz7 calls 8700.00
+EZEROCK calls 3700.00
+*** FLOP *** [9d 6h Ac]
+Main pot 49850.00
+Trypz7 checks
+EZEROCK checks
+*** TURN *** [9d 6h Ac] [7h]
+Main pot 49850.00
+Trypz7 checks
+EZEROCK checks
+*** RIVER *** [9d 6h Ac 7h] [Ts]
+Main pot 49850.00
+Trypz7 checks
+EZEROCK checks
+*** SHOW DOWN ***
+Main pot 49850.00
+Matt9999 shows [Ad Qc] (a pair of Aces [Ad Ac Qc Ts 9d])
+Trypz7 shows [Tc 2s] (a pair of Tens [Ts Tc Ac 9d 7h])
+EZEROCK shows [4s 5s] (a high card, Ace high [Ac Ts 9d 7h 6h])
+Matt9999 collected 49850.00 from main pot
+*** SUMMARY ***
+Total pot 49850.00
+Board [9d 6h Ac 7h Ts]
+Seat 1: Matt9999 showed [Ad Qc] and won 49850.00 with a pair of Aces [Ad Ac Qc Ts 9d]
+Seat 2: mascamp folded on the Pre-Flop and did not bet
+Seat 3: ElmonoBichi (button) folded on the Pre-Flop
+Seat 4: Trypz7 (small blind) showed [Tc 2s] and lost with a pair of Tens [Ts Tc Ac 9d 7h]
+Seat 6: EZEROCK (big blind) showed [4s 5s] and lost with a high card, Ace high [Ac Ts 9d 7h 6h]
+Seat 7: grotle folded on the Pre-Flop and did not bet
+Seat 8: boney101 folded on the Pre-Flop and did not bet
+
+Game Hand #2801514989 - Tournament #35715185 - Holdem (No Limit) - Level 15 (5000.00/10000.00) - 2026/08/16 04:34:53 UTC
+Table '16' 8-max Seat #4 is the button
+Seat 1: Matt9999 (49850.00)
+Seat 2: mascamp (306908.00)
+Seat 3: ElmonoBichi (181843.00)
+Seat 4: Trypz7 (698742.00)
+Seat 6: EZEROCK (288194.00)
+Seat 7: grotle (416240.00)
+Seat 8: boney101 (137850.00)
+Matt9999 posts ante 1250.00
+mascamp posts ante 1250.00
+ElmonoBichi posts ante 1250.00
+Trypz7 posts ante 1250.00
+EZEROCK posts ante 1250.00
+grotle posts ante 1250.00
+boney101 posts ante 1250.00
+EZEROCK posts the small blind 5000.00
+grotle posts the big blind 10000.00
+*** HOLE CARDS ***
+Main pot 8750.00
+Dealt to grotle [9c 3s]
+boney101 folds
+Matt9999 folds
+mascamp folds
+ElmonoBichi folds
+Trypz7 folds
+EZEROCK raises 20000.00 to 25000.00
+grotle folds
+Uncalled bet (15000.00) returned to EZEROCK
+EZEROCK does not show
+*** SUMMARY ***
+Total pot 28750.00
+Seat 1: Matt9999 folded on the Pre-Flop and did not bet
+Seat 2: mascamp folded on the Pre-Flop and did not bet
+Seat 3: ElmonoBichi folded on the Pre-Flop and did not bet
+Seat 4: Trypz7 (button) folded on the Pre-Flop
+Seat 6: EZEROCK did not show and won 28750.00
+Seat 7: grotle (big blind) folded on the Pre-Flop
+Seat 8: boney101 folded on the Pre-Flop and did not bet
+
+Game Hand #2801515295 - Tournament #35715185 - Holdem (No Limit) - Level 15 (5000.00/10000.00) - 2026/08/16 04:35:29 UTC
+Table '16' 8-max Seat #6 is the button
+Seat 1: Matt9999 (48600.00)
+Seat 2: mascamp (305658.00)
+Seat 3: ElmonoBichi (180593.00)
+Seat 4: Trypz7 (697492.00)
+Seat 6: EZEROCK (305694.00)
+Seat 7: grotle (404990.00)
+Seat 8: boney101 (136600.00)
+Matt9999 posts ante 1250.00
+mascamp posts ante 1250.00
+ElmonoBichi posts ante 1250.00
+Trypz7 posts ante 1250.00
+EZEROCK posts ante 1250.00
+grotle posts ante 1250.00
+boney101 posts ante 1250.00
+grotle posts the small blind 5000.00
+boney101 posts the big blind 10000.00
+*** HOLE CARDS ***
+Main pot 8750.00
+Dealt to grotle [8s Ad]
+Matt9999 folds
+mascamp folds
+ElmonoBichi folds
+Trypz7 raises 20000.00 to 20000.00
+EZEROCK calls 20000.00
+grotle calls 15000.00
+boney101 calls 10000.00
+*** FLOP *** [Kh 9h Jh]
+Main pot 88750.00
+grotle checks
+boney101 checks
+Trypz7 bets 88750.00
+EZEROCK folds
+grotle folds
+boney101 raises 115350.00 to 115350.00 and is all-in
+Trypz7 calls 26600.00
+*** TURN *** [Kh 9h Jh] [Jc]
+Main pot 319450.00
+*** RIVER *** [Kh 9h Jh Jc] [7h]
+Main pot 319450.00
+*** SHOW DOWN ***
+Main pot 319450.00
+Trypz7 shows [Kd Js] (a full house, Jacks full of Kings [Js Jh Jc Kh Kd])
+boney101 shows [Qh 6c] (a flush, King high [Kh Qh Jh 9h 7h])
+Trypz7 collected 319450.00 from main pot
+*** SUMMARY ***
+Total pot 319450.00
+Board [Kh 9h Jh Jc 7h]
+Seat 1: Matt9999 folded on the Pre-Flop and did not bet
+Seat 2: mascamp folded on the Pre-Flop and did not bet
+Seat 3: ElmonoBichi folded on the Pre-Flop and did not bet
+Seat 4: Trypz7 showed [Kd Js] and won 319450.00 with a full house, Jacks full of Kings [Js Jh Jc Kh Kd]
+Seat 6: EZEROCK (button) folded on the Flop
+Seat 7: grotle (small blind) folded on the Flop
+Seat 8: boney101 (big blind) showed [Qh 6c] and lost with a flush, King high [Kh Qh Jh 9h 7h]
+
+Game Hand #2801515851 - Tournament #35715185 - Holdem (No Limit) - Level 15 (5000.00/10000.00) - 2026/08/16 04:36:29 UTC
+Table '16' 8-max Seat #7 is the button
+Seat 1: Matt9999 (47350.00)
+Seat 2: mascamp (304408.00)
+Seat 3: ElmonoBichi (179343.00)
+Seat 4: Trypz7 (880342.00)
+Seat 5: XixankiXaxanki (157544.00)
+Seat 6: EZEROCK (284444.00)
+Seat 7: grotle (383740.00)
+Matt9999 posts ante 1250.00
+mascamp posts ante 1250.00
+ElmonoBichi posts ante 1250.00
+Trypz7 posts ante 1250.00
+XixankiXaxanki posts ante 1250.00
+EZEROCK posts ante 1250.00
+grotle posts ante 1250.00
+Matt9999 posts the big blind 10000.00
+*** HOLE CARDS ***
+Main pot 8750.00
+Dealt to grotle [Js 6d]
+mascamp folds
+ElmonoBichi folds
+Trypz7 raises 20000.00 to 20000.00
+XixankiXaxanki folds
+EZEROCK folds
+grotle folds
+Matt9999 folds
+Uncalled bet (10000.00) returned to Trypz7
+Trypz7 does not show
+*** SUMMARY ***
+Total pot 28750.00
+Seat 1: Matt9999 (big blind) folded on the Pre-Flop
+Seat 2: mascamp folded on the Pre-Flop and did not bet
+Seat 3: ElmonoBichi folded on the Pre-Flop and did not bet
+Seat 4: Trypz7 did not show and won 28750.00
+Seat 5: XixankiXaxanki folded on the Pre-Flop and did not bet
+Seat 6: EZEROCK folded on the Pre-Flop and did not bet
+Seat 7: grotle (button) folded on the Pre-Flop
+
+Game Hand #2801516236 - Tournament #35715185 - Holdem (No Limit) - Level 15 (5000.00/10000.00) - 2026/08/16 04:37:12 UTC
+Table '16' 8-max Seat #8 is the button
+Seat 1: Matt9999 (36100.00)
+Seat 2: mascamp (303158.00)
+Seat 3: ElmonoBichi (178093.00)
+Seat 4: Trypz7 (897842.00)
+Seat 5: XixankiXaxanki (156294.00)
+Seat 6: EZEROCK (283194.00)
+Seat 7: grotle (382490.00)
+Matt9999 posts ante 1250.00
+mascamp posts ante 1250.00
+ElmonoBichi posts ante 1250.00
+Trypz7 posts ante 1250.00
+XixankiXaxanki posts ante 1250.00
+EZEROCK posts ante 1250.00
+grotle posts ante 1250.00
+Matt9999 posts the small blind 5000.00
+mascamp posts the big blind 10000.00
+*** HOLE CARDS ***
+Main pot 8750.00
+Dealt to grotle [5s 6h]
+ElmonoBichi folds
+Trypz7 calls 10000.00
+XixankiXaxanki folds
+EZEROCK folds
+grotle folds
+Matt9999 folds
+mascamp checks
+*** FLOP *** [3d 2d 7d]
+Main pot 33750.00
+mascamp checks
+Trypz7 bets 10000.00
+mascamp calls 10000.00
+*** TURN *** [3d 2d 7d] [Ah]
+Main pot 53750.00
+mascamp checks
+Trypz7 bets 10000.00
+mascamp calls 10000.00
+*** RIVER *** [3d 2d 7d Ah] [4d]
+Main pot 73750.00
+mascamp bets 36875.00
+Trypz7 folds
+Uncalled bet (36875.00) returned to mascamp
+mascamp shows [- 7h]
+*** SUMMARY ***
+Total pot 73750.00
+Board [3d 2d 7d Ah 4d]
+Seat 1: Matt9999 (small blind) folded on the Pre-Flop
+Seat 2: mascamp (big blind) showed [- 7h] and won 73750.00
+Seat 3: ElmonoBichi folded on the Pre-Flop and did not bet
+Seat 4: Trypz7 folded on the River
+Seat 5: XixankiXaxanki folded on the Pre-Flop and did not bet
+Seat 6: EZEROCK folded on the Pre-Flop and did not bet
+Seat 7: grotle folded on the Pre-Flop and did not bet
+
+Game Hand #2801517159 - Tournament #35715185 - Holdem (No Limit) - Level 16 (6000.00/12000.00) - 2026/08/16 04:38:55 UTC
+Table '16' 8-max Seat #1 is the button
+Seat 1: Matt9999 (29850.00)
+Seat 2: mascamp (345658.00)
+Seat 3: ElmonoBichi (176843.00)
+Seat 4: Trypz7 (866592.00)
+Seat 5: XixankiXaxanki (155044.00)
+Seat 6: EZEROCK (281944.00)
+Seat 7: grotle (381240.00)
+Matt9999 posts ante 1500.00
+mascamp posts ante 1500.00
+ElmonoBichi posts ante 1500.00
+Trypz7 posts ante 1500.00
+XixankiXaxanki posts ante 1500.00
+EZEROCK posts ante 1500.00
+grotle posts ante 1500.00
+mascamp posts the small blind 6000.00
+ElmonoBichi posts the big blind 12000.00
+*** HOLE CARDS ***
+Main pot 10500.00
+Dealt to grotle [6c 2c]
+Trypz7 folds
+XixankiXaxanki raises 153544.00 to 153544.00 and is all-in
+EZEROCK folds
+grotle folds
+Matt9999 calls 28350.00 and is all-in
+mascamp folds
+ElmonoBichi folds
+Uncalled bet (125194.00) returned to XixankiXaxanki
+*** FLOP *** [Qs 2h 3c]
+Main pot 85200.00
+*** TURN *** [Qs 2h 3c] [3d]
+Main pot 85200.00
+*** RIVER *** [Qs 2h 3c 3d] [4d]
+Main pot 85200.00
+*** SHOW DOWN ***
+Main pot 85200.00
+Matt9999 shows [Qd Kh] (two pair, Queens and Threes [Qs Qd 3d 3c Kh])
+XixankiXaxanki shows [6h Ad] (a pair of Threes [3d 3c Ad Qs 6h])
+Matt9999 collected 85200.00 from main pot
+*** SUMMARY ***
+Total pot 85200.00
+Board [Qs 2h 3c 3d 4d]
+Seat 1: Matt9999 (button) showed [Qd Kh] and won 85200.00 with two pair, Queens and Threes [Qs Qd 3d 3c Kh]
+Seat 2: mascamp (small blind) folded on the Pre-Flop
+Seat 3: ElmonoBichi (big blind) folded on the Pre-Flop
+Seat 4: Trypz7 folded on the Pre-Flop and did not bet
+Seat 5: XixankiXaxanki showed [6h Ad] and lost with a pair of Threes [3d 3c Ad Qs 6h]
+Seat 6: EZEROCK folded on the Pre-Flop and did not bet
+Seat 7: grotle folded on the Pre-Flop and did not bet
+
+Game Hand #2801517619 - Tournament #35715185 - Holdem (No Limit) - Level 16 (6000.00/12000.00) - 2026/08/16 04:39:48 UTC
+Table '16' 8-max Seat #2 is the button
+Seat 1: Matt9999 (85200.00)
+Seat 2: mascamp (338158.00)
+Seat 3: ElmonoBichi (163343.00)
+Seat 4: Trypz7 (865092.00)
+Seat 5: XixankiXaxanki (125194.00)
+Seat 6: EZEROCK (280444.00)
+Seat 7: grotle (379740.00)
+Matt9999 posts ante 1500.00
+mascamp posts ante 1500.00
+ElmonoBichi posts ante 1500.00
+Trypz7 posts ante 1500.00
+XixankiXaxanki posts ante 1500.00
+EZEROCK posts ante 1500.00
+grotle posts ante 1500.00
+ElmonoBichi posts the small blind 6000.00
+Trypz7 posts the big blind 12000.00
+*** HOLE CARDS ***
+Main pot 10500.00
+Dealt to grotle [5s 3h]
+XixankiXaxanki folds
+EZEROCK folds
+grotle folds
+Matt9999 folds
+mascamp folds
+ElmonoBichi calls 6000.00
+Trypz7 raises 34500.00 to 46500.00
+ElmonoBichi folds
+Uncalled bet (34500.00) returned to Trypz7
+Trypz7 does not show
+*** SUMMARY ***
+Total pot 34500.00
+Seat 1: Matt9999 folded on the Pre-Flop and did not bet
+Seat 2: mascamp (button) folded on the Pre-Flop
+Seat 3: ElmonoBichi (small blind) folded on the Pre-Flop
+Seat 4: Trypz7 did not show and won 34500.00
+Seat 5: XixankiXaxanki folded on the Pre-Flop and did not bet
+Seat 6: EZEROCK folded on the Pre-Flop and did not bet
+Seat 7: grotle folded on the Pre-Flop and did not bet
+
+Game Hand #2801517947 - Tournament #35715185 - Holdem (No Limit) - Level 16 (6000.00/12000.00) - 2026/08/16 04:40:25 UTC
+Table '16' 8-max Seat #3 is the button
+Seat 1: Matt9999 (83700.00)
+Seat 2: mascamp (336658.00)
+Seat 3: ElmonoBichi (149843.00)
+Seat 4: Trypz7 (886092.00)
+Seat 5: XixankiXaxanki (123694.00)
+Seat 6: EZEROCK (278944.00)
+Seat 7: grotle (378240.00)
+Matt9999 posts ante 1500.00
+mascamp posts ante 1500.00
+ElmonoBichi posts ante 1500.00
+Trypz7 posts ante 1500.00
+XixankiXaxanki posts ante 1500.00
+EZEROCK posts ante 1500.00
+grotle posts ante 1500.00
+Trypz7 posts the small blind 6000.00
+XixankiXaxanki posts the big blind 12000.00
+*** HOLE CARDS ***
+Main pot 10500.00
+Dealt to grotle [Kc 3h]
+EZEROCK raises 26400.00 to 26400.00
+grotle folds
+Matt9999 folds
+mascamp folds
+ElmonoBichi folds
+Trypz7 raises 34800.00 to 40800.00
+XixankiXaxanki folds
+EZEROCK calls 14400.00
+*** FLOP *** [6d 4d 9d]
+Main pot 104100.00
+Trypz7 bets 104100.00
+EZEROCK folds
+Uncalled bet (104100.00) returned to Trypz7
+Trypz7 does not show
+*** SUMMARY ***
+Total pot 104100.00
+Board [6d 4d 9d]
+Seat 1: Matt9999 folded on the Pre-Flop and did not bet
+Seat 2: mascamp folded on the Pre-Flop and did not bet
+Seat 3: ElmonoBichi (button) folded on the Pre-Flop
+Seat 4: Trypz7 did not show and won 104100.00
+Seat 5: XixankiXaxanki (big blind) folded on the Pre-Flop
+Seat 6: EZEROCK folded on the Flop
+Seat 7: grotle folded on the Pre-Flop and did not bet
+
+Game Hand #2801518525 - Tournament #35715185 - Holdem (No Limit) - Level 16 (6000.00/12000.00) - 2026/08/16 04:41:31 UTC
+Table '16' 8-max Seat #4 is the button
+Seat 1: Matt9999 (82200.00)
+Seat 2: mascamp (335158.00)
+Seat 3: ElmonoBichi (148343.00)
+Seat 4: Trypz7 (947892.00)
+Seat 5: XixankiXaxanki (110194.00)
+Seat 6: EZEROCK (236644.00)
+Seat 7: grotle (376740.00)
+Matt9999 posts ante 1500.00
+mascamp posts ante 1500.00
+ElmonoBichi posts ante 1500.00
+Trypz7 posts ante 1500.00
+XixankiXaxanki posts ante 1500.00
+EZEROCK posts ante 1500.00
+grotle posts ante 1500.00
+XixankiXaxanki posts the small blind 6000.00
+EZEROCK posts the big blind 12000.00
+*** HOLE CARDS ***
+Main pot 10500.00
+Dealt to grotle [Ah 6c]
+grotle folds
+Matt9999 folds
+mascamp folds
+ElmonoBichi folds
+Trypz7 raises 24000.00 to 24000.00
+XixankiXaxanki folds
+EZEROCK calls 12000.00
+*** FLOP *** [Ad 3c Ks]
+Main pot 64500.00
+EZEROCK checks
+Trypz7 bets 12000.00
+EZEROCK calls 12000.00
+*** TURN *** [Ad 3c Ks] [8c]
+Main pot 88500.00
+EZEROCK checks
+Trypz7 checks
+*** RIVER *** [Ad 3c Ks 8c] [Th]
+Main pot 88500.00
+EZEROCK checks
+Trypz7 bets 66375.00
+EZEROCK calls 66375.00
+*** SHOW DOWN ***
+Main pot 221250.00
+Trypz7 shows [Js 9s] (a high card, Ace high [Ad Ks Js Th 9s])
+EZEROCK shows [9h Kc] (a pair of Kings [Ks Kc Ad Th 9h])
+EZEROCK collected 221250.00 from main pot
+*** SUMMARY ***
+Total pot 221250.00
+Board [Ad 3c Ks 8c Th]
+Seat 1: Matt9999 folded on the Pre-Flop and did not bet
+Seat 2: mascamp folded on the Pre-Flop and did not bet
+Seat 3: ElmonoBichi folded on the Pre-Flop and did not bet
+Seat 4: Trypz7 (button) showed [Js 9s] and lost with a high card, Ace high [Ad Ks Js Th 9s]
+Seat 5: XixankiXaxanki (small blind) folded on the Pre-Flop
+Seat 6: EZEROCK (big blind) showed [9h Kc] and won 221250.00 with a pair of Kings [Ks Kc Ad Th 9h]
+Seat 7: grotle folded on the Pre-Flop and did not bet
+
+Game Hand #2801519024 - Tournament #35715185 - Holdem (No Limit) - Level 16 (6000.00/12000.00) - 2026/08/16 04:42:31 UTC
+Table '16' 8-max Seat #5 is the button
+Seat 1: Matt9999 (80700.00) is sitting out
+Seat 2: mascamp (333658.00)
+Seat 3: ElmonoBichi (146843.00)
+Seat 4: Trypz7 (844017.00)
+Seat 5: XixankiXaxanki (102694.00)
+Seat 6: EZEROCK (354019.00)
+Seat 7: grotle (375240.00)
+Matt9999 posts ante 1500.00
+mascamp posts ante 1500.00
+ElmonoBichi posts ante 1500.00
+Trypz7 posts ante 1500.00
+XixankiXaxanki posts ante 1500.00
+EZEROCK posts ante 1500.00
+grotle posts ante 1500.00
+EZEROCK posts the small blind 6000.00
+grotle posts the big blind 12000.00
+*** HOLE CARDS ***
+Main pot 10500.00
+Dealt to grotle [Tc 6h]
+Matt9999 folds
+mascamp folds
+ElmonoBichi folds
+Trypz7 folds
+XixankiXaxanki folds
+EZEROCK calls 6000.00
+grotle checks
+*** FLOP *** [7c 4h Ah]
+Main pot 34500.00
+EZEROCK checks
+grotle checks
+*** TURN *** [7c 4h Ah] [2c]
+Main pot 34500.00
+EZEROCK bets 17250.00
+grotle folds
+Uncalled bet (17250.00) returned to EZEROCK
+EZEROCK does not show
+*** SUMMARY ***
+Total pot 34500.00
+Board [7c 4h Ah 2c]
+Seat 1: Matt9999 folded on the Pre-Flop and did not bet
+Seat 2: mascamp folded on the Pre-Flop and did not bet
+Seat 3: ElmonoBichi folded on the Pre-Flop and did not bet
+Seat 4: Trypz7 folded on the Pre-Flop and did not bet
+Seat 5: XixankiXaxanki (button) folded on the Pre-Flop
+Seat 6: EZEROCK did not show and won 34500.00
+Seat 7: grotle (big blind) folded on the Turn
+
+Game Hand #2801519565 - Tournament #35715185 - Holdem (No Limit) - Level 16 (6000.00/12000.00) - 2026/08/16 04:43:34 UTC
+Table '16' 8-max Seat #6 is the button
+Seat 1: Matt9999 (79200.00) is sitting out
+Seat 2: mascamp (332158.00)
+Seat 3: ElmonoBichi (145343.00)
+Seat 4: Trypz7 (842517.00)
+Seat 5: XixankiXaxanki (101194.00)
+Seat 6: EZEROCK (375019.00)
+Seat 7: grotle (361740.00)
+Seat 8: CptBagels (224666.00)
+Matt9999 posts ante 1500.00
+mascamp posts ante 1500.00
+ElmonoBichi posts ante 1500.00
+Trypz7 posts ante 1500.00
+XixankiXaxanki posts ante 1500.00
+EZEROCK posts ante 1500.00
+grotle posts ante 1500.00
+CptBagels posts ante 1500.00
+grotle posts the small blind 6000.00
+CptBagels posts the big blind 12000.00
+*** HOLE CARDS ***
+Main pot 12000.00
+Dealt to grotle [Jd 5d]
+Matt9999 folds
+mascamp raises 24000.00 to 24000.00
+ElmonoBichi folds
+Trypz7 folds
+XixankiXaxanki folds
+EZEROCK calls 24000.00
+grotle folds
+CptBagels folds
+*** FLOP *** [4s 3d Qh]
+Main pot 78000.00
+mascamp checks
+EZEROCK bets 31740.00
+mascamp folds
+Uncalled bet (31740.00) returned to EZEROCK
+EZEROCK does not show
+*** SUMMARY ***
+Total pot 78000.00
+Board [4s 3d Qh]
+Seat 1: Matt9999 folded on the Pre-Flop and did not bet
+Seat 2: mascamp folded on the Flop
+Seat 3: ElmonoBichi folded on the Pre-Flop and did not bet
+Seat 4: Trypz7 folded on the Pre-Flop and did not bet
+Seat 5: XixankiXaxanki folded on the Pre-Flop and did not bet
+Seat 6: EZEROCK did not show and won 78000.00
+Seat 7: grotle (small blind) folded on the Pre-Flop
+Seat 8: CptBagels (big blind) folded on the Pre-Flop
+
+Game Hand #2801520040 - Tournament #35715185 - Holdem (No Limit) - Level 16 (6000.00/12000.00) - 2026/08/16 04:44:28 UTC
+Table '16' 8-max Seat #7 is the button
+Seat 1: Matt9999 (77700.00) is sitting out
+Seat 2: mascamp (306658.00)
+Seat 3: ElmonoBichi (143843.00)
+Seat 4: Trypz7 (841017.00)
+Seat 5: XixankiXaxanki (99694.00)
+Seat 6: EZEROCK (427519.00)
+Seat 7: grotle (354240.00)
+Seat 8: CptBagels (211166.00)
+Matt9999 posts ante 1500.00
+mascamp posts ante 1500.00
+ElmonoBichi posts ante 1500.00
+Trypz7 posts ante 1500.00
+XixankiXaxanki posts ante 1500.00
+EZEROCK posts ante 1500.00
+grotle posts ante 1500.00
+CptBagels posts ante 1500.00
+CptBagels posts the small blind 6000.00
+Matt9999 posts the big blind 12000.00
+*** HOLE CARDS ***
+Main pot 12000.00
+Dealt to grotle [Jh 3s]
+mascamp calls 12000.00
+ElmonoBichi raises 142343.00 to 142343.00 and is all-in
+Trypz7 folds
+XixankiXaxanki folds
+EZEROCK folds
+grotle folds
+CptBagels folds
+Matt9999 folds
+mascamp calls 130343.00
+*** FLOP *** [5s Qd 6h]
+Main pot 314686.00
+*** TURN *** [5s Qd 6h] [4s]
+Main pot 314686.00
+*** RIVER *** [5s Qd 6h 4s] [Kd]
+Main pot 314686.00
+*** SHOW DOWN ***
+Main pot 314686.00
+mascamp shows [4h 4d] (three of a kind, Set of Fours [4s 4h 4d Kd Qd])
+ElmonoBichi shows [8h 8s] (a pair of Eights [8s 8h Kd Qd 6h])
+mascamp collected 314686.00 from main pot
+*** SUMMARY ***
+Total pot 314686.00
+Board [5s Qd 6h 4s Kd]
+Seat 1: Matt9999 (big blind) folded on the Pre-Flop
+Seat 2: mascamp showed [4h 4d] and won 314686.00 with three of a kind, Set of Fours [4s 4h 4d Kd Qd]
+Seat 3: ElmonoBichi showed [8h 8s] and lost with a pair of Eights [8s 8h Kd Qd 6h]
+Seat 4: Trypz7 folded on the Pre-Flop and did not bet
+Seat 5: XixankiXaxanki folded on the Pre-Flop and did not bet
+Seat 6: EZEROCK folded on the Pre-Flop and did not bet
+Seat 7: grotle (button) folded on the Pre-Flop
+Seat 8: CptBagels (small blind) folded on the Pre-Flop
+
+Game Hand #2801520422 - Tournament #35715185 - Holdem (No Limit) - Level 16 (6000.00/12000.00) - 2026/08/16 04:45:11 UTC
+Table '16' 8-max Seat #8 is the button
+Seat 1: Matt9999 (64200.00) is sitting out
+Seat 2: mascamp (477501.00)
+Seat 4: Trypz7 (839517.00)
+Seat 5: XixankiXaxanki (98194.00)
+Seat 6: EZEROCK (426019.00)
+Seat 7: grotle (352740.00)
+Seat 8: CptBagels (203666.00)
+Matt9999 posts ante 1500.00
+mascamp posts ante 1500.00
+Trypz7 posts ante 1500.00
+XixankiXaxanki posts ante 1500.00
+EZEROCK posts ante 1500.00
+grotle posts ante 1500.00
+CptBagels posts ante 1500.00
+Matt9999 posts the small blind 6000.00
+mascamp posts the big blind 12000.00
+*** HOLE CARDS ***
+Main pot 10500.00
+Dealt to grotle [3h 7s]
+Trypz7 raises 24000.00 to 24000.00
+XixankiXaxanki folds
+EZEROCK folds
+grotle folds
+CptBagels folds
+Matt9999 folds
+mascamp calls 12000.00
+*** FLOP *** [Qh 2h Jh]
+Main pot 64500.00
+mascamp checks
+Trypz7 bets 64500.00
+mascamp folds
+Uncalled bet (64500.00) returned to Trypz7
+Trypz7 does not show
+*** SUMMARY ***
+Total pot 64500.00
+Board [Qh 2h Jh]
+Seat 1: Matt9999 (small blind) folded on the Pre-Flop
+Seat 2: mascamp (big blind) folded on the Flop
+Seat 4: Trypz7 did not show and won 64500.00
+Seat 5: XixankiXaxanki folded on the Pre-Flop and did not bet
+Seat 6: EZEROCK folded on the Pre-Flop and did not bet
+Seat 7: grotle folded on the Pre-Flop and did not bet
+Seat 8: CptBagels (button) folded on the Pre-Flop
+
+Game Hand #2801520662 - Tournament #35715185 - Holdem (No Limit) - Level 16 (6000.00/12000.00) - 2026/08/16 04:45:38 UTC
+Table '16' 8-max Seat #1 is the button
+Seat 1: Matt9999 (56700.00) is sitting out
+Seat 2: mascamp (452001.00)
+Seat 4: Trypz7 (878517.00)
+Seat 5: XixankiXaxanki (96694.00)
+Seat 6: EZEROCK (424519.00)
+Seat 7: grotle (351240.00)
+Seat 8: CptBagels (202166.00)
+Matt9999 posts ante 1500.00
+mascamp posts ante 1500.00
+Trypz7 posts ante 1500.00
+XixankiXaxanki posts ante 1500.00
+EZEROCK posts ante 1500.00
+grotle posts ante 1500.00
+CptBagels posts ante 1500.00
+mascamp posts the small blind 6000.00
+Trypz7 posts the big blind 12000.00
+*** HOLE CARDS ***
+Main pot 10500.00
+Dealt to grotle [Kd 8s]
+XixankiXaxanki folds
+EZEROCK raises 26400.00 to 26400.00
+grotle folds
+CptBagels folds
+Matt9999 folds
+mascamp folds
+Trypz7 calls 14400.00
+*** FLOP *** [4s 3h 7d]
+Main pot 69300.00
+Trypz7 checks
+EZEROCK checks
+*** TURN *** [4s 3h 7d] [9h]
+Main pot 69300.00
+Trypz7 bets 12000.00
+EZEROCK calls 12000.00
+*** RIVER *** [4s 3h 7d 9h] [4c]
+Main pot 93300.00
+Trypz7 bets 23325.00
+EZEROCK folds
+Uncalled bet (23325.00) returned to Trypz7
+Trypz7 does not show
+*** SUMMARY ***
+Total pot 93300.00
+Board [4s 3h 7d 9h 4c]
+Seat 1: Matt9999 (button) folded on the Pre-Flop
+Seat 2: mascamp (small blind) folded on the Pre-Flop
+Seat 4: Trypz7 did not show and won 93300.00
+Seat 5: XixankiXaxanki folded on the Pre-Flop and did not bet
+Seat 6: EZEROCK folded on the River
+Seat 7: grotle folded on the Pre-Flop and did not bet
+Seat 8: CptBagels folded on the Pre-Flop and did not bet
+
+Game Hand #2801521367 - Tournament #35715185 - Holdem (No Limit) - Level 17 (8000.00/16000.00) - 2026/08/16 04:46:57 UTC
+Table '16' 8-max Seat #2 is the button
+Seat 1: Matt9999 (55200.00) is sitting out
+Seat 2: mascamp (444501.00)
+Seat 3: Paciocco will be allowed to play after the button
+Seat 4: Trypz7 (931917.00)
+Seat 5: XixankiXaxanki (95194.00)
+Seat 6: EZEROCK (384619.00)
+Seat 7: grotle (349740.00)
+Seat 8: CptBagels (200666.00)
+Matt9999 posts ante 2000.00
+mascamp posts ante 2000.00
+Trypz7 posts ante 2000.00
+XixankiXaxanki posts ante 2000.00
+EZEROCK posts ante 2000.00
+grotle posts ante 2000.00
+CptBagels posts ante 2000.00
+Trypz7 posts the small blind 8000.00
+XixankiXaxanki posts the big blind 16000.00
+*** HOLE CARDS ***
+Main pot 14000.00
+Dealt to grotle [7h 3d]
+EZEROCK raises 35200.00 to 35200.00
+grotle folds
+CptBagels folds
+Matt9999 folds
+mascamp folds
+Trypz7 folds
+XixankiXaxanki raises 77194.00 to 93194.00 and is all-in
+EZEROCK calls 57994.00
+*** FLOP *** [6d 5h 7c]
+Main pot 208388.00
+*** TURN *** [6d 5h 7c] [Qc]
+Main pot 208388.00
+*** RIVER *** [6d 5h 7c Qc] [9c]
+Main pot 208388.00
+*** SHOW DOWN ***
+Main pot 208388.00
+XixankiXaxanki shows [Qh 8h] (a straight, Nine high [9c 8h 7c 6d 5h])
+EZEROCK shows [Qs Jc] (a pair of Queens [Qs Qc Jc 9c 7c])
+XixankiXaxanki collected 208388.00 from main pot
+*** SUMMARY ***
+Total pot 208388.00
+Board [6d 5h 7c Qc 9c]
+Seat 1: Matt9999 folded on the Pre-Flop and did not bet
+Seat 2: mascamp (button) folded on the Pre-Flop
+Seat 4: Trypz7 (small blind) folded on the Pre-Flop
+Seat 5: XixankiXaxanki (big blind) showed [Qh 8h] and won 208388.00 with a straight, Nine high [9c 8h 7c 6d 5h]
+Seat 6: EZEROCK showed [Qs Jc] and lost with a pair of Queens [Qs Qc Jc 9c 7c]
+Seat 7: grotle folded on the Pre-Flop and did not bet
+Seat 8: CptBagels folded on the Pre-Flop and did not bet
+
+Game Hand #2801521685 - Tournament #35715185 - Holdem (No Limit) - Level 17 (8000.00/16000.00) - 2026/08/16 04:47:31 UTC
+Table '16' 8-max Seat #4 is the button
+Seat 1: Matt9999 (53200.00) is sitting out
+Seat 2: mascamp (442501.00)
+Seat 3: Paciocco (1193814.00)
+Seat 4: Trypz7 (921917.00)
+Seat 5: XixankiXaxanki (208388.00)
+Seat 6: EZEROCK (289425.00)
+Seat 7: grotle (347740.00)
+Seat 8: CptBagels (198666.00)
+Matt9999 posts ante 2000.00
+mascamp posts ante 2000.00
+Paciocco posts ante 2000.00
+Trypz7 posts ante 2000.00
+XixankiXaxanki posts ante 2000.00
+EZEROCK posts ante 2000.00
+grotle posts ante 2000.00
+CptBagels posts ante 2000.00
+XixankiXaxanki posts the small blind 8000.00
+EZEROCK posts the big blind 16000.00
+*** HOLE CARDS ***
+Main pot 16000.00
+Dealt to grotle [3d 8d]
+grotle folds
+CptBagels folds
+Matt9999 folds
+mascamp folds
+Paciocco folds
+Trypz7 raises 32000.00 to 32000.00
+XixankiXaxanki raises 198388.00 to 206388.00 and is all-in
+EZEROCK folds
+Trypz7 calls 174388.00
+*** FLOP *** [4c 4d Kc]
+Main pot 444776.00
+*** TURN *** [4c 4d Kc] [Qh]
+Main pot 444776.00
+*** RIVER *** [4c 4d Kc Qh] [3c]
+Main pot 444776.00
+*** SHOW DOWN ***
+Main pot 444776.00
+Trypz7 shows [Ad Ks] (two pair, Kings and Fours [Ks Kc 4d 4c Ad])
+XixankiXaxanki shows [Ts As] (a pair of Fours [4d 4c As Kc Qh])
+Trypz7 collected 444776.00 from main pot
+*** SUMMARY ***
+Total pot 444776.00
+Board [4c 4d Kc Qh 3c]
+Seat 1: Matt9999 folded on the Pre-Flop and did not bet
+Seat 2: mascamp folded on the Pre-Flop and did not bet
+Seat 3: Paciocco folded on the Pre-Flop and did not bet
+Seat 4: Trypz7 (button) showed [Ad Ks] and won 444776.00 with two pair, Kings and Fours [Ks Kc 4d 4c Ad]
+Seat 5: XixankiXaxanki (small blind) showed [Ts As] and lost with a pair of Fours [4d 4c As Kc Qh]
+Seat 6: EZEROCK (big blind) folded on the Pre-Flop
+Seat 7: grotle folded on the Pre-Flop and did not bet
+Seat 8: CptBagels folded on the Pre-Flop and did not bet
+
+Game Hand #2801522109 - Tournament #35715185 - Holdem (No Limit) - Level 17 (8000.00/16000.00) - 2026/08/16 04:48:21 UTC
+Table '16' 8-max Seat #5 is the button
+Seat 1: Matt9999 (51200.00) is sitting out
+Seat 2: mascamp (440501.00)
+Seat 3: Paciocco (1191814.00)
+Seat 4: Trypz7 (1158305.00)
+Seat 6: EZEROCK (271425.00)
+Seat 7: grotle (345740.00)
+Seat 8: CptBagels (196666.00)
+Matt9999 posts ante 2000.00
+mascamp posts ante 2000.00
+Paciocco posts ante 2000.00
+Trypz7 posts ante 2000.00
+EZEROCK posts ante 2000.00
+grotle posts ante 2000.00
+CptBagels posts ante 2000.00
+EZEROCK posts the small blind 8000.00
+grotle posts the big blind 16000.00
+*** HOLE CARDS ***
+Main pot 14000.00
+Dealt to grotle [4s Ac]
+CptBagels folds
+Matt9999 folds
+mascamp folds
+Paciocco raises 44640.00 to 44640.00
+Trypz7 calls 44640.00
+EZEROCK calls 36640.00
+grotle calls 28640.00
+*** FLOP *** [8s 5d 8h]
+Main pot 192560.00
+EZEROCK checks
+grotle checks
+Paciocco bets 106560.00
+Trypz7 folds
+EZEROCK folds
+grotle folds
+Uncalled bet (106560.00) returned to Paciocco
+Paciocco does not show
+*** SUMMARY ***
+Total pot 192560.00
+Board [8s 5d 8h]
+Seat 1: Matt9999 folded on the Pre-Flop and did not bet
+Seat 2: mascamp folded on the Pre-Flop and did not bet
+Seat 3: Paciocco did not show and won 192560.00
+Seat 4: Trypz7 folded on the Flop
+Seat 6: EZEROCK (small blind) folded on the Flop
+Seat 7: grotle (big blind) folded on the Flop
+Seat 8: CptBagels folded on the Pre-Flop and did not bet
+
+Game Hand #2801522761 - Tournament #35715185 - Holdem (No Limit) - Level 17 (8000.00/16000.00) - 2026/08/16 04:49:31 UTC
+Table '16' 8-max Seat #6 is the button
+Seat 1: Matt9999 (49200.00) is sitting out
+Seat 2: mascamp (438501.00)
+Seat 3: Paciocco (1337734.00)
+Seat 4: Trypz7 (1111665.00)
+Seat 6: EZEROCK (224785.00)
+Seat 7: grotle (299100.00)
+Seat 8: CptBagels (194666.00)
+Matt9999 posts ante 2000.00
+mascamp posts ante 2000.00
+Paciocco posts ante 2000.00
+Trypz7 posts ante 2000.00
+EZEROCK posts ante 2000.00
+grotle posts ante 2000.00
+CptBagels posts ante 2000.00
+grotle posts the small blind 8000.00
+CptBagels posts the big blind 16000.00
+*** HOLE CARDS ***
+Main pot 14000.00
+Dealt to grotle [2d Js]
+Matt9999 folds
+mascamp folds
+Paciocco raises 44640.00 to 44640.00
+Trypz7 folds
+EZEROCK folds
+grotle folds
+CptBagels folds
+Uncalled bet (28640.00) returned to Paciocco
+Paciocco does not show
+*** SUMMARY ***
+Total pot 54000.00
+Seat 1: Matt9999 folded on the Pre-Flop and did not bet
+Seat 2: mascamp folded on the Pre-Flop and did not bet
+Seat 3: Paciocco did not show and won 54000.00
+Seat 4: Trypz7 folded on the Pre-Flop and did not bet
+Seat 6: EZEROCK (button) folded on the Pre-Flop
+Seat 7: grotle (small blind) folded on the Pre-Flop
+Seat 8: CptBagels (big blind) folded on the Pre-Flop
+
+Game Hand #2801523102 - Tournament #35715185 - Holdem (No Limit) - Level 17 (8000.00/16000.00) - 2026/08/16 04:50:08 UTC
+Table '16' 8-max Seat #7 is the button
+Seat 1: Matt9999 (47200.00) is sitting out
+Seat 2: mascamp (436501.00)
+Seat 3: Paciocco (1373734.00)
+Seat 4: Trypz7 (1109665.00)
+Seat 6: EZEROCK (222785.00)
+Seat 7: grotle (289100.00)
+Seat 8: CptBagels (176666.00)
+Matt9999 posts ante 2000.00
+mascamp posts ante 2000.00
+Paciocco posts ante 2000.00
+Trypz7 posts ante 2000.00
+EZEROCK posts ante 2000.00
+grotle posts ante 2000.00
+CptBagels posts ante 2000.00
+CptBagels posts the small blind 8000.00
+Matt9999 posts the big blind 16000.00
+*** HOLE CARDS ***
+Main pot 14000.00
+Dealt to grotle [3s Ac]
+mascamp folds
+Paciocco folds
+Trypz7 raises 43000.00 to 43000.00
+EZEROCK calls 43000.00
+grotle folds
+CptBagels raises 166666.00 to 174666.00 and is all-in
+Matt9999 folds
+Trypz7 calls 131666.00
+EZEROCK folds
+*** FLOP *** [Kh 2h 9s]
+Main pot 422332.00
+*** TURN *** [Kh 2h 9s] [Js]
+Main pot 422332.00
+*** RIVER *** [Kh 2h 9s Js] [5d]
+Main pot 422332.00
+*** SHOW DOWN ***
+Main pot 422332.00
+Trypz7 shows [9h 8h] (a pair of Nines [9s 9h Kh Js 8h])
+CptBagels shows [Td Tc] (a pair of Tens [Td Tc Kh Js 9s])
+CptBagels collected 422332.00 from main pot
+*** SUMMARY ***
+Total pot 422332.00
+Board [Kh 2h 9s Js 5d]
+Seat 1: Matt9999 (big blind) folded on the Pre-Flop
+Seat 2: mascamp folded on the Pre-Flop and did not bet
+Seat 3: Paciocco folded on the Pre-Flop and did not bet
+Seat 4: Trypz7 showed [9h 8h] and lost with a pair of Nines [9s 9h Kh Js 8h]
+Seat 6: EZEROCK folded on the Pre-Flop and did not bet
+Seat 7: grotle (button) folded on the Pre-Flop
+Seat 8: CptBagels (small blind) showed [Td Tc] and won 422332.00 with a pair of Tens [Td Tc Kh Js 9s]
+
+Game Hand #2801523664 - Tournament #35715185 - Holdem (No Limit) - Level 17 (8000.00/16000.00) - 2026/08/16 04:51:10 UTC
+Table '16' 8-max Seat #8 is the button
+Seat 1: Matt9999 (29200.00) is sitting out
+Seat 2: mascamp (434501.00)
+Seat 3: Paciocco (1371734.00)
+Seat 4: Trypz7 (932999.00)
+Seat 6: EZEROCK (177785.00)
+Seat 7: grotle (287100.00)
+Seat 8: CptBagels (422332.00)
+Matt9999 posts ante 2000.00
+mascamp posts ante 2000.00
+Paciocco posts ante 2000.00
+Trypz7 posts ante 2000.00
+EZEROCK posts ante 2000.00
+grotle posts ante 2000.00
+CptBagels posts ante 2000.00
+Matt9999 posts the small blind 8000.00
+mascamp posts the big blind 16000.00
+*** HOLE CARDS ***
+Main pot 14000.00
+Dealt to grotle [2c Ad]
+Paciocco raises 44640.00 to 44640.00
+Trypz7 folds
+EZEROCK folds
+grotle folds
+CptBagels folds
+Matt9999 folds
+mascamp calls 28640.00
+*** FLOP *** [7s 3d 3h]
+Main pot 111280.00
+mascamp checks
+Paciocco bets 73760.00
+mascamp folds
+Uncalled bet (73760.00) returned to Paciocco
+Paciocco does not show
+*** SUMMARY ***
+Total pot 111280.00
+Board [7s 3d 3h]
+Seat 1: Matt9999 (small blind) folded on the Pre-Flop
+Seat 2: mascamp (big blind) folded on the Flop
+Seat 3: Paciocco did not show and won 111280.00
+Seat 4: Trypz7 folded on the Pre-Flop and did not bet
+Seat 6: EZEROCK folded on the Pre-Flop and did not bet
+Seat 7: grotle folded on the Pre-Flop and did not bet
+Seat 8: CptBagels (button) folded on the Pre-Flop
+
+Game Hand #2801524088 - Tournament #35715185 - Holdem (No Limit) - Level 17 (8000.00/16000.00) - 2026/08/16 04:51:59 UTC
+Table '16' 8-max Seat #1 is the button
+Seat 1: Matt9999 (19200.00) is sitting out
+Seat 2: mascamp (387861.00)
+Seat 3: Paciocco (1436374.00)
+Seat 4: Trypz7 (930999.00)
+Seat 6: EZEROCK (175785.00)
+Seat 7: grotle (285100.00)
+Seat 8: CptBagels (420332.00)
+Matt9999 posts ante 2000.00
+mascamp posts ante 2000.00
+Paciocco posts ante 2000.00
+Trypz7 posts ante 2000.00
+EZEROCK posts ante 2000.00
+grotle posts ante 2000.00
+CptBagels posts ante 2000.00
+mascamp posts the small blind 8000.00
+Paciocco posts the big blind 16000.00
+*** HOLE CARDS ***
+Main pot 14000.00
+Dealt to grotle [2c 3c]
+Trypz7 folds
+EZEROCK raises 173785.00 to 173785.00 and is all-in
+grotle folds
+CptBagels folds
+Matt9999 folds
+mascamp folds
+Paciocco calls 157785.00
+*** FLOP *** [8c 9h Kd]
+Main pot 369570.00
+*** TURN *** [8c 9h Kd] [8s]
+Main pot 369570.00
+*** RIVER *** [8c 9h Kd 8s] [Th]
+Main pot 369570.00
+*** SHOW DOWN ***
+Main pot 369570.00
+Paciocco shows [Ad Qs] (a pair of Eights [8s 8c Ad Kd Qs])
+EZEROCK shows [Qd Jh] (a straight, King high [Kd Qd Jh Th 9h])
+EZEROCK collected 369570.00 from main pot
+*** SUMMARY ***
+Total pot 369570.00
+Board [8c 9h Kd 8s Th]
+Seat 1: Matt9999 (button) folded on the Pre-Flop
+Seat 2: mascamp (small blind) folded on the Pre-Flop
+Seat 3: Paciocco (big blind) showed [Ad Qs] and lost with a pair of Eights [8s 8c Ad Kd Qs]
+Seat 4: Trypz7 folded on the Pre-Flop and did not bet
+Seat 6: EZEROCK showed [Qd Jh] and won 369570.00 with a straight, King high [Kd Qd Jh Th 9h]
+Seat 7: grotle folded on the Pre-Flop and did not bet
+Seat 8: CptBagels folded on the Pre-Flop and did not bet
+
+Game Hand #2801524311 - Tournament #35715185 - Holdem (No Limit) - Level 17 (8000.00/16000.00) - 2026/08/16 04:52:26 UTC
+Table '16' 8-max Seat #2 is the button
+Seat 1: Matt9999 (17200.00) is sitting out
+Seat 2: mascamp (377861.00)
+Seat 3: Paciocco (1260589.00)
+Seat 4: Trypz7 (928999.00)
+Seat 5: Dinara1993 (198044.00)
+Seat 6: EZEROCK (369570.00)
+Seat 7: grotle (283100.00)
+Seat 8: CptBagels (418332.00)
+Matt9999 posts ante 2000.00
+mascamp posts ante 2000.00
+Paciocco posts ante 2000.00
+Trypz7 posts ante 2000.00
+Dinara1993 posts ante 2000.00
+EZEROCK posts ante 2000.00
+grotle posts ante 2000.00
+CptBagels posts ante 2000.00
+Paciocco posts the small blind 8000.00
+Trypz7 posts the big blind 16000.00
+*** HOLE CARDS ***
+Main pot 16000.00
+Dealt to grotle [Kd 4s]
+Dinara1993 folds
+EZEROCK folds
+grotle folds
+CptBagels folds
+Matt9999 folds
+mascamp folds
+Paciocco calls 8000.00
+Trypz7 checks
+*** FLOP *** [6c Ad Tc]
+Main pot 48000.00
+Paciocco bets 23040.00
+Trypz7 calls 23040.00
+*** TURN *** [6c Ad Tc] [7h]
+Main pot 94080.00
+Paciocco bets 65760.00
+Trypz7 calls 65760.00
+*** RIVER *** [6c Ad Tc 7h] [Jh]
+Main pot 225600.00
+Paciocco bets 169200.00
+Trypz7 raises 822199.00 to 822199.00 and is all-in
+Paciocco folds
+Uncalled bet (652999.00) returned to Trypz7
+Trypz7 shows [4c 5c]
+*** SUMMARY ***
+Total pot 564000.00
+Board [6c Ad Tc 7h Jh]
+Seat 1: Matt9999 folded on the Pre-Flop and did not bet
+Seat 2: mascamp (button) folded on the Pre-Flop
+Seat 3: Paciocco (small blind) folded on the River
+Seat 4: Trypz7 (big blind) showed [4c 5c] and won 564000.00
+Seat 5: Dinara1993 folded on the Pre-Flop and did not bet
+Seat 6: EZEROCK folded on the Pre-Flop and did not bet
+Seat 7: grotle folded on the Pre-Flop and did not bet
+Seat 8: CptBagels folded on the Pre-Flop and did not bet
+
+Game Hand #2801524881 - Tournament #35715185 - Holdem (No Limit) - Level 18 (10000.00/20000.00) - 2026/08/16 04:53:29 UTC
+Table '16' 8-max Seat #3 is the button
+Seat 1: Matt9999 (15200.00) is sitting out
+Seat 2: mascamp (375861.00)
+Seat 3: Paciocco (984589.00)
+Seat 4: Trypz7 (1216999.00)
+Seat 5: Dinara1993 (196044.00)
+Seat 6: EZEROCK (367570.00)
+Seat 7: grotle (281100.00)
+Seat 8: CptBagels (416332.00)
+Matt9999 posts ante 2500.00
+mascamp posts ante 2500.00
+Paciocco posts ante 2500.00
+Trypz7 posts ante 2500.00
+Dinara1993 posts ante 2500.00
+EZEROCK posts ante 2500.00
+grotle posts ante 2500.00
+CptBagels posts ante 2500.00
+Trypz7 posts the small blind 10000.00
+Dinara1993 posts the big blind 20000.00
+*** HOLE CARDS ***
+Main pot 20000.00
+Dealt to grotle [3c Ad]
+EZEROCK folds
+grotle folds
+CptBagels folds
+Matt9999 folds
+mascamp folds
+Paciocco folds
+Trypz7 raises 70000.00 to 80000.00
+Dinara1993 folds
+Uncalled bet (60000.00) returned to Trypz7
+Trypz7 does not show
+*** SUMMARY ***
+Total pot 60000.00
+Seat 1: Matt9999 folded on the Pre-Flop and did not bet
+Seat 2: mascamp folded on the Pre-Flop and did not bet
+Seat 3: Paciocco (button) folded on the Pre-Flop
+Seat 4: Trypz7 did not show and won 60000.00
+Seat 5: Dinara1993 (big blind) folded on the Pre-Flop
+Seat 6: EZEROCK folded on the Pre-Flop and did not bet
+Seat 7: grotle folded on the Pre-Flop and did not bet
+Seat 8: CptBagels folded on the Pre-Flop and did not bet
+
+Game Hand #2801525174 - Tournament #35715185 - Holdem (No Limit) - Level 18 (10000.00/20000.00) - 2026/08/16 04:54:01 UTC
+Table '16' 8-max Seat #4 is the button
+Seat 1: Matt9999 (12700.00) is sitting out
+Seat 2: mascamp (373361.00)
+Seat 3: Paciocco (982089.00)
+Seat 4: Trypz7 (1254499.00)
+Seat 5: Dinara1993 (173544.00)
+Seat 6: EZEROCK (365070.00)
+Seat 7: grotle (278600.00)
+Seat 8: CptBagels (413832.00)
+Matt9999 posts ante 2500.00
+mascamp posts ante 2500.00
+Paciocco posts ante 2500.00
+Trypz7 posts ante 2500.00
+Dinara1993 posts ante 2500.00
+EZEROCK posts ante 2500.00
+grotle posts ante 2500.00
+CptBagels posts ante 2500.00
+Dinara1993 posts the small blind 10000.00
+EZEROCK posts the big blind 20000.00
+*** HOLE CARDS ***
+Main pot 20000.00
+Dealt to grotle [2h 8h]
+grotle folds
+CptBagels folds
+Matt9999 folds
+mascamp calls 20000.00
+Paciocco raises 68800.00 to 68800.00
+Trypz7 folds
+Dinara1993 folds
+EZEROCK folds
+mascamp calls 48800.00
+*** FLOP *** [Ad 2d 2c]
+Main pot 187600.00
+mascamp checks
+Paciocco bets 82200.00
+mascamp folds
+Uncalled bet (82200.00) returned to Paciocco
+Paciocco does not show
+*** SUMMARY ***
+Total pot 187600.00
+Board [Ad 2d 2c]
+Seat 1: Matt9999 folded on the Pre-Flop and did not bet
+Seat 2: mascamp folded on the Flop
+Seat 3: Paciocco did not show and won 187600.00
+Seat 4: Trypz7 (button) folded on the Pre-Flop
+Seat 5: Dinara1993 (small blind) folded on the Pre-Flop
+Seat 6: EZEROCK (big blind) folded on the Pre-Flop
+Seat 7: grotle folded on the Pre-Flop and did not bet
+Seat 8: CptBagels folded on the Pre-Flop and did not bet
+
+Game Hand #2801525588 - Tournament #35715185 - Holdem (No Limit) - Level 18 (10000.00/20000.00) - 2026/08/16 04:54:47 UTC
+Table '16' 8-max Seat #5 is the button
+Seat 1: Matt9999 (10200.00) is sitting out
+Seat 2: mascamp (302061.00)
+Seat 3: Paciocco (1098389.00)
+Seat 4: Trypz7 (1251999.00)
+Seat 5: Dinara1993 (161044.00)
+Seat 6: EZEROCK (342570.00)
+Seat 7: grotle (276100.00)
+Seat 8: CptBagels (411332.00)
+Matt9999 posts ante 2500.00
+mascamp posts ante 2500.00
+Paciocco posts ante 2500.00
+Trypz7 posts ante 2500.00
+Dinara1993 posts ante 2500.00
+EZEROCK posts ante 2500.00
+grotle posts ante 2500.00
+CptBagels posts ante 2500.00
+EZEROCK posts the small blind 10000.00
+grotle posts the big blind 20000.00
+*** HOLE CARDS ***
+Main pot 20000.00
+Dealt to grotle [3d 6c]
+CptBagels folds
+Matt9999 folds
+mascamp calls 20000.00
+Paciocco raises 68800.00 to 68800.00
+Trypz7 folds
+Dinara1993 folds
+EZEROCK calls 58800.00
+grotle folds
+mascamp calls 48800.00
+*** FLOP *** [2c 5h 8h]
+Main pot 246400.00
+EZEROCK checks
+mascamp checks
+Paciocco bets 276400.00
+EZEROCK folds
+mascamp calls 230761.00 and is all-in
+Uncalled bet (45639.00) returned to Paciocco
+*** TURN *** [2c 5h 8h] [Js]
+Main pot 707922.00
+*** RIVER *** [2c 5h 8h Js] [Jc]
+Main pot 707922.00
+*** SHOW DOWN ***
+Main pot 707922.00
+mascamp shows [7s 6s] (a pair of Jacks [Js Jc 8h 7s 6s])
+Paciocco shows [As Qh] (a pair of Jacks [Js Jc As Qh 8h])
+Paciocco collected 707922.00 from main pot
+*** SUMMARY ***
+Total pot 707922.00
+Board [2c 5h 8h Js Jc]
+Seat 1: Matt9999 folded on the Pre-Flop and did not bet
+Seat 2: mascamp showed [7s 6s] and lost with a pair of Jacks [Js Jc 8h 7s 6s]
+Seat 3: Paciocco showed [As Qh] and won 707922.00 with a pair of Jacks [Js Jc As Qh 8h] with the kicker Ace
+Seat 4: Trypz7 folded on the Pre-Flop and did not bet
+Seat 5: Dinara1993 (button) folded on the Pre-Flop
+Seat 6: EZEROCK (small blind) folded on the Flop
+Seat 7: grotle (big blind) folded on the Pre-Flop
+Seat 8: CptBagels folded on the Pre-Flop and did not bet
+

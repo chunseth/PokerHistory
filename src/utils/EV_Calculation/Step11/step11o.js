@@ -34,8 +34,8 @@ function calculateNashEquilibriumGTOResponses(
     const potSize = potOdds.potSize || 100;
     const betToPotRatio = betSize / potSize;
     
-    // Get base GTO frequencies based on bet sizing
-    const baseGTOResponses = getBaseGTOResponses(betToPotRatio, street);
+    // Get base GTO frequencies based on bet sizing, board texture, and position
+    const baseGTOResponses = getBaseGTOResponses(betToPotRatio, street, boardTexture, position);
     
     // Apply position-based GTO adjustments
     const positionGTOResponses = applyPositionGTOAdjustments(
@@ -58,11 +58,15 @@ function calculateNashEquilibriumGTOResponses(
         betToPotRatio
     );
     
-    // Apply pot odds GTO adjustments
+    // Get range strength for pot odds adjustments (if available from step 11c)
+    const rangeStrength = boardTexture.rangeStrength || {};
+    
+    // Apply pot odds GTO adjustments with range distribution
     const potOddsGTOResponses = applyPotOddsGTOAdjustments(
         stackGTOResponses,
         potOdds,
-        street
+        street,
+        rangeStrength
     );
     
     // Calculate Nash equilibrium validation
@@ -130,98 +134,178 @@ function determineStreet(action, hand) {
 }
 
 /**
- * Get base GTO responses based on bet sizing and street
+ * Get base GTO responses based on bet sizing, board texture, position, and street
+ * Uses interaction matrices for more accurate frequencies
  */
-function getBaseGTOResponses(betToPotRatio, street) {
-    // GTO-inspired base frequencies
-    let baseResponses = {
-        fold: 0.5,
-        call: 0.4,
-        raise: 0.1
-    };
-    
-    // Adjust based on bet sizing
-    if (betToPotRatio <= 0.33) {
-        // Small bet (33% pot or less)
-        baseResponses = { fold: 0.3, call: 0.6, raise: 0.1 };
-    } else if (betToPotRatio <= 0.66) {
-        // Medium bet (33-66% pot)
-        baseResponses = { fold: 0.5, call: 0.4, raise: 0.1 };
-    } else if (betToPotRatio <= 1.0) {
-        // Large bet (66-100% pot)
-        baseResponses = { fold: 0.7, call: 0.25, raise: 0.05 };
-    } else {
-        // Overbet (100%+ pot)
-        baseResponses = { fold: 0.8, call: 0.15, raise: 0.05 };
-    }
-    
-    // Adjust based on street
-    if (street === 'flop') {
-        // More calling on flop due to draws
-        baseResponses.call += 0.1;
-        baseResponses.fold -= 0.1;
-    } else if (street === 'river') {
-        // More polarized on river
-        baseResponses.fold += 0.1;
-        baseResponses.call -= 0.1;
-    }
+function getBaseGTOResponses(betToPotRatio, street, boardTexture = {}, position = {}) {
+    // Get base frequencies from interaction matrix
+    const baseResponses = getBetSizingBoardTexturePositionMatrix(
+        betToPotRatio,
+        boardTexture,
+        position,
+        street
+    );
     
     return baseResponses;
 }
 
 /**
+ * Bet sizing × board texture × position interaction matrix
+ * Provides more accurate GTO frequencies based on all three factors
+ */
+function getBetSizingBoardTexturePositionMatrix(betToPotRatio, boardTexture, position, street) {
+    // Determine bet sizing category
+    let betSizeCategory = 'medium';
+    if (betToPotRatio <= 0.33) betSizeCategory = 'small';
+    else if (betToPotRatio <= 0.66) betSizeCategory = 'medium';
+    else if (betToPotRatio <= 1.0) betSizeCategory = 'large';
+    else betSizeCategory = 'overbet';
+    
+    // Determine board texture category
+    const texture = boardTexture.texture || 'dry';
+    const isWet = texture === 'wet' || boardTexture.isWet;
+    const isDry = texture === 'dry' || (!isWet && !boardTexture.isConnected);
+    const isConnected = texture === 'connected' || boardTexture.isConnected;
+    const isPaired = texture === 'paired' || boardTexture.isPaired;
+    
+    // Determine position
+    const isIP = position.isInPosition || false;
+    const isBlindVsBlind = position.isBlindVsBlind || false;
+    
+    // Base matrix: [betSize][texture][position][street]
+    // Format: { fold, call, raise }
+    const matrix = {
+        small: {
+            wet: {
+                IP: { flop: { fold: 0.25, call: 0.65, raise: 0.10 }, turn: { fold: 0.30, call: 0.60, raise: 0.10 }, river: { fold: 0.35, call: 0.55, raise: 0.10 } },
+                OOP: { flop: { fold: 0.30, call: 0.60, raise: 0.10 }, turn: { fold: 0.35, call: 0.55, raise: 0.10 }, river: { fold: 0.40, call: 0.50, raise: 0.10 } },
+                BvB: { flop: { fold: 0.20, call: 0.65, raise: 0.15 }, turn: { fold: 0.25, call: 0.60, raise: 0.15 }, river: { fold: 0.30, call: 0.55, raise: 0.15 } }
+            },
+            dry: {
+                IP: { flop: { fold: 0.35, call: 0.55, raise: 0.10 }, turn: { fold: 0.40, call: 0.50, raise: 0.10 }, river: { fold: 0.45, call: 0.45, raise: 0.10 } },
+                OOP: { flop: { fold: 0.40, call: 0.50, raise: 0.10 }, turn: { fold: 0.45, call: 0.45, raise: 0.10 }, river: { fold: 0.50, call: 0.40, raise: 0.10 } },
+                BvB: { flop: { fold: 0.30, call: 0.55, raise: 0.15 }, turn: { fold: 0.35, call: 0.50, raise: 0.15 }, river: { fold: 0.40, call: 0.45, raise: 0.15 } }
+            },
+            connected: {
+                IP: { flop: { fold: 0.30, call: 0.60, raise: 0.10 }, turn: { fold: 0.35, call: 0.55, raise: 0.10 }, river: { fold: 0.40, call: 0.50, raise: 0.10 } },
+                OOP: { flop: { fold: 0.35, call: 0.55, raise: 0.10 }, turn: { fold: 0.40, call: 0.50, raise: 0.10 }, river: { fold: 0.45, call: 0.45, raise: 0.10 } },
+                BvB: { flop: { fold: 0.25, call: 0.60, raise: 0.15 }, turn: { fold: 0.30, call: 0.55, raise: 0.15 }, river: { fold: 0.35, call: 0.50, raise: 0.15 } }
+            },
+            paired: {
+                IP: { flop: { fold: 0.40, call: 0.50, raise: 0.10 }, turn: { fold: 0.45, call: 0.45, raise: 0.10 }, river: { fold: 0.50, call: 0.40, raise: 0.10 } },
+                OOP: { flop: { fold: 0.45, call: 0.45, raise: 0.10 }, turn: { fold: 0.50, call: 0.40, raise: 0.10 }, river: { fold: 0.55, call: 0.35, raise: 0.10 } },
+                BvB: { flop: { fold: 0.35, call: 0.50, raise: 0.15 }, turn: { fold: 0.40, call: 0.45, raise: 0.15 }, river: { fold: 0.45, call: 0.40, raise: 0.15 } }
+            }
+        },
+        medium: {
+            wet: {
+                IP: { flop: { fold: 0.45, call: 0.45, raise: 0.10 }, turn: { fold: 0.50, call: 0.40, raise: 0.10 }, river: { fold: 0.55, call: 0.35, raise: 0.10 } },
+                OOP: { flop: { fold: 0.50, call: 0.40, raise: 0.10 }, turn: { fold: 0.55, call: 0.35, raise: 0.10 }, river: { fold: 0.60, call: 0.30, raise: 0.10 } },
+                BvB: { flop: { fold: 0.40, call: 0.45, raise: 0.15 }, turn: { fold: 0.45, call: 0.40, raise: 0.15 }, river: { fold: 0.50, call: 0.35, raise: 0.15 } }
+            },
+            dry: {
+                IP: { flop: { fold: 0.50, call: 0.40, raise: 0.10 }, turn: { fold: 0.55, call: 0.35, raise: 0.10 }, river: { fold: 0.60, call: 0.30, raise: 0.10 } },
+                OOP: { flop: { fold: 0.55, call: 0.35, raise: 0.10 }, turn: { fold: 0.60, call: 0.30, raise: 0.10 }, river: { fold: 0.65, call: 0.25, raise: 0.10 } },
+                BvB: { flop: { fold: 0.45, call: 0.40, raise: 0.15 }, turn: { fold: 0.50, call: 0.35, raise: 0.15 }, river: { fold: 0.55, call: 0.30, raise: 0.15 } }
+            },
+            connected: {
+                IP: { flop: { fold: 0.48, call: 0.42, raise: 0.10 }, turn: { fold: 0.53, call: 0.37, raise: 0.10 }, river: { fold: 0.58, call: 0.32, raise: 0.10 } },
+                OOP: { flop: { fold: 0.53, call: 0.37, raise: 0.10 }, turn: { fold: 0.58, call: 0.32, raise: 0.10 }, river: { fold: 0.63, call: 0.27, raise: 0.10 } },
+                BvB: { flop: { fold: 0.43, call: 0.42, raise: 0.15 }, turn: { fold: 0.48, call: 0.37, raise: 0.15 }, river: { fold: 0.53, call: 0.32, raise: 0.15 } }
+            },
+            paired: {
+                IP: { flop: { fold: 0.55, call: 0.35, raise: 0.10 }, turn: { fold: 0.60, call: 0.30, raise: 0.10 }, river: { fold: 0.65, call: 0.25, raise: 0.10 } },
+                OOP: { flop: { fold: 0.60, call: 0.30, raise: 0.10 }, turn: { fold: 0.65, call: 0.25, raise: 0.10 }, river: { fold: 0.70, call: 0.20, raise: 0.10 } },
+                BvB: { flop: { fold: 0.50, call: 0.35, raise: 0.15 }, turn: { fold: 0.55, call: 0.30, raise: 0.15 }, river: { fold: 0.60, call: 0.25, raise: 0.15 } }
+            }
+        },
+        large: {
+            wet: {
+                IP: { flop: { fold: 0.65, call: 0.30, raise: 0.05 }, turn: { fold: 0.70, call: 0.25, raise: 0.05 }, river: { fold: 0.75, call: 0.20, raise: 0.05 } },
+                OOP: { flop: { fold: 0.70, call: 0.25, raise: 0.05 }, turn: { fold: 0.75, call: 0.20, raise: 0.05 }, river: { fold: 0.80, call: 0.15, raise: 0.05 } },
+                BvB: { flop: { fold: 0.60, call: 0.30, raise: 0.10 }, turn: { fold: 0.65, call: 0.25, raise: 0.10 }, river: { fold: 0.70, call: 0.20, raise: 0.10 } }
+            },
+            dry: {
+                IP: { flop: { fold: 0.70, call: 0.25, raise: 0.05 }, turn: { fold: 0.75, call: 0.20, raise: 0.05 }, river: { fold: 0.80, call: 0.15, raise: 0.05 } },
+                OOP: { flop: { fold: 0.75, call: 0.20, raise: 0.05 }, turn: { fold: 0.80, call: 0.15, raise: 0.05 }, river: { fold: 0.85, call: 0.10, raise: 0.05 } },
+                BvB: { flop: { fold: 0.65, call: 0.25, raise: 0.10 }, turn: { fold: 0.70, call: 0.20, raise: 0.10 }, river: { fold: 0.75, call: 0.15, raise: 0.10 } }
+            },
+            connected: {
+                IP: { flop: { fold: 0.68, call: 0.27, raise: 0.05 }, turn: { fold: 0.73, call: 0.22, raise: 0.05 }, river: { fold: 0.78, call: 0.17, raise: 0.05 } },
+                OOP: { flop: { fold: 0.73, call: 0.22, raise: 0.05 }, turn: { fold: 0.78, call: 0.17, raise: 0.05 }, river: { fold: 0.83, call: 0.12, raise: 0.05 } },
+                BvB: { flop: { fold: 0.63, call: 0.27, raise: 0.10 }, turn: { fold: 0.68, call: 0.22, raise: 0.10 }, river: { fold: 0.73, call: 0.17, raise: 0.10 } }
+            },
+            paired: {
+                IP: { flop: { fold: 0.75, call: 0.20, raise: 0.05 }, turn: { fold: 0.80, call: 0.15, raise: 0.05 }, river: { fold: 0.85, call: 0.10, raise: 0.05 } },
+                OOP: { flop: { fold: 0.80, call: 0.15, raise: 0.05 }, turn: { fold: 0.85, call: 0.10, raise: 0.05 }, river: { fold: 0.90, call: 0.05, raise: 0.05 } },
+                BvB: { flop: { fold: 0.70, call: 0.20, raise: 0.10 }, turn: { fold: 0.75, call: 0.15, raise: 0.10 }, river: { fold: 0.80, call: 0.10, raise: 0.10 } }
+            }
+        },
+        overbet: {
+            wet: {
+                IP: { flop: { fold: 0.75, call: 0.20, raise: 0.05 }, turn: { fold: 0.80, call: 0.15, raise: 0.05 }, river: { fold: 0.85, call: 0.10, raise: 0.05 } },
+                OOP: { flop: { fold: 0.80, call: 0.15, raise: 0.05 }, turn: { fold: 0.85, call: 0.10, raise: 0.05 }, river: { fold: 0.90, call: 0.05, raise: 0.05 } },
+                BvB: { flop: { fold: 0.70, call: 0.20, raise: 0.10 }, turn: { fold: 0.75, call: 0.15, raise: 0.10 }, river: { fold: 0.80, call: 0.10, raise: 0.10 } }
+            },
+            dry: {
+                IP: { flop: { fold: 0.80, call: 0.15, raise: 0.05 }, turn: { fold: 0.85, call: 0.10, raise: 0.05 }, river: { fold: 0.90, call: 0.05, raise: 0.05 } },
+                OOP: { flop: { fold: 0.85, call: 0.10, raise: 0.05 }, turn: { fold: 0.90, call: 0.05, raise: 0.05 }, river: { fold: 0.95, call: 0.00, raise: 0.05 } },
+                BvB: { flop: { fold: 0.75, call: 0.15, raise: 0.10 }, turn: { fold: 0.80, call: 0.10, raise: 0.10 }, river: { fold: 0.85, call: 0.05, raise: 0.10 } }
+            },
+            connected: {
+                IP: { flop: { fold: 0.78, call: 0.17, raise: 0.05 }, turn: { fold: 0.83, call: 0.12, raise: 0.05 }, river: { fold: 0.88, call: 0.07, raise: 0.05 } },
+                OOP: { flop: { fold: 0.83, call: 0.12, raise: 0.05 }, turn: { fold: 0.88, call: 0.07, raise: 0.05 }, river: { fold: 0.93, call: 0.02, raise: 0.05 } },
+                BvB: { flop: { fold: 0.73, call: 0.17, raise: 0.10 }, turn: { fold: 0.78, call: 0.12, raise: 0.10 }, river: { fold: 0.83, call: 0.07, raise: 0.10 } }
+            },
+            paired: {
+                IP: { flop: { fold: 0.85, call: 0.10, raise: 0.05 }, turn: { fold: 0.90, call: 0.05, raise: 0.05 }, river: { fold: 0.95, call: 0.00, raise: 0.05 } },
+                OOP: { flop: { fold: 0.90, call: 0.05, raise: 0.05 }, turn: { fold: 0.95, call: 0.00, raise: 0.05 }, river: { fold: 0.98, call: 0.00, raise: 0.02 } },
+                BvB: { flop: { fold: 0.80, call: 0.10, raise: 0.10 }, turn: { fold: 0.85, call: 0.05, raise: 0.10 }, river: { fold: 0.90, call: 0.00, raise: 0.10 } }
+            }
+        }
+    };
+    
+    // Select texture category
+    let textureKey = 'dry';
+    if (isWet) textureKey = 'wet';
+    else if (isConnected) textureKey = 'connected';
+    else if (isPaired) textureKey = 'paired';
+    
+    // Select position category
+    let posKey = 'OOP';
+    if (isBlindVsBlind) posKey = 'BvB';
+    else if (isIP) posKey = 'IP';
+    
+    // Get base responses from matrix
+    const baseResponses = matrix[betSizeCategory]?.[textureKey]?.[posKey]?.[street] || 
+                         { fold: 0.5, call: 0.4, raise: 0.1 };
+    
+    return { ...baseResponses };
+}
+
+/**
  * Apply position-based GTO adjustments
+ * Note: Base responses already include position, so this is for fine-tuning
  */
 function applyPositionGTOAdjustments(baseResponses, position, street) {
+    // Position is already factored into the matrix, so minimal adjustments here
     const adjusted = { ...baseResponses };
     
-    if (position.isInPosition) {
-        // In position: more calling, less folding
-        adjusted.call += 0.1;
-        adjusted.fold -= 0.1;
-    } else {
-        // Out of position: more folding, less calling
-        adjusted.fold += 0.1;
-        adjusted.call -= 0.1;
-    }
-    
-    // Blind vs blind adjustments
-    if (position.isBlindVsBlind) {
-        adjusted.raise += 0.05;
-        adjusted.call -= 0.05;
-    }
+    // Fine-tune if needed based on specific position dynamics
+    // (Most adjustments are already in the matrix)
     
     return adjusted;
 }
 
 /**
  * Apply board texture GTO adjustments
+ * Note: Base responses already include board texture, so this is for fine-tuning
  */
 function applyBoardTextureGTOAdjustments(baseResponses, boardTexture, street) {
     const adjusted = { ...baseResponses };
     
-    if (boardTexture.isWet) {
-        // Wet boards: more calling with draws
-        adjusted.call += 0.15;
-        adjusted.fold -= 0.15;
-    } else if (boardTexture.isDry) {
-        // Dry boards: more polarized
-        adjusted.fold += 0.1;
-        adjusted.raise += 0.05;
-        adjusted.call -= 0.15;
-    }
-    
-    if (boardTexture.isPaired) {
-        // Paired boards: more cautious
-        adjusted.fold += 0.1;
-        adjusted.call -= 0.1;
-    }
-    
-    if (boardTexture.isConnected) {
-        // Connected boards: more calling
-        adjusted.call += 0.1;
-        adjusted.fold -= 0.1;
-    }
+    // Fine-tune based on range strength vs board texture interaction
+    // (This will be enhanced when we have range distribution metrics)
     
     return adjusted;
 }
@@ -246,24 +330,45 @@ function applyStackDepthGTOAdjustments(baseResponses, stackDepth, betToPotRatio)
 }
 
 /**
- * Apply pot odds GTO adjustments
+ * Apply pot odds GTO adjustments with range distribution consideration
  */
-function applyPotOddsGTOAdjustments(baseResponses, potOdds, street) {
+function applyPotOddsGTOAdjustments(baseResponses, potOdds, street, rangeStrength = {}) {
     const adjusted = { ...baseResponses };
     
     if (potOdds.potOddsRatio) {
         const potOddsRatio = potOdds.potOddsRatio;
+        const polarization = rangeStrength.polarization || 0;
+        const rangeShape = rangeStrength.rangeShape || 'balanced';
         
         // GTO calling frequency should be roughly equal to pot odds
+        // But adjust based on range polarization
+        let potOddsAdjustment = 0;
+        
         if (potOddsRatio > 0.4) {
             // Good pot odds: more calling
-            adjusted.call += 0.2;
-            adjusted.fold -= 0.2;
+            potOddsAdjustment = 0.2;
         } else if (potOddsRatio < 0.2) {
             // Poor pot odds: more folding
-            adjusted.fold += 0.2;
-            adjusted.call -= 0.2;
+            potOddsAdjustment = -0.2;
         }
+        
+        // Adjust for range polarization
+        // Polarized ranges call less frequently (more fold/raise)
+        if (polarization > 0.6) {
+            potOddsAdjustment *= 0.7; // Reduce pot odds adjustment for polarized ranges
+        }
+        
+        // Adjust for range shape
+        if (rangeShape === 'value_heavy') {
+            // Value-heavy ranges call more (fewer folds)
+            potOddsAdjustment *= 1.2;
+        } else if (rangeShape === 'weak') {
+            // Weak ranges fold more
+            potOddsAdjustment *= 0.8;
+        }
+        
+        adjusted.call += potOddsAdjustment;
+        adjusted.fold -= potOddsAdjustment;
     }
     
     return adjusted;

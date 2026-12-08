@@ -1,0 +1,660 @@
+Game Hand #2801509180 - Tournament #35716093 - Holdem (No Limit) - Level 5 (1000.00/2000.00) - 2026/08/16 04:24:29 UTC
+Table '15' 8-max Seat #1 is the button
+Seat 1: grotle (100000.00)
+Seat 2: ImAlreadyHere (85825.00)
+Seat 3: janitor3 (232820.00)
+Seat 4: AlexMeschini (107185.00)
+Seat 5: LG0620 (98055.00)
+grotle posts ante 250.00
+ImAlreadyHere posts ante 250.00
+janitor3 posts ante 250.00
+AlexMeschini posts ante 250.00
+LG0620 posts ante 250.00
+ImAlreadyHere posts the small blind 1000.00
+janitor3 posts the big blind 2000.00
+*** HOLE CARDS ***
+Main pot 1250.00
+Dealt to grotle [9s Qs]
+AlexMeschini folds
+LG0620 raises 4000.00 to 4000.00
+grotle calls 4000.00
+ImAlreadyHere folds
+janitor3 folds
+*** FLOP *** [Js 2c 2s]
+Main pot 12250.00
+LG0620 bets 3063.00
+grotle calls 3063.00
+*** TURN *** [Js 2c 2s] [5c]
+Main pot 18376.00
+LG0620 bets 9188.00
+grotle calls 9188.00
+*** RIVER *** [Js 2c 2s 5c] [Td]
+Main pot 36752.00
+LG0620 bets 27564.00
+grotle folds
+Uncalled bet (27564.00) returned to LG0620
+LG0620 does not show
+*** SUMMARY ***
+Total pot 36752.00
+Board [Js 2c 2s 5c Td]
+Seat 1: grotle (button) folded on the River
+Seat 2: ImAlreadyHere (small blind) folded on the Pre-Flop
+Seat 3: janitor3 (big blind) folded on the Pre-Flop
+Seat 4: AlexMeschini folded on the Pre-Flop and did not bet
+Seat 5: LG0620 did not show and won 36752.00
+
+Game Hand #2801509749 - Tournament #35716093 - Holdem (No Limit) - Level 6 (1200.00/2400.00) - 2026/08/16 04:25:32 UTC
+Table '15' 8-max Seat #2 is the button
+Seat 1: grotle (83499.00)
+Seat 2: ImAlreadyHere (84575.00)
+Seat 3: janitor3 (230570.00)
+Seat 4: AlexMeschini (106935.00)
+Seat 5: LG0620 (118306.00)
+Seat 6: Hetheworst (158976.00)
+Seat 7: staselu (73325.00)
+Seat 8: Papabear2016 (100000.00)
+grotle posts ante 300.00
+ImAlreadyHere posts ante 300.00
+janitor3 posts ante 300.00
+AlexMeschini posts ante 300.00
+LG0620 posts ante 300.00
+Hetheworst posts ante 300.00
+staselu posts ante 300.00
+Papabear2016 posts ante 300.00
+janitor3 posts the small blind 1200.00
+AlexMeschini posts the big blind 2400.00
+*** HOLE CARDS ***
+Main pot 2400.00
+Dealt to grotle [Ks Ah]
+LG0620 folds
+Hetheworst folds
+staselu folds
+Papabear2016 folds
+grotle raises 4800.00 to 4800.00
+ImAlreadyHere folds
+janitor3 folds
+AlexMeschini calls 2400.00
+*** FLOP *** [9c Kh Js]
+Main pot 13200.00
+AlexMeschini checks
+grotle bets 5400.00
+AlexMeschini folds
+Uncalled bet (5400.00) returned to grotle
+grotle does not show
+*** SUMMARY ***
+Total pot 13200.00
+Board [9c Kh Js]
+Seat 1: grotle did not show and won 13200.00
+Seat 2: ImAlreadyHere (button) folded on the Pre-Flop
+Seat 3: janitor3 (small blind) folded on the Pre-Flop
+Seat 4: AlexMeschini (big blind) folded on the Flop
+Seat 5: LG0620 folded on the Pre-Flop and did not bet
+Seat 6: Hetheworst folded on the Pre-Flop and did not bet
+Seat 7: staselu folded on the Pre-Flop and did not bet
+Seat 8: Papabear2016 folded on the Pre-Flop and did not bet
+
+Game Hand #2801510219 - Tournament #35716093 - Holdem (No Limit) - Level 6 (1200.00/2400.00) - 2026/08/16 04:26:20 UTC
+Table '15' 8-max Seat #3 is the button
+Seat 1: grotle (91599.00)
+Seat 2: ImAlreadyHere (84275.00)
+Seat 3: janitor3 (229070.00)
+Seat 4: AlexMeschini (101835.00)
+Seat 5: LG0620 (118006.00)
+Seat 6: Hetheworst (158676.00)
+Seat 7: staselu (73025.00)
+Seat 8: Papabear2016 (99700.00)
+grotle posts ante 300.00
+ImAlreadyHere posts ante 300.00
+janitor3 posts ante 300.00
+AlexMeschini posts ante 300.00
+LG0620 posts ante 300.00
+Hetheworst posts ante 300.00
+staselu posts ante 300.00
+Papabear2016 posts ante 300.00
+AlexMeschini posts the small blind 1200.00
+LG0620 posts the big blind 2400.00
+*** HOLE CARDS ***
+Main pot 2400.00
+Dealt to grotle [6d 3d]
+Hetheworst folds
+staselu folds
+Papabear2016 folds
+grotle folds
+ImAlreadyHere raises 4800.00 to 4800.00
+janitor3 folds
+AlexMeschini folds
+LG0620 calls 2400.00
+*** FLOP *** [Jc Qs Ts]
+Main pot 13200.00
+LG0620 checks
+ImAlreadyHere bets 3600.00
+LG0620 folds
+Uncalled bet (3600.00) returned to ImAlreadyHere
+ImAlreadyHere does not show
+*** SUMMARY ***
+Total pot 13200.00
+Board [Jc Qs Ts]
+Seat 1: grotle folded on the Pre-Flop and did not bet
+Seat 2: ImAlreadyHere did not show and won 13200.00
+Seat 3: janitor3 (button) folded on the Pre-Flop
+Seat 4: AlexMeschini (small blind) folded on the Pre-Flop
+Seat 5: LG0620 (big blind) folded on the Flop
+Seat 6: Hetheworst folded on the Pre-Flop and did not bet
+Seat 7: staselu folded on the Pre-Flop and did not bet
+Seat 8: Papabear2016 folded on the Pre-Flop and did not bet
+
+Game Hand #2801510555 - Tournament #35716093 - Holdem (No Limit) - Level 6 (1200.00/2400.00) - 2026/08/16 04:26:56 UTC
+Table '15' 8-max Seat #4 is the button
+Seat 1: grotle (91299.00)
+Seat 2: ImAlreadyHere (92375.00)
+Seat 3: janitor3 (228770.00)
+Seat 4: AlexMeschini (100335.00)
+Seat 5: LG0620 (112906.00)
+Seat 6: Hetheworst (158376.00)
+Seat 7: staselu (72725.00)
+Seat 8: Papabear2016 (99400.00)
+grotle posts ante 300.00
+ImAlreadyHere posts ante 300.00
+janitor3 posts ante 300.00
+AlexMeschini posts ante 300.00
+LG0620 posts ante 300.00
+Hetheworst posts ante 300.00
+staselu posts ante 300.00
+Papabear2016 posts ante 300.00
+LG0620 posts the small blind 1200.00
+Hetheworst posts the big blind 2400.00
+*** HOLE CARDS ***
+Main pot 2400.00
+Dealt to grotle [Ts 9d]
+staselu folds
+Papabear2016 folds
+grotle folds
+ImAlreadyHere folds
+janitor3 folds
+AlexMeschini raises 4800.00 to 4800.00
+LG0620 folds
+Hetheworst calls 2400.00
+*** FLOP *** [Ks 4s 5d]
+Main pot 13200.00
+Hetheworst checks
+AlexMeschini bets 4356.00
+Hetheworst calls 4356.00
+*** TURN *** [Ks 4s 5d] [7h]
+Main pot 21912.00
+Hetheworst bets 10956.00
+AlexMeschini folds
+Uncalled bet (10956.00) returned to Hetheworst
+Hetheworst does not show
+*** SUMMARY ***
+Total pot 21912.00
+Board [Ks 4s 5d 7h]
+Seat 1: grotle folded on the Pre-Flop and did not bet
+Seat 2: ImAlreadyHere folded on the Pre-Flop and did not bet
+Seat 3: janitor3 folded on the Pre-Flop and did not bet
+Seat 4: AlexMeschini (button) folded on the Turn
+Seat 5: LG0620 (small blind) folded on the Pre-Flop
+Seat 6: Hetheworst did not show and won 21912.00
+Seat 7: staselu folded on the Pre-Flop and did not bet
+Seat 8: Papabear2016 folded on the Pre-Flop and did not bet
+
+Game Hand #2801511083 - Tournament #35716093 - Holdem (No Limit) - Level 6 (1200.00/2400.00) - 2026/08/16 04:27:53 UTC
+Table '15' 8-max Seat #5 is the button
+Seat 1: grotle (90999.00)
+Seat 2: ImAlreadyHere (92075.00)
+Seat 3: janitor3 (228470.00)
+Seat 4: AlexMeschini (90879.00)
+Seat 5: LG0620 (111406.00)
+Seat 6: Hetheworst (170832.00)
+Seat 7: staselu (72425.00)
+Seat 8: Papabear2016 (99100.00)
+grotle posts ante 300.00
+ImAlreadyHere posts ante 300.00
+janitor3 posts ante 300.00
+AlexMeschini posts ante 300.00
+LG0620 posts ante 300.00
+Hetheworst posts ante 300.00
+staselu posts ante 300.00
+Papabear2016 posts ante 300.00
+Hetheworst posts the small blind 1200.00
+staselu posts the big blind 2400.00
+*** HOLE CARDS ***
+Main pot 2400.00
+Dealt to grotle [2d Kc]
+Papabear2016 folds
+grotle folds
+ImAlreadyHere folds
+janitor3 folds
+AlexMeschini folds
+LG0620 folds
+Hetheworst calls 1200.00
+staselu raises 6000.00 to 8400.00
+Hetheworst folds
+Uncalled bet (6000.00) returned to staselu
+staselu does not show
+*** SUMMARY ***
+Total pot 7200.00
+Seat 1: grotle folded on the Pre-Flop and did not bet
+Seat 2: ImAlreadyHere folded on the Pre-Flop and did not bet
+Seat 3: janitor3 folded on the Pre-Flop and did not bet
+Seat 4: AlexMeschini folded on the Pre-Flop and did not bet
+Seat 5: LG0620 (button) folded on the Pre-Flop
+Seat 6: Hetheworst (small blind) folded on the Pre-Flop
+Seat 7: staselu did not show and won 7200.00
+Seat 8: Papabear2016 folded on the Pre-Flop and did not bet
+
+Game Hand #2801511530 - Tournament #35716093 - Holdem (No Limit) - Level 6 (1200.00/2400.00) - 2026/08/16 04:28:40 UTC
+Table '15' 8-max Seat #6 is the button
+Seat 1: grotle (90699.00)
+Seat 2: ImAlreadyHere (91775.00)
+Seat 3: janitor3 (228170.00)
+Seat 4: AlexMeschini (90579.00)
+Seat 5: LG0620 (111106.00)
+Seat 6: Hetheworst (168132.00)
+Seat 7: staselu (76925.00)
+Seat 8: Papabear2016 (98800.00)
+grotle posts ante 300.00
+ImAlreadyHere posts ante 300.00
+janitor3 posts ante 300.00
+AlexMeschini posts ante 300.00
+LG0620 posts ante 300.00
+Hetheworst posts ante 300.00
+staselu posts ante 300.00
+Papabear2016 posts ante 300.00
+staselu posts the small blind 1200.00
+Papabear2016 posts the big blind 2400.00
+*** HOLE CARDS ***
+Main pot 2400.00
+Dealt to grotle [Tc As]
+grotle folds
+ImAlreadyHere folds
+janitor3 folds
+AlexMeschini folds
+LG0620 folds
+Hetheworst folds
+staselu raises 7200.00 to 8400.00
+Papabear2016 folds
+Uncalled bet (6000.00) returned to staselu
+staselu does not show
+*** SUMMARY ***
+Total pot 7200.00
+Seat 1: grotle folded on the Pre-Flop and did not bet
+Seat 2: ImAlreadyHere folded on the Pre-Flop and did not bet
+Seat 3: janitor3 folded on the Pre-Flop and did not bet
+Seat 4: AlexMeschini folded on the Pre-Flop and did not bet
+Seat 5: LG0620 folded on the Pre-Flop and did not bet
+Seat 6: Hetheworst (button) folded on the Pre-Flop
+Seat 7: staselu did not show and won 7200.00
+Seat 8: Papabear2016 (big blind) folded on the Pre-Flop
+
+Game Hand #2801511793 - Tournament #35716093 - Holdem (No Limit) - Level 6 (1200.00/2400.00) - 2026/08/16 04:29:07 UTC
+Table '15' 8-max Seat #7 is the button
+Seat 1: grotle (90399.00)
+Seat 2: ImAlreadyHere (91475.00)
+Seat 3: janitor3 (227870.00)
+Seat 4: AlexMeschini (90279.00)
+Seat 5: LG0620 (110806.00)
+Seat 6: Hetheworst (167832.00)
+Seat 7: staselu (81425.00)
+Seat 8: Papabear2016 (96100.00)
+grotle posts ante 300.00
+ImAlreadyHere posts ante 300.00
+janitor3 posts ante 300.00
+AlexMeschini posts ante 300.00
+LG0620 posts ante 300.00
+Hetheworst posts ante 300.00
+staselu posts ante 300.00
+Papabear2016 posts ante 300.00
+Papabear2016 posts the small blind 1200.00
+grotle posts the big blind 2400.00
+*** HOLE CARDS ***
+Main pot 2400.00
+Dealt to grotle [8s 7h]
+ImAlreadyHere folds
+janitor3 calls 2400.00
+AlexMeschini folds
+LG0620 folds
+Hetheworst raises 4800.00 to 4800.00
+staselu calls 4800.00
+Papabear2016 folds
+grotle folds
+janitor3 calls 2400.00
+*** FLOP *** [Ks Qc 9d]
+Main pot 20400.00
+janitor3 checks
+Hetheworst bets 10200.00
+staselu folds
+janitor3 calls 10200.00
+*** TURN *** [Ks Qc 9d] [Ts]
+Main pot 40800.00
+janitor3 checks
+Hetheworst bets 10200.00
+janitor3 raises 40800.00 to 40800.00
+Hetheworst folds
+Uncalled bet (30600.00) returned to janitor3
+janitor3 does not show
+*** SUMMARY ***
+Total pot 61200.00
+Board [Ks Qc 9d Ts]
+Seat 1: grotle (big blind) folded on the Pre-Flop
+Seat 2: ImAlreadyHere folded on the Pre-Flop and did not bet
+Seat 3: janitor3 did not show and won 61200.00
+Seat 4: AlexMeschini folded on the Pre-Flop and did not bet
+Seat 5: LG0620 folded on the Pre-Flop and did not bet
+Seat 6: Hetheworst folded on the Turn
+Seat 7: staselu (button) folded on the Flop
+Seat 8: Papabear2016 (small blind) folded on the Pre-Flop
+
+Game Hand #2801512608 - Tournament #35716093 - Holdem (No Limit) - Level 7 (1400.00/2800.00) - 2026/08/16 04:30:35 UTC
+Table '15' 8-max Seat #8 is the button
+Seat 1: grotle (87699.00)
+Seat 2: ImAlreadyHere (91175.00)
+Seat 3: janitor3 (263570.00)
+Seat 4: AlexMeschini (89979.00)
+Seat 5: LG0620 (110506.00)
+Seat 6: Hetheworst (142332.00)
+Seat 7: staselu (76325.00)
+Seat 8: Papabear2016 (94600.00)
+grotle posts ante 350.00
+ImAlreadyHere posts ante 350.00
+janitor3 posts ante 350.00
+AlexMeschini posts ante 350.00
+LG0620 posts ante 350.00
+Hetheworst posts ante 350.00
+staselu posts ante 350.00
+Papabear2016 posts ante 350.00
+grotle posts the small blind 1400.00
+ImAlreadyHere posts the big blind 2800.00
+*** HOLE CARDS ***
+Main pot 2800.00
+Dealt to grotle [5c 3s]
+janitor3 folds
+AlexMeschini folds
+LG0620 folds
+Hetheworst raises 5600.00 to 5600.00
+staselu folds
+Papabear2016 folds
+grotle folds
+ImAlreadyHere calls 2800.00
+*** FLOP *** [6h Qs Ah]
+Main pot 15400.00
+ImAlreadyHere checks
+Hetheworst checks
+*** TURN *** [6h Qs Ah] [4h]
+Main pot 15400.00
+ImAlreadyHere bets 7700.00
+Hetheworst calls 7700.00
+*** RIVER *** [6h Qs Ah 4h] [Jc]
+Main pot 30800.00
+ImAlreadyHere bets 7700.00
+Hetheworst raises 42350.00 to 42350.00
+ImAlreadyHere folds
+Uncalled bet (34650.00) returned to Hetheworst
+Hetheworst does not show
+*** SUMMARY ***
+Total pot 46200.00
+Board [6h Qs Ah 4h Jc]
+Seat 1: grotle (small blind) folded on the Pre-Flop
+Seat 2: ImAlreadyHere (big blind) folded on the River
+Seat 3: janitor3 folded on the Pre-Flop and did not bet
+Seat 4: AlexMeschini folded on the Pre-Flop and did not bet
+Seat 5: LG0620 folded on the Pre-Flop and did not bet
+Seat 6: Hetheworst did not show and won 46200.00
+Seat 7: staselu folded on the Pre-Flop and did not bet
+Seat 8: Papabear2016 (button) folded on the Pre-Flop
+
+Game Hand #2801513266 - Tournament #35716093 - Holdem (No Limit) - Level 7 (1400.00/2800.00) - 2026/08/16 04:31:50 UTC
+Table '15' 8-max Seat #1 is the button
+Seat 1: grotle (85949.00)
+Seat 2: ImAlreadyHere (69825.00)
+Seat 3: janitor3 (263220.00)
+Seat 4: AlexMeschini (89629.00)
+Seat 5: LG0620 (110156.00)
+Seat 6: Hetheworst (167182.00)
+Seat 7: staselu (75975.00)
+Seat 8: Papabear2016 (94250.00)
+grotle posts ante 350.00
+ImAlreadyHere posts ante 350.00
+janitor3 posts ante 350.00
+AlexMeschini posts ante 350.00
+LG0620 posts ante 350.00
+Hetheworst posts ante 350.00
+staselu posts ante 350.00
+Papabear2016 posts ante 350.00
+ImAlreadyHere posts the small blind 1400.00
+janitor3 posts the big blind 2800.00
+*** HOLE CARDS ***
+Main pot 2800.00
+Dealt to grotle [5h 9c]
+AlexMeschini folds
+LG0620 folds
+Hetheworst folds
+staselu raises 5600.00 to 5600.00
+Papabear2016 folds
+grotle folds
+ImAlreadyHere folds
+janitor3 calls 2800.00
+*** FLOP *** [Qh Jh Ad]
+Main pot 15400.00
+janitor3 checks
+staselu bets 5082.00
+janitor3 folds
+Uncalled bet (5082.00) returned to staselu
+staselu does not show
+*** SUMMARY ***
+Total pot 15400.00
+Board [Qh Jh Ad]
+Seat 1: grotle (button) folded on the Pre-Flop
+Seat 2: ImAlreadyHere (small blind) folded on the Pre-Flop
+Seat 3: janitor3 (big blind) folded on the Flop
+Seat 4: AlexMeschini folded on the Pre-Flop and did not bet
+Seat 5: LG0620 folded on the Pre-Flop and did not bet
+Seat 6: Hetheworst folded on the Pre-Flop and did not bet
+Seat 7: staselu did not show and won 15400.00
+Seat 8: Papabear2016 folded on the Pre-Flop and did not bet
+
+Game Hand #2801513650 - Tournament #35716093 - Holdem (No Limit) - Level 7 (1400.00/2800.00) - 2026/08/16 04:32:30 UTC
+Table '15' 8-max Seat #2 is the button
+Seat 1: grotle (85599.00)
+Seat 2: ImAlreadyHere (68075.00)
+Seat 3: janitor3 (257270.00)
+Seat 4: AlexMeschini (89279.00)
+Seat 5: LG0620 (109806.00)
+Seat 6: Hetheworst (166832.00)
+Seat 7: staselu (85425.00)
+Seat 8: Papabear2016 (93900.00)
+grotle posts ante 350.00
+ImAlreadyHere posts ante 350.00
+janitor3 posts ante 350.00
+AlexMeschini posts ante 350.00
+LG0620 posts ante 350.00
+Hetheworst posts ante 350.00
+staselu posts ante 350.00
+Papabear2016 posts ante 350.00
+janitor3 posts the small blind 1400.00
+AlexMeschini posts the big blind 2800.00
+*** HOLE CARDS ***
+Main pot 2800.00
+Dealt to grotle [7s Th]
+LG0620 folds
+Hetheworst folds
+staselu folds
+Papabear2016 folds
+grotle folds
+ImAlreadyHere raises 5600.00 to 5600.00
+janitor3 folds
+AlexMeschini raises 86129.00 to 88929.00 and is all-in
+ImAlreadyHere calls 62125.00 and is all-in
+Uncalled bet (21204.00) returned to AlexMeschini
+*** FLOP *** [8d As Qd]
+Main pot 139650.00
+*** TURN *** [8d As Qd] [Jd]
+Main pot 139650.00
+*** RIVER *** [8d As Qd Jd] [Ah]
+Main pot 139650.00
+*** SHOW DOWN ***
+Main pot 139650.00
+ImAlreadyHere shows [9c 9h] (two pair, Aces and Nines [As Ah 9h 9c Qd])
+AlexMeschini shows [Ac Js] (a full house, Aces full of Jacks [As Ah Ac Js Jd])
+AlexMeschini collected 139650.00 from main pot
+*** SUMMARY ***
+Total pot 139650.00
+Board [8d As Qd Jd Ah]
+Seat 1: grotle folded on the Pre-Flop and did not bet
+Seat 2: ImAlreadyHere (button) showed [9c 9h] and lost with two pair, Aces and Nines [As Ah 9h 9c Qd]
+Seat 3: janitor3 (small blind) folded on the Pre-Flop
+Seat 4: AlexMeschini (big blind) showed [Ac Js] and won 139650.00 with a full house, Aces full of Jacks [As Ah Ac Js Jd]
+Seat 5: LG0620 folded on the Pre-Flop and did not bet
+Seat 6: Hetheworst folded on the Pre-Flop and did not bet
+Seat 7: staselu folded on the Pre-Flop and did not bet
+Seat 8: Papabear2016 folded on the Pre-Flop and did not bet
+
+Game Hand #2801514076 - Tournament #35716093 - Holdem (No Limit) - Level 7 (1400.00/2800.00) - 2026/08/16 04:33:17 UTC
+Table '15' 8-max Seat #3 is the button
+Seat 1: grotle (85249.00)
+Seat 3: janitor3 (255520.00)
+Seat 4: AlexMeschini (160854.00)
+Seat 5: LG0620 (109456.00)
+Seat 6: Hetheworst (166482.00)
+Seat 7: staselu (85075.00)
+Seat 8: Papabear2016 (93550.00)
+grotle posts ante 350.00
+janitor3 posts ante 350.00
+AlexMeschini posts ante 350.00
+LG0620 posts ante 350.00
+Hetheworst posts ante 350.00
+staselu posts ante 350.00
+Papabear2016 posts ante 350.00
+AlexMeschini posts the small blind 1400.00
+LG0620 posts the big blind 2800.00
+*** HOLE CARDS ***
+Main pot 2450.00
+Dealt to grotle [3d Jh]
+Hetheworst folds
+staselu folds
+Papabear2016 raises 5600.00 to 5600.00
+grotle folds
+janitor3 folds
+AlexMeschini folds
+LG0620 calls 2800.00
+*** FLOP *** [5s As Qc]
+Main pot 15050.00
+LG0620 checks
+Papabear2016 checks
+*** TURN *** [5s As Qc] [Ks]
+Main pot 15050.00
+LG0620 checks
+Papabear2016 bets 6440.00
+LG0620 calls 6440.00
+*** RIVER *** [5s As Qc Ks] [4d]
+Main pot 27930.00
+LG0620 checks
+Papabear2016 bets 9800.00
+LG0620 calls 9800.00
+*** SHOW DOWN ***
+Main pot 47530.00
+LG0620 shows [9d Kd] (a pair of Kings [Ks Kd As Qc 9d])
+Papabear2016 shows [Ah Ts] (a pair of Aces [As Ah Ks Qc Ts])
+Papabear2016 collected 47530.00 from main pot
+*** SUMMARY ***
+Total pot 47530.00
+Board [5s As Qc Ks 4d]
+Seat 1: grotle folded on the Pre-Flop and did not bet
+Seat 3: janitor3 (button) folded on the Pre-Flop
+Seat 4: AlexMeschini (small blind) folded on the Pre-Flop
+Seat 5: LG0620 (big blind) showed [9d Kd] and lost with a pair of Kings [Ks Kd As Qc 9d]
+Seat 6: Hetheworst folded on the Pre-Flop and did not bet
+Seat 7: staselu folded on the Pre-Flop and did not bet
+Seat 8: Papabear2016 showed [Ah Ts] and won 47530.00 with a pair of Aces [As Ah Ks Qc Ts]
+
+Game Hand #2801514690 - Tournament #35716093 - Holdem (No Limit) - Level 8 (1600.00/3200.00) - 2026/08/16 04:34:23 UTC
+Table '15' 8-max Seat #4 is the button
+Seat 1: grotle (84899.00)
+Seat 2: mattnthat (100000.00)
+Seat 3: janitor3 (255170.00)
+Seat 4: AlexMeschini (159104.00)
+Seat 5: LG0620 (87266.00)
+Seat 6: Hetheworst (166132.00)
+Seat 7: staselu (84725.00)
+Seat 8: Papabear2016 (118890.00)
+grotle posts ante 400.00
+mattnthat posts ante 400.00
+janitor3 posts ante 400.00
+AlexMeschini posts ante 400.00
+LG0620 posts ante 400.00
+Hetheworst posts ante 400.00
+staselu posts ante 400.00
+Papabear2016 posts ante 400.00
+LG0620 posts the small blind 1600.00
+Hetheworst posts the big blind 3200.00
+*** HOLE CARDS ***
+Main pot 3200.00
+Dealt to grotle [Th Kh]
+staselu folds
+Papabear2016 folds
+grotle raises 6400.00 to 6400.00
+mattnthat folds
+janitor3 folds
+AlexMeschini folds
+LG0620 folds
+Hetheworst folds
+Uncalled bet (3200.00) returned to grotle
+grotle does not show
+*** SUMMARY ***
+Total pot 11200.00
+Seat 1: grotle did not show and won 11200.00
+Seat 2: mattnthat folded on the Pre-Flop and did not bet
+Seat 3: janitor3 folded on the Pre-Flop and did not bet
+Seat 4: AlexMeschini (button) folded on the Pre-Flop
+Seat 5: LG0620 (small blind) folded on the Pre-Flop
+Seat 6: Hetheworst (big blind) folded on the Pre-Flop
+Seat 7: staselu folded on the Pre-Flop and did not bet
+Seat 8: Papabear2016 folded on the Pre-Flop and did not bet
+
+Game Hand #2801515036 - Tournament #35716093 - Holdem (No Limit) - Level 8 (1600.00/3200.00) - 2026/08/16 04:34:58 UTC
+Table '15' 8-max Seat #5 is the button
+Seat 1: grotle (92499.00)
+Seat 2: mattnthat (99600.00)
+Seat 3: janitor3 (254770.00)
+Seat 4: AlexMeschini (158704.00)
+Seat 5: LG0620 (85266.00)
+Seat 6: Hetheworst (162532.00)
+Seat 7: staselu (84325.00)
+Seat 8: Papabear2016 (118490.00)
+grotle posts ante 400.00
+mattnthat posts ante 400.00
+janitor3 posts ante 400.00
+AlexMeschini posts ante 400.00
+LG0620 posts ante 400.00
+Hetheworst posts ante 400.00
+staselu posts ante 400.00
+Papabear2016 posts ante 400.00
+Hetheworst posts the small blind 1600.00
+staselu posts the big blind 3200.00
+*** HOLE CARDS ***
+Main pot 3200.00
+Dealt to grotle [Ah 9s]
+Papabear2016 folds
+grotle raises 6400.00 to 6400.00
+mattnthat folds
+janitor3 calls 6400.00
+AlexMeschini folds
+LG0620 folds
+Hetheworst calls 4800.00
+staselu raises 80725.00 to 83925.00 and is all-in
+grotle folds
+janitor3 folds
+Hetheworst folds
+Hetheworst shows [Ad -]
+Uncalled bet (77525.00) returned to staselu
+staselu does not show
+*** SUMMARY ***
+Total pot 28800.00
+Seat 1: grotle folded on the Pre-Flop and did not bet
+Seat 2: mattnthat folded on the Pre-Flop and did not bet
+Seat 3: janitor3 folded on the Pre-Flop and did not bet
+Seat 4: AlexMeschini folded on the Pre-Flop and did not bet
+Seat 5: LG0620 (button) folded on the Pre-Flop
+Seat 6: Hetheworst (small blind) showed [Ad -] and folded on the Pre-Flop
+Seat 7: staselu did not show and won 28800.00
+Seat 8: Papabear2016 folded on the Pre-Flop and did not bet
+

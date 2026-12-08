@@ -1,0 +1,1129 @@
+Game Hand #2801515433 - Tournament #35716093 - Holdem (No Limit) - Level 8 (1600.00/3200.00) - 2026/08/16 04:35:43 UTC
+Table '9' 8-max Seat #1 is the button
+Seat 1: SlimyNoodle (84275.00)
+Seat 2: Scotti95 (170151.00)
+Seat 3: BDNFoles (50300.00)
+Seat 4: Manhattancash (87800.00)
+Seat 5: grotle (85699.00)
+Seat 7: KillahZ123 (252113.00)
+Seat 8: stuckeyman (159450.00)
+SlimyNoodle posts ante 400.00
+Scotti95 posts ante 400.00
+BDNFoles posts ante 400.00
+Manhattancash posts ante 400.00
+grotle posts ante 400.00
+KillahZ123 posts ante 400.00
+stuckeyman posts ante 400.00
+Scotti95 posts the small blind 1600.00
+BDNFoles posts the big blind 3200.00
+*** HOLE CARDS ***
+Main pot 2800.00
+Dealt to grotle [3h 2c]
+Manhattancash raises 14000.00 to 14000.00
+grotle folds
+KillahZ123 folds
+stuckeyman folds
+SlimyNoodle folds
+Scotti95 folds
+BDNFoles folds
+Uncalled bet (10800.00) returned to Manhattancash
+Manhattancash does not show
+*** SUMMARY ***
+Total pot 10800.00
+Seat 1: SlimyNoodle (button) folded on the Pre-Flop
+Seat 2: Scotti95 (small blind) folded on the Pre-Flop
+Seat 3: BDNFoles (big blind) folded on the Pre-Flop
+Seat 4: Manhattancash did not show and won 10800.00
+Seat 5: grotle folded on the Pre-Flop and did not bet
+Seat 7: KillahZ123 folded on the Pre-Flop and did not bet
+Seat 8: stuckeyman folded on the Pre-Flop and did not bet
+
+Game Hand #2801515677 - Tournament #35716093 - Holdem (No Limit) - Level 8 (1600.00/3200.00) - 2026/08/16 04:36:11 UTC
+Table '9' 8-max Seat #2 is the button
+Seat 1: SlimyNoodle (83875.00)
+Seat 2: Scotti95 (168151.00)
+Seat 3: BDNFoles (46700.00)
+Seat 4: Manhattancash (95000.00)
+Seat 5: grotle (85299.00)
+Seat 7: KillahZ123 (251713.00)
+Seat 8: stuckeyman (159050.00)
+SlimyNoodle posts ante 400.00
+Scotti95 posts ante 400.00
+BDNFoles posts ante 400.00
+Manhattancash posts ante 400.00
+grotle posts ante 400.00
+KillahZ123 posts ante 400.00
+stuckeyman posts ante 400.00
+BDNFoles posts the small blind 1600.00
+Manhattancash posts the big blind 3200.00
+*** HOLE CARDS ***
+Main pot 2800.00
+Dealt to grotle [4d 9c]
+grotle folds
+KillahZ123 raises 6400.00 to 6400.00
+stuckeyman folds
+SlimyNoodle raises 83475.00 to 83475.00 and is all-in
+Scotti95 folds
+BDNFoles folds
+Manhattancash folds
+KillahZ123 calls 77075.00
+*** FLOP *** [Js 7h Jd]
+Main pot 174550.00
+*** TURN *** [Js 7h Jd] [Qd]
+Main pot 174550.00
+*** RIVER *** [Js 7h Jd Qd] [5d]
+Main pot 174550.00
+*** SHOW DOWN ***
+Main pot 174550.00
+SlimyNoodle shows [Kd As] (a pair of Jacks [Js Jd As Kd Qd])
+KillahZ123 shows [Ad Kh] (a pair of Jacks [Js Jd Ad Kh Qd])
+SlimyNoodle collected 87275.00 from main pot
+KillahZ123 collected 87275.00 from main pot
+*** SUMMARY ***
+Total pot 174550.00
+Board [Js 7h Jd Qd 5d]
+Seat 1: SlimyNoodle showed [Kd As] and won 87275.00 with a pair of Jacks [Js Jd As Kd Qd]
+Seat 2: Scotti95 (button) folded on the Pre-Flop
+Seat 3: BDNFoles (small blind) folded on the Pre-Flop
+Seat 4: Manhattancash (big blind) folded on the Pre-Flop
+Seat 5: grotle folded on the Pre-Flop and did not bet
+Seat 7: KillahZ123 showed [Ad Kh] and won 87275.00 with a pair of Jacks [Js Jd Ad Kh Qd]
+Seat 8: stuckeyman folded on the Pre-Flop and did not bet
+
+Game Hand #2801515965 - Tournament #35716093 - Holdem (No Limit) - Level 8 (1600.00/3200.00) - 2026/08/16 04:36:41 UTC
+Table '9' 8-max Seat #3 is the button
+Seat 1: SlimyNoodle (87275.00)
+Seat 2: Scotti95 (167751.00)
+Seat 3: BDNFoles (44700.00)
+Seat 4: Manhattancash (91400.00)
+Seat 5: grotle (84899.00)
+Seat 7: KillahZ123 (255113.00)
+Seat 8: stuckeyman (158650.00)
+SlimyNoodle posts ante 400.00
+Scotti95 posts ante 400.00
+BDNFoles posts ante 400.00
+Manhattancash posts ante 400.00
+grotle posts ante 400.00
+KillahZ123 posts ante 400.00
+stuckeyman posts ante 400.00
+Manhattancash posts the small blind 1600.00
+grotle posts the big blind 3200.00
+*** HOLE CARDS ***
+Main pot 2800.00
+Dealt to grotle [6c 2c]
+KillahZ123 folds
+stuckeyman folds
+SlimyNoodle folds
+Scotti95 folds
+BDNFoles folds
+Manhattancash raises 10800.00 to 12400.00
+grotle folds
+Uncalled bet (9200.00) returned to Manhattancash
+Manhattancash does not show
+*** SUMMARY ***
+Total pot 9200.00
+Seat 1: SlimyNoodle folded on the Pre-Flop and did not bet
+Seat 2: Scotti95 folded on the Pre-Flop and did not bet
+Seat 3: BDNFoles (button) folded on the Pre-Flop
+Seat 4: Manhattancash did not show and won 9200.00
+Seat 5: grotle (big blind) folded on the Pre-Flop
+Seat 7: KillahZ123 folded on the Pre-Flop and did not bet
+Seat 8: stuckeyman folded on the Pre-Flop and did not bet
+
+Game Hand #2801516215 - Tournament #35716093 - Holdem (No Limit) - Level 8 (1600.00/3200.00) - 2026/08/16 04:37:09 UTC
+Table '9' 8-max Seat #4 is the button
+Seat 1: SlimyNoodle (86875.00)
+Seat 2: Scotti95 (167351.00)
+Seat 3: BDNFoles (44300.00)
+Seat 4: Manhattancash (97000.00)
+Seat 5: grotle (81299.00)
+Seat 7: KillahZ123 (254713.00)
+Seat 8: stuckeyman (158250.00)
+SlimyNoodle posts ante 400.00
+Scotti95 posts ante 400.00
+BDNFoles posts ante 400.00
+Manhattancash posts ante 400.00
+grotle posts ante 400.00
+KillahZ123 posts ante 400.00
+stuckeyman posts ante 400.00
+grotle posts the small blind 1600.00
+KillahZ123 posts the big blind 3200.00
+*** HOLE CARDS ***
+Main pot 2800.00
+Dealt to grotle [As 4s]
+stuckeyman folds
+SlimyNoodle folds
+Scotti95 folds
+BDNFoles folds
+Manhattancash raises 14000.00 to 14000.00
+grotle calls 12400.00
+KillahZ123 calls 10800.00
+*** FLOP *** [Ks 6h Kh]
+Main pot 44800.00
+grotle checks
+KillahZ123 checks
+Manhattancash bets 33600.00
+grotle folds
+KillahZ123 folds
+Uncalled bet (33600.00) returned to Manhattancash
+Manhattancash does not show
+*** SUMMARY ***
+Total pot 44800.00
+Board [Ks 6h Kh]
+Seat 1: SlimyNoodle folded on the Pre-Flop and did not bet
+Seat 2: Scotti95 folded on the Pre-Flop and did not bet
+Seat 3: BDNFoles folded on the Pre-Flop and did not bet
+Seat 4: Manhattancash did not show and won 44800.00
+Seat 5: grotle (small blind) folded on the Flop
+Seat 7: KillahZ123 (big blind) folded on the Flop
+Seat 8: stuckeyman folded on the Pre-Flop and did not bet
+
+Game Hand #2801516853 - Tournament #35716093 - Holdem (No Limit) - Level 9 (1800.00/3600.00) - 2026/08/16 04:38:24 UTC
+Table '9' 8-max Seat #5 is the button
+Seat 2: Scotti95 (166951.00)
+Seat 3: BDNFoles (43900.00)
+Seat 4: Manhattancash (127400.00)
+Seat 5: grotle (66899.00)
+Seat 6: RAiDERxNATiON88 will be allowed to play after the button
+Seat 7: KillahZ123 (240313.00)
+Scotti95 posts ante 450.00
+BDNFoles posts ante 450.00
+Manhattancash posts ante 450.00
+grotle posts ante 450.00
+KillahZ123 posts ante 450.00
+KillahZ123 posts the small blind 1800.00
+Scotti95 posts the big blind 3600.00
+*** HOLE CARDS ***
+Main pot 2250.00
+Dealt to grotle [Jd Jc]
+BDNFoles folds
+Manhattancash raises 7200.00 to 7200.00
+grotle calls 7200.00
+KillahZ123 folds
+Scotti95 folds
+*** FLOP *** [2h 9d Th]
+Main pot 22050.00
+Manhattancash checks
+grotle bets 17350.00
+Manhattancash folds
+Uncalled bet (17350.00) returned to grotle
+grotle does not show
+*** SUMMARY ***
+Total pot 22050.00
+Board [2h 9d Th]
+Seat 2: Scotti95 (big blind) folded on the Pre-Flop
+Seat 3: BDNFoles folded on the Pre-Flop and did not bet
+Seat 4: Manhattancash folded on the Flop
+Seat 5: grotle did not show and won 22050.00
+Seat 7: KillahZ123 (small blind) folded on the Pre-Flop
+
+Game Hand #2801517322 - Tournament #35716093 - Holdem (No Limit) - Level 9 (1800.00/3600.00) - 2026/08/16 04:39:13 UTC
+Table '9' 8-max Seat #7 is the button
+Seat 2: Scotti95 (162901.00)
+Seat 3: BDNFoles (43450.00)
+Seat 4: Manhattancash (119750.00)
+Seat 5: grotle (81299.00)
+Seat 6: RAiDERxNATiON88 (88400.00)
+Seat 7: KillahZ123 (238063.00)
+Scotti95 posts ante 450.00
+BDNFoles posts ante 450.00
+Manhattancash posts ante 450.00
+grotle posts ante 450.00
+RAiDERxNATiON88 posts ante 450.00
+KillahZ123 posts ante 450.00
+Scotti95 posts the small blind 1800.00
+BDNFoles posts the big blind 3600.00
+*** HOLE CARDS ***
+Main pot 2700.00
+Dealt to grotle [Ts Qc]
+Manhattancash calls 3600.00
+grotle folds
+RAiDERxNATiON88 folds
+KillahZ123 folds
+Scotti95 calls 1800.00
+BDNFoles checks
+*** FLOP *** [7c Td Th]
+Main pot 13500.00
+Scotti95 bets 3600.00
+BDNFoles folds
+Manhattancash calls 3600.00
+*** TURN *** [7c Td Th] [3h]
+Main pot 20700.00
+Scotti95 checks
+Manhattancash bets 15525.00
+Scotti95 calls 15525.00
+*** RIVER *** [7c Td Th 3h] [2s]
+Main pot 51750.00
+Scotti95 checks
+Manhattancash bets 96575.00 and is all-in
+Scotti95 folds
+Uncalled bet (96575.00) returned to Manhattancash
+Manhattancash does not show
+*** SUMMARY ***
+Total pot 51750.00
+Board [7c Td Th 3h 2s]
+Seat 2: Scotti95 (small blind) folded on the River
+Seat 3: BDNFoles (big blind) folded on the Flop
+Seat 4: Manhattancash did not show and won 51750.00
+Seat 5: grotle folded on the Pre-Flop and did not bet
+Seat 6: RAiDERxNATiON88 folded on the Pre-Flop and did not bet
+Seat 7: KillahZ123 (button) folded on the Pre-Flop
+
+Game Hand #2801518113 - Tournament #35716093 - Holdem (No Limit) - Level 9 (1800.00/3600.00) - 2026/08/16 04:40:45 UTC
+Table '9' 8-max Seat #2 is the button
+Seat 1: Storch21 (145389.00)
+Seat 2: Scotti95 (139726.00)
+Seat 3: BDNFoles (39400.00)
+Seat 4: Manhattancash (148325.00)
+Seat 5: grotle (80849.00)
+Seat 6: RAiDERxNATiON88 (87950.00)
+Seat 7: KillahZ123 (237613.00)
+Seat 8: ZDubs12 (104800.00)
+Storch21 posts ante 450.00
+Scotti95 posts ante 450.00
+BDNFoles posts ante 450.00
+Manhattancash posts ante 450.00
+grotle posts ante 450.00
+RAiDERxNATiON88 posts ante 450.00
+KillahZ123 posts ante 450.00
+ZDubs12 posts ante 450.00
+BDNFoles posts the small blind 1800.00
+Manhattancash posts the big blind 3600.00
+*** HOLE CARDS ***
+Main pot 3600.00
+Dealt to grotle [Td 2d]
+grotle folds
+RAiDERxNATiON88 folds
+KillahZ123 folds
+ZDubs12 folds
+Storch21 folds
+Scotti95 raises 7200.00 to 7200.00
+BDNFoles raises 37150.00 to 38950.00 and is all-in
+Manhattancash folds
+Scotti95 calls 31750.00
+*** FLOP *** [Tc Qd 9s]
+Main pot 85100.00
+*** TURN *** [Tc Qd 9s] [9d]
+Main pot 85100.00
+*** RIVER *** [Tc Qd 9s 9d] [Ad]
+Main pot 85100.00
+*** SHOW DOWN ***
+Main pot 85100.00
+Scotti95 shows [As Qh] (two pair, Aces and Queens [As Ad Qh Qd Tc])
+BDNFoles shows [6s Ac] (two pair, Aces and Nines [Ad Ac 9s 9d Qd])
+Scotti95 collected 85100.00 from main pot
+*** SUMMARY ***
+Total pot 85100.00
+Board [Tc Qd 9s 9d Ad]
+Seat 1: Storch21 folded on the Pre-Flop and did not bet
+Seat 2: Scotti95 (button) showed [As Qh] and won 85100.00 with two pair, Aces and Queens [As Ad Qh Qd Tc]
+Seat 3: BDNFoles (small blind) showed [6s Ac] and lost with two pair, Aces and Nines [Ad Ac 9s 9d Qd]
+Seat 4: Manhattancash (big blind) folded on the Pre-Flop
+Seat 5: grotle folded on the Pre-Flop and did not bet
+Seat 6: RAiDERxNATiON88 folded on the Pre-Flop and did not bet
+Seat 7: KillahZ123 folded on the Pre-Flop and did not bet
+Seat 8: ZDubs12 folded on the Pre-Flop and did not bet
+
+Game Hand #2801518447 - Tournament #35716093 - Holdem (No Limit) - Level 9 (1800.00/3600.00) - 2026/08/16 04:41:23 UTC
+Table '9' 8-max Seat #3 is the button
+Seat 1: Storch21 (144939.00)
+Seat 2: Scotti95 (185426.00)
+Seat 4: Manhattancash (144275.00)
+Seat 5: grotle (80399.00)
+Seat 6: RAiDERxNATiON88 (87500.00)
+Seat 7: KillahZ123 (237163.00)
+Seat 8: ZDubs12 (104350.00)
+Storch21 posts ante 450.00
+Scotti95 posts ante 450.00
+Manhattancash posts ante 450.00
+grotle posts ante 450.00
+RAiDERxNATiON88 posts ante 450.00
+KillahZ123 posts ante 450.00
+ZDubs12 posts ante 450.00
+Manhattancash posts the small blind 1800.00
+grotle posts the big blind 3600.00
+*** HOLE CARDS ***
+Main pot 3150.00
+Dealt to grotle [5h Th]
+RAiDERxNATiON88 folds
+KillahZ123 folds
+ZDubs12 folds
+Storch21 folds
+Scotti95 raises 7200.00 to 7200.00
+Manhattancash folds
+grotle calls 3600.00
+*** FLOP *** [Jc 2d 7h]
+Main pot 19350.00
+grotle checks
+Scotti95 checks
+*** TURN *** [Jc 2d 7h] [7d]
+Main pot 19350.00
+grotle bets 11000.00
+Scotti95 calls 11000.00
+*** RIVER *** [Jc 2d 7h 7d] [4h]
+Main pot 41350.00
+grotle bets 24500.00
+Scotti95 calls 24500.00
+*** SHOW DOWN ***
+Main pot 90350.00
+Scotti95 shows [4s Js] (two pair, Jacks and Sevens [Js Jc 7h 7d 4s])
+grotle shows [5h Th] (a pair of Sevens [7h 7d Jc Th 5h])
+Scotti95 collected 90350.00 from main pot
+*** SUMMARY ***
+Total pot 90350.00
+Board [Jc 2d 7h 7d 4h]
+Seat 1: Storch21 folded on the Pre-Flop and did not bet
+Seat 2: Scotti95 showed [4s Js] and won 90350.00 with two pair, Jacks and Sevens [Js Jc 7h 7d 4s]
+Seat 4: Manhattancash (small blind) folded on the Pre-Flop
+Seat 5: grotle (big blind) showed [5h Th] and lost with a pair of Sevens [7h 7d Jc Th 5h]
+Seat 6: RAiDERxNATiON88 folded on the Pre-Flop and did not bet
+Seat 7: KillahZ123 folded on the Pre-Flop and did not bet
+Seat 8: ZDubs12 folded on the Pre-Flop and did not bet
+
+Game Hand #2801519125 - Tournament #35716093 - Holdem (No Limit) - Level 10 (2000.00/4000.00) - 2026/08/16 04:42:42 UTC
+Table '9' 8-max Seat #4 is the button
+Seat 1: Storch21 (144489.00)
+Seat 2: Scotti95 (232626.00)
+Seat 3: interspanky (100000.00)
+Seat 4: Manhattancash (142025.00)
+Seat 5: grotle (37249.00)
+Seat 6: RAiDERxNATiON88 (87050.00)
+Seat 7: KillahZ123 (236713.00)
+Seat 8: ZDubs12 (103900.00)
+Storch21 posts ante 500.00
+Scotti95 posts ante 500.00
+interspanky posts ante 500.00
+Manhattancash posts ante 500.00
+grotle posts ante 500.00
+RAiDERxNATiON88 posts ante 500.00
+KillahZ123 posts ante 500.00
+ZDubs12 posts ante 500.00
+grotle posts the small blind 2000.00
+RAiDERxNATiON88 posts the big blind 4000.00
+*** HOLE CARDS ***
+Main pot 4000.00
+Dealt to grotle [6h Th]
+KillahZ123 folds
+ZDubs12 folds
+Storch21 folds
+Scotti95 raises 8000.00 to 8000.00
+interspanky folds
+Manhattancash folds
+grotle calls 6000.00
+RAiDERxNATiON88 calls 4000.00
+*** FLOP *** [7s Ac 3s]
+Main pot 28000.00
+grotle checks
+RAiDERxNATiON88 checks
+Scotti95 checks
+*** TURN *** [7s Ac 3s] [4s]
+Main pot 28000.00
+grotle checks
+RAiDERxNATiON88 bets 14000.00
+Scotti95 folds
+grotle folds
+Uncalled bet (14000.00) returned to RAiDERxNATiON88
+RAiDERxNATiON88 does not show
+*** SUMMARY ***
+Total pot 28000.00
+Board [7s Ac 3s 4s]
+Seat 1: Storch21 folded on the Pre-Flop and did not bet
+Seat 2: Scotti95 folded on the Turn
+Seat 3: interspanky folded on the Pre-Flop and did not bet
+Seat 4: Manhattancash (button) folded on the Pre-Flop
+Seat 5: grotle (small blind) folded on the Turn
+Seat 6: RAiDERxNATiON88 did not show and won 28000.00
+Seat 7: KillahZ123 folded on the Pre-Flop and did not bet
+Seat 8: ZDubs12 folded on the Pre-Flop and did not bet
+
+Game Hand #2801519864 - Tournament #35716093 - Holdem (No Limit) - Level 10 (2000.00/4000.00) - 2026/08/16 04:44:08 UTC
+Table '9' 8-max Seat #5 is the button
+Seat 1: Storch21 (143989.00)
+Seat 3: interspanky (99500.00)
+Seat 4: Manhattancash (141525.00)
+Seat 5: grotle (28749.00)
+Seat 6: RAiDERxNATiON88 (106550.00)
+Seat 7: KillahZ123 (236213.00)
+Seat 8: ZDubs12 (103400.00)
+Storch21 posts ante 500.00
+interspanky posts ante 500.00
+Manhattancash posts ante 500.00
+grotle posts ante 500.00
+RAiDERxNATiON88 posts ante 500.00
+KillahZ123 posts ante 500.00
+ZDubs12 posts ante 500.00
+RAiDERxNATiON88 posts the small blind 2000.00
+KillahZ123 posts the big blind 4000.00
+*** HOLE CARDS ***
+Main pot 3500.00
+Dealt to grotle [Ad Kc]
+ZDubs12 folds
+Storch21 folds
+interspanky folds
+Manhattancash raises 10000.00 to 10000.00
+grotle raises 28249.00 to 28249.00 and is all-in
+RAiDERxNATiON88 folds
+KillahZ123 folds
+Manhattancash calls 18249.00
+*** FLOP *** [5s Qc 2d]
+Main pot 65998.00
+*** TURN *** [5s Qc 2d] [9d]
+Main pot 65998.00
+*** RIVER *** [5s Qc 2d 9d] [Kd]
+Main pot 65998.00
+*** SHOW DOWN ***
+Main pot 65998.00
+Manhattancash shows [6h 5c] (a pair of Fives [5s 5c Kd Qc 9d])
+grotle shows [Ad Kc] (a pair of Kings [Kd Kc Ad Qc 9d])
+grotle collected 65998.00 from main pot
+*** SUMMARY ***
+Total pot 65998.00
+Board [5s Qc 2d 9d Kd]
+Seat 1: Storch21 folded on the Pre-Flop and did not bet
+Seat 3: interspanky folded on the Pre-Flop and did not bet
+Seat 4: Manhattancash showed [6h 5c] and lost with a pair of Fives [5s 5c Kd Qc 9d]
+Seat 5: grotle (button) showed [Ad Kc] and won 65998.00 with a pair of Kings [Kd Kc Ad Qc 9d]
+Seat 6: RAiDERxNATiON88 (small blind) folded on the Pre-Flop
+Seat 7: KillahZ123 (big blind) folded on the Pre-Flop
+Seat 8: ZDubs12 folded on the Pre-Flop and did not bet
+
+Game Hand #2801520214 - Tournament #35716093 - Holdem (No Limit) - Level 10 (2000.00/4000.00) - 2026/08/16 04:44:46 UTC
+Table '9' 8-max Seat #6 is the button
+Seat 1: Storch21 (143489.00)
+Seat 3: interspanky (99000.00)
+Seat 4: Manhattancash (112776.00)
+Seat 5: grotle (65998.00)
+Seat 6: RAiDERxNATiON88 (104050.00)
+Seat 7: KillahZ123 (231713.00)
+Seat 8: ZDubs12 (102900.00)
+Storch21 posts ante 500.00
+interspanky posts ante 500.00
+Manhattancash posts ante 500.00
+grotle posts ante 500.00
+RAiDERxNATiON88 posts ante 500.00
+KillahZ123 posts ante 500.00
+ZDubs12 posts ante 500.00
+KillahZ123 posts the small blind 2000.00
+ZDubs12 posts the big blind 4000.00
+*** HOLE CARDS ***
+Main pot 3500.00
+Dealt to grotle [Tc 7h]
+Storch21 folds
+interspanky folds
+Manhattancash raises 12000.00 to 12000.00
+grotle folds
+RAiDERxNATiON88 folds
+KillahZ123 folds
+ZDubs12 calls 8000.00
+*** FLOP *** [Qs 3s Td]
+Main pot 29500.00
+ZDubs12 checks
+Manhattancash bets 18750.00
+ZDubs12 calls 18750.00
+*** TURN *** [Qs 3s Td] [Jc]
+Main pot 67000.00
+ZDubs12 checks
+Manhattancash bets 50250.00
+ZDubs12 folds
+Uncalled bet (50250.00) returned to Manhattancash
+Manhattancash does not show
+*** SUMMARY ***
+Total pot 67000.00
+Board [Qs 3s Td Jc]
+Seat 1: Storch21 folded on the Pre-Flop and did not bet
+Seat 3: interspanky folded on the Pre-Flop and did not bet
+Seat 4: Manhattancash did not show and won 67000.00
+Seat 5: grotle folded on the Pre-Flop and did not bet
+Seat 6: RAiDERxNATiON88 (button) folded on the Pre-Flop
+Seat 7: KillahZ123 (small blind) folded on the Pre-Flop
+Seat 8: ZDubs12 (big blind) folded on the Turn
+
+Game Hand #2801520645 - Tournament #35716093 - Holdem (No Limit) - Level 11 (2250.00/4500.00) - 2026/08/16 04:45:35 UTC
+Table '9' 8-max Seat #7 is the button
+Seat 1: Storch21 (142989.00)
+Seat 2: thefavorites1 (91500.00)
+Seat 3: interspanky (98500.00)
+Seat 4: Manhattancash (148526.00)
+Seat 5: grotle (65498.00)
+Seat 6: RAiDERxNATiON88 (103550.00)
+Seat 7: KillahZ123 (229213.00)
+Seat 8: ZDubs12 (71650.00)
+Storch21 posts ante 550.00
+thefavorites1 posts ante 550.00
+interspanky posts ante 550.00
+Manhattancash posts ante 550.00
+grotle posts ante 550.00
+RAiDERxNATiON88 posts ante 550.00
+KillahZ123 posts ante 550.00
+ZDubs12 posts ante 550.00
+ZDubs12 posts the small blind 2250.00
+Storch21 posts the big blind 4500.00
+*** HOLE CARDS ***
+Main pot 4400.00
+Dealt to grotle [3s Ah]
+thefavorites1 folds
+interspanky calls 4500.00
+Manhattancash calls 4500.00
+grotle folds
+RAiDERxNATiON88 folds
+KillahZ123 folds
+ZDubs12 calls 2250.00
+Storch21 checks
+*** FLOP *** [4c 5s Qs]
+Main pot 22400.00
+ZDubs12 bets 66600.00 and is all-in
+Storch21 folds
+interspanky folds
+Manhattancash folds
+Uncalled bet (66600.00) returned to ZDubs12
+ZDubs12 does not show
+*** SUMMARY ***
+Total pot 22400.00
+Board [4c 5s Qs]
+Seat 1: Storch21 (big blind) folded on the Flop
+Seat 2: thefavorites1 folded on the Pre-Flop and did not bet
+Seat 3: interspanky folded on the Flop
+Seat 4: Manhattancash folded on the Flop
+Seat 5: grotle folded on the Pre-Flop and did not bet
+Seat 6: RAiDERxNATiON88 folded on the Pre-Flop and did not bet
+Seat 7: KillahZ123 (button) folded on the Pre-Flop
+Seat 8: ZDubs12 did not show and won 22400.00
+
+Game Hand #2801520985 - Tournament #35716093 - Holdem (No Limit) - Level 11 (2250.00/4500.00) - 2026/08/16 04:46:14 UTC
+Table '9' 8-max Seat #8 is the button
+Seat 1: Storch21 (137939.00)
+Seat 2: thefavorites1 (90950.00)
+Seat 3: interspanky (93450.00)
+Seat 4: Manhattancash (143476.00)
+Seat 5: grotle (64948.00)
+Seat 6: RAiDERxNATiON88 (103000.00)
+Seat 7: KillahZ123 (228663.00)
+Seat 8: ZDubs12 (89000.00)
+Storch21 posts ante 550.00
+thefavorites1 posts ante 550.00
+interspanky posts ante 550.00
+Manhattancash posts ante 550.00
+grotle posts ante 550.00
+RAiDERxNATiON88 posts ante 550.00
+KillahZ123 posts ante 550.00
+ZDubs12 posts ante 550.00
+Storch21 posts the small blind 2250.00
+thefavorites1 posts the big blind 4500.00
+*** HOLE CARDS ***
+Main pot 4400.00
+Dealt to grotle [3d 8h]
+interspanky folds
+Manhattancash raises 16238.00 to 16238.00
+grotle folds
+RAiDERxNATiON88 folds
+KillahZ123 calls 16238.00
+ZDubs12 folds
+Storch21 folds
+thefavorites1 folds
+*** FLOP *** [2s 9s 6s]
+Main pot 43626.00
+Manhattancash checks
+KillahZ123 bets 211875.00 and is all-in
+Manhattancash calls 126688.00 and is all-in
+Uncalled bet (85187.00) returned to KillahZ123
+*** TURN *** [2s 9s 6s] [Jd]
+Main pot 297002.00
+*** RIVER *** [2s 9s 6s Jd] [6c]
+Main pot 297002.00
+*** SHOW DOWN ***
+Main pot 297002.00
+Manhattancash shows [Qc Ad] (a pair of Sixs [6s 6c Ad Qc Jd])
+KillahZ123 shows [6d 7d] (three of a kind, Set of Sixs [6s 6d 6c Jd 9s])
+KillahZ123 collected 297002.00 from main pot
+*** SUMMARY ***
+Total pot 297002.00
+Board [2s 9s 6s Jd 6c]
+Seat 1: Storch21 (small blind) folded on the Pre-Flop
+Seat 2: thefavorites1 (big blind) folded on the Pre-Flop
+Seat 3: interspanky folded on the Pre-Flop and did not bet
+Seat 4: Manhattancash showed [Qc Ad] and lost with a pair of Sixs [6s 6c Ad Qc Jd]
+Seat 5: grotle folded on the Pre-Flop and did not bet
+Seat 6: RAiDERxNATiON88 folded on the Pre-Flop and did not bet
+Seat 7: KillahZ123 showed [6d 7d] and won 297002.00 with three of a kind, Set of Sixs [6s 6d 6c Jd 9s]
+Seat 8: ZDubs12 (button) folded on the Pre-Flop
+
+Game Hand #2801521421 - Tournament #35716093 - Holdem (No Limit) - Level 11 (2250.00/4500.00) - 2026/08/16 04:47:04 UTC
+Table '9' 8-max Seat #1 is the button
+Seat 1: Storch21 (135139.00)
+Seat 2: thefavorites1 (85900.00)
+Seat 3: interspanky (92900.00)
+Seat 5: grotle (64398.00)
+Seat 6: RAiDERxNATiON88 (102450.00)
+Seat 7: KillahZ123 (382189.00)
+Seat 8: ZDubs12 (88450.00)
+Storch21 posts ante 550.00
+thefavorites1 posts ante 550.00
+interspanky posts ante 550.00
+grotle posts ante 550.00
+RAiDERxNATiON88 posts ante 550.00
+KillahZ123 posts ante 550.00
+ZDubs12 posts ante 550.00
+thefavorites1 posts the small blind 2250.00
+interspanky posts the big blind 4500.00
+*** HOLE CARDS ***
+Main pot 3850.00
+Dealt to grotle [8c Jc]
+grotle folds
+RAiDERxNATiON88 folds
+KillahZ123 folds
+ZDubs12 raises 9000.00 to 9000.00
+Storch21 folds
+thefavorites1 calls 6750.00
+interspanky calls 4500.00
+*** FLOP *** [2c Ah 7h]
+Main pot 30850.00
+thefavorites1 checks
+interspanky checks
+ZDubs12 bets 12200.00
+thefavorites1 folds
+interspanky folds
+Uncalled bet (12200.00) returned to ZDubs12
+ZDubs12 does not show
+*** SUMMARY ***
+Total pot 30850.00
+Board [2c Ah 7h]
+Seat 1: Storch21 (button) folded on the Pre-Flop
+Seat 2: thefavorites1 (small blind) folded on the Flop
+Seat 3: interspanky (big blind) folded on the Flop
+Seat 5: grotle folded on the Pre-Flop and did not bet
+Seat 6: RAiDERxNATiON88 folded on the Pre-Flop and did not bet
+Seat 7: KillahZ123 folded on the Pre-Flop and did not bet
+Seat 8: ZDubs12 did not show and won 30850.00
+
+Game Hand #2801521902 - Tournament #35716093 - Holdem (No Limit) - Level 11 (2250.00/4500.00) - 2026/08/16 04:47:56 UTC
+Table '9' 8-max Seat #2 is the button
+Seat 1: Storch21 (134589.00)
+Seat 2: thefavorites1 (76350.00)
+Seat 3: interspanky (83350.00)
+Seat 5: grotle (63848.00)
+Seat 6: RAiDERxNATiON88 (101900.00)
+Seat 7: KillahZ123 (381639.00)
+Seat 8: ZDubs12 (109750.00)
+Storch21 posts ante 550.00
+thefavorites1 posts ante 550.00
+interspanky posts ante 550.00
+grotle posts ante 550.00
+RAiDERxNATiON88 posts ante 550.00
+KillahZ123 posts ante 550.00
+ZDubs12 posts ante 550.00
+interspanky posts the small blind 2250.00
+grotle posts the big blind 4500.00
+*** HOLE CARDS ***
+Main pot 3850.00
+Dealt to grotle [Kh 8s]
+RAiDERxNATiON88 folds
+KillahZ123 folds
+ZDubs12 calls 4500.00
+Storch21 calls 4500.00
+thefavorites1 raises 75800.00 to 75800.00 and is all-in
+interspanky raises 80550.00 to 82800.00 and is all-in
+grotle folds
+ZDubs12 calls 78300.00
+Storch21 folds
+*** FLOP *** [As 4c Qs]
+Main pot 240250.00
+Side pot(1) 14000.00
+*** TURN *** [As 4c Qs] [Ac]
+Main pot 240250.00
+Side pot(1) 14000.00
+*** RIVER *** [As 4c Qs Ac] [Ad]
+Main pot 240250.00
+Side pot(1) 14000.00
+*** SHOW DOWN ***
+Main pot 240250.00
+Side pot(1) 14000.00
+thefavorites1 shows [Js Kd] (three of a kind, Set of Aces [As Ad Ac Kd Qs])
+interspanky shows [Qh Qc] (a full house, Aces full of Queens [As Ad Ac Qs Qh])
+ZDubs12 shows [Kc 8c] (three of a kind, Set of Aces [As Ad Ac Kc Qs])
+interspanky collected 240250.00 from main pot
+interspanky collected 14000.00 from side pot-1
+*** SUMMARY ***
+Total pot 254250.00
+Board [As 4c Qs Ac Ad]
+Seat 1: Storch21 folded on the Pre-Flop and did not bet
+Seat 2: thefavorites1 (button) showed [Js Kd] and lost with three of a kind, Set of Aces [As Ad Ac Kd Qs]
+Seat 3: interspanky (small blind) showed [Qh Qc] and won 254250.00 with a full house, Aces full of Queens [As Ad Ac Qs Qh]
+Seat 5: grotle (big blind) folded on the Pre-Flop
+Seat 6: RAiDERxNATiON88 folded on the Pre-Flop and did not bet
+Seat 7: KillahZ123 folded on the Pre-Flop and did not bet
+Seat 8: ZDubs12 showed [Kc 8c] and lost with three of a kind, Set of Aces [As Ad Ac Kc Qs]
+
+Game Hand #2801522427 - Tournament #35716093 - Holdem (No Limit) - Level 11 (2250.00/4500.00) - 2026/08/16 04:48:55 UTC
+Table '9' 8-max Seat #3 is the button
+Seat 1: Storch21 (129539.00)
+Seat 3: interspanky (254250.00)
+Seat 5: grotle (58798.00)
+Seat 6: RAiDERxNATiON88 (101350.00)
+Seat 7: KillahZ123 (381089.00)
+Seat 8: ZDubs12 (26400.00)
+Storch21 posts ante 550.00
+interspanky posts ante 550.00
+grotle posts ante 550.00
+RAiDERxNATiON88 posts ante 550.00
+KillahZ123 posts ante 550.00
+ZDubs12 posts ante 550.00
+grotle posts the small blind 2250.00
+RAiDERxNATiON88 posts the big blind 4500.00
+*** HOLE CARDS ***
+Main pot 3300.00
+Dealt to grotle [9s Jc]
+KillahZ123 raises 9000.00 to 9000.00
+ZDubs12 raises 25850.00 to 25850.00 and is all-in
+Storch21 calls 25850.00
+interspanky folds
+grotle folds
+RAiDERxNATiON88 folds
+KillahZ123 calls 16850.00
+*** FLOP *** [5d 6d 8c]
+Main pot 87600.00
+KillahZ123 checks
+Storch21 checks
+*** TURN *** [5d 6d 8c] [6h]
+Main pot 87600.00
+KillahZ123 checks
+Storch21 checks
+*** RIVER *** [5d 6d 8c 6h] [Jh]
+Main pot 87600.00
+KillahZ123 bets 21900.00
+Storch21 folds
+Uncalled bet (21900.00) returned to KillahZ123
+*** SHOW DOWN ***
+Main pot 87600.00
+KillahZ123 shows [Js Ts] (two pair, Jacks and Sixs [Js Jh 6h 6d Ts])
+ZDubs12 shows [5s As] (two pair, Sixs and Fives [6h 6d 5s 5d As])
+KillahZ123 collected 87600.00 from main pot
+*** SUMMARY ***
+Total pot 87600.00
+Board [5d 6d 8c 6h Jh]
+Seat 1: Storch21 folded on the River
+Seat 3: interspanky (button) folded on the Pre-Flop
+Seat 5: grotle (small blind) folded on the Pre-Flop
+Seat 6: RAiDERxNATiON88 (big blind) folded on the Pre-Flop
+Seat 7: KillahZ123 showed [Js Ts] and won 87600.00 with two pair, Jacks and Sixs [Js Jh 6h 6d Ts]
+Seat 8: ZDubs12 showed [5s As] and lost with two pair, Sixs and Fives [6h 6d 5s 5d As]
+
+Game Hand #2801522912 - Tournament #35716093 - Holdem (No Limit) - Level 12 (2500.00/5000.00) - 2026/08/16 04:49:48 UTC
+Table '9' 8-max Seat #5 is the button
+Seat 1: Storch21 (103139.00)
+Seat 2: karbear21 (217006.00)
+Seat 3: interspanky (253700.00)
+Seat 5: grotle (55998.00)
+Seat 6: RAiDERxNATiON88 (96300.00)
+Seat 7: KillahZ123 (442289.00)
+Storch21 posts ante 600.00
+karbear21 posts ante 600.00
+interspanky posts ante 600.00
+grotle posts ante 600.00
+RAiDERxNATiON88 posts ante 600.00
+KillahZ123 posts ante 600.00
+RAiDERxNATiON88 posts the small blind 2500.00
+KillahZ123 posts the big blind 5000.00
+*** HOLE CARDS ***
+Main pot 3600.00
+Dealt to grotle [5c Qs]
+Storch21 raises 12500.00 to 12500.00
+karbear21 folds
+interspanky folds
+grotle folds
+RAiDERxNATiON88 folds
+KillahZ123 folds
+Uncalled bet (7500.00) returned to Storch21
+Storch21 does not show
+*** SUMMARY ***
+Total pot 16100.00
+Seat 1: Storch21 did not show and won 16100.00
+Seat 2: karbear21 folded on the Pre-Flop and did not bet
+Seat 3: interspanky folded on the Pre-Flop and did not bet
+Seat 5: grotle (button) folded on the Pre-Flop
+Seat 6: RAiDERxNATiON88 (small blind) folded on the Pre-Flop
+Seat 7: KillahZ123 (big blind) folded on the Pre-Flop
+
+Game Hand #2801523223 - Tournament #35716093 - Holdem (No Limit) - Level 12 (2500.00/5000.00) - 2026/08/16 04:50:21 UTC
+Table '9' 8-max Seat #6 is the button
+Seat 1: Storch21 (113639.00)
+Seat 2: karbear21 (216406.00)
+Seat 3: interspanky (253100.00)
+Seat 4: AbeKeefe (100000.00)
+Seat 5: grotle (55398.00)
+Seat 6: RAiDERxNATiON88 (93200.00)
+Seat 7: KillahZ123 (436689.00)
+Storch21 posts ante 600.00
+karbear21 posts ante 600.00
+interspanky posts ante 600.00
+AbeKeefe posts ante 600.00
+grotle posts ante 600.00
+RAiDERxNATiON88 posts ante 600.00
+KillahZ123 posts ante 600.00
+KillahZ123 posts the small blind 2500.00
+Storch21 posts the big blind 5000.00
+*** HOLE CARDS ***
+Main pot 4200.00
+Dealt to grotle [Kh As]
+karbear21 folds
+interspanky folds
+AbeKeefe folds
+grotle raises 10000.00 to 10000.00
+RAiDERxNATiON88 folds
+KillahZ123 folds
+Storch21 folds
+Uncalled bet (5000.00) returned to grotle
+grotle does not show
+*** SUMMARY ***
+Total pot 16700.00
+Seat 1: Storch21 (big blind) folded on the Pre-Flop
+Seat 2: karbear21 folded on the Pre-Flop and did not bet
+Seat 3: interspanky folded on the Pre-Flop and did not bet
+Seat 4: AbeKeefe folded on the Pre-Flop and did not bet
+Seat 5: grotle did not show and won 16700.00
+Seat 6: RAiDERxNATiON88 (button) folded on the Pre-Flop
+Seat 7: KillahZ123 (small blind) folded on the Pre-Flop
+
+Game Hand #2801523514 - Tournament #35716093 - Holdem (No Limit) - Level 12 (2500.00/5000.00) - 2026/08/16 04:50:55 UTC
+Table '9' 8-max Seat #7 is the button
+Seat 1: Storch21 (108039.00)
+Seat 2: karbear21 (215806.00)
+Seat 3: interspanky (252500.00)
+Seat 4: AbeKeefe (99400.00)
+Seat 5: grotle (66498.00)
+Seat 6: RAiDERxNATiON88 (92600.00)
+Seat 7: KillahZ123 (433589.00)
+Storch21 posts ante 600.00
+karbear21 posts ante 600.00
+interspanky posts ante 600.00
+AbeKeefe posts ante 600.00
+grotle posts ante 600.00
+RAiDERxNATiON88 posts ante 600.00
+KillahZ123 posts ante 600.00
+Storch21 posts the small blind 2500.00
+karbear21 posts the big blind 5000.00
+*** HOLE CARDS ***
+Main pot 4200.00
+Dealt to grotle [Th Qc]
+interspanky folds
+AbeKeefe folds
+grotle folds
+RAiDERxNATiON88 folds
+KillahZ123 folds
+Storch21 raises 7500.00 to 10000.00
+karbear21 calls 5000.00
+*** FLOP *** [Qd 2d Ts]
+Main pot 24200.00
+Storch21 checks
+karbear21 checks
+*** TURN *** [Qd 2d Ts] [Jd]
+Main pot 24200.00
+Storch21 bets 5000.00
+karbear21 calls 5000.00
+*** RIVER *** [Qd 2d Ts Jd] [3c]
+Main pot 34200.00
+Storch21 checks
+karbear21 checks
+*** SHOW DOWN ***
+Main pot 34200.00
+Storch21 shows [As 9c] (a high card, Ace high [As Qd Jd Ts 9c])
+karbear21 shows [Js 7s] (a pair of Jacks [Js Jd Qd Ts 7s])
+karbear21 collected 34200.00 from main pot
+*** SUMMARY ***
+Total pot 34200.00
+Board [Qd 2d Ts Jd 3c]
+Seat 1: Storch21 (small blind) showed [As 9c] and lost with a high card, Ace high [As Qd Jd Ts 9c]
+Seat 2: karbear21 (big blind) showed [Js 7s] and won 34200.00 with a pair of Jacks [Js Jd Qd Ts 7s]
+Seat 3: interspanky folded on the Pre-Flop and did not bet
+Seat 4: AbeKeefe folded on the Pre-Flop and did not bet
+Seat 5: grotle folded on the Pre-Flop and did not bet
+Seat 6: RAiDERxNATiON88 folded on the Pre-Flop and did not bet
+Seat 7: KillahZ123 (button) folded on the Pre-Flop
+
+Game Hand #2801524039 - Tournament #35716093 - Holdem (No Limit) - Level 12 (2500.00/5000.00) - 2026/08/16 04:51:53 UTC
+Table '9' 8-max Seat #1 is the button
+Seat 1: Storch21 (92439.00)
+Seat 2: karbear21 (234406.00)
+Seat 3: interspanky (251900.00)
+Seat 4: AbeKeefe (98800.00)
+Seat 5: grotle (65898.00)
+Seat 6: RAiDERxNATiON88 (92000.00)
+Seat 7: KillahZ123 (432989.00)
+Storch21 posts ante 600.00
+karbear21 posts ante 600.00
+interspanky posts ante 600.00
+AbeKeefe posts ante 600.00
+grotle posts ante 600.00
+RAiDERxNATiON88 posts ante 600.00
+KillahZ123 posts ante 600.00
+karbear21 posts the small blind 2500.00
+interspanky posts the big blind 5000.00
+*** HOLE CARDS ***
+Main pot 4200.00
+Dealt to grotle [Th 8c]
+AbeKeefe raises 10000.00 to 10000.00
+grotle folds
+RAiDERxNATiON88 raises 91400.00 to 91400.00 and is all-in
+KillahZ123 folds
+Storch21 folds
+karbear21 folds
+interspanky folds
+AbeKeefe calls 81400.00
+*** FLOP *** [8d Ts 7c]
+Main pot 194500.00
+*** TURN *** [8d Ts 7c] [7d]
+Main pot 194500.00
+*** RIVER *** [8d Ts 7c 7d] [Js]
+Main pot 194500.00
+*** SHOW DOWN ***
+Main pot 194500.00
+AbeKeefe shows [Qd Ks] (a pair of Sevens [7d 7c Ks Qd Js])
+RAiDERxNATiON88 shows [Jc Kc] (two pair, Jacks and Sevens [Js Jc 7d 7c Kc])
+RAiDERxNATiON88 collected 194500.00 from main pot
+*** SUMMARY ***
+Total pot 194500.00
+Board [8d Ts 7c 7d Js]
+Seat 1: Storch21 (button) folded on the Pre-Flop
+Seat 2: karbear21 (small blind) folded on the Pre-Flop
+Seat 3: interspanky (big blind) folded on the Pre-Flop
+Seat 4: AbeKeefe showed [Qd Ks] and lost with a pair of Sevens [7d 7c Ks Qd Js]
+Seat 5: grotle folded on the Pre-Flop and did not bet
+Seat 6: RAiDERxNATiON88 showed [Jc Kc] and won 194500.00 with two pair, Jacks and Sevens [Js Jc 7d 7c Kc]
+Seat 7: KillahZ123 folded on the Pre-Flop and did not bet
+
+Game Hand #2801524325 - Tournament #35716093 - Holdem (No Limit) - Level 12 (2500.00/5000.00) - 2026/08/16 04:52:28 UTC
+Table '9' 8-max Seat #2 is the button
+Seat 1: Storch21 (91839.00)
+Seat 2: karbear21 (231306.00)
+Seat 3: interspanky (246300.00)
+Seat 4: AbeKeefe (6800.00)
+Seat 5: grotle (65298.00)
+Seat 6: RAiDERxNATiON88 (194500.00)
+Seat 7: KillahZ123 (432389.00)
+Storch21 posts ante 600.00
+karbear21 posts ante 600.00
+interspanky posts ante 600.00
+AbeKeefe posts ante 600.00
+grotle posts ante 600.00
+RAiDERxNATiON88 posts ante 600.00
+KillahZ123 posts ante 600.00
+interspanky posts the small blind 2500.00
+AbeKeefe posts the big blind 5000.00
+*** HOLE CARDS ***
+Main pot 4200.00
+Dealt to grotle [Ah 8h]
+grotle folds
+RAiDERxNATiON88 folds
+KillahZ123 folds
+Storch21 folds
+karbear21 raises 13350.00 to 13350.00
+interspanky folds
+AbeKeefe calls 1200.00 and is all-in
+Uncalled bet (7150.00) returned to karbear21
+*** FLOP *** [Ks 7c 4c]
+Main pot 19100.00
+*** TURN *** [Ks 7c 4c] [7d]
+Main pot 19100.00
+*** RIVER *** [Ks 7c 4c 7d] [Kh]
+Main pot 19100.00
+*** SHOW DOWN ***
+Main pot 19100.00
+karbear21 shows [Th Ac] (two pair, Kings and Sevens [Ks Kh 7d 7c Ac])
+AbeKeefe shows [3h Qc] (two pair, Kings and Sevens [Ks Kh 7d 7c Qc])
+karbear21 collected 19100.00 from main pot
+*** SUMMARY ***
+Total pot 19100.00
+Board [Ks 7c 4c 7d Kh]
+Seat 1: Storch21 folded on the Pre-Flop and did not bet
+Seat 2: karbear21 (button) showed [Th Ac] and won 19100.00 with two pair, Kings and Sevens [Ks Kh 7d 7c Ac] with the kicker Ace
+Seat 3: interspanky (small blind) folded on the Pre-Flop
+Seat 4: AbeKeefe (big blind) showed [3h Qc] and lost with two pair, Kings and Sevens [Ks Kh 7d 7c Qc]
+Seat 5: grotle folded on the Pre-Flop and did not bet
+Seat 6: RAiDERxNATiON88 folded on the Pre-Flop and did not bet
+Seat 7: KillahZ123 folded on the Pre-Flop and did not bet
+
+Game Hand #2801524561 - Tournament #35716093 - Holdem (No Limit) - Level 12 (2500.00/5000.00) - 2026/08/16 04:52:54 UTC
+Table '9' 8-max Seat #3 is the button
+Seat 1: Storch21 (91239.00)
+Seat 2: karbear21 (243606.00)
+Seat 3: interspanky (243200.00)
+Seat 5: grotle (64698.00)
+Seat 6: RAiDERxNATiON88 (193900.00)
+Seat 7: KillahZ123 (431789.00)
+Storch21 posts ante 600.00
+karbear21 posts ante 600.00
+interspanky posts ante 600.00
+grotle posts ante 600.00
+RAiDERxNATiON88 posts ante 600.00
+KillahZ123 posts ante 600.00
+grotle posts the big blind 5000.00
+*** HOLE CARDS ***
+Main pot 3600.00
+Dealt to grotle [Th 5h]
+RAiDERxNATiON88 raises 11500.00 to 11500.00
+KillahZ123 folds
+Storch21 folds
+karbear21 folds
+interspanky calls 11500.00
+grotle calls 6500.00
+*** FLOP *** [7c 8c Qc]
+Main pot 38100.00
+grotle checks
+RAiDERxNATiON88 checks
+interspanky bets 15000.00
+grotle folds
+RAiDERxNATiON88 folds
+Uncalled bet (15000.00) returned to interspanky
+interspanky does not show
+*** SUMMARY ***
+Total pot 38100.00
+Board [7c 8c Qc]
+Seat 1: Storch21 folded on the Pre-Flop and did not bet
+Seat 2: karbear21 folded on the Pre-Flop and did not bet
+Seat 3: interspanky did not show and won 38100.00
+Seat 5: grotle (big blind) folded on the Flop
+Seat 6: RAiDERxNATiON88 folded on the Flop
+Seat 7: KillahZ123 folded on the Pre-Flop and did not bet
+
+Game Hand #2801525118 - Tournament #35716093 - Holdem (No Limit) - Level 13 (3000.00/6000.00) - 2026/08/16 04:53:56 UTC
+Table '9' 8-max Seat #4 is the button
+Seat 1: Storch21 (90639.00)
+Seat 2: karbear21 (243006.00)
+Seat 3: interspanky (269200.00)
+Seat 4: AbeKeefe will be allowed to play after the button
+Seat 5: grotle (52598.00)
+Seat 6: RAiDERxNATiON88 (181800.00)
+Seat 7: KillahZ123 (431189.00)
+Storch21 posts ante 750.00
+karbear21 posts ante 750.00
+interspanky posts ante 750.00
+grotle posts ante 750.00
+RAiDERxNATiON88 posts ante 750.00
+KillahZ123 posts ante 750.00
+grotle posts the small blind 3000.00
+RAiDERxNATiON88 posts the big blind 6000.00
+*** HOLE CARDS ***
+Main pot 4500.00
+Dealt to grotle [8s Jc]
+KillahZ123 folds
+Storch21 raises 15000.00 to 15000.00
+karbear21 folds
+interspanky folds
+grotle calls 12000.00
+RAiDERxNATiON88 folds
+*** FLOP *** [Qs 5h Ah]
+Main pot 40500.00
+grotle checks
+Storch21 bets 37200.00
+grotle folds
+Uncalled bet (37200.00) returned to Storch21
+Storch21 does not show
+*** SUMMARY ***
+Total pot 40500.00
+Board [Qs 5h Ah]
+Seat 1: Storch21 did not show and won 40500.00
+Seat 2: karbear21 folded on the Pre-Flop and did not bet
+Seat 3: interspanky folded on the Pre-Flop and did not bet
+Seat 5: grotle (small blind) folded on the Flop
+Seat 6: RAiDERxNATiON88 (big blind) folded on the Pre-Flop
+Seat 7: KillahZ123 folded on the Pre-Flop and did not bet
+

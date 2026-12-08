@@ -1,0 +1,195 @@
+Game Hand #2801527428 - Tournament #35715185 - Holdem (No Limit) - Level 18 (10000.00/20000.00) - 2026/08/16 05:00:47 UTC
+Table '16' 8-max Seat #6 is the button
+Seat 1: Matt9999 (7700.00)
+Seat 3: Paciocco (1504250.00)
+Seat 4: Trypz7 (1249499.00)
+Seat 5: Dinara1993 (158544.00)
+Seat 6: EZEROCK (271270.00)
+Seat 7: grotle (253600.00)
+Seat 8: CptBagels (408832.00)
+Matt9999 posts ante 2500.00
+Paciocco posts ante 2500.00
+Trypz7 posts ante 2500.00
+Dinara1993 posts ante 2500.00
+EZEROCK posts ante 2500.00
+grotle posts ante 2500.00
+CptBagels posts ante 2500.00
+grotle posts the small blind 10000.00
+CptBagels posts the big blind 20000.00
+*** HOLE CARDS ***
+Main pot 17500.00
+Dealt to grotle [Th 4c]
+Matt9999 calls 5200.00 and is all-in
+Paciocco calls 20000.00
+Trypz7 calls 20000.00
+Dinara1993 folds
+EZEROCK raises 268770.00 to 268770.00 and is all-in
+grotle folds
+CptBagels folds
+Paciocco folds
+Trypz7 calls 248770.00
+*** FLOP *** [8d 4h Ah]
+Main pot 48700.00
+Side pot(1) 561540.00
+*** TURN *** [8d 4h Ah] [5s]
+Main pot 48700.00
+Side pot(1) 561540.00
+*** RIVER *** [8d 4h Ah 5s] [Qs]
+Main pot 48700.00
+Side pot(1) 561540.00
+*** SHOW DOWN ***
+Main pot 48700.00
+Side pot(1) 561540.00
+Matt9999 shows [2c 4s] (a pair of Fours [4s 4h Ah Qs 8d])
+Trypz7 shows [6d 3h] (a high card, Ace high [Ah Qs 8d 6d 5s])
+EZEROCK shows [As Qc] (two pair, Aces and Queens [As Ah Qs Qc 8d])
+EZEROCK collected 48700.00 from main pot
+EZEROCK collected 561540.00 from side pot-1
+*** SUMMARY ***
+Total pot 610240.00
+Board [8d 4h Ah 5s Qs]
+Seat 1: Matt9999 showed [2c 4s] and lost with a pair of Fours [4s 4h Ah Qs 8d]
+Seat 3: Paciocco folded on the Pre-Flop and did not bet
+Seat 4: Trypz7 showed [6d 3h] and lost with a high card, Ace high [Ah Qs 8d 6d 5s]
+Seat 5: Dinara1993 folded on the Pre-Flop and did not bet
+Seat 6: EZEROCK (button) showed [As Qc] and won 610240.00 with two pair, Aces and Queens [As Ah Qs Qc 8d]
+Seat 7: grotle (small blind) folded on the Pre-Flop
+Seat 8: CptBagels (big blind) folded on the Pre-Flop
+
+Game Hand #2801527952 - Tournament #35715185 - Holdem (No Limit) - Level 18 (10000.00/20000.00) - 2026/08/16 05:01:50 UTC
+Table '16' 8-max Seat #7 is the button
+Seat 3: Paciocco (1481750.00)
+Seat 4: Trypz7 (978229.00)
+Seat 5: Dinara1993 (156044.00)
+Seat 6: EZEROCK (610240.00)
+Seat 7: grotle (241100.00)
+Seat 8: CptBagels (386332.00)
+Paciocco posts ante 2500.00
+Trypz7 posts ante 2500.00
+Dinara1993 posts ante 2500.00
+EZEROCK posts ante 2500.00
+grotle posts ante 2500.00
+CptBagels posts ante 2500.00
+CptBagels posts the small blind 10000.00
+Paciocco posts the big blind 20000.00
+*** HOLE CARDS ***
+Main pot 15000.00
+Dealt to grotle [Kh 3d]
+Trypz7 folds
+Dinara1993 folds
+EZEROCK folds
+grotle folds
+CptBagels folds
+Paciocco does not show
+*** SUMMARY ***
+Total pot 45000.00
+Seat 3: Paciocco did not show and won 45000.00
+Seat 4: Trypz7 folded on the Pre-Flop and did not bet
+Seat 5: Dinara1993 folded on the Pre-Flop and did not bet
+Seat 6: EZEROCK folded on the Pre-Flop and did not bet
+Seat 7: grotle (button) folded on the Pre-Flop
+Seat 8: CptBagels (small blind) folded on the Pre-Flop
+
+Game Hand #2801528356 - Tournament #35715185 - Holdem (No Limit) - Level 18 (10000.00/20000.00) - 2026/08/16 05:02:36 UTC
+Table '16' 8-max Seat #8 is the button
+Seat 1: Martin Arce will be allowed to play after the button
+Seat 3: Paciocco (1504250.00)
+Seat 4: Trypz7 (975729.00)
+Seat 5: Dinara1993 (153544.00)
+Seat 6: EZEROCK (607740.00)
+Seat 7: grotle (238600.00)
+Seat 8: CptBagels (373832.00)
+Paciocco posts ante 2500.00
+Trypz7 posts ante 2500.00
+Dinara1993 posts ante 2500.00
+EZEROCK posts ante 2500.00
+grotle posts ante 2500.00
+CptBagels posts ante 2500.00
+Paciocco posts the small blind 10000.00
+Trypz7 posts the big blind 20000.00
+*** HOLE CARDS ***
+Main pot 15000.00
+Dealt to grotle [Jd 6s]
+Dinara1993 folds
+EZEROCK folds
+grotle folds
+CptBagels folds
+Paciocco calls 10000.00
+Trypz7 raises 55000.00 to 75000.00
+Paciocco calls 55000.00
+*** FLOP *** [4d 4s 3c]
+Main pot 165000.00
+Paciocco checks
+Trypz7 bets 898229.00 and is all-in
+Paciocco calls 898229.00
+*** TURN *** [4d 4s 3c] [9d]
+Main pot 1961458.00
+*** RIVER *** [4d 4s 3c 9d] [Ks]
+Main pot 1961458.00
+*** SHOW DOWN ***
+Main pot 1961458.00
+Paciocco shows [8d 8h] (two pair, Eights and Fours [8h 8d 4s 4d Ks])
+Trypz7 shows [Qs 9c] (two pair, Nines and Fours [9d 9c 4s 4d Ks])
+Trypz7 collected 1961458.00 from main pot
+*** SUMMARY ***
+Total pot 1961458.00
+Board [4d 4s 3c 9d Ks]
+Seat 3: Paciocco (small blind) showed [8d 8h] and lost with two pair, Eights and Fours [8h 8d 4s 4d Ks]
+Seat 4: Trypz7 (big blind) showed [Qs 9c] and won 1961458.00 with two pair, Nines and Fours [9d 9c 4s 4d Ks]
+Seat 5: Dinara1993 folded on the Pre-Flop and did not bet
+Seat 6: EZEROCK folded on the Pre-Flop and did not bet
+Seat 7: grotle folded on the Pre-Flop and did not bet
+Seat 8: CptBagels (button) folded on the Pre-Flop
+
+Game Hand #2801528693 - Tournament #35715185 - Holdem (No Limit) - Level 18 (10000.00/20000.00) - 2026/08/16 05:03:15 UTC
+Table '16' 8-max Seat #3 is the button
+Seat 1: Martin Arce (1207581.00)
+Seat 3: Paciocco (528521.00)
+Seat 4: Trypz7 (1961458.00)
+Seat 5: Dinara1993 (151044.00)
+Seat 6: EZEROCK (605240.00)
+Seat 7: grotle (236100.00)
+Seat 8: CptBagels (371332.00)
+Martin Arce posts ante 2500.00
+Paciocco posts ante 2500.00
+Trypz7 posts ante 2500.00
+Dinara1993 posts ante 2500.00
+EZEROCK posts ante 2500.00
+grotle posts ante 2500.00
+CptBagels posts ante 2500.00
+Trypz7 posts the small blind 10000.00
+Dinara1993 posts the big blind 20000.00
+*** HOLE CARDS ***
+Main pot 17500.00
+Dealt to grotle [Ks Ts]
+EZEROCK folds
+grotle raises 40000.00 to 40000.00
+CptBagels folds
+Martin Arce folds
+Paciocco raises 526021.00 to 526021.00 and is all-in
+Trypz7 folds
+Dinara1993 folds
+grotle calls 193600.00 and is all-in
+Uncalled bet (292421.00) returned to Paciocco
+*** FLOP *** [7h 6c 9s]
+Main pot 514700.00
+*** TURN *** [7h 6c 9s] [Jh]
+Main pot 514700.00
+*** RIVER *** [7h 6c 9s Jh] [Ac]
+Main pot 514700.00
+*** SHOW DOWN ***
+Main pot 514700.00
+Paciocco shows [Ad 3s] (a pair of Aces [Ad Ac Jh 9s 7h])
+grotle shows [Ks Ts] (a high card, Ace high [Ac Ks Jh Ts 9s])
+Paciocco collected 514700.00 from main pot
+*** SUMMARY ***
+Total pot 514700.00
+Board [7h 6c 9s Jh Ac]
+Seat 1: Martin Arce folded on the Pre-Flop and did not bet
+Seat 3: Paciocco (button) showed [Ad 3s] and won 514700.00 with a pair of Aces [Ad Ac Jh 9s 7h]
+Seat 4: Trypz7 (small blind) folded on the Pre-Flop
+Seat 5: Dinara1993 (big blind) folded on the Pre-Flop
+Seat 6: EZEROCK folded on the Pre-Flop and did not bet
+Seat 7: grotle showed [Ks Ts] and lost with a high card, Ace high [Ac Ks Jh Ts 9s]
+Seat 8: CptBagels folded on the Pre-Flop and did not bet
+

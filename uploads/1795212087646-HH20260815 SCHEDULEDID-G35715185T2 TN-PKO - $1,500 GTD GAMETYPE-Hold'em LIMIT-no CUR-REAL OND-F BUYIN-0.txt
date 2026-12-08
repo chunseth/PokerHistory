@@ -1,0 +1,2717 @@
+Game Hand #2801476766 - Tournament #35715185 - Holdem (No Limit) - Level 8 (1400.00/2800.00) - 2026/08/16 03:22:21 UTC
+Table '2' 8-max Seat #8 is the button
+Seat 1: Sanpol (139788.00)
+Seat 2: Jack Pearson (374136.00)
+Seat 3: grotle (100000.00)
+Seat 5: pokerisrigged (311291.00)
+Seat 6: Terribad (195630.00)
+Seat 7: krustys77 (39472.00)
+Seat 8: lazybrem (64624.00)
+Sanpol posts ante 350.00
+Jack Pearson posts ante 350.00
+grotle posts ante 350.00
+pokerisrigged posts ante 350.00
+Terribad posts ante 350.00
+krustys77 posts ante 350.00
+lazybrem posts ante 350.00
+Sanpol posts the small blind 1400.00
+Jack Pearson posts the big blind 2800.00
+*** HOLE CARDS ***
+Main pot 2450.00
+Dealt to grotle [4s Ks]
+grotle folds
+pokerisrigged raises 6720.00 to 6720.00
+Terribad folds
+krustys77 folds
+lazybrem calls 6720.00
+Sanpol folds
+Jack Pearson folds
+*** FLOP *** [Qc 6h 4d]
+Main pot 20090.00
+pokerisrigged bets 6429.00
+lazybrem folds
+Uncalled bet (6429.00) returned to pokerisrigged
+pokerisrigged does not show
+*** SUMMARY ***
+Total pot 20090.00
+Board [Qc 6h 4d]
+Seat 1: Sanpol (small blind) folded on the Pre-Flop
+Seat 2: Jack Pearson (big blind) folded on the Pre-Flop
+Seat 3: grotle folded on the Pre-Flop and did not bet
+Seat 5: pokerisrigged did not show and won 20090.00
+Seat 6: Terribad folded on the Pre-Flop and did not bet
+Seat 7: krustys77 folded on the Pre-Flop and did not bet
+Seat 8: lazybrem (button) folded on the Flop
+
+Game Hand #2801477149 - Tournament #35715185 - Holdem (No Limit) - Level 8 (1400.00/2800.00) - 2026/08/16 03:22:59 UTC
+Table '2' 8-max Seat #1 is the button
+Seat 1: Sanpol (138038.00)
+Seat 2: Jack Pearson (370986.00)
+Seat 3: grotle (99650.00)
+Seat 4: Wolffriendly (100000.00)
+Seat 5: pokerisrigged (324311.00)
+Seat 6: Terribad (195280.00)
+Seat 7: krustys77 (39122.00)
+Seat 8: lazybrem (57554.00)
+Sanpol posts ante 350.00
+Jack Pearson posts ante 350.00
+grotle posts ante 350.00
+Wolffriendly posts ante 350.00
+pokerisrigged posts ante 350.00
+Terribad posts ante 350.00
+krustys77 posts ante 350.00
+lazybrem posts ante 350.00
+Jack Pearson posts the small blind 1400.00
+grotle posts the big blind 2800.00
+*** HOLE CARDS ***
+Main pot 2800.00
+Dealt to grotle [2d 5c]
+Wolffriendly raises 10150.00 to 10150.00
+pokerisrigged folds
+Terribad folds
+krustys77 folds
+lazybrem folds
+Sanpol folds
+Jack Pearson folds
+grotle folds
+Uncalled bet (7350.00) returned to Wolffriendly
+Wolffriendly does not show
+*** SUMMARY ***
+Total pot 9800.00
+Seat 1: Sanpol (button) folded on the Pre-Flop
+Seat 2: Jack Pearson (small blind) folded on the Pre-Flop
+Seat 3: grotle (big blind) folded on the Pre-Flop
+Seat 4: Wolffriendly did not show and won 9800.00
+Seat 5: pokerisrigged folded on the Pre-Flop and did not bet
+Seat 6: Terribad folded on the Pre-Flop and did not bet
+Seat 7: krustys77 folded on the Pre-Flop and did not bet
+Seat 8: lazybrem folded on the Pre-Flop and did not bet
+
+Game Hand #2801477517 - Tournament #35715185 - Holdem (No Limit) - Level 8 (1400.00/2800.00) - 2026/08/16 03:23:37 UTC
+Table '2' 8-max Seat #2 is the button
+Seat 1: Sanpol (137688.00)
+Seat 2: Jack Pearson (369236.00)
+Seat 3: grotle (96500.00)
+Seat 4: Wolffriendly (106650.00)
+Seat 5: pokerisrigged (323961.00)
+Seat 6: Terribad (194930.00)
+Seat 7: krustys77 (38772.00)
+Seat 8: lazybrem (57204.00)
+Sanpol posts ante 350.00
+Jack Pearson posts ante 350.00
+grotle posts ante 350.00
+Wolffriendly posts ante 350.00
+pokerisrigged posts ante 350.00
+Terribad posts ante 350.00
+krustys77 posts ante 350.00
+lazybrem posts ante 350.00
+grotle posts the small blind 1400.00
+Wolffriendly posts the big blind 2800.00
+*** HOLE CARDS ***
+Main pot 2800.00
+Dealt to grotle [3c 9d]
+pokerisrigged folds
+Terribad folds
+krustys77 folds
+lazybrem folds
+Sanpol folds
+Jack Pearson raises 5600.00 to 5600.00
+grotle folds
+Wolffriendly folds
+Uncalled bet (2800.00) returned to Jack Pearson
+Jack Pearson does not show
+*** SUMMARY ***
+Total pot 9800.00
+Seat 1: Sanpol folded on the Pre-Flop and did not bet
+Seat 2: Jack Pearson did not show and won 9800.00
+Seat 3: grotle (small blind) folded on the Pre-Flop
+Seat 4: Wolffriendly (big blind) folded on the Pre-Flop
+Seat 5: pokerisrigged folded on the Pre-Flop and did not bet
+Seat 6: Terribad folded on the Pre-Flop and did not bet
+Seat 7: krustys77 folded on the Pre-Flop and did not bet
+Seat 8: lazybrem folded on the Pre-Flop and did not bet
+
+Game Hand #2801478197 - Tournament #35715185 - Holdem (No Limit) - Level 8 (1400.00/2800.00) - 2026/08/16 03:24:47 UTC
+Table '2' 8-max Seat #3 is the button
+Seat 1: Sanpol (137338.00)
+Seat 3: grotle (94750.00)
+Seat 4: Wolffriendly (103500.00)
+Seat 5: pokerisrigged (323611.00)
+Seat 6: Terribad (194580.00)
+Seat 8: lazybrem (56854.00)
+Sanpol posts ante 350.00
+grotle posts ante 350.00
+Wolffriendly posts ante 350.00
+pokerisrigged posts ante 350.00
+Terribad posts ante 350.00
+lazybrem posts ante 350.00
+Wolffriendly posts the small blind 1400.00
+pokerisrigged posts the big blind 2800.00
+*** HOLE CARDS ***
+Main pot 2100.00
+Dealt to grotle [4s 7h]
+Terribad folds
+lazybrem folds
+Sanpol folds
+grotle folds
+Wolffriendly folds
+pokerisrigged does not show
+*** SUMMARY ***
+Total pot 6300.00
+Seat 1: Sanpol folded on the Pre-Flop and did not bet
+Seat 3: grotle (button) folded on the Pre-Flop
+Seat 4: Wolffriendly (small blind) folded on the Pre-Flop
+Seat 5: pokerisrigged did not show and won 6300.00
+Seat 6: Terribad folded on the Pre-Flop and did not bet
+Seat 8: lazybrem folded on the Pre-Flop and did not bet
+
+Game Hand #2801478611 - Tournament #35715185 - Holdem (No Limit) - Level 8 (1400.00/2800.00) - 2026/08/16 03:25:30 UTC
+Table '2' 8-max Seat #4 is the button
+Seat 1: Sanpol (136988.00)
+Seat 3: grotle (94400.00)
+Seat 4: Wolffriendly (101750.00)
+Seat 5: pokerisrigged (326761.00)
+Seat 6: Terribad (194230.00)
+Seat 8: lazybrem (56504.00)
+Sanpol posts ante 350.00
+grotle posts ante 350.00
+Wolffriendly posts ante 350.00
+pokerisrigged posts ante 350.00
+Terribad posts ante 350.00
+lazybrem posts ante 350.00
+pokerisrigged posts the small blind 1400.00
+Terribad posts the big blind 2800.00
+*** HOLE CARDS ***
+Main pot 2100.00
+Dealt to grotle [4d 7s]
+lazybrem folds
+Sanpol folds
+grotle folds
+Wolffriendly folds
+pokerisrigged raises 8400.00 to 9800.00
+Terribad folds
+Uncalled bet (7000.00) returned to pokerisrigged
+pokerisrigged does not show
+*** SUMMARY ***
+Total pot 7700.00
+Seat 1: Sanpol folded on the Pre-Flop and did not bet
+Seat 3: grotle folded on the Pre-Flop and did not bet
+Seat 4: Wolffriendly (button) folded on the Pre-Flop
+Seat 5: pokerisrigged did not show and won 7700.00
+Seat 6: Terribad (big blind) folded on the Pre-Flop
+Seat 8: lazybrem folded on the Pre-Flop and did not bet
+
+Game Hand #2801479146 - Tournament #35715185 - Holdem (No Limit) - Level 8 (1400.00/2800.00) - 2026/08/16 03:26:28 UTC
+Table '2' 8-max Seat #5 is the button
+Seat 1: Sanpol (136638.00)
+Seat 2: Larethian (76036.00)
+Seat 3: grotle (94050.00)
+Seat 4: Wolffriendly (101400.00)
+Seat 5: pokerisrigged (331311.00)
+Seat 6: Terribad (191080.00)
+Seat 7: macnblack (30250.00)
+Seat 8: lazybrem (56154.00)
+Sanpol posts ante 350.00
+Larethian posts ante 350.00
+grotle posts ante 350.00
+Wolffriendly posts ante 350.00
+pokerisrigged posts ante 350.00
+Terribad posts ante 350.00
+macnblack posts ante 350.00
+lazybrem posts ante 350.00
+Terribad posts the small blind 1400.00
+macnblack posts the big blind 2800.00
+*** HOLE CARDS ***
+Main pot 2800.00
+Dealt to grotle [9s 3d]
+lazybrem folds
+Sanpol folds
+Larethian folds
+grotle folds
+Wolffriendly folds
+pokerisrigged raises 6440.00 to 6440.00
+Terribad raises 23520.00 to 24920.00
+macnblack folds
+pokerisrigged folds
+Uncalled bet (18480.00) returned to Terribad
+Terribad does not show
+*** SUMMARY ***
+Total pot 18480.00
+Seat 1: Sanpol folded on the Pre-Flop and did not bet
+Seat 2: Larethian folded on the Pre-Flop and did not bet
+Seat 3: grotle folded on the Pre-Flop and did not bet
+Seat 4: Wolffriendly folded on the Pre-Flop and did not bet
+Seat 5: pokerisrigged (button) folded on the Pre-Flop
+Seat 6: Terribad did not show and won 18480.00
+Seat 7: macnblack (big blind) folded on the Pre-Flop
+Seat 8: lazybrem folded on the Pre-Flop and did not bet
+
+Game Hand #2801479463 - Tournament #35715185 - Holdem (No Limit) - Level 8 (1400.00/2800.00) - 2026/08/16 03:27:03 UTC
+Table '2' 8-max Seat #6 is the button
+Seat 1: Sanpol (136288.00)
+Seat 2: Larethian (75686.00)
+Seat 3: grotle (93700.00)
+Seat 4: Wolffriendly (101050.00)
+Seat 5: pokerisrigged (324521.00)
+Seat 6: Terribad (202770.00)
+Seat 7: macnblack (27100.00)
+Seat 8: lazybrem (55804.00)
+Sanpol posts ante 350.00
+Larethian posts ante 350.00
+grotle posts ante 350.00
+Wolffriendly posts ante 350.00
+pokerisrigged posts ante 350.00
+Terribad posts ante 350.00
+macnblack posts ante 350.00
+lazybrem posts ante 350.00
+macnblack posts the small blind 1400.00
+lazybrem posts the big blind 2800.00
+*** HOLE CARDS ***
+Main pot 2800.00
+Dealt to grotle [Qs 6d]
+Sanpol folds
+Larethian folds
+grotle folds
+Wolffriendly raises 7700.00 to 7700.00
+pokerisrigged folds
+Terribad folds
+macnblack folds
+lazybrem raises 52654.00 to 55454.00 and is all-in
+Wolffriendly calls 47754.00
+*** FLOP *** [8d 9c 8c]
+Main pot 115108.00
+*** TURN *** [8d 9c 8c] [2s]
+Main pot 115108.00
+*** RIVER *** [8d 9c 8c 2s] [3h]
+Main pot 115108.00
+*** SHOW DOWN ***
+Main pot 115108.00
+Wolffriendly shows [Jc Ts] (a pair of Eights [8d 8c Jc Ts 9c])
+lazybrem shows [Ac As] (two pair, Aces and Eights [As Ac 8d 8c 9c])
+lazybrem collected 115108.00 from main pot
+*** SUMMARY ***
+Total pot 115108.00
+Board [8d 9c 8c 2s 3h]
+Seat 1: Sanpol folded on the Pre-Flop and did not bet
+Seat 2: Larethian folded on the Pre-Flop and did not bet
+Seat 3: grotle folded on the Pre-Flop and did not bet
+Seat 4: Wolffriendly showed [Jc Ts] and lost with a pair of Eights [8d 8c Jc Ts 9c]
+Seat 5: pokerisrigged folded on the Pre-Flop and did not bet
+Seat 6: Terribad (button) folded on the Pre-Flop
+Seat 7: macnblack (small blind) folded on the Pre-Flop
+Seat 8: lazybrem (big blind) showed [Ac As] and won 115108.00 with two pair, Aces and Eights [As Ac 8d 8c 9c]
+
+Game Hand #2801479831 - Tournament #35715185 - Holdem (No Limit) - Level 8 (1400.00/2800.00) - 2026/08/16 03:27:45 UTC
+Table '2' 8-max Seat #7 is the button
+Seat 1: Sanpol (135938.00)
+Seat 2: Larethian (75336.00)
+Seat 3: grotle (93350.00)
+Seat 4: Wolffriendly (45246.00)
+Seat 5: pokerisrigged (324171.00)
+Seat 6: Terribad (202420.00)
+Seat 7: macnblack (25350.00)
+Seat 8: lazybrem (115108.00)
+Sanpol posts ante 350.00
+Larethian posts ante 350.00
+grotle posts ante 350.00
+Wolffriendly posts ante 350.00
+pokerisrigged posts ante 350.00
+Terribad posts ante 350.00
+macnblack posts ante 350.00
+lazybrem posts ante 350.00
+lazybrem posts the small blind 1400.00
+Sanpol posts the big blind 2800.00
+*** HOLE CARDS ***
+Main pot 2800.00
+Dealt to grotle [3c 6s]
+Larethian folds
+grotle folds
+Wolffriendly raises 44896.00 to 44896.00 and is all-in
+pokerisrigged folds
+Terribad folds
+macnblack folds
+lazybrem folds
+Sanpol folds
+Uncalled bet (42096.00) returned to Wolffriendly
+Wolffriendly does not show
+*** SUMMARY ***
+Total pot 9800.00
+Seat 1: Sanpol (big blind) folded on the Pre-Flop
+Seat 2: Larethian folded on the Pre-Flop and did not bet
+Seat 3: grotle folded on the Pre-Flop and did not bet
+Seat 4: Wolffriendly did not show and won 9800.00
+Seat 5: pokerisrigged folded on the Pre-Flop and did not bet
+Seat 6: Terribad folded on the Pre-Flop and did not bet
+Seat 7: macnblack (button) folded on the Pre-Flop
+Seat 8: lazybrem (small blind) folded on the Pre-Flop
+
+Game Hand #2801480280 - Tournament #35715185 - Holdem (No Limit) - Level 8 (1400.00/2800.00) - 2026/08/16 03:28:32 UTC
+Table '2' 8-max Seat #8 is the button
+Seat 1: Sanpol (132788.00)
+Seat 2: Larethian (74986.00)
+Seat 3: grotle (93000.00)
+Seat 4: Wolffriendly (51896.00)
+Seat 5: pokerisrigged (323821.00)
+Seat 6: Terribad (202070.00)
+Seat 7: macnblack (25000.00)
+Seat 8: lazybrem (113358.00)
+Sanpol posts ante 350.00
+Larethian posts ante 350.00
+grotle posts ante 350.00
+Wolffriendly posts ante 350.00
+pokerisrigged posts ante 350.00
+Terribad posts ante 350.00
+macnblack posts ante 350.00
+lazybrem posts ante 350.00
+Sanpol posts the small blind 1400.00
+Larethian posts the big blind 2800.00
+*** HOLE CARDS ***
+Main pot 2800.00
+Dealt to grotle [Ts Jc]
+grotle folds
+Wolffriendly folds
+pokerisrigged folds
+Terribad folds
+macnblack folds
+lazybrem folds
+Sanpol calls 1400.00
+Larethian checks
+*** FLOP *** [8h Jh 5h]
+Main pot 8400.00
+Sanpol bets 2800.00
+Larethian calls 2800.00
+*** TURN *** [8h Jh 5h] [9h]
+Main pot 14000.00
+Sanpol checks
+Larethian checks
+*** RIVER *** [8h Jh 5h 9h] [2d]
+Main pot 14000.00
+Sanpol bets 13580.00
+Larethian folds
+Uncalled bet (13580.00) returned to Sanpol
+Sanpol does not show
+*** SUMMARY ***
+Total pot 14000.00
+Board [8h Jh 5h 9h 2d]
+Seat 1: Sanpol did not show and won 14000.00
+Seat 2: Larethian (big blind) folded on the River
+Seat 3: grotle folded on the Pre-Flop and did not bet
+Seat 4: Wolffriendly folded on the Pre-Flop and did not bet
+Seat 5: pokerisrigged folded on the Pre-Flop and did not bet
+Seat 6: Terribad folded on the Pre-Flop and did not bet
+Seat 7: macnblack folded on the Pre-Flop and did not bet
+Seat 8: lazybrem (button) folded on the Pre-Flop
+
+Game Hand #2801480943 - Tournament #35715185 - Holdem (No Limit) - Level 8 (1400.00/2800.00) - 2026/08/16 03:29:43 UTC
+Table '2' 8-max Seat #1 is the button
+Seat 1: Sanpol (140838.00)
+Seat 2: Larethian (69036.00)
+Seat 3: grotle (92650.00)
+Seat 4: Wolffriendly (51546.00)
+Seat 5: pokerisrigged (323471.00)
+Seat 6: Terribad (201720.00)
+Seat 7: macnblack (24650.00)
+Seat 8: lazybrem (113008.00)
+Sanpol posts ante 350.00
+Larethian posts ante 350.00
+grotle posts ante 350.00
+Wolffriendly posts ante 350.00
+pokerisrigged posts ante 350.00
+Terribad posts ante 350.00
+macnblack posts ante 350.00
+lazybrem posts ante 350.00
+Larethian posts the small blind 1400.00
+grotle posts the big blind 2800.00
+*** HOLE CARDS ***
+Main pot 2800.00
+Dealt to grotle [Ts Kh]
+Wolffriendly folds
+pokerisrigged folds
+Terribad folds
+macnblack folds
+lazybrem raises 5600.00 to 5600.00
+Sanpol raises 17360.00 to 17360.00
+Larethian folds
+grotle folds
+lazybrem calls 11760.00
+*** FLOP *** [Jd 8h 6h]
+Main pot 41720.00
+lazybrem checks
+Sanpol bets 22529.00
+lazybrem folds
+Uncalled bet (22529.00) returned to Sanpol
+Sanpol does not show
+*** SUMMARY ***
+Total pot 41720.00
+Board [Jd 8h 6h]
+Seat 1: Sanpol did not show and won 41720.00
+Seat 2: Larethian (small blind) folded on the Pre-Flop
+Seat 3: grotle (big blind) folded on the Pre-Flop
+Seat 4: Wolffriendly folded on the Pre-Flop and did not bet
+Seat 5: pokerisrigged folded on the Pre-Flop and did not bet
+Seat 6: Terribad folded on the Pre-Flop and did not bet
+Seat 7: macnblack folded on the Pre-Flop and did not bet
+Seat 8: lazybrem folded on the Flop
+
+Game Hand #2801481735 - Tournament #35715185 - Holdem (No Limit) - Level 8 (1400.00/2800.00) - 2026/08/16 03:31:13 UTC
+Table '2' 8-max Seat #2 is the button
+Seat 1: Sanpol (164848.00)
+Seat 2: Larethian (67286.00)
+Seat 3: grotle (89500.00)
+Seat 4: Wolffriendly (51196.00)
+Seat 5: pokerisrigged (323121.00)
+Seat 6: Terribad (201370.00)
+Seat 7: macnblack (24300.00)
+Seat 8: lazybrem (95298.00)
+Sanpol posts ante 350.00
+Larethian posts ante 350.00
+grotle posts ante 350.00
+Wolffriendly posts ante 350.00
+pokerisrigged posts ante 350.00
+Terribad posts ante 350.00
+macnblack posts ante 350.00
+lazybrem posts ante 350.00
+grotle posts the small blind 1400.00
+Wolffriendly posts the big blind 2800.00
+*** HOLE CARDS ***
+Main pot 2800.00
+Dealt to grotle [3d Jd]
+pokerisrigged raises 6440.00 to 6440.00
+Terribad folds
+macnblack folds
+lazybrem folds
+Sanpol calls 6440.00
+Larethian folds
+grotle folds
+Wolffriendly calls 3640.00
+*** FLOP *** [Qs 7s 4c]
+Main pot 23520.00
+Wolffriendly checks
+pokerisrigged checks
+Sanpol bets 7762.00
+Wolffriendly calls 7762.00
+pokerisrigged folds
+*** TURN *** [Qs 7s 4c] [4s]
+Main pot 39044.00
+Wolffriendly bets 36644.00 and is all-in
+Sanpol folds
+Uncalled bet (36644.00) returned to Wolffriendly
+Wolffriendly does not show
+*** SUMMARY ***
+Total pot 39044.00
+Board [Qs 7s 4c 4s]
+Seat 1: Sanpol folded on the Turn
+Seat 2: Larethian (button) folded on the Pre-Flop
+Seat 3: grotle (small blind) folded on the Pre-Flop
+Seat 4: Wolffriendly did not show and won 39044.00
+Seat 5: pokerisrigged folded on the Flop
+Seat 6: Terribad folded on the Pre-Flop and did not bet
+Seat 7: macnblack folded on the Pre-Flop and did not bet
+Seat 8: lazybrem folded on the Pre-Flop and did not bet
+
+Game Hand #2801482550 - Tournament #35715185 - Holdem (No Limit) - Level 9 (1600.00/3200.00) - 2026/08/16 03:32:42 UTC
+Table '2' 8-max Seat #3 is the button
+Seat 1: Sanpol (150296.00)
+Seat 2: Larethian (66936.00)
+Seat 3: grotle (87750.00)
+Seat 4: Wolffriendly (75688.00)
+Seat 5: pokerisrigged (316331.00)
+Seat 6: Terribad (201020.00)
+Seat 7: macnblack (23950.00)
+Seat 8: lazybrem (94948.00)
+Sanpol posts ante 400.00
+Larethian posts ante 400.00
+grotle posts ante 400.00
+Wolffriendly posts ante 400.00
+pokerisrigged posts ante 400.00
+Terribad posts ante 400.00
+macnblack posts ante 400.00
+lazybrem posts ante 400.00
+Wolffriendly posts the small blind 1600.00
+pokerisrigged posts the big blind 3200.00
+*** HOLE CARDS ***
+Main pot 3200.00
+Dealt to grotle [8s 9s]
+Terribad folds
+macnblack folds
+lazybrem folds
+Sanpol raises 6400.00 to 6400.00
+Larethian folds
+grotle calls 6400.00
+Wolffriendly calls 4800.00
+pokerisrigged raises 312731.00 to 315931.00 and is all-in
+Sanpol folds
+grotle folds
+Wolffriendly calls 68888.00 and is all-in
+Uncalled bet (240643.00) returned to pokerisrigged
+*** FLOP *** [4c 3c Ah]
+Main pot 166576.00
+*** TURN *** [4c 3c Ah] [3s]
+Main pot 166576.00
+*** RIVER *** [4c 3c Ah 3s] [Kc]
+Main pot 166576.00
+*** SHOW DOWN ***
+Main pot 166576.00
+Wolffriendly shows [Ad 5h] (two pair, Aces and Threes [Ah Ad 3s 3c Kc])
+pokerisrigged shows [Td Tc] (two pair, Tens and Threes [Td Tc 3s 3c Ah])
+Wolffriendly collected 166576.00 from main pot
+*** SUMMARY ***
+Total pot 166576.00
+Board [4c 3c Ah 3s Kc]
+Seat 1: Sanpol folded on the Pre-Flop and did not bet
+Seat 2: Larethian folded on the Pre-Flop and did not bet
+Seat 3: grotle (button) folded on the Pre-Flop
+Seat 4: Wolffriendly (small blind) showed [Ad 5h] and won 166576.00 with two pair, Aces and Threes [Ah Ad 3s 3c Kc]
+Seat 5: pokerisrigged (big blind) showed [Td Tc] and lost with two pair, Tens and Threes [Td Tc 3s 3c Ah]
+Seat 6: Terribad folded on the Pre-Flop and did not bet
+Seat 7: macnblack folded on the Pre-Flop and did not bet
+Seat 8: lazybrem folded on the Pre-Flop and did not bet
+
+Game Hand #2801483063 - Tournament #35715185 - Holdem (No Limit) - Level 9 (1600.00/3200.00) - 2026/08/16 03:33:37 UTC
+Table '2' 8-max Seat #4 is the button
+Seat 1: Sanpol (143496.00)
+Seat 2: Larethian (66536.00)
+Seat 3: grotle (80950.00)
+Seat 4: Wolffriendly (166576.00)
+Seat 5: pokerisrigged (240643.00)
+Seat 6: Terribad (200620.00)
+Seat 7: macnblack (23550.00)
+Seat 8: lazybrem (94548.00)
+Sanpol posts ante 400.00
+Larethian posts ante 400.00
+grotle posts ante 400.00
+Wolffriendly posts ante 400.00
+pokerisrigged posts ante 400.00
+Terribad posts ante 400.00
+macnblack posts ante 400.00
+lazybrem posts ante 400.00
+pokerisrigged posts the small blind 1600.00
+Terribad posts the big blind 3200.00
+*** HOLE CARDS ***
+Main pot 3200.00
+Dealt to grotle [Qs 7c]
+macnblack folds
+lazybrem folds
+Sanpol folds
+Larethian folds
+grotle raises 6400.00 to 6400.00
+Wolffriendly folds
+pokerisrigged folds
+Terribad folds
+Uncalled bet (3200.00) returned to grotle
+grotle does not show
+*** SUMMARY ***
+Total pot 11200.00
+Seat 1: Sanpol folded on the Pre-Flop and did not bet
+Seat 2: Larethian folded on the Pre-Flop and did not bet
+Seat 3: grotle did not show and won 11200.00
+Seat 4: Wolffriendly (button) folded on the Pre-Flop
+Seat 5: pokerisrigged (small blind) folded on the Pre-Flop
+Seat 6: Terribad (big blind) folded on the Pre-Flop
+Seat 7: macnblack folded on the Pre-Flop and did not bet
+Seat 8: lazybrem folded on the Pre-Flop and did not bet
+
+Game Hand #2801483336 - Tournament #35715185 - Holdem (No Limit) - Level 9 (1600.00/3200.00) - 2026/08/16 03:34:07 UTC
+Table '2' 8-max Seat #5 is the button
+Seat 1: Sanpol (143096.00)
+Seat 2: Larethian (66136.00)
+Seat 3: grotle (88550.00)
+Seat 4: Wolffriendly (166176.00)
+Seat 5: pokerisrigged (238643.00)
+Seat 6: Terribad (197020.00)
+Seat 7: macnblack (23150.00)
+Seat 8: lazybrem (94148.00)
+Sanpol posts ante 400.00
+Larethian posts ante 400.00
+grotle posts ante 400.00
+Wolffriendly posts ante 400.00
+pokerisrigged posts ante 400.00
+Terribad posts ante 400.00
+macnblack posts ante 400.00
+lazybrem posts ante 400.00
+Terribad posts the small blind 1600.00
+macnblack posts the big blind 3200.00
+*** HOLE CARDS ***
+Main pot 3200.00
+Dealt to grotle [8c As]
+lazybrem folds
+Sanpol folds
+Larethian folds
+grotle folds
+Wolffriendly raises 8800.00 to 8800.00
+pokerisrigged calls 8800.00
+Terribad folds
+macnblack folds
+*** FLOP *** [5c 8s Qd]
+Main pot 25600.00
+Wolffriendly bets 19200.00
+pokerisrigged folds
+Uncalled bet (19200.00) returned to Wolffriendly
+Wolffriendly does not show
+*** SUMMARY ***
+Total pot 25600.00
+Board [5c 8s Qd]
+Seat 1: Sanpol folded on the Pre-Flop and did not bet
+Seat 2: Larethian folded on the Pre-Flop and did not bet
+Seat 3: grotle folded on the Pre-Flop and did not bet
+Seat 4: Wolffriendly did not show and won 25600.00
+Seat 5: pokerisrigged (button) folded on the Flop
+Seat 6: Terribad (small blind) folded on the Pre-Flop
+Seat 7: macnblack (big blind) folded on the Pre-Flop
+Seat 8: lazybrem folded on the Pre-Flop and did not bet
+
+Game Hand #2801483634 - Tournament #35715185 - Holdem (No Limit) - Level 9 (1600.00/3200.00) - 2026/08/16 03:34:39 UTC
+Table '2' 8-max Seat #6 is the button
+Seat 1: Sanpol (142696.00)
+Seat 2: Larethian (65736.00)
+Seat 3: grotle (88150.00)
+Seat 4: Wolffriendly (182576.00)
+Seat 5: pokerisrigged (229443.00)
+Seat 6: Terribad (195020.00)
+Seat 7: macnblack (19550.00)
+Seat 8: lazybrem (93748.00)
+Sanpol posts ante 400.00
+Larethian posts ante 400.00
+grotle posts ante 400.00
+Wolffriendly posts ante 400.00
+pokerisrigged posts ante 400.00
+Terribad posts ante 400.00
+macnblack posts ante 400.00
+lazybrem posts ante 400.00
+macnblack posts the small blind 1600.00
+lazybrem posts the big blind 3200.00
+*** HOLE CARDS ***
+Main pot 3200.00
+Dealt to grotle [3h 7d]
+Sanpol folds
+Larethian folds
+grotle folds
+Wolffriendly raises 11600.00 to 11600.00
+pokerisrigged calls 11600.00
+Terribad raises 194620.00 to 194620.00 and is all-in
+macnblack folds
+lazybrem folds
+Wolffriendly folds
+pokerisrigged folds
+Uncalled bet (183020.00) returned to Terribad
+Terribad does not show
+*** SUMMARY ***
+Total pot 42800.00
+Seat 1: Sanpol folded on the Pre-Flop and did not bet
+Seat 2: Larethian folded on the Pre-Flop and did not bet
+Seat 3: grotle folded on the Pre-Flop and did not bet
+Seat 4: Wolffriendly folded on the Pre-Flop and did not bet
+Seat 5: pokerisrigged folded on the Pre-Flop and did not bet
+Seat 6: Terribad did not show and won 42800.00
+Seat 7: macnblack (small blind) folded on the Pre-Flop
+Seat 8: lazybrem (big blind) folded on the Pre-Flop
+
+Game Hand #2801483878 - Tournament #35715185 - Holdem (No Limit) - Level 9 (1600.00/3200.00) - 2026/08/16 03:35:06 UTC
+Table '2' 8-max Seat #7 is the button
+Seat 1: Sanpol (142296.00)
+Seat 2: Larethian (65336.00)
+Seat 3: grotle (87750.00)
+Seat 4: Wolffriendly (170576.00)
+Seat 5: pokerisrigged (217443.00)
+Seat 6: Terribad (225820.00)
+Seat 7: macnblack (17550.00)
+Seat 8: lazybrem (90148.00)
+Sanpol posts ante 400.00
+Larethian posts ante 400.00
+grotle posts ante 400.00
+Wolffriendly posts ante 400.00
+pokerisrigged posts ante 400.00
+Terribad posts ante 400.00
+macnblack posts ante 400.00
+lazybrem posts ante 400.00
+lazybrem posts the small blind 1600.00
+Sanpol posts the big blind 3200.00
+*** HOLE CARDS ***
+Main pot 3200.00
+Dealt to grotle [4s 6h]
+Larethian folds
+grotle folds
+Wolffriendly raises 8800.00 to 8800.00
+pokerisrigged folds
+Terribad folds
+macnblack folds
+lazybrem folds
+Sanpol calls 5600.00
+*** FLOP *** [8d 5d Js]
+Main pot 22400.00
+Sanpol checks
+Wolffriendly bets 22400.00
+Sanpol calls 22400.00
+*** TURN *** [8d 5d Js] [Jc]
+Main pot 67200.00
+Sanpol checks
+Wolffriendly bets 138976.00 and is all-in
+Sanpol calls 110696.00 and is all-in
+Uncalled bet (28280.00) returned to Wolffriendly
+*** RIVER *** [8d 5d Js Jc] [Qc]
+Main pot 288592.00
+*** SHOW DOWN ***
+Main pot 288592.00
+Sanpol shows [Jh 7h] (three of a kind, Set of Jacks [Js Jh Jc Qc 8d])
+Wolffriendly shows [6c 8c] (two pair, Jacks and Eights [Js Jc 8d 8c Qc])
+Sanpol collected 288592.00 from main pot
+*** SUMMARY ***
+Total pot 288592.00
+Board [8d 5d Js Jc Qc]
+Seat 1: Sanpol (big blind) showed [Jh 7h] and won 288592.00 with three of a kind, Set of Jacks [Js Jh Jc Qc 8d]
+Seat 2: Larethian folded on the Pre-Flop and did not bet
+Seat 3: grotle folded on the Pre-Flop and did not bet
+Seat 4: Wolffriendly showed [6c 8c] and lost with two pair, Jacks and Eights [Js Jc 8d 8c Qc]
+Seat 5: pokerisrigged folded on the Pre-Flop and did not bet
+Seat 6: Terribad folded on the Pre-Flop and did not bet
+Seat 7: macnblack (button) folded on the Pre-Flop
+Seat 8: lazybrem (small blind) folded on the Pre-Flop
+
+Game Hand #2801484617 - Tournament #35715185 - Holdem (No Limit) - Level 9 (1600.00/3200.00) - 2026/08/16 03:36:28 UTC
+Table '2' 8-max Seat #8 is the button
+Seat 1: Sanpol (288592.00)
+Seat 2: Larethian (64936.00)
+Seat 3: grotle (87350.00)
+Seat 4: Wolffriendly (28280.00)
+Seat 5: pokerisrigged (217043.00)
+Seat 6: Terribad (225420.00)
+Seat 7: macnblack (17150.00)
+Seat 8: lazybrem (88148.00)
+Sanpol posts ante 400.00
+Larethian posts ante 400.00
+grotle posts ante 400.00
+Wolffriendly posts ante 400.00
+pokerisrigged posts ante 400.00
+Terribad posts ante 400.00
+macnblack posts ante 400.00
+lazybrem posts ante 400.00
+Sanpol posts the small blind 1600.00
+Larethian posts the big blind 3200.00
+*** HOLE CARDS ***
+Main pot 3200.00
+Dealt to grotle [Ts 6h]
+grotle folds
+Wolffriendly raises 27880.00 to 27880.00 and is all-in
+pokerisrigged folds
+Terribad folds
+macnblack calls 16750.00 and is all-in
+lazybrem folds
+Sanpol raises 286592.00 to 288192.00 and is all-in
+Larethian folds
+Uncalled bet (260312.00) returned to Sanpol
+*** FLOP *** [Kd 5h Ks]
+Main pot 56650.00
+Side pot(1) 22260.00
+*** TURN *** [Kd 5h Ks] [4d]
+Main pot 56650.00
+Side pot(1) 22260.00
+*** RIVER *** [Kd 5h Ks 4d] [5d]
+Main pot 56650.00
+Side pot(1) 22260.00
+*** SHOW DOWN ***
+Main pot 56650.00
+Side pot(1) 22260.00
+Sanpol shows [9s 9h] (two pair, Kings and Nines [Ks Kd 9s 9h 5h])
+Wolffriendly shows [9d Js] (two pair, Kings and Fives [Ks Kd 5h 5d Js])
+macnblack shows [As Kh] (a full house, Kings full of Fives [Ks Kh Kd 5h 5d])
+macnblack collected 56650.00 from main pot
+Sanpol collected 22260.00 from side pot-1
+*** SUMMARY ***
+Total pot 78910.00
+Board [Kd 5h Ks 4d 5d]
+Seat 1: Sanpol (small blind) showed [9s 9h] and won 22260.00 with two pair, Kings and Nines [Ks Kd 9s 9h 5h]
+Seat 2: Larethian (big blind) folded on the Pre-Flop
+Seat 3: grotle folded on the Pre-Flop and did not bet
+Seat 4: Wolffriendly showed [9d Js] and lost with two pair, Kings and Fives [Ks Kd 5h 5d Js]
+Seat 5: pokerisrigged folded on the Pre-Flop and did not bet
+Seat 6: Terribad folded on the Pre-Flop and did not bet
+Seat 7: macnblack showed [As Kh] and won 56650.00 with a full house, Kings full of Fives [Ks Kh Kd 5h 5d]
+Seat 8: lazybrem (button) folded on the Pre-Flop
+
+Game Hand #2801485004 - Tournament #35715185 - Holdem (No Limit) - Level 9 (1600.00/3200.00) - 2026/08/16 03:37:13 UTC
+Table '2' 8-max Seat #1 is the button
+Seat 1: Sanpol (282572.00)
+Seat 2: Larethian (61336.00)
+Seat 3: grotle (86950.00)
+Seat 5: pokerisrigged (216643.00)
+Seat 6: Terribad (225020.00)
+Seat 7: macnblack (56650.00)
+Seat 8: lazybrem (87748.00)
+Sanpol posts ante 400.00
+Larethian posts ante 400.00
+grotle posts ante 400.00
+pokerisrigged posts ante 400.00
+Terribad posts ante 400.00
+macnblack posts ante 400.00
+lazybrem posts ante 400.00
+Larethian posts the small blind 1600.00
+grotle posts the big blind 3200.00
+*** HOLE CARDS ***
+Main pot 2800.00
+Dealt to grotle [Js Tc]
+pokerisrigged folds
+Terribad folds
+macnblack folds
+lazybrem folds
+Sanpol folds
+Larethian folds
+grotle does not show
+*** SUMMARY ***
+Total pot 7600.00
+Seat 1: Sanpol (button) folded on the Pre-Flop
+Seat 2: Larethian (small blind) folded on the Pre-Flop
+Seat 3: grotle did not show and won 7600.00
+Seat 5: pokerisrigged folded on the Pre-Flop and did not bet
+Seat 6: Terribad folded on the Pre-Flop and did not bet
+Seat 7: macnblack folded on the Pre-Flop and did not bet
+Seat 8: lazybrem folded on the Pre-Flop and did not bet
+
+Game Hand #2801485207 - Tournament #35715185 - Holdem (No Limit) - Level 9 (1600.00/3200.00) - 2026/08/16 03:37:33 UTC
+Table '2' 8-max Seat #2 is the button
+Seat 1: Sanpol (282172.00)
+Seat 2: Larethian (59336.00)
+Seat 3: grotle (90950.00)
+Seat 4: Wolffriendly (100000.00)
+Seat 5: pokerisrigged (216243.00)
+Seat 6: Terribad (224620.00)
+Seat 7: macnblack (56250.00)
+Seat 8: lazybrem (87348.00)
+Sanpol posts ante 400.00
+Larethian posts ante 400.00
+grotle posts ante 400.00
+Wolffriendly posts ante 400.00
+pokerisrigged posts ante 400.00
+Terribad posts ante 400.00
+macnblack posts ante 400.00
+lazybrem posts ante 400.00
+grotle posts the small blind 1600.00
+Wolffriendly posts the big blind 3200.00
+*** HOLE CARDS ***
+Main pot 3200.00
+Dealt to grotle [Ts Kd]
+pokerisrigged raises 6720.00 to 6720.00
+Terribad folds
+macnblack folds
+lazybrem folds
+Sanpol folds
+Larethian folds
+grotle folds
+Wolffriendly folds
+Uncalled bet (3520.00) returned to pokerisrigged
+pokerisrigged does not show
+*** SUMMARY ***
+Total pot 11200.00
+Seat 1: Sanpol folded on the Pre-Flop and did not bet
+Seat 2: Larethian (button) folded on the Pre-Flop
+Seat 3: grotle (small blind) folded on the Pre-Flop
+Seat 4: Wolffriendly (big blind) folded on the Pre-Flop
+Seat 5: pokerisrigged did not show and won 11200.00
+Seat 6: Terribad folded on the Pre-Flop and did not bet
+Seat 7: macnblack folded on the Pre-Flop and did not bet
+Seat 8: lazybrem folded on the Pre-Flop and did not bet
+
+Game Hand #2801485539 - Tournament #35715185 - Holdem (No Limit) - Level 9 (1600.00/3200.00) - 2026/08/16 03:38:10 UTC
+Table '2' 8-max Seat #3 is the button
+Seat 2: Larethian (58936.00)
+Seat 3: grotle (88950.00)
+Seat 4: Wolffriendly (96400.00)
+Seat 5: pokerisrigged (223843.00)
+Seat 7: macnblack (55850.00)
+Seat 8: lazybrem (86948.00)
+Larethian posts ante 400.00
+grotle posts ante 400.00
+Wolffriendly posts ante 400.00
+pokerisrigged posts ante 400.00
+macnblack posts ante 400.00
+lazybrem posts ante 400.00
+Wolffriendly posts the small blind 1600.00
+pokerisrigged posts the big blind 3200.00
+*** HOLE CARDS ***
+Main pot 2400.00
+Dealt to grotle [Qs 7h]
+macnblack folds
+lazybrem folds
+Larethian folds
+grotle raises 6400.00 to 6400.00
+Wolffriendly calls 4800.00
+pokerisrigged calls 3200.00
+*** FLOP *** [5c As 3d]
+Main pot 21600.00
+Wolffriendly bets 21600.00
+pokerisrigged folds
+grotle folds
+Uncalled bet (21600.00) returned to Wolffriendly
+Wolffriendly does not show
+*** SUMMARY ***
+Total pot 21600.00
+Board [5c As 3d]
+Seat 2: Larethian folded on the Pre-Flop and did not bet
+Seat 3: grotle (button) folded on the Flop
+Seat 4: Wolffriendly did not show and won 21600.00
+Seat 5: pokerisrigged (big blind) folded on the Flop
+Seat 7: macnblack folded on the Pre-Flop and did not bet
+Seat 8: lazybrem folded on the Pre-Flop and did not bet
+
+Game Hand #2801486132 - Tournament #35715185 - Holdem (No Limit) - Level 9 (1600.00/3200.00) - 2026/08/16 03:39:17 UTC
+Table '2' 8-max Seat #4 is the button
+Seat 2: Larethian (58536.00)
+Seat 3: grotle (82150.00)
+Seat 4: Wolffriendly (111200.00)
+Seat 5: pokerisrigged (217043.00)
+Seat 7: macnblack (55450.00)
+Seat 8: lazybrem (86548.00)
+Larethian posts ante 400.00
+grotle posts ante 400.00
+Wolffriendly posts ante 400.00
+pokerisrigged posts ante 400.00
+macnblack posts ante 400.00
+lazybrem posts ante 400.00
+pokerisrigged posts the small blind 1600.00
+macnblack posts the big blind 3200.00
+*** HOLE CARDS ***
+Main pot 2400.00
+Dealt to grotle [Td 3c]
+lazybrem folds
+Larethian folds
+grotle folds
+Wolffriendly folds
+pokerisrigged raises 215043.00 to 216643.00 and is all-in
+macnblack folds
+Uncalled bet (213443.00) returned to pokerisrigged
+pokerisrigged does not show
+*** SUMMARY ***
+Total pot 8800.00
+Seat 2: Larethian folded on the Pre-Flop and did not bet
+Seat 3: grotle folded on the Pre-Flop and did not bet
+Seat 4: Wolffriendly (button) folded on the Pre-Flop
+Seat 5: pokerisrigged did not show and won 8800.00
+Seat 7: macnblack (big blind) folded on the Pre-Flop
+Seat 8: lazybrem folded on the Pre-Flop and did not bet
+
+Game Hand #2801486291 - Tournament #35715185 - Holdem (No Limit) - Level 9 (1600.00/3200.00) - 2026/08/16 03:39:34 UTC
+Table '2' 8-max Seat #5 is the button
+Seat 1: reallybigturn (313230.00)
+Seat 2: Larethian (58136.00)
+Seat 3: grotle (81750.00)
+Seat 4: Wolffriendly (110800.00)
+Seat 5: pokerisrigged (222243.00)
+Seat 7: macnblack (51850.00)
+Seat 8: lazybrem (86148.00)
+reallybigturn posts ante 400.00
+Larethian posts ante 400.00
+grotle posts ante 400.00
+Wolffriendly posts ante 400.00
+pokerisrigged posts ante 400.00
+macnblack posts ante 400.00
+lazybrem posts ante 400.00
+macnblack posts the small blind 1600.00
+lazybrem posts the big blind 3200.00
+*** HOLE CARDS ***
+Main pot 2800.00
+Dealt to grotle [Kc 3s]
+reallybigturn folds
+Larethian folds
+grotle folds
+Wolffriendly raises 11300.00 to 11300.00
+pokerisrigged folds
+macnblack folds
+lazybrem calls 8100.00
+*** FLOP *** [7s 3c 7d]
+Main pot 27000.00
+lazybrem checks
+Wolffriendly bets 99100.00 and is all-in
+lazybrem folds
+Uncalled bet (99100.00) returned to Wolffriendly
+Wolffriendly does not show
+*** SUMMARY ***
+Total pot 27000.00
+Board [7s 3c 7d]
+Seat 1: reallybigturn folded on the Pre-Flop and did not bet
+Seat 2: Larethian folded on the Pre-Flop and did not bet
+Seat 3: grotle folded on the Pre-Flop and did not bet
+Seat 4: Wolffriendly did not show and won 27000.00
+Seat 5: pokerisrigged (button) folded on the Pre-Flop
+Seat 7: macnblack (small blind) folded on the Pre-Flop
+Seat 8: lazybrem (big blind) folded on the Flop
+
+Game Hand #2801486646 - Tournament #35715185 - Holdem (No Limit) - Level 9 (1600.00/3200.00) - 2026/08/16 03:40:15 UTC
+Table '2' 8-max Seat #7 is the button
+Seat 1: reallybigturn (312830.00)
+Seat 2: Larethian (57736.00)
+Seat 3: grotle (81350.00)
+Seat 4: Wolffriendly (126100.00)
+Seat 5: pokerisrigged (221843.00)
+Seat 7: macnblack (49850.00)
+Seat 8: lazybrem (74448.00)
+reallybigturn posts ante 400.00
+Larethian posts ante 400.00
+grotle posts ante 400.00
+Wolffriendly posts ante 400.00
+pokerisrigged posts ante 400.00
+macnblack posts ante 400.00
+lazybrem posts ante 400.00
+lazybrem posts the small blind 1600.00
+reallybigturn posts the big blind 3200.00
+*** HOLE CARDS ***
+Main pot 2800.00
+Dealt to grotle [Ad 7d]
+Larethian folds
+grotle raises 6400.00 to 6400.00
+Wolffriendly folds
+pokerisrigged folds
+macnblack raises 49450.00 to 49450.00 and is all-in
+lazybrem folds
+reallybigturn folds
+grotle calls 43050.00
+*** FLOP *** [Kh 9c 7s]
+Main pot 106500.00
+*** TURN *** [Kh 9c 7s] [9s]
+Main pot 106500.00
+*** RIVER *** [Kh 9c 7s 9s] [6d]
+Main pot 106500.00
+*** SHOW DOWN ***
+Main pot 106500.00
+grotle shows [Ad 7d] (two pair, Nines and Sevens [9s 9c 7s 7d Ad])
+macnblack shows [Ts As] (a pair of Nines [9s 9c As Kh Ts])
+grotle collected 106500.00 from main pot
+*** SUMMARY ***
+Total pot 106500.00
+Board [Kh 9c 7s 9s 6d]
+Seat 1: reallybigturn (big blind) folded on the Pre-Flop
+Seat 2: Larethian folded on the Pre-Flop and did not bet
+Seat 3: grotle showed [Ad 7d] and won 106500.00 with two pair, Nines and Sevens [9s 9c 7s 7d Ad]
+Seat 4: Wolffriendly folded on the Pre-Flop and did not bet
+Seat 5: pokerisrigged folded on the Pre-Flop and did not bet
+Seat 7: macnblack (button) showed [Ts As] and lost with a pair of Nines [9s 9c As Kh Ts]
+Seat 8: lazybrem (small blind) folded on the Pre-Flop
+
+Game Hand #2801486987 - Tournament #35715185 - Holdem (No Limit) - Level 9 (1600.00/3200.00) - 2026/08/16 03:40:53 UTC
+Table '2' 8-max Seat #8 is the button
+Seat 1: reallybigturn (309230.00)
+Seat 2: Larethian (57336.00)
+Seat 3: grotle (138000.00)
+Seat 4: Wolffriendly (125700.00)
+Seat 5: pokerisrigged (221443.00)
+Seat 8: lazybrem (72448.00)
+reallybigturn posts ante 400.00
+Larethian posts ante 400.00
+grotle posts ante 400.00
+Wolffriendly posts ante 400.00
+pokerisrigged posts ante 400.00
+lazybrem posts ante 400.00
+reallybigturn posts the small blind 1600.00
+Larethian posts the big blind 3200.00
+*** HOLE CARDS ***
+Main pot 2400.00
+Dealt to grotle [Qs Kd]
+grotle raises 6400.00 to 6400.00
+Wolffriendly folds
+pokerisrigged folds
+lazybrem folds
+reallybigturn folds
+Larethian folds
+Uncalled bet (3200.00) returned to grotle
+grotle does not show
+*** SUMMARY ***
+Total pot 10400.00
+Seat 1: reallybigturn (small blind) folded on the Pre-Flop
+Seat 2: Larethian (big blind) folded on the Pre-Flop
+Seat 3: grotle did not show and won 10400.00
+Seat 4: Wolffriendly folded on the Pre-Flop and did not bet
+Seat 5: pokerisrigged folded on the Pre-Flop and did not bet
+Seat 8: lazybrem (button) folded on the Pre-Flop
+
+Game Hand #2801487368 - Tournament #35715185 - Holdem (No Limit) - Level 9 (1600.00/3200.00) - 2026/08/16 03:41:39 UTC
+Table '2' 8-max Seat #1 is the button
+Seat 1: reallybigturn (307230.00)
+Seat 2: Larethian (53736.00)
+Seat 3: grotle (144800.00)
+Seat 4: Wolffriendly (125300.00)
+Seat 5: pokerisrigged (221043.00)
+Seat 6: AAIn2DeepAA (135500.00)
+Seat 8: lazybrem (72048.00)
+reallybigturn posts ante 400.00
+Larethian posts ante 400.00
+grotle posts ante 400.00
+Wolffriendly posts ante 400.00
+pokerisrigged posts ante 400.00
+AAIn2DeepAA posts ante 400.00
+lazybrem posts ante 400.00
+Larethian posts the small blind 1600.00
+grotle posts the big blind 3200.00
+*** HOLE CARDS ***
+Main pot 2800.00
+Dealt to grotle [3c Jc]
+Wolffriendly folds
+pokerisrigged folds
+AAIn2DeepAA folds
+lazybrem folds
+reallybigturn folds
+Larethian folds
+grotle does not show
+*** SUMMARY ***
+Total pot 7600.00
+Seat 1: reallybigturn (button) folded on the Pre-Flop
+Seat 2: Larethian (small blind) folded on the Pre-Flop
+Seat 3: grotle did not show and won 7600.00
+Seat 4: Wolffriendly folded on the Pre-Flop and did not bet
+Seat 5: pokerisrigged folded on the Pre-Flop and did not bet
+Seat 6: AAIn2DeepAA folded on the Pre-Flop and did not bet
+Seat 8: lazybrem folded on the Pre-Flop and did not bet
+
+Game Hand #2801487653 - Tournament #35715185 - Holdem (No Limit) - Level 10 (1800.00/3600.00) - 2026/08/16 03:42:11 UTC
+Table '2' 8-max Seat #2 is the button
+Seat 1: reallybigturn (306830.00)
+Seat 2: Larethian (51736.00)
+Seat 3: grotle (148800.00)
+Seat 4: Wolffriendly (124900.00)
+Seat 5: pokerisrigged (220643.00)
+Seat 6: AAIn2DeepAA (135100.00)
+Seat 8: lazybrem (71648.00)
+reallybigturn posts ante 450.00
+Larethian posts ante 450.00
+grotle posts ante 450.00
+Wolffriendly posts ante 450.00
+pokerisrigged posts ante 450.00
+AAIn2DeepAA posts ante 450.00
+lazybrem posts ante 450.00
+grotle posts the small blind 1800.00
+Wolffriendly posts the big blind 3600.00
+*** HOLE CARDS ***
+Main pot 3150.00
+Dealt to grotle [As 8c]
+pokerisrigged raises 8280.00 to 8280.00
+AAIn2DeepAA folds
+lazybrem folds
+reallybigturn folds
+Larethian folds
+grotle folds
+Wolffriendly raises 120850.00 to 124450.00 and is all-in
+pokerisrigged calls 116170.00
+*** FLOP *** [Js 7d Jh]
+Main pot 253850.00
+*** TURN *** [Js 7d Jh] [3h]
+Main pot 253850.00
+*** RIVER *** [Js 7d Jh 3h] [Ad]
+Main pot 253850.00
+*** SHOW DOWN ***
+Main pot 253850.00
+Wolffriendly shows [9s 9h] (two pair, Jacks and Nines [Js Jh 9s 9h Ad])
+pokerisrigged shows [Kh Qd] (a pair of Jacks [Js Jh Ad Kh Qd])
+Wolffriendly collected 253850.00 from main pot
+*** SUMMARY ***
+Total pot 253850.00
+Board [Js 7d Jh 3h Ad]
+Seat 1: reallybigturn folded on the Pre-Flop and did not bet
+Seat 2: Larethian (button) folded on the Pre-Flop
+Seat 3: grotle (small blind) folded on the Pre-Flop
+Seat 4: Wolffriendly (big blind) showed [9s 9h] and won 253850.00 with two pair, Jacks and Nines [Js Jh 9s 9h Ad]
+Seat 5: pokerisrigged showed [Kh Qd] and lost with a pair of Jacks [Js Jh Ad Kh Qd]
+Seat 6: AAIn2DeepAA folded on the Pre-Flop and did not bet
+Seat 8: lazybrem folded on the Pre-Flop and did not bet
+
+Game Hand #2801488046 - Tournament #35715185 - Holdem (No Limit) - Level 10 (1800.00/3600.00) - 2026/08/16 03:42:57 UTC
+Table '2' 8-max Seat #3 is the button
+Seat 1: reallybigturn (306380.00)
+Seat 2: Larethian (51286.00)
+Seat 3: grotle (146550.00)
+Seat 4: Wolffriendly (253850.00)
+Seat 6: AAIn2DeepAA (134650.00)
+Seat 7: highroller9 (100000.00)
+Seat 8: lazybrem (71198.00)
+reallybigturn posts ante 450.00
+Larethian posts ante 450.00
+grotle posts ante 450.00
+Wolffriendly posts ante 450.00
+AAIn2DeepAA posts ante 450.00
+highroller9 posts ante 450.00
+lazybrem posts ante 450.00
+Wolffriendly posts the small blind 1800.00
+AAIn2DeepAA posts the big blind 3600.00
+*** HOLE CARDS ***
+Main pot 3150.00
+Dealt to grotle [Jh 4d]
+highroller9 raises 7200.00 to 7200.00
+lazybrem folds
+reallybigturn folds
+Larethian folds
+grotle folds
+Wolffriendly raises 251600.00 to 253400.00 and is all-in
+AAIn2DeepAA folds
+highroller9 calls 92350.00 and is all-in
+Uncalled bet (153850.00) returned to Wolffriendly
+*** FLOP *** [Kh 5s 6d]
+Main pot 205850.00
+*** TURN *** [Kh 5s 6d] [Tc]
+Main pot 205850.00
+*** RIVER *** [Kh 5s 6d Tc] [Kc]
+Main pot 205850.00
+*** SHOW DOWN ***
+Main pot 205850.00
+Wolffriendly shows [8c 8s] (two pair, Kings and Eights [Kh Kc 8s 8c Tc])
+highroller9 shows [7c 9c] (a pair of Kings [Kh Kc Tc 9c 7c])
+Wolffriendly collected 205850.00 from main pot
+*** SUMMARY ***
+Total pot 205850.00
+Board [Kh 5s 6d Tc Kc]
+Seat 1: reallybigturn folded on the Pre-Flop and did not bet
+Seat 2: Larethian folded on the Pre-Flop and did not bet
+Seat 3: grotle (button) folded on the Pre-Flop
+Seat 4: Wolffriendly (small blind) showed [8c 8s] and won 205850.00 with two pair, Kings and Eights [Kh Kc 8s 8c Tc]
+Seat 6: AAIn2DeepAA (big blind) folded on the Pre-Flop
+Seat 7: highroller9 showed [7c 9c] and lost with a pair of Kings [Kh Kc Tc 9c 7c]
+Seat 8: lazybrem folded on the Pre-Flop and did not bet
+
+Game Hand #2801488385 - Tournament #35715185 - Holdem (No Limit) - Level 10 (1800.00/3600.00) - 2026/08/16 03:43:36 UTC
+Table '2' 8-max Seat #4 is the button
+Seat 1: reallybigturn (305930.00)
+Seat 2: Larethian (50836.00)
+Seat 3: grotle (146100.00)
+Seat 4: Wolffriendly (359700.00)
+Seat 6: AAIn2DeepAA (130600.00)
+Seat 8: lazybrem (70748.00)
+reallybigturn posts ante 450.00
+Larethian posts ante 450.00
+grotle posts ante 450.00
+Wolffriendly posts ante 450.00
+AAIn2DeepAA posts ante 450.00
+lazybrem posts ante 450.00
+AAIn2DeepAA posts the small blind 1800.00
+lazybrem posts the big blind 3600.00
+*** HOLE CARDS ***
+Main pot 2700.00
+Dealt to grotle [7h 4h]
+reallybigturn folds
+Larethian folds
+grotle folds
+Wolffriendly raises 15300.00 to 15300.00
+AAIn2DeepAA folds
+lazybrem folds
+Uncalled bet (11700.00) returned to Wolffriendly
+Wolffriendly does not show
+*** SUMMARY ***
+Total pot 11700.00
+Seat 1: reallybigturn folded on the Pre-Flop and did not bet
+Seat 2: Larethian folded on the Pre-Flop and did not bet
+Seat 3: grotle folded on the Pre-Flop and did not bet
+Seat 4: Wolffriendly did not show and won 11700.00
+Seat 6: AAIn2DeepAA (small blind) folded on the Pre-Flop
+Seat 8: lazybrem (big blind) folded on the Pre-Flop
+
+Game Hand #2801488661 - Tournament #35715185 - Holdem (No Limit) - Level 10 (1800.00/3600.00) - 2026/08/16 03:44:07 UTC
+Table '2' 8-max Seat #6 is the button
+Seat 1: reallybigturn (305480.00)
+Seat 2: Larethian (50386.00)
+Seat 3: grotle (145650.00)
+Seat 4: Wolffriendly (367350.00)
+Seat 5: ToroRosso26 (148094.00)
+Seat 6: AAIn2DeepAA (128350.00)
+Seat 8: lazybrem (66698.00)
+reallybigturn posts ante 450.00
+Larethian posts ante 450.00
+grotle posts ante 450.00
+Wolffriendly posts ante 450.00
+ToroRosso26 posts ante 450.00
+AAIn2DeepAA posts ante 450.00
+lazybrem posts ante 450.00
+lazybrem posts the small blind 1800.00
+reallybigturn posts the big blind 3600.00
+*** HOLE CARDS ***
+Main pot 3150.00
+Dealt to grotle [7s 4s]
+Larethian folds
+grotle folds
+Wolffriendly folds
+ToroRosso26 folds
+AAIn2DeepAA folds
+lazybrem folds
+reallybigturn does not show
+*** SUMMARY ***
+Total pot 8550.00
+Seat 1: reallybigturn did not show and won 8550.00
+Seat 2: Larethian folded on the Pre-Flop and did not bet
+Seat 3: grotle folded on the Pre-Flop and did not bet
+Seat 4: Wolffriendly folded on the Pre-Flop and did not bet
+Seat 5: ToroRosso26 folded on the Pre-Flop and did not bet
+Seat 6: AAIn2DeepAA (button) folded on the Pre-Flop
+Seat 8: lazybrem (small blind) folded on the Pre-Flop
+
+Game Hand #2801488858 - Tournament #35715185 - Holdem (No Limit) - Level 10 (1800.00/3600.00) - 2026/08/16 03:44:29 UTC
+Table '2' 8-max Seat #8 is the button
+Seat 1: reallybigturn (309980.00)
+Seat 2: Larethian (49936.00)
+Seat 3: grotle (145200.00)
+Seat 4: Wolffriendly (366900.00)
+Seat 5: ToroRosso26 (147644.00)
+Seat 6: AAIn2DeepAA (127900.00)
+Seat 7: iDemonnPk (319566.00)
+Seat 8: lazybrem (64448.00)
+reallybigturn posts ante 450.00
+Larethian posts ante 450.00
+grotle posts ante 450.00
+Wolffriendly posts ante 450.00
+ToroRosso26 posts ante 450.00
+AAIn2DeepAA posts ante 450.00
+iDemonnPk posts ante 450.00
+lazybrem posts ante 450.00
+reallybigturn posts the small blind 1800.00
+Larethian posts the big blind 3600.00
+*** HOLE CARDS ***
+Main pot 3600.00
+Dealt to grotle [9d 8h]
+grotle folds
+Wolffriendly folds
+ToroRosso26 folds
+AAIn2DeepAA folds
+iDemonnPk folds
+lazybrem folds
+reallybigturn raises 6120.00 to 7920.00
+Larethian folds
+Uncalled bet (4320.00) returned to reallybigturn
+reallybigturn does not show
+*** SUMMARY ***
+Total pot 10800.00
+Seat 1: reallybigturn did not show and won 10800.00
+Seat 2: Larethian (big blind) folded on the Pre-Flop
+Seat 3: grotle folded on the Pre-Flop and did not bet
+Seat 4: Wolffriendly folded on the Pre-Flop and did not bet
+Seat 5: ToroRosso26 folded on the Pre-Flop and did not bet
+Seat 6: AAIn2DeepAA folded on the Pre-Flop and did not bet
+Seat 7: iDemonnPk folded on the Pre-Flop and did not bet
+Seat 8: lazybrem (button) folded on the Pre-Flop
+
+Game Hand #2801489163 - Tournament #35715185 - Holdem (No Limit) - Level 10 (1800.00/3600.00) - 2026/08/16 03:45:04 UTC
+Table '2' 8-max Seat #1 is the button
+Seat 1: reallybigturn (316730.00)
+Seat 2: Larethian (45886.00)
+Seat 3: grotle (144750.00)
+Seat 4: Wolffriendly (366450.00)
+Seat 5: ToroRosso26 (147194.00)
+Seat 6: AAIn2DeepAA (127450.00)
+Seat 7: iDemonnPk (319116.00)
+Seat 8: lazybrem (63998.00)
+reallybigturn posts ante 450.00
+Larethian posts ante 450.00
+grotle posts ante 450.00
+Wolffriendly posts ante 450.00
+ToroRosso26 posts ante 450.00
+AAIn2DeepAA posts ante 450.00
+iDemonnPk posts ante 450.00
+lazybrem posts ante 450.00
+Larethian posts the small blind 1800.00
+grotle posts the big blind 3600.00
+*** HOLE CARDS ***
+Main pot 3600.00
+Dealt to grotle [Kh Ts]
+Wolffriendly folds
+ToroRosso26 folds
+AAIn2DeepAA folds
+iDemonnPk calls 3600.00
+lazybrem folds
+reallybigturn folds
+Larethian folds
+grotle checks
+*** FLOP *** [Ad Kc 7h]
+Main pot 12600.00
+grotle checks
+iDemonnPk bets 9000.00
+grotle calls 9000.00
+*** TURN *** [Ad Kc 7h] [Kd]
+Main pot 30600.00
+grotle checks
+iDemonnPk checks
+*** RIVER *** [Ad Kc 7h Kd] [Ac]
+Main pot 30600.00
+grotle checks
+iDemonnPk checks
+*** SHOW DOWN ***
+Main pot 30600.00
+grotle shows [Kh Ts] (a full house, Kings full of Aces [Kh Kd Kc Ad Ac])
+iDemonnPk shows [Qs 5h] (two pair, Aces and Kings [Ad Ac Kd Kc Qs])
+grotle collected 30600.00 from main pot
+*** SUMMARY ***
+Total pot 30600.00
+Board [Ad Kc 7h Kd Ac]
+Seat 1: reallybigturn (button) folded on the Pre-Flop
+Seat 2: Larethian (small blind) folded on the Pre-Flop
+Seat 3: grotle (big blind) showed [Kh Ts] and won 30600.00 with a full house, Kings full of Aces [Kh Kd Kc Ad Ac]
+Seat 4: Wolffriendly folded on the Pre-Flop and did not bet
+Seat 5: ToroRosso26 folded on the Pre-Flop and did not bet
+Seat 6: AAIn2DeepAA folded on the Pre-Flop and did not bet
+Seat 7: iDemonnPk showed [Qs 5h] and lost with two pair, Aces and Kings [Ad Ac Kd Kc Qs]
+Seat 8: lazybrem folded on the Pre-Flop and did not bet
+
+Game Hand #2801489919 - Tournament #35715185 - Holdem (No Limit) - Level 10 (1800.00/3600.00) - 2026/08/16 03:46:26 UTC
+Table '2' 8-max Seat #2 is the button
+Seat 1: reallybigturn (316280.00)
+Seat 2: Larethian (43636.00)
+Seat 3: grotle (162300.00)
+Seat 4: Wolffriendly (366000.00)
+Seat 5: ToroRosso26 (146744.00)
+Seat 6: AAIn2DeepAA (127000.00)
+Seat 7: iDemonnPk (306066.00)
+Seat 8: lazybrem (63548.00)
+reallybigturn posts ante 450.00
+Larethian posts ante 450.00
+grotle posts ante 450.00
+Wolffriendly posts ante 450.00
+ToroRosso26 posts ante 450.00
+AAIn2DeepAA posts ante 450.00
+iDemonnPk posts ante 450.00
+lazybrem posts ante 450.00
+grotle posts the small blind 1800.00
+Wolffriendly posts the big blind 3600.00
+*** HOLE CARDS ***
+Main pot 3600.00
+Dealt to grotle [Qs Jd]
+ToroRosso26 folds
+AAIn2DeepAA folds
+iDemonnPk folds
+lazybrem raises 7200.00 to 7200.00
+reallybigturn folds
+Larethian folds
+grotle calls 5400.00
+Wolffriendly calls 3600.00
+*** FLOP *** [8d Jh Ad]
+Main pot 25200.00
+grotle checks
+Wolffriendly bets 18900.00
+lazybrem folds
+grotle calls 18900.00
+*** TURN *** [8d Jh Ad] [3c]
+Main pot 63000.00
+grotle checks
+Wolffriendly bets 47250.00
+grotle calls 47250.00
+*** RIVER *** [8d Jh Ad 3c] [4h]
+Main pot 157500.00
+grotle bets 88500.00 and is all-in
+Wolffriendly calls 88500.00
+*** SHOW DOWN ***
+Main pot 334500.00
+grotle shows [Qs Jd] (a pair of Jacks [Jh Jd Ad Qs 8d])
+Wolffriendly shows [8c 7c] (a pair of Eights [8d 8c Ad Jh 7c])
+grotle collected 334500.00 from main pot
+*** SUMMARY ***
+Total pot 334500.00
+Board [8d Jh Ad 3c 4h]
+Seat 1: reallybigturn folded on the Pre-Flop and did not bet
+Seat 2: Larethian (button) folded on the Pre-Flop
+Seat 3: grotle (small blind) showed [Qs Jd] and won 334500.00 with a pair of Jacks [Jh Jd Ad Qs 8d]
+Seat 4: Wolffriendly (big blind) showed [8c 7c] and lost with a pair of Eights [8d 8c Ad Jh 7c]
+Seat 5: ToroRosso26 folded on the Pre-Flop and did not bet
+Seat 6: AAIn2DeepAA folded on the Pre-Flop and did not bet
+Seat 7: iDemonnPk folded on the Pre-Flop and did not bet
+Seat 8: lazybrem folded on the Flop
+
+Game Hand #2801490740 - Tournament #35715185 - Holdem (No Limit) - Level 10 (1800.00/3600.00) - 2026/08/16 03:47:59 UTC
+Table '2' 8-max Seat #3 is the button
+Seat 1: reallybigturn (315830.00)
+Seat 2: Larethian (43186.00)
+Seat 3: grotle (334500.00)
+Seat 4: Wolffriendly (203700.00)
+Seat 5: ToroRosso26 (146294.00)
+Seat 6: AAIn2DeepAA (126550.00)
+Seat 7: iDemonnPk (305616.00)
+Seat 8: lazybrem (55898.00)
+reallybigturn posts ante 450.00
+Larethian posts ante 450.00
+grotle posts ante 450.00
+Wolffriendly posts ante 450.00
+ToroRosso26 posts ante 450.00
+AAIn2DeepAA posts ante 450.00
+iDemonnPk posts ante 450.00
+lazybrem posts ante 450.00
+Wolffriendly posts the small blind 1800.00
+ToroRosso26 posts the big blind 3600.00
+*** HOLE CARDS ***
+Main pot 3600.00
+Dealt to grotle [Th Ah]
+AAIn2DeepAA folds
+iDemonnPk raises 7200.00 to 7200.00
+lazybrem folds
+reallybigturn calls 7200.00
+Larethian calls 7200.00
+grotle raises 334050.00 to 334050.00 and is all-in
+Wolffriendly folds
+ToroRosso26 folds
+iDemonnPk folds
+reallybigturn folds
+Larethian calls 35536.00 and is all-in
+Uncalled bet (291314.00) returned to grotle
+*** FLOP *** [5d 9s Ac]
+Main pot 108872.00
+*** TURN *** [5d 9s Ac] [Kd]
+Main pot 108872.00
+*** RIVER *** [5d 9s Ac Kd] [2d]
+Main pot 108872.00
+*** SHOW DOWN ***
+Main pot 108872.00
+Larethian shows [Qc Tc] (a high card, Ace high [Ac Kd Qc Tc 9s])
+grotle shows [Th Ah] (a pair of Aces [Ah Ac Kd Th 9s])
+grotle collected 108872.00 from main pot
+*** SUMMARY ***
+Total pot 108872.00
+Board [5d 9s Ac Kd 2d]
+Seat 1: reallybigturn folded on the Pre-Flop and did not bet
+Seat 2: Larethian showed [Qc Tc] and lost with a high card, Ace high [Ac Kd Qc Tc 9s]
+Seat 3: grotle (button) showed [Th Ah] and won 108872.00 with a pair of Aces [Ah Ac Kd Th 9s]
+Seat 4: Wolffriendly (small blind) folded on the Pre-Flop
+Seat 5: ToroRosso26 (big blind) folded on the Pre-Flop
+Seat 6: AAIn2DeepAA folded on the Pre-Flop and did not bet
+Seat 7: iDemonnPk folded on the Pre-Flop and did not bet
+Seat 8: lazybrem folded on the Pre-Flop and did not bet
+
+Game Hand #2801491330 - Tournament #35715185 - Holdem (No Limit) - Level 10 (1800.00/3600.00) - 2026/08/16 03:49:05 UTC
+Table '2' 8-max Seat #4 is the button
+Seat 1: reallybigturn (308180.00)
+Seat 3: grotle (400186.00)
+Seat 4: Wolffriendly (201450.00)
+Seat 5: ToroRosso26 (142244.00)
+Seat 6: AAIn2DeepAA (126100.00)
+Seat 7: iDemonnPk (297966.00)
+Seat 8: lazybrem (55448.00)
+reallybigturn posts ante 450.00
+grotle posts ante 450.00
+Wolffriendly posts ante 450.00
+ToroRosso26 posts ante 450.00
+AAIn2DeepAA posts ante 450.00
+iDemonnPk posts ante 450.00
+lazybrem posts ante 450.00
+ToroRosso26 posts the small blind 1800.00
+AAIn2DeepAA posts the big blind 3600.00
+*** HOLE CARDS ***
+Main pot 3150.00
+Dealt to grotle [4d Td]
+iDemonnPk raises 9000.00 to 9000.00
+lazybrem folds
+reallybigturn folds
+grotle folds
+Wolffriendly folds
+ToroRosso26 folds
+AAIn2DeepAA folds
+Uncalled bet (5400.00) returned to iDemonnPk
+iDemonnPk does not show
+*** SUMMARY ***
+Total pot 12150.00
+Seat 1: reallybigturn folded on the Pre-Flop and did not bet
+Seat 3: grotle folded on the Pre-Flop and did not bet
+Seat 4: Wolffriendly (button) folded on the Pre-Flop
+Seat 5: ToroRosso26 (small blind) folded on the Pre-Flop
+Seat 6: AAIn2DeepAA (big blind) folded on the Pre-Flop
+Seat 7: iDemonnPk did not show and won 12150.00
+Seat 8: lazybrem folded on the Pre-Flop and did not bet
+
+Game Hand #2801491525 - Tournament #35715185 - Holdem (No Limit) - Level 10 (1800.00/3600.00) - 2026/08/16 03:49:25 UTC
+Table '2' 8-max Seat #5 is the button
+Seat 1: reallybigturn (307730.00)
+Seat 3: grotle (399736.00)
+Seat 4: Wolffriendly (201000.00)
+Seat 5: ToroRosso26 (139994.00)
+Seat 6: AAIn2DeepAA (122050.00)
+Seat 7: iDemonnPk (306066.00)
+Seat 8: lazybrem (54998.00)
+reallybigturn posts ante 450.00
+grotle posts ante 450.00
+Wolffriendly posts ante 450.00
+ToroRosso26 posts ante 450.00
+AAIn2DeepAA posts ante 450.00
+iDemonnPk posts ante 450.00
+lazybrem posts ante 450.00
+AAIn2DeepAA posts the small blind 1800.00
+iDemonnPk posts the big blind 3600.00
+*** HOLE CARDS ***
+Main pot 3150.00
+Dealt to grotle [As Qh]
+lazybrem folds
+reallybigturn raises 7920.00 to 7920.00
+grotle calls 7920.00
+Wolffriendly folds
+ToroRosso26 folds
+AAIn2DeepAA folds
+iDemonnPk calls 4320.00
+*** FLOP *** [6c Jd 5s]
+Main pot 28710.00
+iDemonnPk checks
+reallybigturn checks
+grotle bets 13400.00
+iDemonnPk folds
+reallybigturn folds
+Uncalled bet (13400.00) returned to grotle
+grotle does not show
+*** SUMMARY ***
+Total pot 28710.00
+Board [6c Jd 5s]
+Seat 1: reallybigturn folded on the Flop
+Seat 3: grotle did not show and won 28710.00
+Seat 4: Wolffriendly folded on the Pre-Flop and did not bet
+Seat 5: ToroRosso26 (button) folded on the Pre-Flop
+Seat 6: AAIn2DeepAA (small blind) folded on the Pre-Flop
+Seat 7: iDemonnPk (big blind) folded on the Flop
+Seat 8: lazybrem folded on the Pre-Flop and did not bet
+
+Game Hand #2801492106 - Tournament #35715185 - Holdem (No Limit) - Level 10 (1800.00/3600.00) - 2026/08/16 03:50:33 UTC
+Table '2' 8-max Seat #6 is the button
+Seat 1: reallybigturn (299360.00)
+Seat 3: grotle (420076.00)
+Seat 4: Wolffriendly (200550.00)
+Seat 5: ToroRosso26 (139544.00)
+Seat 6: AAIn2DeepAA (119800.00)
+Seat 7: iDemonnPk (297696.00)
+Seat 8: lazybrem (54548.00)
+reallybigturn posts ante 450.00
+grotle posts ante 450.00
+Wolffriendly posts ante 450.00
+ToroRosso26 posts ante 450.00
+AAIn2DeepAA posts ante 450.00
+iDemonnPk posts ante 450.00
+lazybrem posts ante 450.00
+iDemonnPk posts the small blind 1800.00
+lazybrem posts the big blind 3600.00
+*** HOLE CARDS ***
+Main pot 3150.00
+Dealt to grotle [7c Tc]
+reallybigturn folds
+grotle folds
+Wolffriendly folds
+ToroRosso26 folds
+AAIn2DeepAA folds
+iDemonnPk raises 7200.00 to 9000.00
+lazybrem folds
+Uncalled bet (5400.00) returned to iDemonnPk
+iDemonnPk does not show
+*** SUMMARY ***
+Total pot 10350.00
+Seat 1: reallybigturn folded on the Pre-Flop and did not bet
+Seat 3: grotle folded on the Pre-Flop and did not bet
+Seat 4: Wolffriendly folded on the Pre-Flop and did not bet
+Seat 5: ToroRosso26 folded on the Pre-Flop and did not bet
+Seat 6: AAIn2DeepAA (button) folded on the Pre-Flop
+Seat 7: iDemonnPk did not show and won 10350.00
+Seat 8: lazybrem (big blind) folded on the Pre-Flop
+
+Game Hand #2801492334 - Tournament #35715185 - Holdem (No Limit) - Level 10 (1800.00/3600.00) - 2026/08/16 03:51:00 UTC
+Table '2' 8-max Seat #7 is the button
+Seat 1: reallybigturn (298910.00)
+Seat 3: grotle (419626.00)
+Seat 4: Wolffriendly (200100.00)
+Seat 5: ToroRosso26 (139094.00)
+Seat 6: AAIn2DeepAA (119350.00)
+Seat 7: iDemonnPk (303996.00)
+Seat 8: lazybrem (50498.00)
+reallybigturn posts ante 450.00
+grotle posts ante 450.00
+Wolffriendly posts ante 450.00
+ToroRosso26 posts ante 450.00
+AAIn2DeepAA posts ante 450.00
+iDemonnPk posts ante 450.00
+lazybrem posts ante 450.00
+lazybrem posts the small blind 1800.00
+reallybigturn posts the big blind 3600.00
+*** HOLE CARDS ***
+Main pot 3150.00
+Dealt to grotle [Ad 5c]
+grotle folds
+Wolffriendly raises 12713.00 to 12713.00
+ToroRosso26 folds
+AAIn2DeepAA folds
+iDemonnPk folds
+lazybrem folds
+reallybigturn folds
+Uncalled bet (9113.00) returned to Wolffriendly
+Wolffriendly does not show
+*** SUMMARY ***
+Total pot 12150.00
+Seat 1: reallybigturn (big blind) folded on the Pre-Flop
+Seat 3: grotle folded on the Pre-Flop and did not bet
+Seat 4: Wolffriendly did not show and won 12150.00
+Seat 5: ToroRosso26 folded on the Pre-Flop and did not bet
+Seat 6: AAIn2DeepAA folded on the Pre-Flop and did not bet
+Seat 7: iDemonnPk (button) folded on the Pre-Flop
+Seat 8: lazybrem (small blind) folded on the Pre-Flop
+
+Game Hand #2801492709 - Tournament #35715185 - Holdem (No Limit) - Level 10 (1800.00/3600.00) - 2026/08/16 03:51:45 UTC
+Table '2' 8-max Seat #8 is the button
+Seat 1: reallybigturn (294860.00)
+Seat 3: grotle (419176.00)
+Seat 4: Wolffriendly (208200.00)
+Seat 5: ToroRosso26 (138644.00)
+Seat 6: AAIn2DeepAA (118900.00)
+Seat 7: iDemonnPk (303546.00)
+Seat 8: lazybrem (48248.00)
+reallybigturn posts ante 450.00
+grotle posts ante 450.00
+Wolffriendly posts ante 450.00
+ToroRosso26 posts ante 450.00
+AAIn2DeepAA posts ante 450.00
+iDemonnPk posts ante 450.00
+lazybrem posts ante 450.00
+reallybigturn posts the small blind 1800.00
+grotle posts the big blind 3600.00
+*** HOLE CARDS ***
+Main pot 3150.00
+Dealt to grotle [Qh 8d]
+Wolffriendly folds
+ToroRosso26 folds
+AAIn2DeepAA folds
+iDemonnPk folds
+lazybrem folds
+reallybigturn folds
+grotle does not show
+*** SUMMARY ***
+Total pot 8550.00
+Seat 1: reallybigturn (small blind) folded on the Pre-Flop
+Seat 3: grotle did not show and won 8550.00
+Seat 4: Wolffriendly folded on the Pre-Flop and did not bet
+Seat 5: ToroRosso26 folded on the Pre-Flop and did not bet
+Seat 6: AAIn2DeepAA folded on the Pre-Flop and did not bet
+Seat 7: iDemonnPk folded on the Pre-Flop and did not bet
+Seat 8: lazybrem (button) folded on the Pre-Flop
+
+Game Hand #2801492973 - Tournament #35715185 - Holdem (No Limit) - Level 11 (2000.00/4000.00) - 2026/08/16 03:52:18 UTC
+Table '2' 8-max Seat #1 is the button
+Seat 1: reallybigturn (292610.00)
+Seat 3: grotle (423676.00)
+Seat 4: Wolffriendly (207750.00)
+Seat 5: ToroRosso26 (138194.00)
+Seat 6: AAIn2DeepAA (118450.00)
+Seat 7: iDemonnPk (303096.00) is sitting out
+Seat 8: lazybrem (47798.00)
+reallybigturn posts ante 500.00
+grotle posts ante 500.00
+Wolffriendly posts ante 500.00
+ToroRosso26 posts ante 500.00
+AAIn2DeepAA posts ante 500.00
+iDemonnPk posts ante 500.00
+lazybrem posts ante 500.00
+grotle posts the small blind 2000.00
+Wolffriendly posts the big blind 4000.00
+*** HOLE CARDS ***
+Main pot 3500.00
+Dealt to grotle [6c 5s]
+ToroRosso26 folds
+AAIn2DeepAA folds
+iDemonnPk folds
+lazybrem folds
+reallybigturn folds
+grotle folds
+Wolffriendly does not show
+*** SUMMARY ***
+Total pot 9500.00
+Seat 1: reallybigturn (button) folded on the Pre-Flop
+Seat 3: grotle (small blind) folded on the Pre-Flop
+Seat 4: Wolffriendly did not show and won 9500.00
+Seat 5: ToroRosso26 folded on the Pre-Flop and did not bet
+Seat 6: AAIn2DeepAA folded on the Pre-Flop and did not bet
+Seat 7: iDemonnPk folded on the Pre-Flop and did not bet
+Seat 8: lazybrem folded on the Pre-Flop and did not bet
+
+Game Hand #2801493328 - Tournament #35715185 - Holdem (No Limit) - Level 11 (2000.00/4000.00) - 2026/08/16 03:53:00 UTC
+Table '2' 8-max Seat #3 is the button
+Seat 1: reallybigturn (292110.00)
+Seat 3: grotle (421176.00)
+Seat 4: Wolffriendly (212750.00)
+Seat 5: ToroRosso26 (137694.00)
+Seat 6: AAIn2DeepAA (117950.00)
+Seat 7: iDemonnPk (302596.00) is sitting out
+Seat 8: lazybrem (47298.00)
+reallybigturn posts ante 500.00
+grotle posts ante 500.00
+Wolffriendly posts ante 500.00
+ToroRosso26 posts ante 500.00
+AAIn2DeepAA posts ante 500.00
+iDemonnPk posts ante 500.00
+lazybrem posts ante 500.00
+Wolffriendly posts the small blind 2000.00
+ToroRosso26 posts the big blind 4000.00
+*** HOLE CARDS ***
+Main pot 3500.00
+Dealt to grotle [9d 8d]
+AAIn2DeepAA folds
+iDemonnPk folds
+lazybrem folds
+reallybigturn folds
+grotle raises 8000.00 to 8000.00
+Wolffriendly folds
+ToroRosso26 calls 4000.00
+*** FLOP *** [8c 2d Ac]
+Main pot 21500.00
+ToroRosso26 checks
+grotle bets 14300.00
+ToroRosso26 folds
+Uncalled bet (14300.00) returned to grotle
+grotle does not show
+*** SUMMARY ***
+Total pot 21500.00
+Board [8c 2d Ac]
+Seat 1: reallybigturn folded on the Pre-Flop and did not bet
+Seat 3: grotle did not show and won 21500.00
+Seat 4: Wolffriendly (small blind) folded on the Pre-Flop
+Seat 5: ToroRosso26 (big blind) folded on the Flop
+Seat 6: AAIn2DeepAA folded on the Pre-Flop and did not bet
+Seat 7: iDemonnPk folded on the Pre-Flop and did not bet
+Seat 8: lazybrem folded on the Pre-Flop and did not bet
+
+Game Hand #2801493749 - Tournament #35715185 - Holdem (No Limit) - Level 11 (2000.00/4000.00) - 2026/08/16 03:53:52 UTC
+Table '2' 8-max Seat #4 is the button
+Seat 1: reallybigturn (291610.00)
+Seat 2: QUICKEN (100000.00)
+Seat 3: grotle (434176.00)
+Seat 4: Wolffriendly (210250.00)
+Seat 5: ToroRosso26 (129194.00)
+Seat 6: AAIn2DeepAA (117450.00)
+Seat 7: iDemonnPk (302096.00) is sitting out
+Seat 8: lazybrem (46798.00)
+reallybigturn posts ante 500.00
+QUICKEN posts ante 500.00
+grotle posts ante 500.00
+Wolffriendly posts ante 500.00
+ToroRosso26 posts ante 500.00
+AAIn2DeepAA posts ante 500.00
+iDemonnPk posts ante 500.00
+lazybrem posts ante 500.00
+ToroRosso26 posts the small blind 2000.00
+AAIn2DeepAA posts the big blind 4000.00
+*** HOLE CARDS ***
+Main pot 4000.00
+Dealt to grotle [5h 6h]
+iDemonnPk folds
+lazybrem folds
+reallybigturn raises 8800.00 to 8800.00
+QUICKEN raises 36400.00 to 36400.00
+grotle folds
+Wolffriendly folds
+ToroRosso26 folds
+AAIn2DeepAA folds
+reallybigturn folds
+Uncalled bet (27600.00) returned to QUICKEN
+QUICKEN does not show
+*** SUMMARY ***
+Total pot 27600.00
+Seat 1: reallybigturn folded on the Pre-Flop and did not bet
+Seat 2: QUICKEN did not show and won 27600.00
+Seat 3: grotle folded on the Pre-Flop and did not bet
+Seat 4: Wolffriendly (button) folded on the Pre-Flop
+Seat 5: ToroRosso26 (small blind) folded on the Pre-Flop
+Seat 6: AAIn2DeepAA (big blind) folded on the Pre-Flop
+Seat 7: iDemonnPk folded on the Pre-Flop and did not bet
+Seat 8: lazybrem folded on the Pre-Flop and did not bet
+
+Game Hand #2801494142 - Tournament #35715185 - Holdem (No Limit) - Level 11 (2000.00/4000.00) - 2026/08/16 03:54:38 UTC
+Table '2' 8-max Seat #5 is the button
+Seat 1: reallybigturn (282310.00)
+Seat 2: QUICKEN (118300.00)
+Seat 3: grotle (433676.00)
+Seat 4: Wolffriendly (209750.00)
+Seat 5: ToroRosso26 (126694.00)
+Seat 6: AAIn2DeepAA (112950.00)
+Seat 7: iDemonnPk (301596.00) is sitting out
+Seat 8: lazybrem (46298.00)
+reallybigturn posts ante 500.00
+QUICKEN posts ante 500.00
+grotle posts ante 500.00
+Wolffriendly posts ante 500.00
+ToroRosso26 posts ante 500.00
+AAIn2DeepAA posts ante 500.00
+iDemonnPk posts ante 500.00
+lazybrem posts ante 500.00
+AAIn2DeepAA posts the small blind 2000.00
+iDemonnPk posts the big blind 4000.00
+*** HOLE CARDS ***
+Main pot 4000.00
+Dealt to grotle [9d 2s]
+lazybrem folds
+reallybigturn folds
+QUICKEN folds
+grotle folds
+Wolffriendly raises 14500.00 to 14500.00
+ToroRosso26 folds
+AAIn2DeepAA folds
+iDemonnPk folds
+Uncalled bet (10500.00) returned to Wolffriendly
+Wolffriendly does not show
+*** SUMMARY ***
+Total pot 14000.00
+Seat 1: reallybigturn folded on the Pre-Flop and did not bet
+Seat 2: QUICKEN folded on the Pre-Flop and did not bet
+Seat 3: grotle folded on the Pre-Flop and did not bet
+Seat 4: Wolffriendly did not show and won 14000.00
+Seat 5: ToroRosso26 (button) folded on the Pre-Flop
+Seat 6: AAIn2DeepAA (small blind) folded on the Pre-Flop
+Seat 7: iDemonnPk (big blind) folded on the Pre-Flop
+Seat 8: lazybrem folded on the Pre-Flop and did not bet
+
+Game Hand #2801496085 - Tournament #35715185 - Holdem (No Limit) - Level 11 (2000.00/4000.00) - 2026/08/16 04:01:06 UTC
+Table '2' 8-max Seat #6 is the button
+Seat 1: reallybigturn (281810.00)
+Seat 2: QUICKEN (117800.00)
+Seat 3: grotle (433176.00)
+Seat 4: Wolffriendly (219250.00)
+Seat 5: ToroRosso26 (126194.00)
+Seat 6: AAIn2DeepAA (110450.00)
+Seat 7: iDemonnPk (297096.00) is sitting out
+Seat 8: lazybrem (45798.00)
+reallybigturn posts ante 500.00
+QUICKEN posts ante 500.00
+grotle posts ante 500.00
+Wolffriendly posts ante 500.00
+ToroRosso26 posts ante 500.00
+AAIn2DeepAA posts ante 500.00
+iDemonnPk posts ante 500.00
+lazybrem posts ante 500.00
+iDemonnPk posts the small blind 2000.00
+lazybrem posts the big blind 4000.00
+*** HOLE CARDS ***
+Main pot 4000.00
+Dealt to grotle [Jc 6s]
+reallybigturn folds
+QUICKEN raises 18000.00 to 18000.00
+grotle folds
+Wolffriendly calls 18000.00
+ToroRosso26 folds
+AAIn2DeepAA folds
+iDemonnPk folds
+lazybrem folds
+*** FLOP *** [3d Qc 6d]
+Main pot 46000.00
+QUICKEN checks
+Wolffriendly bets 23000.00
+QUICKEN calls 23000.00
+*** TURN *** [3d Qc 6d] [7s]
+Main pot 92000.00
+QUICKEN checks
+Wolffriendly bets 92000.00
+QUICKEN calls 76300.00 and is all-in
+Uncalled bet (15700.00) returned to Wolffriendly
+*** RIVER *** [3d Qc 6d 7s] [6c]
+Main pot 244600.00
+*** SHOW DOWN ***
+Main pot 244600.00
+QUICKEN shows [Ah 7h] (two pair, Sevens and Sixs [7s 7h 6d 6c Ah])
+Wolffriendly shows [Ks Qh] (two pair, Queens and Sixs [Qh Qc 6d 6c Ks])
+Wolffriendly collected 244600.00 from main pot
+*** SUMMARY ***
+Total pot 244600.00
+Board [3d Qc 6d 7s 6c]
+Seat 1: reallybigturn folded on the Pre-Flop and did not bet
+Seat 2: QUICKEN showed [Ah 7h] and lost with two pair, Sevens and Sixs [7s 7h 6d 6c Ah]
+Seat 3: grotle folded on the Pre-Flop and did not bet
+Seat 4: Wolffriendly showed [Ks Qh] and won 244600.00 with two pair, Queens and Sixs [Qh Qc 6d 6c Ks]
+Seat 5: ToroRosso26 folded on the Pre-Flop and did not bet
+Seat 6: AAIn2DeepAA (button) folded on the Pre-Flop
+Seat 7: iDemonnPk (small blind) folded on the Pre-Flop
+Seat 8: lazybrem (big blind) folded on the Pre-Flop
+
+Game Hand #2801496677 - Tournament #35715185 - Holdem (No Limit) - Level 11 (2000.00/4000.00) - 2026/08/16 04:02:25 UTC
+Table '2' 8-max Seat #7 is the button
+Seat 1: reallybigturn (281310.00)
+Seat 3: grotle (432676.00)
+Seat 4: Wolffriendly (346050.00)
+Seat 5: ToroRosso26 (125694.00)
+Seat 6: AAIn2DeepAA (109950.00)
+Seat 7: iDemonnPk (294596.00)
+Seat 8: lazybrem (41298.00)
+reallybigturn posts ante 500.00
+grotle posts ante 500.00
+Wolffriendly posts ante 500.00
+ToroRosso26 posts ante 500.00
+AAIn2DeepAA posts ante 500.00
+iDemonnPk posts ante 500.00
+lazybrem posts ante 500.00
+lazybrem posts the small blind 2000.00
+reallybigturn posts the big blind 4000.00
+*** HOLE CARDS ***
+Main pot 3500.00
+Dealt to grotle [Tc 6s]
+grotle folds
+Wolffriendly folds
+ToroRosso26 folds
+AAIn2DeepAA raises 8000.00 to 8000.00
+iDemonnPk calls 8000.00
+lazybrem calls 6000.00
+reallybigturn calls 4000.00
+*** FLOP *** [8s 4d 2h]
+Main pot 35500.00
+lazybrem checks
+reallybigturn checks
+AAIn2DeepAA checks
+iDemonnPk bets 17750.00
+lazybrem folds
+reallybigturn folds
+AAIn2DeepAA folds
+Uncalled bet (17750.00) returned to iDemonnPk
+iDemonnPk does not show
+*** SUMMARY ***
+Total pot 35500.00
+Board [8s 4d 2h]
+Seat 1: reallybigturn (big blind) folded on the Flop
+Seat 3: grotle folded on the Pre-Flop and did not bet
+Seat 4: Wolffriendly folded on the Pre-Flop and did not bet
+Seat 5: ToroRosso26 folded on the Pre-Flop and did not bet
+Seat 6: AAIn2DeepAA folded on the Flop
+Seat 7: iDemonnPk did not show and won 35500.00
+Seat 8: lazybrem (small blind) folded on the Flop
+
+Game Hand #2801497154 - Tournament #35715185 - Holdem (No Limit) - Level 11 (2000.00/4000.00) - 2026/08/16 04:03:24 UTC
+Table '2' 8-max Seat #8 is the button
+Seat 1: reallybigturn (272810.00)
+Seat 3: grotle (432176.00)
+Seat 4: Wolffriendly (345550.00)
+Seat 5: ToroRosso26 (125194.00)
+Seat 6: AAIn2DeepAA (101450.00)
+Seat 7: iDemonnPk (321596.00)
+Seat 8: lazybrem (32798.00)
+reallybigturn posts ante 500.00
+grotle posts ante 500.00
+Wolffriendly posts ante 500.00
+ToroRosso26 posts ante 500.00
+AAIn2DeepAA posts ante 500.00
+iDemonnPk posts ante 500.00
+lazybrem posts ante 500.00
+reallybigturn posts the small blind 2000.00
+grotle posts the big blind 4000.00
+*** HOLE CARDS ***
+Main pot 3500.00
+Dealt to grotle [Jc Ts]
+Wolffriendly raises 14125.00 to 14125.00
+ToroRosso26 folds
+AAIn2DeepAA raises 100950.00 to 100950.00 and is all-in
+iDemonnPk folds
+lazybrem folds
+reallybigturn folds
+grotle folds
+Wolffriendly calls 86825.00
+*** FLOP *** [Th 8s 5s]
+Main pot 211400.00
+*** TURN *** [Th 8s 5s] [Ad]
+Main pot 211400.00
+*** RIVER *** [Th 8s 5s Ad] [9h]
+Main pot 211400.00
+*** SHOW DOWN ***
+Main pot 211400.00
+Wolffriendly shows [5h 5d] (three of a kind, Set of Fives [5s 5h 5d Ad Th])
+AAIn2DeepAA shows [Ah Kc] (a pair of Aces [Ah Ad Kc Th 9h])
+Wolffriendly collected 211400.00 from main pot
+*** SUMMARY ***
+Total pot 211400.00
+Board [Th 8s 5s Ad 9h]
+Seat 1: reallybigturn (small blind) folded on the Pre-Flop
+Seat 3: grotle (big blind) folded on the Pre-Flop
+Seat 4: Wolffriendly showed [5h 5d] and won 211400.00 with three of a kind, Set of Fives [5s 5h 5d Ad Th]
+Seat 5: ToroRosso26 folded on the Pre-Flop and did not bet
+Seat 6: AAIn2DeepAA showed [Ah Kc] and lost with a pair of Aces [Ah Ad Kc Th 9h]
+Seat 7: iDemonnPk folded on the Pre-Flop and did not bet
+Seat 8: lazybrem (button) folded on the Pre-Flop
+
+Game Hand #2801497438 - Tournament #35715185 - Holdem (No Limit) - Level 11 (2000.00/4000.00) - 2026/08/16 04:04:01 UTC
+Table '2' 8-max Seat #1 is the button
+Seat 1: reallybigturn (270310.00)
+Seat 3: grotle (427676.00)
+Seat 4: Wolffriendly (455500.00)
+Seat 5: ToroRosso26 (124694.00)
+Seat 7: iDemonnPk (321096.00)
+Seat 8: lazybrem (32298.00)
+reallybigturn posts ante 500.00
+grotle posts ante 500.00
+Wolffriendly posts ante 500.00
+ToroRosso26 posts ante 500.00
+iDemonnPk posts ante 500.00
+lazybrem posts ante 500.00
+grotle posts the small blind 2000.00
+Wolffriendly posts the big blind 4000.00
+*** HOLE CARDS ***
+Main pot 3000.00
+Dealt to grotle [Qs 5c]
+ToroRosso26 folds
+iDemonnPk folds
+lazybrem folds
+reallybigturn raises 8800.00 to 8800.00
+grotle folds
+Wolffriendly calls 4800.00
+*** FLOP *** [8h Qd 8d]
+Main pot 22600.00
+Wolffriendly checks
+reallybigturn bets 13684.00
+Wolffriendly calls 13684.00
+*** TURN *** [8h Qd 8d] [Kd]
+Main pot 49968.00
+Wolffriendly checks
+reallybigturn bets 34980.00
+Wolffriendly raises 69960.00 to 69960.00
+reallybigturn calls 34980.00
+*** RIVER *** [8h Qd 8d Kd] [4s]
+Main pot 189888.00
+Wolffriendly bets 189888.00
+reallybigturn calls 177366.00 and is all-in
+Uncalled bet (12522.00) returned to Wolffriendly
+*** SHOW DOWN ***
+Main pot 544620.00
+reallybigturn shows [4d 5d] (a flush, King high [Kd Qd 8d 5d 4d])
+Wolffriendly shows [Th Jd] (a pair of Eights [8h 8d Kd Qd Jd])
+reallybigturn collected 544620.00 from main pot
+*** SUMMARY ***
+Total pot 544620.00
+Board [8h Qd 8d Kd 4s]
+Seat 1: reallybigturn (button) showed [4d 5d] and won 544620.00 with a flush, King high [Kd Qd 8d 5d 4d]
+Seat 3: grotle (small blind) folded on the Pre-Flop
+Seat 4: Wolffriendly (big blind) showed [Th Jd] and lost with a pair of Eights [8h 8d Kd Qd Jd]
+Seat 5: ToroRosso26 folded on the Pre-Flop and did not bet
+Seat 7: iDemonnPk folded on the Pre-Flop and did not bet
+Seat 8: lazybrem folded on the Pre-Flop and did not bet
+
+Game Hand #2801498071 - Tournament #35715185 - Holdem (No Limit) - Level 11 (2000.00/4000.00) - 2026/08/16 04:05:22 UTC
+Table '2' 8-max Seat #3 is the button
+Seat 1: reallybigturn (544620.00)
+Seat 2: sandoe (100000.00)
+Seat 3: grotle (425176.00)
+Seat 4: Wolffriendly (185190.00)
+Seat 5: ToroRosso26 (124194.00)
+Seat 7: iDemonnPk (320596.00)
+Seat 8: lazybrem (31798.00)
+reallybigturn posts ante 500.00
+sandoe posts ante 500.00
+grotle posts ante 500.00
+Wolffriendly posts ante 500.00
+ToroRosso26 posts ante 500.00
+iDemonnPk posts ante 500.00
+lazybrem posts ante 500.00
+Wolffriendly posts the small blind 2000.00
+ToroRosso26 posts the big blind 4000.00
+*** HOLE CARDS ***
+Main pot 3500.00
+Dealt to grotle [Kd Jc]
+iDemonnPk folds
+lazybrem raises 31298.00 to 31298.00 and is all-in
+reallybigturn folds
+sandoe folds
+grotle calls 31298.00
+Wolffriendly folds
+ToroRosso26 folds
+*** FLOP *** [Tc 7d Js]
+Main pot 72096.00
+*** TURN *** [Tc 7d Js] [6c]
+Main pot 72096.00
+*** RIVER *** [Tc 7d Js 6c] [9h]
+Main pot 72096.00
+*** SHOW DOWN ***
+Main pot 72096.00
+grotle shows [Kd Jc] (a pair of Jacks [Js Jc Kd Tc 9h])
+lazybrem shows [As Td] (a pair of Tens [Td Tc As Js 9h])
+grotle collected 72096.00 from main pot
+*** SUMMARY ***
+Total pot 72096.00
+Board [Tc 7d Js 6c 9h]
+Seat 1: reallybigturn folded on the Pre-Flop and did not bet
+Seat 2: sandoe folded on the Pre-Flop and did not bet
+Seat 3: grotle (button) showed [Kd Jc] and won 72096.00 with a pair of Jacks [Js Jc Kd Tc 9h]
+Seat 4: Wolffriendly (small blind) folded on the Pre-Flop
+Seat 5: ToroRosso26 (big blind) folded on the Pre-Flop
+Seat 7: iDemonnPk folded on the Pre-Flop and did not bet
+Seat 8: lazybrem showed [As Td] and lost with a pair of Tens [Td Tc As Js 9h]
+
+Game Hand #2801498614 - Tournament #35715185 - Holdem (No Limit) - Level 11 (2000.00/4000.00) - 2026/08/16 04:06:17 UTC
+Table '2' 8-max Seat #4 is the button
+Seat 1: reallybigturn (544120.00)
+Seat 2: sandoe (99500.00)
+Seat 3: grotle (465474.00)
+Seat 4: Wolffriendly (182690.00)
+Seat 5: ToroRosso26 (119694.00)
+Seat 6: mascamp (229448.00)
+Seat 7: iDemonnPk (320096.00)
+reallybigturn posts ante 500.00
+sandoe posts ante 500.00
+grotle posts ante 500.00
+Wolffriendly posts ante 500.00
+ToroRosso26 posts ante 500.00
+mascamp posts ante 500.00
+iDemonnPk posts ante 500.00
+ToroRosso26 posts the small blind 2000.00
+mascamp posts the big blind 4000.00
+*** HOLE CARDS ***
+Main pot 3500.00
+Dealt to grotle [9h 6s]
+iDemonnPk raises 10000.00 to 10000.00
+reallybigturn folds
+sandoe folds
+grotle folds
+Wolffriendly folds
+ToroRosso26 folds
+mascamp folds
+Uncalled bet (6000.00) returned to iDemonnPk
+iDemonnPk does not show
+*** SUMMARY ***
+Total pot 13500.00
+Seat 1: reallybigturn folded on the Pre-Flop and did not bet
+Seat 2: sandoe folded on the Pre-Flop and did not bet
+Seat 3: grotle folded on the Pre-Flop and did not bet
+Seat 4: Wolffriendly (button) folded on the Pre-Flop
+Seat 5: ToroRosso26 (small blind) folded on the Pre-Flop
+Seat 6: mascamp (big blind) folded on the Pre-Flop
+Seat 7: iDemonnPk did not show and won 13500.00
+
+Game Hand #2801498903 - Tournament #35715185 - Holdem (No Limit) - Level 11 (2000.00/4000.00) - 2026/08/16 04:06:51 UTC
+Table '2' 8-max Seat #5 is the button
+Seat 1: reallybigturn (543620.00)
+Seat 2: sandoe (99000.00)
+Seat 3: grotle (464974.00)
+Seat 4: Wolffriendly (182190.00)
+Seat 5: ToroRosso26 (117194.00)
+Seat 6: mascamp (224948.00)
+Seat 7: iDemonnPk (329096.00)
+reallybigturn posts ante 500.00
+sandoe posts ante 500.00
+grotle posts ante 500.00
+Wolffriendly posts ante 500.00
+ToroRosso26 posts ante 500.00
+mascamp posts ante 500.00
+iDemonnPk posts ante 500.00
+mascamp posts the small blind 2000.00
+iDemonnPk posts the big blind 4000.00
+*** HOLE CARDS ***
+Main pot 3500.00
+Dealt to grotle [8c Ks]
+reallybigturn raises 8800.00 to 8800.00
+sandoe folds
+grotle folds
+Wolffriendly folds
+ToroRosso26 raises 25600.00 to 25600.00
+mascamp folds
+iDemonnPk folds
+reallybigturn folds
+Uncalled bet (16800.00) returned to ToroRosso26
+ToroRosso26 does not show
+*** SUMMARY ***
+Total pot 27100.00
+Seat 1: reallybigturn folded on the Pre-Flop and did not bet
+Seat 2: sandoe folded on the Pre-Flop and did not bet
+Seat 3: grotle folded on the Pre-Flop and did not bet
+Seat 4: Wolffriendly folded on the Pre-Flop and did not bet
+Seat 5: ToroRosso26 did not show and won 27100.00
+Seat 6: mascamp (small blind) folded on the Pre-Flop
+Seat 7: iDemonnPk (big blind) folded on the Pre-Flop
+
+Game Hand #2801499552 - Tournament #35715185 - Holdem (No Limit) - Level 12 (2500.00/5000.00) - 2026/08/16 04:07:58 UTC
+Table '2' 8-max Seat #6 is the button
+Seat 1: reallybigturn (534320.00)
+Seat 2: sandoe (98500.00)
+Seat 3: grotle (464474.00)
+Seat 4: Wolffriendly (181690.00)
+Seat 5: ToroRosso26 (134994.00)
+Seat 6: mascamp (222448.00)
+Seat 7: iDemonnPk (324596.00)
+Seat 8: BoredApe18 (100000.00)
+reallybigturn posts ante 600.00
+sandoe posts ante 600.00
+grotle posts ante 600.00
+Wolffriendly posts ante 600.00
+ToroRosso26 posts ante 600.00
+mascamp posts ante 600.00
+iDemonnPk posts ante 600.00
+BoredApe18 posts ante 600.00
+iDemonnPk posts the small blind 2500.00
+BoredApe18 posts the big blind 5000.00
+*** HOLE CARDS ***
+Main pot 4800.00
+Dealt to grotle [9d 5h]
+reallybigturn folds
+sandoe raises 17975.00 to 17975.00
+grotle folds
+Wolffriendly calls 17975.00
+ToroRosso26 folds
+mascamp folds
+iDemonnPk folds
+BoredApe18 folds
+*** FLOP *** [8s 3h 6d]
+Main pot 48250.00
+sandoe checks
+Wolffriendly checks
+*** TURN *** [8s 3h 6d] [Ks]
+Main pot 48250.00
+sandoe checks
+Wolffriendly bets 24125.00
+sandoe folds
+Uncalled bet (24125.00) returned to Wolffriendly
+Wolffriendly does not show
+*** SUMMARY ***
+Total pot 48250.00
+Board [8s 3h 6d Ks]
+Seat 1: reallybigturn folded on the Pre-Flop and did not bet
+Seat 2: sandoe folded on the Turn
+Seat 3: grotle folded on the Pre-Flop and did not bet
+Seat 4: Wolffriendly did not show and won 48250.00
+Seat 5: ToroRosso26 folded on the Pre-Flop and did not bet
+Seat 6: mascamp (button) folded on the Pre-Flop
+Seat 7: iDemonnPk (small blind) folded on the Pre-Flop
+Seat 8: BoredApe18 (big blind) folded on the Pre-Flop
+
+Game Hand #2801500461 - Tournament #35715185 - Holdem (No Limit) - Level 12 (2500.00/5000.00) - 2026/08/16 04:09:32 UTC
+Table '2' 8-max Seat #7 is the button
+Seat 1: reallybigturn (533720.00)
+Seat 2: sandoe (79925.00)
+Seat 3: grotle (463874.00)
+Seat 4: Wolffriendly (211365.00)
+Seat 5: ToroRosso26 (134394.00)
+Seat 6: mascamp (221848.00)
+Seat 7: iDemonnPk (321496.00)
+Seat 8: BoredApe18 (94400.00)
+reallybigturn posts ante 600.00
+sandoe posts ante 600.00
+grotle posts ante 600.00
+Wolffriendly posts ante 600.00
+ToroRosso26 posts ante 600.00
+mascamp posts ante 600.00
+iDemonnPk posts ante 600.00
+BoredApe18 posts ante 600.00
+BoredApe18 posts the small blind 2500.00
+reallybigturn posts the big blind 5000.00
+*** HOLE CARDS ***
+Main pot 4800.00
+Dealt to grotle [7h Ah]
+sandoe calls 5000.00
+grotle folds
+Wolffriendly folds
+ToroRosso26 folds
+mascamp folds
+iDemonnPk raises 12500.00 to 12500.00
+BoredApe18 folds
+reallybigturn folds
+sandoe calls 7500.00
+*** FLOP *** [6c 7c 8d]
+Main pot 37300.00
+sandoe checks
+iDemonnPk bets 18650.00
+sandoe folds
+Uncalled bet (18650.00) returned to iDemonnPk
+iDemonnPk does not show
+*** SUMMARY ***
+Total pot 37300.00
+Board [6c 7c 8d]
+Seat 1: reallybigturn (big blind) folded on the Pre-Flop
+Seat 2: sandoe folded on the Flop
+Seat 3: grotle folded on the Pre-Flop and did not bet
+Seat 4: Wolffriendly folded on the Pre-Flop and did not bet
+Seat 5: ToroRosso26 folded on the Pre-Flop and did not bet
+Seat 6: mascamp folded on the Pre-Flop and did not bet
+Seat 7: iDemonnPk did not show and won 37300.00
+Seat 8: BoredApe18 (small blind) folded on the Pre-Flop
+
+Game Hand #2801500871 - Tournament #35715185 - Holdem (No Limit) - Level 12 (2500.00/5000.00) - 2026/08/16 04:10:13 UTC
+Table '2' 8-max Seat #8 is the button
+Seat 1: reallybigturn (528120.00)
+Seat 2: sandoe (66825.00)
+Seat 3: grotle (463274.00)
+Seat 4: Wolffriendly (210765.00)
+Seat 5: ToroRosso26 (133794.00)
+Seat 6: mascamp (221248.00)
+Seat 7: iDemonnPk (345696.00)
+Seat 8: BoredApe18 (91300.00)
+reallybigturn posts ante 600.00
+sandoe posts ante 600.00
+grotle posts ante 600.00
+Wolffriendly posts ante 600.00
+ToroRosso26 posts ante 600.00
+mascamp posts ante 600.00
+iDemonnPk posts ante 600.00
+BoredApe18 posts ante 600.00
+reallybigturn posts the small blind 2500.00
+sandoe posts the big blind 5000.00
+*** HOLE CARDS ***
+Main pot 4800.00
+Dealt to grotle [8s 7d]
+grotle folds
+Wolffriendly raises 13650.00 to 13650.00
+ToroRosso26 folds
+mascamp folds
+iDemonnPk folds
+BoredApe18 folds
+reallybigturn folds
+sandoe folds
+Uncalled bet (8650.00) returned to Wolffriendly
+Wolffriendly does not show
+*** SUMMARY ***
+Total pot 17300.00
+Seat 1: reallybigturn (small blind) folded on the Pre-Flop
+Seat 2: sandoe (big blind) folded on the Pre-Flop
+Seat 3: grotle folded on the Pre-Flop and did not bet
+Seat 4: Wolffriendly did not show and won 17300.00
+Seat 5: ToroRosso26 folded on the Pre-Flop and did not bet
+Seat 6: mascamp folded on the Pre-Flop and did not bet
+Seat 7: iDemonnPk folded on the Pre-Flop and did not bet
+Seat 8: BoredApe18 (button) folded on the Pre-Flop
+
+Game Hand #2801501164 - Tournament #35715185 - Holdem (No Limit) - Level 12 (2500.00/5000.00) - 2026/08/16 04:10:42 UTC
+Table '2' 8-max Seat #1 is the button
+Seat 1: reallybigturn (525020.00)
+Seat 2: sandoe (61225.00)
+Seat 3: grotle (462674.00)
+Seat 4: Wolffriendly (222465.00)
+Seat 5: ToroRosso26 (133194.00)
+Seat 6: mascamp (220648.00)
+Seat 7: iDemonnPk (345096.00)
+Seat 8: BoredApe18 (90700.00)
+reallybigturn posts ante 600.00
+sandoe posts ante 600.00
+grotle posts ante 600.00
+Wolffriendly posts ante 600.00
+ToroRosso26 posts ante 600.00
+mascamp posts ante 600.00
+iDemonnPk posts ante 600.00
+BoredApe18 posts ante 600.00
+sandoe posts the small blind 2500.00
+grotle posts the big blind 5000.00
+*** HOLE CARDS ***
+Main pot 4800.00
+Dealt to grotle [Kc Jd]
+Wolffriendly folds
+ToroRosso26 folds
+mascamp raises 10000.00 to 10000.00
+iDemonnPk folds
+BoredApe18 folds
+reallybigturn folds
+sandoe folds
+grotle calls 5000.00
+*** FLOP *** [4c Qc Qh]
+Main pot 27300.00
+grotle checks
+mascamp checks
+*** TURN *** [4c Qc Qh] [8d]
+Main pot 27300.00
+grotle checks
+mascamp checks
+*** RIVER *** [4c Qc Qh 8d] [5s]
+Main pot 27300.00
+grotle bets 20000.00
+mascamp folds
+Uncalled bet (20000.00) returned to grotle
+grotle does not show
+*** SUMMARY ***
+Total pot 27300.00
+Board [4c Qc Qh 8d 5s]
+Seat 1: reallybigturn (button) folded on the Pre-Flop
+Seat 2: sandoe (small blind) folded on the Pre-Flop
+Seat 3: grotle did not show and won 27300.00
+Seat 4: Wolffriendly folded on the Pre-Flop and did not bet
+Seat 5: ToroRosso26 folded on the Pre-Flop and did not bet
+Seat 6: mascamp folded on the River
+Seat 7: iDemonnPk folded on the Pre-Flop and did not bet
+Seat 8: BoredApe18 folded on the Pre-Flop and did not bet
+
+Game Hand #2801501968 - Tournament #35715185 - Holdem (No Limit) - Level 12 (2500.00/5000.00) - 2026/08/16 04:12:03 UTC
+Table '2' 8-max Seat #2 is the button
+Seat 1: reallybigturn (524420.00)
+Seat 2: sandoe (58125.00)
+Seat 3: grotle (479374.00)
+Seat 4: Wolffriendly (221865.00)
+Seat 5: ToroRosso26 (132594.00)
+Seat 6: mascamp (210048.00)
+Seat 7: iDemonnPk (344496.00)
+Seat 8: BoredApe18 (90100.00)
+reallybigturn posts ante 600.00
+sandoe posts ante 600.00
+grotle posts ante 600.00
+Wolffriendly posts ante 600.00
+ToroRosso26 posts ante 600.00
+mascamp posts ante 600.00
+iDemonnPk posts ante 600.00
+BoredApe18 posts ante 600.00
+grotle posts the small blind 2500.00
+Wolffriendly posts the big blind 5000.00
+*** HOLE CARDS ***
+Main pot 4800.00
+Dealt to grotle [9h Js]
+ToroRosso26 folds
+mascamp folds
+iDemonnPk raises 12500.00 to 12500.00
+BoredApe18 folds
+reallybigturn folds
+sandoe folds
+grotle calls 10000.00
+Wolffriendly folds
+*** FLOP *** [2h Tc 6h]
+Main pot 34800.00
+grotle checks
+iDemonnPk bets 17400.00
+grotle calls 17400.00
+*** TURN *** [2h Tc 6h] [2c]
+Main pot 69600.00
+grotle checks
+iDemonnPk bets 17400.00
+grotle folds
+Uncalled bet (17400.00) returned to iDemonnPk
+iDemonnPk does not show
+*** SUMMARY ***
+Total pot 69600.00
+Board [2h Tc 6h 2c]
+Seat 1: reallybigturn folded on the Pre-Flop and did not bet
+Seat 2: sandoe (button) folded on the Pre-Flop
+Seat 3: grotle (small blind) folded on the Turn
+Seat 4: Wolffriendly (big blind) folded on the Pre-Flop
+Seat 5: ToroRosso26 folded on the Pre-Flop and did not bet
+Seat 6: mascamp folded on the Pre-Flop and did not bet
+Seat 7: iDemonnPk did not show and won 69600.00
+Seat 8: BoredApe18 folded on the Pre-Flop and did not bet
+
+Game Hand #2801502743 - Tournament #35715185 - Holdem (No Limit) - Level 12 (2500.00/5000.00) - 2026/08/16 04:13:21 UTC
+Table '2' 8-max Seat #3 is the button
+Seat 1: reallybigturn (523820.00)
+Seat 2: sandoe (57525.00)
+Seat 3: grotle (448874.00)
+Seat 4: Wolffriendly (216265.00)
+Seat 5: ToroRosso26 (131994.00)
+Seat 6: mascamp (209448.00)
+Seat 7: iDemonnPk (383596.00)
+Seat 8: BoredApe18 (89500.00)
+reallybigturn posts ante 600.00
+sandoe posts ante 600.00
+grotle posts ante 600.00
+Wolffriendly posts ante 600.00
+ToroRosso26 posts ante 600.00
+mascamp posts ante 600.00
+iDemonnPk posts ante 600.00
+BoredApe18 posts ante 600.00
+Wolffriendly posts the small blind 2500.00
+ToroRosso26 posts the big blind 5000.00
+*** HOLE CARDS ***
+Main pot 4800.00
+Dealt to grotle [Th 2h]
+mascamp raises 10000.00 to 10000.00
+iDemonnPk calls 10000.00
+BoredApe18 calls 10000.00
+reallybigturn folds
+sandoe folds
+grotle calls 10000.00
+Wolffriendly calls 7500.00
+ToroRosso26 folds
+*** FLOP *** [8d Jd 8h]
+Main pot 59800.00
+Wolffriendly bets 205665.00 and is all-in
+mascamp calls 198848.00 and is all-in
+iDemonnPk folds
+BoredApe18 folds
+grotle folds
+Uncalled bet (6817.00) returned to Wolffriendly
+*** TURN *** [8d Jd 8h] [5s]
+Main pot 457496.00
+*** RIVER *** [8d Jd 8h 5s] [Js]
+Main pot 457496.00
+*** SHOW DOWN ***
+Main pot 457496.00
+Wolffriendly shows [As 8s] (a full house, Eights full of Jacks [8s 8h 8d Js Jd])
+mascamp shows [Jh Qh] (a full house, Jacks full of Eights [Js Jh Jd 8h 8d])
+mascamp collected 457496.00 from main pot
+*** SUMMARY ***
+Total pot 457496.00
+Board [8d Jd 8h 5s Js]
+Seat 1: reallybigturn folded on the Pre-Flop and did not bet
+Seat 2: sandoe folded on the Pre-Flop and did not bet
+Seat 3: grotle (button) folded on the Flop
+Seat 4: Wolffriendly (small blind) showed [As 8s] and lost with a full house, Eights full of Jacks [8s 8h 8d Js Jd]
+Seat 5: ToroRosso26 (big blind) folded on the Pre-Flop
+Seat 6: mascamp showed [Jh Qh] and won 457496.00 with a full house, Jacks full of Eights [Js Jh Jd 8h 8d]
+Seat 7: iDemonnPk folded on the Flop
+Seat 8: BoredApe18 folded on the Flop
+
+Game Hand #2801503165 - Tournament #35715185 - Holdem (No Limit) - Level 12 (2500.00/5000.00) - 2026/08/16 04:14:08 UTC
+Table '2' 8-max Seat #4 is the button
+Seat 1: reallybigturn (523220.00)
+Seat 2: sandoe (56925.00)
+Seat 3: grotle (438274.00)
+Seat 4: Wolffriendly (6817.00)
+Seat 5: ToroRosso26 (126394.00)
+Seat 6: mascamp (457496.00)
+Seat 7: iDemonnPk (372996.00)
+Seat 8: BoredApe18 (78900.00)
+reallybigturn posts ante 600.00
+sandoe posts ante 600.00
+grotle posts ante 600.00
+Wolffriendly posts ante 600.00
+ToroRosso26 posts ante 600.00
+mascamp posts ante 600.00
+iDemonnPk posts ante 600.00
+BoredApe18 posts ante 600.00
+ToroRosso26 posts the small blind 2500.00
+mascamp posts the big blind 5000.00
+*** HOLE CARDS ***
+Main pot 4800.00
+Dealt to grotle [Kc 7c]
+iDemonnPk folds
+BoredApe18 raises 13650.00 to 13650.00
+reallybigturn folds
+sandoe calls 13650.00
+grotle calls 13650.00
+Wolffriendly folds
+ToroRosso26 folds
+mascamp calls 8650.00
+*** FLOP *** [Kd 7h 8d]
+Main pot 61900.00
+mascamp checks
+BoredApe18 bets 64650.00 and is all-in
+sandoe folds
+grotle calls 64650.00
+mascamp folds
+*** TURN *** [Kd 7h 8d] [2c]
+Main pot 191200.00
+*** RIVER *** [Kd 7h 8d 2c] [Kh]
+Main pot 191200.00
+*** SHOW DOWN ***
+Main pot 191200.00
+grotle shows [Kc 7c] (a full house, Kings full of Sevens [Kh Kd Kc 7h 7c])
+BoredApe18 shows [Ac Jh] (a pair of Kings [Kh Kd Ac Jh 8d])
+grotle collected 191200.00 from main pot
+*** SUMMARY ***
+Total pot 191200.00
+Board [Kd 7h 8d 2c Kh]
+Seat 1: reallybigturn folded on the Pre-Flop and did not bet
+Seat 2: sandoe folded on the Flop
+Seat 3: grotle showed [Kc 7c] and won 191200.00 with a full house, Kings full of Sevens [Kh Kd Kc 7h 7c]
+Seat 4: Wolffriendly (button) folded on the Pre-Flop
+Seat 5: ToroRosso26 (small blind) folded on the Pre-Flop
+Seat 6: mascamp (big blind) folded on the Flop
+Seat 7: iDemonnPk folded on the Pre-Flop and did not bet
+Seat 8: BoredApe18 showed [Ac Jh] and lost with a pair of Kings [Kh Kd Ac Jh 8d]
+
+Game Hand #2801503648 - Tournament #35715185 - Holdem (No Limit) - Level 12 (2500.00/5000.00) - 2026/08/16 04:14:58 UTC
+Table '2' 8-max Seat #5 is the button
+Seat 1: reallybigturn (522620.00)
+Seat 2: sandoe (42675.00)
+Seat 3: grotle (550574.00)
+Seat 4: Wolffriendly (6217.00)
+Seat 5: ToroRosso26 (123294.00)
+Seat 6: mascamp (443246.00)
+Seat 7: iDemonnPk (372396.00)
+reallybigturn posts ante 600.00
+sandoe posts ante 600.00
+grotle posts ante 600.00
+Wolffriendly posts ante 600.00
+ToroRosso26 posts ante 600.00
+mascamp posts ante 600.00
+iDemonnPk posts ante 600.00
+mascamp posts the small blind 2500.00
+iDemonnPk posts the big blind 5000.00
+*** HOLE CARDS ***
+Main pot 4200.00
+Dealt to grotle [4d 6s]
+reallybigturn folds
+sandoe calls 5000.00
+grotle folds
+Wolffriendly folds
+ToroRosso26 folds
+mascamp folds
+iDemonnPk checks
+*** FLOP *** [7d 2d 4h]
+Main pot 16700.00
+iDemonnPk bets 10850.00
+sandoe folds
+Uncalled bet (10850.00) returned to iDemonnPk
+iDemonnPk does not show
+*** SUMMARY ***
+Total pot 16700.00
+Board [7d 2d 4h]
+Seat 1: reallybigturn folded on the Pre-Flop and did not bet
+Seat 2: sandoe folded on the Flop
+Seat 3: grotle folded on the Pre-Flop and did not bet
+Seat 4: Wolffriendly folded on the Pre-Flop and did not bet
+Seat 5: ToroRosso26 (button) folded on the Pre-Flop
+Seat 6: mascamp (small blind) folded on the Pre-Flop
+Seat 7: iDemonnPk did not show and won 16700.00
+
