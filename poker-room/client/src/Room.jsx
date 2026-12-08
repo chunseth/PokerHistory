@@ -5,6 +5,7 @@ import TableView from './TableView.jsx';
 import ActionBar from './ActionBar.jsx';
 import HostPanel from './HostPanel.jsx';
 import SidePanel from './SidePanel.jsx';
+import CardBackPicker from './CardBackPicker.jsx';
 
 export default function Room() {
   const { roomId } = useParams();
@@ -17,6 +18,7 @@ export default function Room() {
   const [buyInSeat, setBuyInSeat] = useState(null);
   const [showHost, setShowHost] = useState(false);
   const [showAddChips, setShowAddChips] = useState(false);
+  const [showBacks, setShowBacks] = useState(false);
   const [variants, setVariants] = useState([]);
   const [clockOffset, setClockOffset] = useState(0);
   const socketRef = useRef(null);
@@ -72,7 +74,8 @@ export default function Room() {
           }}
         >
           <div className="logo small">Felt</div>
-          <h2>You're invited to a poker table</h2>
+          <h2>You're invited to a table</h2>
+          <p className="muted small">Pick the name other players will see. No account needed.</p>
           <label>
             Your name at the table
             <input value={name} onChange={(e) => setName(e.target.value)} maxLength={20} autoFocus />
@@ -97,7 +100,15 @@ export default function Room() {
     );
   }
 
-  if (!state) return <div className="center-screen muted">Connecting to the table…</div>;
+  if (!state)
+    return (
+      <div className="center-screen">
+        <div className="connecting muted">
+          <span className="logo small">Felt</span>
+          Connecting to the table…
+        </div>
+      </div>
+    );
 
   const hand = state.hand;
   const seatedCount = state.seats.filter((s) => !s.empty).length;
@@ -128,6 +139,9 @@ export default function Room() {
             }}
           >
             Copy invite link
+          </button>
+          <button className="ghost" onClick={() => setShowBacks(true)}>
+            Card back
           </button>
           {state.you.isHost && (
             <button className="ghost" onClick={() => setShowHost(true)}>
@@ -208,7 +222,8 @@ export default function Room() {
         />
       )}
       {showHost && <HostPanel state={state} variants={variants} send={send} onClose={() => setShowHost(false)} />}
-      {toast && <div className="toast">{toast}</div>}
+      {showBacks && <CardBackPicker onClose={() => setShowBacks(false)} />}
+      {toast && <div className="toast" role="status">{toast}</div>}
     </div>
   );
 }

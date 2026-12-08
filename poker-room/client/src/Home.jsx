@@ -1,6 +1,15 @@
 import React, { useEffect, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
-import { createRoom, fetchVariants, saveName, savedName } from './api.js';
+import { SERVER, createRoom, fetchVariants, saveName, savedName } from './api.js';
+import Card from './Card.jsx';
+import CardBackPicker from './CardBackPicker.jsx';
+
+// Accept a full invite link, a path like /poker/r/abc123, or just the code.
+function roomCode(input) {
+  const t = input.trim();
+  const m = t.match(/\/r\/([^/?#\s]+)/);
+  return (m ? m[1] : t).replace(/[^A-Za-z0-9_-]/g, '');
+}
 
 const GROUPS = [
   { label: "Hold'em", ids: ['nlhe', 'plhe', 'lhe', 'shortdeck'] },
@@ -23,6 +32,10 @@ export default function Home() {
   });
   const [error, setError] = useState('');
   const [busy, setBusy] = useState(false);
+  const [mode, setMode] = useState('create');
+  const [joinCode, setJoinCode] = useState('');
+  const [joinError, setJoinError] = useState('');
+  const [showBacks, setShowBacks] = useState(false);
 
   useEffect(() => {
     fetchVariants().then(setVariants).catch(() => setError('Cannot reach the server'));
@@ -57,19 +70,73 @@ export default function Home() {
     }
   }
 
+  async function join(e) {
+    e.preventDefault();
+    const code = roomCode(joinCode);
+    if (!code) return setJoinError('Paste the invite link or the table code.');
+    if (!form.name.trim()) return setJoinError('Pick a name first');
+    setJoinError('');
+    setBusy(true);
+    try {
+      const r = await fetch(`${SERVER}/api/rooms/${encodeURIComponent(code)}`);
+      if (r.status === 404) throw new Error('No open table has that code. Check the link with whoever invited you.');
+      if (!r.ok) throw new Error('Cannot reach the server');
+      saveName(form.name.trim());
+      nav(`/r/${code}`);
+    } catch (err) {
+      setJoinError(err.message === 'Failed to fetch' ? 'Cannot reach the server' : err.message);
+      setBusy(false);
+    }
+  }
+
   return (
     <div className="home">
       <header className="home-head">
-        <div className="logo">Felt</div>
-        <p>Start a table, send the link, and deal. Hold'em and Omaha, play chips, no sign-up.</p>
+        <div className="hero-hand" aria-hidden="true">
+          <Card card={null} size="xl" className="fan-1" />
+          <Card card="Ah" size="xl" className="fan-2" />
+          <Card card="Ks" size="xl" className="fan-3" />
+        </div>
+        <h1 className="logo">Felt</h1>
+        <p>Private poker tables for friends. Start one, send the link, deal.</p>
       </header>
+
+      <div className="segmented" role="tablist">
+        <button type="button" role="tab" aria-selected={mode === 'create'} className={mode === 'create' ? 'on' : ''} onClick={() => setMode('create')}>
+          New table
+        </button>
+        <button type="button" role="tab" aria-selected={mode === 'join'} className={mode === 'join' ? 'on' : ''} onClick={() => setMode('join')}>
+          Join a table
+        </button>
+      </div>
+
+      {mode === 'join' && (
+        <form className="panel" onSubmit={join}>
+          <label>
+            Your name
+            <input value={form.name} onChange={set('name')} maxLength={20} placeholder="e.g. Seth" />
+          </label>
+          <label>
+            Invite link or table code
+            <input value={joinCode} onChange={(e) => setJoinCode(e.target.value)} placeholder="chunkford.us/poker/r/…" autoFocus spellCheck={false} />
+          </label>
+          {joinError && <div className="error">{joinError}</div>}
+          <button className="primary big" disabled={busy}>
+            {busy ? 'Finding table…' : 'Join table'}
+          </button>
+        </form>
+      )}
+
+      {mode === 'create' && (
       <form className="panel create" onSubmit={submit}>
         <label>
           Your name
           <input value={form.name} onChange={set('name')} maxLength={20} placeholder="e.g. Seth" autoFocus />
         </label>
         <label>
-          Table name <span className="muted">(optional)</span>
+          <span>
+            Table name <span className="faint">(optional)</span>
+          </span>
           <input value={form.roomName} onChange={set('roomName')} maxLength={40} placeholder="Friday home game" />
         </label>
 
@@ -142,6 +209,12 @@ export default function Home() {
           {busy ? 'Opening table…' : 'Create table'}
         </button>
       </form>
+      )}
+
+      <button type="button" className="text-btn home-backs" onClick={() => setShowBacks(true)}>
+        Choose your card back
+      </button>
+      {showBacks && <CardBackPicker onClose={() => setShowBacks(false)} />}
     </div>
   );
 }
