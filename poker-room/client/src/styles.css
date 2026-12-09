@@ -284,7 +284,7 @@ legend { color: var(--muted); font-size: 0.88rem; font-weight: 500; padding: 0 6
   pointer-events: none;
 }
 .card .index { position: absolute; left: calc(var(--w) * 0.1); top: calc(var(--w) * 0.06); display: flex; flex-direction: column; align-items: center; line-height: 0.95; }
-.card .rank { font-family: var(--display); font-weight: 700; font-size: calc(var(--w) * 0.42); letter-spacing: -0.04em; }
+.card .rank { font-family: var(--display); font-weight: 900; font-size: calc(var(--w) * 0.42); letter-spacing: -0.01em; -webkit-text-stroke: calc(var(--w) * 0.014) currentColor; paint-order: stroke fill; }
 .card .pip { font-size: calc(var(--w) * 0.3); line-height: 1; }
 .card .big-pip { position: absolute; right: calc(var(--w) * 0.07); bottom: calc(var(--w) * 0.01); font-size: calc(var(--w) * 0.62); line-height: 1; opacity: 0.95; }
 .card.suit-h { color: var(--heart); }
