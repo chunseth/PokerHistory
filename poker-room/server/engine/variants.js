@@ -297,6 +297,23 @@ export const VARIANTS = {
       'Pot-limit betting.',
     ],
   },
+  watermelon: {
+    name: 'Watermelon',
+    short: 'Watermelon',
+    family: 'holdem',
+    holeCards: 4,
+    structure: 'nl',
+    use: [0, 2],
+    discards: [
+      { count: 1, after: 'flop' },
+      { count: 1, after: 'turn' },
+    ],
+    rules: [
+      "No-Limit Hold'em, but you start with 4 cards.",
+      'After the flop betting, everyone throws away 1 card. After the turn betting, everyone throws away 1 more.',
+      'You play the river with 2 cards: make your best five-card hand from them and the board.',
+    ],
+  },
   rivers: {
     name: "Rivers Hold'em",
     short: 'Rivers',

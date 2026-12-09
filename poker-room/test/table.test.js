@@ -164,7 +164,7 @@ test('fuzz: random play in every game keeps chips constant and always ends', () 
         if (t.hand.phase === 'discard') {
           for (const seat of [...t.hand.pendingDiscard]) {
             const hole = t.hand.players.get(seat).hole;
-            t.act(seat, 'discard', hole.slice(0, t.hand.variant.discard.count));
+            t.act(seat, 'discard', hole.slice(0, t.hand.curDiscard.count));
           }
           continue;
         }

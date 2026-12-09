@@ -6,6 +6,8 @@ import { VARIANTS, DEFAULT_VARIANT, maxPlayersFor } from './variants.js';
 import { startSideGame, sideLegal, sideAct, sideAuto, sideLeave, sidePot } from './sidegames.js';
 
 const STREETS = ['preflop', 'flop', 'turn', 'river'];
+// Discard rounds of a variant: one ({ discard }) or several ({ discards: [] }).
+const discardsOf = (v) => v.discards || (v.discard ? [v.discard] : []);
 const BOARD_SIZE = { preflop: 0, flop: 3, turn: 4, river: 5 };
 export const MAX_SEATS = 10;
 
@@ -212,6 +214,8 @@ export class Table {
       burns: [],
       pendingDiscard: new Set(),
       discardDone: false,
+      discardsDone: new Set(),
+      curDiscard: null,
       button: this.button,
       sb: bomb ? -1 : sb,
       bb: bomb ? -1 : bb,
@@ -369,7 +373,7 @@ export class Table {
     if (h.variant.kind) return sideLegal(this, seatIdx);
     if (h.phase === 'discard') {
       if (!h.pendingDiscard.has(seatIdx)) return null;
-      return { seat: seatIdx, discard: h.variant.discard.count, hole: h.players.get(seatIdx).hole };
+      return { seat: seatIdx, discard: h.curDiscard.count, hole: h.players.get(seatIdx).hole };
     }
     if (h.toAct !== seatIdx) return null;
     const p = h.players.get(seatIdx);
@@ -519,7 +523,7 @@ export class Table {
     const h = this.hand;
     if (!h.pendingDiscard.has(seatIdx)) throw new Error('Nothing to discard');
     const p = h.players.get(seatIdx);
-    const n = h.variant.discard.count;
+    const n = h.curDiscard.count;
     cards = Array.isArray(cards) ? cards.map(String) : [];
     if (cards.length !== n || new Set(cards).size !== n || !cards.every((c) => p.hole.includes(c))) {
       throw new Error(`Pick ${n} of your cards to throw away`);
@@ -533,13 +537,14 @@ export class Table {
   // Timeout or disconnect during a discard round: throw away the last cards.
   autoDiscard(seatIdx) {
     const p = this.hand.players.get(seatIdx);
-    this.discard(seatIdx, p.hole.slice(-this.hand.variant.discard.count));
+    this.discard(seatIdx, p.hole.slice(-this.hand.curDiscard.count));
   }
 
   finishDiscard() {
     const h = this.hand;
     h.phase = 'betting';
-    h.discardDone = true;
+    h.discardsDone.add(h.street);
+    h.discardDone = discardsOf(h.variant).every((d) => h.discardsDone.has(d.after));
     h.log.push('Everyone has discarded');
     this.endStreet();
   }
@@ -629,8 +634,9 @@ export class Table {
       h.currentBet = 0;
 
       // Pineapple-style games: everyone discards once this street's betting is done.
-      const d = h.variant.discard;
-      if (d && d.after === h.street && !h.discardDone) {
+      const d = discardsOf(h.variant).find((x) => x.after === h.street);
+      if (d && !h.discardsDone.has(h.street)) {
+        h.curDiscard = d;
         h.phase = 'discard';
         h.pendingDiscard = new Set(this.livePlayers().map((p) => p.seat));
         h.log.push(`Discard ${d.count} card${d.count > 1 ? 's' : ''}`);
@@ -669,7 +675,7 @@ export class Table {
   tryRunItTwice() {
     const h = this.hand;
     if (!h.cfg.runItTwice || h.boards.length !== 1 || h.street === 'river' || h.variant.noRunItTwice) return false;
-    if (h.variant.discard && !h.discardDone) return false;
+    if (discardsOf(h.variant).length && !h.discardDone) return false;
     const common = h.boards[0].slice();
     const need = (5 - common.length) * 2 + 3 * 2;
     if (h.deck.length < need) return false;

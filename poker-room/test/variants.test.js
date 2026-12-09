@@ -13,7 +13,7 @@ const checkDown = (t) => {
   let guard = 0;
   while (!t.hand.ended && guard++ < 100) {
     if (t.hand.phase === 'discard') {
-      for (const s of [...t.hand.pendingDiscard]) t.act(s, 'discard', t.hand.players.get(s).hole.slice(-t.hand.variant.discard.count));
+      for (const s of [...t.hand.pendingDiscard]) t.act(s, 'discard', t.hand.players.get(s).hole.slice(-t.hand.curDiscard.count));
       continue;
     }
     const l = t.legalActions(t.hand.toAct);
@@ -337,6 +337,37 @@ test('Tic Tac Toe: rows come out 3 at a time; hands are 2 hole cards plus a line
   assert.deepEqual(w.map((x) => x.seat), [0], 'the straight down the middle column beats trip aces');
 });
 
+test('Watermelon: 4 cards, discard 1 after the flop and 1 after the turn', () => {
+  const t = table([1000, 1000, 1000], { variant: 'watermelon' });
+  t.startHand();
+  for (const p of t.hand.players.values()) assert.equal(p.hole.length, 4);
+  while (t.hand.street === 'preflop') t.act(t.hand.toAct, t.legalActions(t.hand.toAct).canCheck ? 'check' : 'call');
+  while (t.hand.phase !== 'discard') t.act(t.hand.toAct, 'check');
+  assert.equal(t.hand.street, 'flop');
+  assert.equal(t.legalActions(0).discard, 1);
+  for (const s of [...t.hand.pendingDiscard]) t.act(s, 'discard', [t.hand.players.get(s).hole[0]]);
+  assert.equal(t.hand.street, 'turn');
+  for (const p of t.hand.players.values()) assert.equal(p.hole.length, 3);
+  while (t.hand.phase !== 'discard') t.act(t.hand.toAct, 'check');
+  assert.equal(t.hand.street, 'turn');
+  for (const s of [...t.hand.pendingDiscard]) t.act(s, 'discard', [t.hand.players.get(s).hole[0]]);
+  assert.equal(t.hand.street, 'river');
+  for (const p of t.hand.players.values()) assert.equal(p.hole.length, 2);
+  checkDown(t);
+  assert.ok(t.hand.results.showdown);
+});
+
+test('Watermelon: all in preflop still runs both discards', () => {
+  const t = table([50, 50], { variant: 'watermelon', runItTwice: true });
+  t.startHand();
+  t.act(t.hand.toAct, 'allin');
+  t.act(t.hand.toAct, 'call');
+  assert.equal(t.hand.phase, 'discard');
+  checkDown(t);
+  for (const p of t.hand.players.values()) assert.equal(p.hole.length, 2);
+  assert.equal(t.chipCount(), 100);
+});
+
 test('fuzz: every variant with run it twice, bomb pots, straddles and bounties keeps chips constant', () => {
   let rng = 99;
   const rand = (n) => {
@@ -359,7 +390,7 @@ test('fuzz: every variant with run it twice, bomb pots, straddles and bounties k
         if (t.hand.phase === 'discard') {
           const s = [...t.hand.pendingDiscard][0];
           if (rand(10) === 0) t.setSittingOut(s, true);
-          else t.act(s, 'discard', t.hand.players.get(s).hole.slice(0, t.hand.variant.discard.count));
+          else t.act(s, 'discard', t.hand.players.get(s).hole.slice(0, t.hand.curDiscard.count));
           continue;
         }
         const s = t.hand.toAct;
