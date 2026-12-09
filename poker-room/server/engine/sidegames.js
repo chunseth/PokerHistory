@@ -12,6 +12,7 @@ import { makeDeck, shuffle } from './cards.js';
 const RANK_VALUE = { 2: 2, 3: 3, 4: 4, 5: 5, 6: 6, 7: 7, 8: 8, 9: 9, T: 10, J: 11, Q: 12, K: 13, A: 14 };
 const rankValue = (c) => RANK_VALUE[c[0]];
 const SHEETS_ORBITS = 3;
+const M = (t, n) => t.money(n, t.hand?.cfg.cents);
 
 function draw(t) {
   const h = t.hand;
@@ -51,7 +52,7 @@ function startSheets(t) {
     t.seats[seat].stack -= amt;
     p.totalBet = amt;
     h.side.pot += amt;
-    h.log.push(`${p.name} antes ${amt}`);
+    h.log.push(`${p.name} antes ${M(t, amt)}`);
   }
   nextSheetsTurn(t);
 }
@@ -125,19 +126,19 @@ function sheetsAct(t, seatIdx, action, amount) {
       moved = Math.min(bet, s.pot);
       s.pot -= moved;
       seat.stack += moved;
-      h.log.push(`${p.name} bets ${bet}, the card is ${third}: in between, takes ${moved}`);
+      h.log.push(`${p.name} bets ${M(t, bet)}, the card is ${third}: in between, takes ${M(t, moved)}`);
     } else if (v === lo || v === hi) {
       outcome = 'post';
       moved = Math.min(bet * 2, seat.stack);
       seat.stack -= moved;
       s.pot += moved;
-      h.log.push(`${p.name} bets ${bet}, the card is ${third}: hits the post, pays ${moved}`);
+      h.log.push(`${p.name} bets ${M(t, bet)}, the card is ${third}: hits the post, pays ${M(t, moved)}`);
     } else {
       outcome = 'lose';
       moved = Math.min(bet, seat.stack);
       seat.stack -= moved;
       s.pot += moved;
-      h.log.push(`${p.name} bets ${bet}, the card is ${third}: outside, pays ${moved}`);
+      h.log.push(`${p.name} bets ${M(t, bet)}, the card is ${third}: outside, pays ${M(t, moved)}`);
     }
     p.lastAction = outcome === 'win' ? `won ${moved}` : `paid ${moved}`;
     s.last = { seat: seatIdx, cards: p.hole.slice(), third, outcome, amount: moved, bet };
@@ -159,7 +160,7 @@ function finishSheets(t) {
       if (t.seats[seat]) t.seats[seat].stack += amount;
       refund.set(seat, amount);
     }
-    h.log.push(`The game ends with ${s.pot} in the pot; it's split back to the players`);
+    h.log.push(`The game ends with ${M(t, s.pot)} in the pot; it's split back to the players`);
     s.pot = 0;
   } else {
     h.log.push('The pot is empty: the game is over');
@@ -224,7 +225,7 @@ function startGuts(t) {
     t.seats[seat].stack -= amt;
     p.totalBet = amt;
     h.side.pot += amt;
-    h.log.push(`${p.name} antes ${amt}`);
+    h.log.push(`${p.name} antes ${M(t, amt)}`);
   }
   newGutsDeal(t);
 }
@@ -251,7 +252,7 @@ function newGutsDeal(t) {
     p.lastAction = null;
   }
   for (let r = 0; r < 3; r++) for (const seat of players) h.players.get(seat).hole.push(draw(t));
-  h.log.push(`Deal ${s.deal}: pot ${s.pot}`);
+  h.log.push(`Deal ${s.deal}: pot ${M(t, s.pot)}`);
   s.turn = -1;
   nextGutsTurn(t);
 }
@@ -308,7 +309,7 @@ function revealGuts(t) {
     const seat = ins[0];
     t.seats[seat].stack += s.pot;
     reveal.winners.push({ seat, amount: s.pot });
-    h.log.push(`${h.players.get(seat).name} is the only one in and takes ${s.pot}`);
+    h.log.push(`${h.players.get(seat).name} is the only one in and takes ${M(t, s.pot)}`);
     s.pot = 0;
     return finishGuts(t);
   }
@@ -321,7 +322,7 @@ function revealGuts(t) {
   for (const w of t.split(potBefore, winners)) {
     t.seats[w.seat].stack += w.amount;
     reveal.winners.push(w);
-    h.log.push(`${h.players.get(w.seat).name} wins ${w.amount}`);
+    h.log.push(`${h.players.get(w.seat).name} wins ${M(t, w.amount)}`);
   }
   s.pot = 0;
   for (const seat of losers) {
@@ -329,7 +330,7 @@ function revealGuts(t) {
     t.seats[seat].stack -= pay;
     s.pot += pay;
     reveal.payments.push({ seat, amount: pay });
-    h.log.push(`${h.players.get(seat).name} loses and matches the pot: ${pay}`);
+    h.log.push(`${h.players.get(seat).name} loses and matches the pot: ${M(t, pay)}`);
   }
   if (s.pot === 0) return finishGuts(t);
   return newGutsDeal(t);
@@ -342,7 +343,7 @@ function finishGuts(t) {
   if (s.pot > 0) {
     const share = t.split(s.pot, s.order.filter((seat) => t.seats[seat]));
     for (const { seat, amount } of share) t.seats[seat].stack += amount;
-    h.log.push(`${s.pot} is left after ${s.deal} deals; it's split back to the players`);
+    h.log.push(`${M(t, s.pot)} is left after ${s.deal} deals; it's split back to the players`);
     s.pot = 0;
   }
   const winners = [];
@@ -383,7 +384,7 @@ function startBlackjack(t) {
   const cap = Math.max(1, Math.floor(bankroll / (2 * Math.max(1, order.length))));
   h.side = { kind: 'blackjack', banker, order, phase: 'bet', turn: -1, cap, dealer: [], revealed: false, outcomes: {} };
   h.players.get(banker).banker = true;
-  h.log.push(`${t.seats[banker].name} is the dealer and banks the game (max bet ${cap})`);
+  h.log.push(`${t.seats[banker].name} is the dealer and banks the game (max bet ${M(t, cap)})`);
   nextBjTurn(t);
 }
 
@@ -472,7 +473,7 @@ function bjAct(t, seatIdx, action, amount) {
       p.streetBet = bet;
       p.totalBet = bet;
       p.lastAction = `bets ${bet}`;
-      h.log.push(`${p.name} bets ${bet}`);
+      h.log.push(`${p.name} bets ${M(t, bet)}`);
     } else throw new Error('Bet or pass');
   } else {
     if (action === 'fold') action = 'stand';
@@ -492,7 +493,7 @@ function bjAct(t, seatIdx, action, amount) {
       p.totalBet = p.streetBet;
       p.hole.push(draw(t));
       const { total } = bjTotal(p.hole);
-      h.log.push(`${p.name} doubles to ${p.streetBet}: ${p.hole[p.hole.length - 1]} (${total})`);
+      h.log.push(`${p.name} doubles to ${M(t, p.streetBet)}: ${p.hole[p.hole.length - 1]} (${total})`);
       p.lastAction = total > 21 ? 'bust' : `${total}`;
       p.done = true;
     } else if (action === 'stand') {
@@ -563,12 +564,12 @@ function settleBlackjack(t) {
     const net = back > 0 ? paid : -bet;
     s.outcomes[seat] = { outcome, total: me, net };
     p.lastAction = outcome === 'blackjack' ? 'blackjack!' : outcome;
-    h.log.push(`${p.name} ${outcome === 'win' || outcome === 'blackjack' ? `wins ${paid}` : outcome === 'push' ? 'pushes' : `loses ${bet}`} (${outcome})`);
+    h.log.push(`${p.name} ${outcome === 'win' || outcome === 'blackjack' ? `wins ${M(t, paid)}` : outcome === 'push' ? 'pushes' : `loses ${M(t, bet)}`} (${outcome})`);
     if (net > 0) winners.push({ seat, amount: net, side: 'blackjack' });
   }
   s.outcomes[s.banker] = { outcome: 'dealer', total: dealer, net: bankNet };
   if (bankNet > 0) winners.push({ seat: s.banker, amount: bankNet, side: 'bank' });
-  h.log.push(`Dealer ${bankNet >= 0 ? 'wins' : 'loses'} ${Math.abs(bankNet)} on the round`);
+  h.log.push(`Dealer ${bankNet >= 0 ? 'wins' : 'loses'} ${M(t, Math.abs(bankNet))} on the round`);
   endSideGame(t, { pots: winners.length ? [{ label: 'Blackjack', amount: winners.reduce((a, w) => a + w.amount, 0), winners }] : [] });
 }
 

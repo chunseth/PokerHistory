@@ -32,7 +32,7 @@ export default function HostPanel({ state, variants, send, onClose }) {
           Table name
           <input value={roomName} onChange={(e) => setRoomName(e.target.value)} maxLength={40} />
         </label>
-        <TableSettingsForm f={f} setF={setF} variants={variants} />
+        <TableSettingsForm f={f} setF={setF} variants={variants} lockCents />
         {msg && <div className="ok">{msg}</div>}
         <div className="modal-actions sticky-actions">
           <button type="button" className="ghost" onClick={onClose}>

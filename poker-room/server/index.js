@@ -84,6 +84,7 @@ app.post('/api/rooms', (req, res) => {
       bombPotBB: b.bombPotBB ?? 2,
       bombPotDoubleBoard: b.bombPotDoubleBoard ?? false,
       sevenDeuce: b.sevenDeuce ?? 0,
+      cents: b.cents ?? false,
     };
     const settings = {
       actionSeconds: b.actionSeconds ?? 30,
@@ -159,13 +160,14 @@ io.on('connection', (socket) => {
   on('approveSeat', ({ id }, room) => room.approveSeat(me(), String(id)));
   on('denySeat', ({ id }, room) => room.denySeat(me(), String(id)));
   on('rulesSeen', ({ variants }, room) => room.markRulesSeen(me(), Array.isArray(variants) ? variants.slice(0, 50) : []));
-  on('chooseGame', ({ variant }, room) => room.chooseGame(me(), variant ?? null));
+  on('chooseGame', ({ variant, bomb }, room) => room.chooseGame(me(), variant, bomb));
   on('straddle', ({ value }, room) => room.setStraddle(me(), value));
   on('stand', (_p, room) => room.stand(me()));
   on('sitOut', ({ value }, room) => room.sitOut(me(), value));
   on('addChips', ({ amount }, room) => room.addChips(me(), amount));
   on('act', ({ action, amount }, room) => room.act(me(), action, amount));
   on('chat', ({ text }, room) => room.sendChat(me(), text));
+  on('optIn', ({ join }, room) => room.answerOptIn(me(), Boolean(join)));
   on('start', (_p, room) => room.start(me()));
   on('pause', (_p, room) => room.pause(me()));
   on('settings', (patch, room) => room.updateSettings(me(), patch));

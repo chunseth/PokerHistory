@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from 'react';
 import Card from './Card.jsx';
+import { fmt, toInput, fromInput, inputStep } from './money.js';
 
-const fmt = (n) => Number(n || 0).toLocaleString();
 
 // Points on a stadium (rounded rectangle) so seats are evenly spaced around
 // the rail whatever the table's shape. t runs 0..1 clockwise from bottom center.
@@ -107,7 +107,7 @@ export default function TableView({ state, clockOffset, onSit, onKick, onPickGam
     }
   }
   const anyWin = winningCards.some((x) => x.size > 0);
-  const chooser = state.config.dealersChoice && (!live) ? state.nextGame?.chooserSeat : -1;
+  const chooser = !live && (state.config.dealersChoice || state.nextGame?.bomb) ? state.nextGame?.chooserSeat : -1;
 
   const portrait = usePortrait();
   const W = portrait ? 0.62 : 2.1; // felt aspect ratio, see .felt in CSS
@@ -135,7 +135,27 @@ export default function TableView({ state, clockOffset, onSit, onKick, onPickGam
               })}
             </div>
           )}
-          {!hand?.side && !variants[hand?.variant]?.grid && (hand?.boards || [[]]).map((board, b) => (
+          {!hand?.side && variants[hand?.variant]?.layout && (
+            <div className="rows-board">
+              {variants[hand.variant].layout.map((row, r) => (
+                <div key={r} className="rows-board-row">
+                  {row.map((group, g) => (
+                    <div key={g} className="rows-board-group">
+                      {group.map((bi) => {
+                        const c = hand.board[bi];
+                        return c ? (
+                          <Card key={bi} card={c} size="sm" highlight={winningCards[0].has(c)} dim={anyWin && !winningCards[0].has(c)} />
+                        ) : (
+                          <div key={bi} className="card slot sm" />
+                        );
+                      })}
+                    </div>
+                  ))}
+                </div>
+              ))}
+            </div>
+          )}
+          {!hand?.side && !variants[hand?.variant]?.grid && !variants[hand?.variant]?.layout && (hand?.boards || [[]]).map((board, b) => (
             <div key={b} className={`board ${nBoards > 1 ? 'multi' : ''}`}>
               {[...Array(Math.max(5, board.length)).keys()].map((i) =>
                 board[i] ? (
@@ -249,13 +269,15 @@ export default function TableView({ state, clockOffset, onSit, onKick, onPickGam
                   <div className="bj-total mono" title="Hand total">{hand.side.totals[s.index]}</div>
                 )}
                 {chooser === s.index && (
-                  <div className="chooser-tag" title="Picks the next game">
-                    picks: {variants[state.nextGame.variant]?.short || 'NLH'}
+                  <div className="chooser-tag" title="On the button: picks the next game">
+                    {state.config.dealersChoice ? `picks: ${variants[state.nextGame.variant]?.short || 'NLH'}` : 'calls'}
+                    {state.nextGame.bomb ? ' · bomb' : ''}
                   </div>
                 )}
-                {state.config.dealersChoice && s.index === you.seat && onPickGame && (
-                  <button className="pick-game" onClick={onPickGame} title="Pick your game for dealer's choice" aria-label="Pick your game">
-                    {variants[s.choice || 'nlh']?.short || 'NLH'} ▾
+                {s.index === you.seat && onPickGame && (state.config.dealersChoice || variants[state.config.variant]?.bombOk) && (
+                  <button className="pick-game" onClick={onPickGame} title="Pick your game for when you're on the button" aria-label="Pick your game">
+                    {state.config.dealersChoice ? variants[s.choice || 'nlh']?.short || 'NLH' : 'Button'}
+                    {s.bombChoice ? ' · bomb' : ''} ▾
                   </button>
                 )}
                 {onKick && s.index !== you.seat && (

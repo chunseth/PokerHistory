@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { fmt } from './money.js';
 
 // Ask for a seat: name and stack. The host approves unless it's their table.
 export default function SeatRequest({ seat, config, defaultName, needsApproval, onCancel, onSubmit }) {
@@ -25,12 +26,12 @@ export default function SeatRequest({ seat, config, defaultName, needsApproval, 
         </label>
         <label>
           Stack
-          <div className="buyin-amount mono">{Number(amount).toLocaleString()}</div>
+          <div className="buyin-amount mono">{fmt(amount)}</div>
           <input type="range" min={config.minBuyIn} max={config.maxBuyIn} value={amount} onChange={(e) => setAmount(e.target.value)} />
         </label>
         <div className="range-ends muted small">
-          <span>{config.minBuyIn}</span>
-          <span>{config.maxBuyIn}</span>
+          <span>{fmt(config.minBuyIn)}</span>
+          <span>{fmt(config.maxBuyIn)}</span>
         </div>
         {needsApproval && <p className="muted small">The host will get your request and seat you once they approve it.</p>}
         <div className="modal-actions">

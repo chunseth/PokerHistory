@@ -4,6 +4,8 @@ import { addRulesSeen, connect, emit, fetchVariants, playerToken, rulesSeen, sav
 import RulesModal from './RulesModal.jsx';
 import SeatRequest from './SeatRequest.jsx';
 import GamePicker from './GamePicker.jsx';
+import OptIn from './OptIn.jsx';
+import { fmt, setCents } from './money.js';
 import TableView from './TableView.jsx';
 import ActionBar from './ActionBar.jsx';
 import HostPanel from './HostPanel.jsx';
@@ -88,6 +90,7 @@ export default function Room() {
       </div>
     );
 
+  setCents(state.config.cents); // before anything below formats chips
   const hand = state.hand;
   const seatedCount = state.seats.filter((s) => !s.empty).length;
 
@@ -105,10 +108,14 @@ export default function Room() {
               {hand && !hand.ended && hand.bomb ? ' · bomb pot' : ''}
             </button>
             {' · '}
-            {state.config.smallBlind}/{state.config.bigBlind}
-            {state.config.ante ? ` · ante ${state.config.ante}` : ''}
-            {state.config.dealersChoice && state.nextGame?.chooserName && (!hand || hand.ended) && (
-              <span> · {state.nextGame.chooserName}'s pick</span>
+            {fmt(state.config.smallBlind)}/{fmt(state.config.bigBlind)}
+            {state.config.ante ? ` · ante ${fmt(state.config.ante)}` : ''}
+            {state.nextGame?.chooserName && (!hand || hand.ended) && (state.config.dealersChoice || state.nextGame.bomb) && (
+              <span>
+                {' · '}
+                {state.nextGame.chooserName}'s {state.config.dealersChoice ? 'pick' : 'button'}
+                {state.nextGame.bomb ? ' · bomb pot' : ''}
+              </span>
             )}
           </div>
         </div>
@@ -170,7 +177,7 @@ export default function Room() {
               state.requests.map((r) => (
                 <div key={r.id} className="banner request">
                   <span>
-                    <b>{r.name}</b> wants seat {r.seat + 1} with {r.buyIn.toLocaleString()}
+                    <b>{r.name}</b> wants seat {r.seat + 1} with {fmt(r.buyIn)}
                   </span>
                   <span className="request-actions">
                     <button className="ghost small" onClick={() => send('denySeat', { id: r.id })}>
@@ -182,6 +189,14 @@ export default function Room() {
                   </span>
                 </div>
               ))}
+            {state.optIn && state.you.seat !== -1 && (
+              <OptIn
+                optIn={state.optIn}
+                variant={vById[state.optIn.variant]}
+                clockOffset={clockOffset}
+                onAnswer={(join) => send('optIn', { join })}
+              />
+            )}
             {state.myRequest && (
               <div className="banner subtle">
                 Waiting for the host to approve you for seat {state.myRequest.seat + 1}.
@@ -241,6 +256,7 @@ export default function Room() {
       {state.rulesPrompt && vById[state.rulesPrompt] && (
         <RulesModal
           gate
+          config={state.config}
           variant={vById[state.rulesPrompt]}
           onClose={() => {
             addRulesSeen(state.rulesPrompt);
@@ -248,13 +264,17 @@ export default function Room() {
           }}
         />
       )}
-      {!state.rulesPrompt && showRules && vById[showRules] && <RulesModal variant={vById[showRules]} onClose={() => setShowRules(null)} />}
+      {!state.rulesPrompt && showRules && vById[showRules] && <RulesModal config={state.config} variant={vById[showRules]} onClose={() => setShowRules(null)} />}
       {showPicker && mySeat && (
         <GamePicker
           variants={variants}
           current={mySeat.choice}
+          bomb={mySeat.bombChoice}
+          dealersChoice={state.config.dealersChoice}
+          tableVariant={state.config.variant}
           players={state.seats.filter((s) => !s.empty && !s.sittingOut).length}
           onPick={(v) => send('chooseGame', { variant: v })}
+          onBomb={(b) => send('chooseGame', { bomb: b })}
           onRules={(v) => {
             setShowPicker(false);
             setShowRules(v);
@@ -280,11 +300,11 @@ function BuyIn({ title, min, max, cta, note, onCancel, onConfirm }) {
         }}
       >
         <h3>{title}</h3>
-        <div className="buyin-amount mono">{Number(amount).toLocaleString()}</div>
+        <div className="buyin-amount mono">{fmt(amount)}</div>
         <input type="range" min={min} max={max} value={amount} onChange={(e) => setAmount(e.target.value)} />
         <div className="range-ends muted small">
-          <span>{min}</span>
-          <span>{max}</span>
+          <span>{fmt(min)}</span>
+          <span>{fmt(max)}</span>
         </div>
         {note && <p className="muted small">{note}</p>}
         <div className="modal-actions">

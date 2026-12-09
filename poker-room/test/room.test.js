@@ -145,14 +145,14 @@ test("rules pop-up: a new game waits until first-timers close the rules", () => 
   mock.timers.reset();
 });
 
-test("dealer's choice: the player left of the big blind picks, default NLH, pick resets once played", () => {
+test("dealer's choice: the player on the button picks, default NLH, pick resets once played", () => {
   mock.timers.enable({ apis: ['setTimeout', 'Date'] });
   const r = new Room({ id: 'z', name: 't', settings: { seatApproval: false }, config: { minBuyIn: 1, maxBuyIn: 1000 } });
   for (const id of ['a', 'b', 'c']) r.connect(id, id, `s-${id}`, ALL);
   r.requestSeat('a', { seat: 0, name: 'A', buyIn: 100 });
   r.requestSeat('b', { seat: 1, name: 'B', buyIn: 100 });
   r.requestSeat('c', { seat: 2, name: 'C', buyIn: 100 });
-  // Hand 1: button 0, sb 1, bb 2 -> seat 0 (left of BB) chooses.
+  // Hand 1: button 0, sb 1, bb 2 -> seat 0 (the button) chooses.
   assert.equal(r.viewFor('a').nextGame.chooserSeat, 0);
   r.chooseGame('a', 'plo');
   assert.equal(r.viewFor('c').nextGame.variant, 'plo');
@@ -171,6 +171,75 @@ test("dealer's choice: the player left of the big blind picks, default NLH, pick
   // Seat 2 never picked: NLH.
   mock.timers.tick(5000);
   assert.equal(r.table.hand.variantId, 'nlh');
+  mock.timers.reset();
+});
+
+test('bomb pots: the button calls one for NLH or Omaha games only, then it resets', () => {
+  mock.timers.enable({ apis: ['setTimeout', 'Date'] });
+  const r = new Room({ id: 'bp', name: 't', settings: { seatApproval: false }, config: { minBuyIn: 1, maxBuyIn: 1000 } });
+  for (const id of ['a', 'b', 'c']) r.connect(id, id, `s-${id}`, ALL);
+  for (const [i, id] of ['a', 'b', 'c'].entries()) r.requestSeat(id, { seat: i, name: id.toUpperCase(), buyIn: 100 });
+  r.chooseGame('a', 'plo', true);
+  assert.equal(r.viewFor('b').nextGame.bomb, true);
+  r.start('a');
+  // Everyone gets 5 seconds to opt in; nothing is dealt yet.
+  assert.equal(r.table.hand, null);
+  assert.equal(r.viewFor('b').optIn.asked, true);
+  assert.equal(r.viewFor('b').optIn.cost, 4);
+  r.answerOptIn('a', true);
+  r.answerOptIn('b', true);
+  r.answerOptIn('c', true);
+  assert.ok(r.table.hand.bomb);
+  assert.equal(r.table.hand.street, 'flop');
+  assert.equal(r.table.seats[0].bomb, false, 'bomb used up');
+  // Next button (seat 1) asks for a bomb pot in Pineapple: not allowed, normal hand.
+  r.chooseGame('b', 'pineapple', true);
+  assert.equal(r.nextHandPlan().chooser, 1);
+  assert.equal(r.nextHandPlan().bomb, false);
+  mock.timers.reset();
+});
+
+test('one-game table: the button can still call a bomb pot; cents tables log money with decimals', () => {
+  mock.timers.enable({ apis: ['setTimeout', 'Date'] });
+  const r = new Room({ id: 'og', name: 't', settings: { seatApproval: false }, config: { dealersChoice: false, variant: 'nlh', cents: true, smallBlind: 10, bigBlind: 25, minBuyIn: 100, maxBuyIn: 10000 } });
+  for (const id of ['a', 'b']) r.connect(id, id, `s-${id}`, ALL);
+  r.requestSeat('a', { seat: 0, name: 'A', buyIn: 2000 });
+  r.requestSeat('b', { seat: 1, name: 'B', buyIn: 2000 });
+  assert.throws(() => r.chooseGame('a', 'plo'), /dealer's choice/);
+  r.chooseGame('a', undefined, true);
+  r.start('a');
+  r.answerOptIn('a', true);
+  r.answerOptIn('b', true);
+  assert.ok(r.table.hand.bomb);
+  assert.match(r.table.hand.log[0], /0\.10\/0\.25/);
+  assert.ok(r.table.hand.log.some((l) => /posts bomb pot 0\.50/.test(l)));
+  mock.timers.reset();
+});
+
+test('opt-in: players who decline or say nothing in 5 seconds sit the bomb pot out; too few means a normal hand', () => {
+  mock.timers.enable({ apis: ['setTimeout', 'Date'] });
+  const r = new Room({ id: 'oi', name: 't', settings: { seatApproval: false }, config: { minBuyIn: 1, maxBuyIn: 1000 } });
+  for (const id of ['a', 'b', 'c']) r.connect(id, id, `s-${id}`, ALL);
+  for (const [i, id] of ['a', 'b', 'c'].entries()) r.requestSeat(id, { seat: i, name: id.toUpperCase(), buyIn: 100 });
+  r.chooseGame('a', 'nlh', true);
+  r.start('a');
+  r.answerOptIn('a', true);
+  r.answerOptIn('b', true);
+  assert.equal(r.table.hand, null, 'still waiting on C');
+  mock.timers.tick(5000); // C never answers
+  assert.ok(r.table.hand.bomb);
+  assert.deepEqual([...r.table.hand.players.keys()].sort(), [0, 1], 'C sits it out');
+  assert.equal(r.table.seats[2].stack, 100);
+  // Next button (B) calls a bomb pot; only B says yes: a normal hand for everyone.
+  r.table.hand.players.forEach(() => {});
+  while (!r.table.hand.ended) r.act(r.table.seats[r.table.hand.toAct].playerId, 'fold');
+  r.chooseGame('b', 'nlh', true);
+  mock.timers.tick(8000);
+  r.answerOptIn('b', true);
+  r.answerOptIn('a', false);
+  r.answerOptIn('c', false);
+  assert.ok(r.table.hand && !r.table.hand.bomb);
+  assert.equal(r.table.hand.players.size, 3);
   mock.timers.reset();
 });
 

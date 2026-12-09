@@ -9,7 +9,7 @@ const STREETS = ['preflop', 'flop', 'turn', 'river'];
 // Discard rounds of a variant: one ({ discard }) or several ({ discards: [] }).
 const discardsOf = (v) => v.discards || (v.discard ? [v.discard] : []);
 const BOARD_SIZE = { preflop: 0, flop: 3, turn: 4, river: 5 };
-export const MAX_SEATS = 10;
+export const MAX_SEATS = 9;
 
 export const DEFAULT_CONFIG = {
   variant: DEFAULT_VARIANT,
@@ -25,6 +25,7 @@ export const DEFAULT_CONFIG = {
   bombPotEvery: 0, // every N hands (0 = off)
   bombPotBB: 2, // each player puts in this many big blinds
   bombPotDoubleBoard: false,
+  cents: false, // amounts are in cents: 25 means 0.25
   sevenDeuce: 0, // bounty in chips from each dealt player for winning with 7-2 offsuit (0 = off)
 };
 
@@ -162,7 +163,11 @@ export class Table {
    */
   startHand(opts = {}) {
     if (!this.canStartHand()) return false;
-    const eligible = this.eligibleSeats();
+    // opts.only: the players who opted in (bomb pots, Sheets, Guts). The
+    // button still moves as if everyone were dealt in.
+    const allEligible = this.eligibleSeats();
+    const eligible = opts.only ? allEligible.filter((i) => opts.only.has(i)) : allEligible;
+    if (eligible.length < 2) return false;
     const cfg = { ...this.config };
     const bomb = Boolean(opts.bomb);
     const boardsWanted = bomb && cfg.bombPotDoubleBoard ? 2 : null;
@@ -176,7 +181,7 @@ export class Table {
     const v = VARIANTS[variantId];
     const nBoards = boardsWanted || v.boards || 1;
 
-    const pos = this.previewPositions(eligible);
+    const pos = this.previewPositions(allEligible);
     this.button = pos.button;
     const { sb, bb } = pos;
 
@@ -231,7 +236,7 @@ export class Table {
     };
     const h = this.hand;
     h.board = h.boards[0];
-    h.log.push(`Hand #${h.number}: ${v.name}${bomb ? ' (bomb pot)' : ''} ${cfg.smallBlind}/${cfg.bigBlind}${cfg.ante ? ` ante ${cfg.ante}` : ''}`);
+    h.log.push(`Hand #${h.number}: ${v.name}${bomb ? ' (bomb pot)' : ''} ${this.money(cfg.smallBlind)}/${this.money(cfg.bigBlind)}${cfg.ante ? ` ante ${this.money(cfg.ante)}` : ''}`);
     if (note) h.log.push(note);
     if (v.kind) {
       // Sheets / Blackjack: not poker, run by sidegames.js.
@@ -248,7 +253,7 @@ export class Table {
       if (live) hp.streetBet += amt;
       hp.totalBet += amt;
       if (seat.stack === 0) hp.allIn = true;
-      h.log.push(`${hp.name} posts ${label} ${amt}${hp.allIn ? ' and is all-in' : ''}`);
+      h.log.push(`${hp.name} posts ${label} ${this.money(amt, h.cfg.cents)}${hp.allIn ? ' and is all-in' : ''}`);
       return amt;
     };
 
@@ -481,7 +486,7 @@ export class Table {
         if (!legal.canCall) throw new Error('Nothing to call');
         this.putIn(p, legal.callAmount);
         p.lastAction = 'call';
-        h.log.push(`${p.name} calls ${legal.callAmount}${p.allIn ? ' and is all-in' : ''}`);
+        h.log.push(`${p.name} calls ${this.money(legal.callAmount, h.cfg.cents)}${p.allIn ? ' and is all-in' : ''}`);
         break;
       case 'raise': {
         if (!legal.canRaise) throw new Error('You cannot raise');
@@ -499,7 +504,7 @@ export class Table {
         }
         h.currentBet = Math.max(h.currentBet, amount);
         p.lastAction = wasBet ? 'bet' : 'raise';
-        h.log.push(`${p.name} ${wasBet ? 'bets' : 'raises to'} ${amount}${p.allIn ? ' and is all-in' : ''}`);
+        h.log.push(`${p.name} ${wasBet ? 'bets' : 'raises to'} ${this.money(amount, h.cfg.cents)}${p.allIn ? ' and is all-in' : ''}`);
         break;
       }
       default:
@@ -757,7 +762,7 @@ export class Table {
     const nBoards = h.boards.length;
 
     if (showdown) {
-      const opts = { use: h.variant.use, family: h.variant.family, lines: h.variant.lines };
+      const opts = { use: h.variant.use, family: h.variant.family, lines: h.variant.lines, boardSets: h.variant.boardSets };
       // evals[seat][board] = { hi, lo }
       const evals = new Map();
       for (const p of live) {
@@ -831,7 +836,7 @@ export class Table {
       this.seats[seat].stack += amt;
       const p = h.players.get(seat);
       const net = amt - p.totalBet;
-      h.log.push(`${p.name} collects ${amt}${net !== amt ? ` (net ${net >= 0 ? '+' : ''}${net})` : ''}`);
+      h.log.push(`${p.name} collects ${this.money(amt, h.cfg.cents)}${net !== amt ? ` (net ${net >= 0 ? '+' : '-'}${this.money(Math.abs(net), h.cfg.cents)})` : ''}`);
     }
 
     // 7-2 game: winning a pot with seven-deuce offsuit collects a bounty.
@@ -855,7 +860,7 @@ export class Table {
         this.seats[w.seat].stack += total;
         bounty = { seat: w.seat, amount: total };
         if (!shown[w.seat]) shown[w.seat] = { hole: h.players.get(w.seat).hole, hi: '7-2 offsuit', hiCards: [], lo: null, loCards: null, boards: [] };
-        h.log.push(`${h.players.get(w.seat).name} wins with 7-2 and collects a ${total} bounty`);
+        h.log.push(`${h.players.get(w.seat).name} wins with 7-2 and collects a ${this.money(total, h.cfg.cents)} bounty`);
       }
     }
 
@@ -879,6 +884,11 @@ export class Table {
     }
   }
 
+  // Chip amount as people read it: 25 is "0.25" on a cents table.
+  money(n, cents = this.config.cents) {
+    return cents ? (n / 100).toFixed(2) : String(n);
+  }
+
   // Total chips on the table, for sanity checks.
   chipCount() {
     let t = 0;
@@ -891,7 +901,7 @@ export class Table {
   updateConfig(patch = {}) {
     const next = { ...this.config };
     const ints = ['smallBlind', 'bigBlind', 'ante', 'maxSeats', 'minBuyIn', 'maxBuyIn', 'bombPotEvery', 'bombPotBB', 'sevenDeuce'];
-    const bools = ['dealersChoice', 'straddle', 'runItTwice', 'bombPotDoubleBoard'];
+    const bools = ['dealersChoice', 'straddle', 'runItTwice', 'bombPotDoubleBoard', 'cents'];
     for (const k of ints) if (patch[k] !== undefined && patch[k] !== '') next[k] = Math.floor(Number(patch[k]));
     for (const k of bools) if (patch[k] !== undefined) next[k] = Boolean(patch[k]);
     if (patch.variant !== undefined) next.variant = String(patch.variant);

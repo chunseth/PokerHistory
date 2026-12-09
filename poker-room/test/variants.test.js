@@ -309,14 +309,23 @@ test("Naked Hold'em: burn cards are recorded", () => {
   assert.equal(t.hand.burns.length, 3);
 });
 
-test('Rivers: no shared river, everyone still in gets a third hole card', () => {
-  const t = table([1000, 1000, 1000], { variant: 'rivers' });
+test('Rivers: three flops, two turns, one river; play one flop + one turn + the river', () => {
+  const t = table([1000, 1000], { variant: 'rivers' });
   t.startHand();
-  t.applyRig({ holes: { 0: ['Ah', 'Kh'], 1: ['2c', '2d'], 2: ['9s', '9d'] }, board: ['Qh', 'Jh', '3c', '4d'] });
+  // flops: [2c 7d 9h] [Ks Qs 3d] [4c 4d 8s]; turns: Js 5h; river: Ts
+  // Seat 0 (As 2h): flop 2 (Ks Qs) + Js + Ts + As = royal flush. Seat 1 (4h 4s): flop 3 = quads.
+  t.applyRig({ holes: { 0: ['As', '2h'], 1: ['4h', '4s'] }, board: ['2c', '7d', '9h', 'Ks', 'Qs', '3d', '4c', '4d', '8s', 'Js', '5h', 'Ts'] });
+  t.act(t.hand.toAct, 'call');
+  t.act(t.hand.toAct, 'check');
+  assert.equal(t.hand.board.length, 9, 'three flops at once');
+  t.act(t.hand.toAct, 'check');
+  t.act(t.hand.toAct, 'check');
+  assert.equal(t.hand.board.length, 11, 'two turns');
   checkDown(t);
-  assert.equal(t.hand.boards[0].length, 4);
-  for (const p of t.hand.players.values()) assert.equal(p.hole.length, 3);
-  assert.ok(t.hand.results.showdown);
+  assert.equal(t.hand.board.length, 12);
+  assert.deepEqual(t.hand.results.pots[0].winners.map((w) => w.seat), [0], 'royal flush from flop 2 + first turn + river beats quads from flop 3');
+  assert.match(t.hand.results.shown[0].hi, /Royal|Straight Flush/i);
+  assert.match(t.hand.results.shown[1].hi, /Four/i);
 });
 
 test('Tic Tac Toe: rows come out 3 at a time; hands are 2 hole cards plus a line', () => {
