@@ -1,50 +1,84 @@
+import { bjTotal as bjTotalRaw } from './engine/sidegames.js';
 import { createHash, randomBytes } from 'node:crypto';
 import { Table } from './engine/table.js';
-import { VARIANTS, maxSeatsFor } from './engine/variants.js';
+import { VARIANTS, DEFAULT_VARIANT, maxPlayersFor } from './engine/variants.js';
 
 const NEXT_HAND_DELAY_MS = 4000;
 const SHOWDOWN_DELAY_MS = 7000;
 const HOST_HANDOFF_MS = 60_000;
 const IDLE_SEAT_MS = 10 * 60_000;
+const RULES_WAIT_MS = 60_000;
 
 export const publicIdFor = (token) => createHash('sha256').update(String(token)).digest('hex').slice(0, 12);
 export const newRoomId = () => randomBytes(6).toString('base64url');
 
 const clean = (s, max) => String(s ?? '').replace(/\s+/g, ' ').trim().slice(0, max);
 
+export const ROOM_DEFAULTS = {
+  actionSeconds: 30,
+  timeBank: 60, // extra seconds per player, used once the normal clock runs out
+  seatApproval: true, // host approves anyone who asks for a seat
+  spectatorChat: true,
+};
+
 /**
- * A room: one table plus the people watching it. Owns the action clock and
- * the pause between hands, and builds the per-viewer view of the table so
- * nobody is ever sent another player's hole cards.
+ * A room: one table plus the people watching it. Owns the action clock, the
+ * pause between hands, seat requests, dealer's choice and the rules pop-up
+ * gate, and builds each viewer's view so nobody is sent another player's
+ * hole cards.
  */
 export class Room {
-  constructor({ id, name, config, actionSeconds = 30, onChange, now = Date.now }) {
+  constructor({ id, name, config = {}, settings = {}, hostId = null, onChange, now = Date.now }) {
     this.id = id;
-    this.name = clean(name, 40) || 'Poker room';
+    this.name = clean(name, 40) || 'Poker table';
     this.table = new Table(config);
-    this.actionSeconds = actionSeconds;
+    this.settings = { ...ROOM_DEFAULTS };
+    this.applySettings(settings);
     this.onChange = onChange || (() => {});
     this.now = now;
-    this.people = new Map(); // publicId -> { name, sockets:Set, lastSeen }
-    this.hostId = null;
+    this.people = new Map(); // publicId -> { name, sockets:Set, lastSeen, rulesSeen:Set }
+    this.hostId = hostId;
     this.running = false;
     this.chat = [];
     this.history = []; // finished hand logs, newest last
-    this.timers = { action: null, nextHand: null, host: null };
+    this.requests = new Map(); // publicId -> { seat, name, buyIn, at }
+    this.rulesGate = null; // { variant, waiting:Set }
+    this.timers = { action: null, nextHand: null, host: null, rules: null };
     this.actionDeadline = null;
+    this.bankInUse = null; // { seat, start, bank }
     this.lastActivity = this.now();
+  }
+
+  applySettings(s = {}) {
+    if (s.actionSeconds !== undefined) {
+      const v = Math.floor(Number(s.actionSeconds));
+      if (!(v >= 5 && v <= 300)) throw new Error('Decision time must be 5 to 300 seconds');
+      this.settings.actionSeconds = v;
+    }
+    if (s.timeBank !== undefined) {
+      const v = Math.floor(Number(s.timeBank));
+      if (!(v >= 0 && v <= 600)) throw new Error('Time bank must be 0 to 600 seconds');
+      this.settings.timeBank = v;
+    }
+    if (s.seatApproval !== undefined) this.settings.seatApproval = Boolean(s.seatApproval);
+    if (s.spectatorChat !== undefined) this.settings.spectatorChat = Boolean(s.spectatorChat);
   }
 
   // ------------------------------------------------------------ people
 
-  connect(publicId, name, socketId) {
+  person(publicId) {
+    return this.people.get(publicId);
+  }
+
+  connect(publicId, name, socketId, rulesSeen = []) {
     let person = this.people.get(publicId);
     if (!person) {
-      person = { name: clean(name, 20) || 'Player', sockets: new Set(), lastSeen: this.now() };
+      person = { name: clean(name, 20) || 'Guest', sockets: new Set(), lastSeen: this.now(), rulesSeen: new Set() };
       this.people.set(publicId, person);
     } else if (name) {
       person.name = clean(name, 20) || person.name;
     }
+    for (const v of rulesSeen || []) if (VARIANTS[v]) person.rulesSeen.add(v);
     person.sockets.add(socketId);
     person.lastSeen = this.now();
     if (!this.hostId) this.hostId = publicId;
@@ -59,9 +93,13 @@ export class Room {
     if (!person) return;
     person.sockets.delete(socketId);
     person.lastSeen = this.now();
-    if (person.sockets.size === 0 && publicId === this.hostId) {
-      clearTimeout(this.timers.host);
-      this.timers.host = setTimeout(() => this.handOffHost(), HOST_HANDOFF_MS);
+    if (person.sockets.size === 0) {
+      if (publicId === this.hostId) {
+        clearTimeout(this.timers.host);
+        this.timers.host = setTimeout(() => this.handOffHost(), HOST_HANDOFF_MS);
+      }
+      // Don't hold a hand for someone who left before reading the rules.
+      if (this.rulesGate?.waiting.delete(publicId)) this.checkRulesGate();
     }
     this.touch();
   }
@@ -103,7 +141,7 @@ export class Room {
     if (changed) this.touch();
   }
 
-  // ------------------------------------------------------------ actions
+  // ------------------------------------------------------------ seats
 
   assertHost(publicId) {
     if (publicId !== this.hostId) throw new Error('Only the host can do that');
@@ -117,17 +155,71 @@ export class Room {
     this.touch();
   }
 
-  sit(publicId, seat, buyIn) {
+  /**
+   * Ask for a seat with a name and stack. The host (or a room without
+   * approval) sits straight away; everyone else waits for the host.
+   */
+  requestSeat(publicId, { seat, name, buyIn }) {
+    const t = this.table;
+    seat = Number(seat);
+    buyIn = Math.floor(Number(buyIn));
+    name = clean(name, 20);
+    if (!name) throw new Error('Pick a name');
+    if (!(seat >= 0 && seat < t.config.maxSeats)) throw new Error('No such seat');
+    if (t.seats[seat]) throw new Error('That seat is taken');
+    if (t.seatOf(publicId) !== -1) throw new Error('You are already seated');
+    if (!(buyIn >= t.config.minBuyIn && buyIn <= t.config.maxBuyIn)) {
+      throw new Error(`Stack must be between ${t.config.minBuyIn} and ${t.config.maxBuyIn}`);
+    }
+    this.setName(publicId, name);
+    if (publicId === this.hostId || !this.settings.seatApproval) {
+      this.seatPlayer(publicId, seat, buyIn);
+      return { seated: true };
+    }
+    this.requests.set(publicId, { seat, name, buyIn, at: this.now() });
+    this.system(`${name} asked to sit in seat ${seat + 1} with ${buyIn}`);
+    this.touch();
+    return { pending: true };
+  }
+
+  seatPlayer(publicId, seat, buyIn) {
     const person = this.people.get(publicId);
-    this.table.sit(Number(seat), publicId, person.name, Number(buyIn));
-    this.system(`${person.name} sits in seat ${Number(seat) + 1} with ${Math.floor(buyIn)}`);
+    this.table.sit(seat, publicId, person.name, buyIn);
+    this.table.seats[seat].timeBank = this.settings.timeBank;
+    this.requests.delete(publicId);
+    this.system(`${person.name} sits in seat ${seat + 1} with ${buyIn}`);
     this.maybeStartHand();
+    this.touch();
+  }
+
+  cancelRequest(publicId) {
+    if (this.requests.delete(publicId)) this.touch();
+  }
+
+  approveSeat(publicId, requesterId) {
+    this.assertHost(publicId);
+    const r = this.requests.get(requesterId);
+    if (!r) throw new Error('That request is gone');
+    if (this.table.seats[r.seat]) {
+      this.requests.delete(requesterId);
+      this.touch();
+      throw new Error(`Seat ${r.seat + 1} was taken in the meantime`);
+    }
+    this.seatPlayer(requesterId, r.seat, r.buyIn);
+  }
+
+  denySeat(publicId, requesterId) {
+    this.assertHost(publicId);
+    const r = this.requests.get(requesterId);
+    if (!r) return;
+    this.requests.delete(requesterId);
+    this.system(`The host declined ${r.name}'s seat request`);
     this.touch();
   }
 
   stand(publicId) {
     const seat = this.table.seatOf(publicId);
-    if (seat === -1) return;
+    if (seat === -1) return this.cancelRequest(publicId);
     this.table.stand(seat);
     this.system(`${this.people.get(publicId)?.name || 'A player'} leaves the table`);
     this.afterTableChange();
@@ -136,23 +228,55 @@ export class Room {
   sitOut(publicId, value) {
     const seat = this.table.seatOf(publicId);
     if (seat === -1) throw new Error('You are not seated');
-    this.table.setSittingOut(seat, value);
+    this.table.setSittingOut(seat, value); // sitting out folds a live hand
+    this.afterTableChange();
     if (!value) this.maybeStartHand();
-    this.touch();
   }
 
   addChips(publicId, amount) {
     const seat = this.table.seatOf(publicId);
     if (seat === -1) throw new Error('You are not seated');
     this.table.addChips(seat, Number(amount));
-    if (this.table.seats[seat].sittingOut && this.table.seats[seat].stack > 0 && this.table.seats[seat].bustedOut) {
-      this.table.seats[seat].sittingOut = false;
-      this.table.seats[seat].bustedOut = false;
+    const s = this.table.seats[seat];
+    if (s.bustedOut && s.stack > 0) {
+      s.sittingOut = false;
+      s.bustedOut = false;
     }
     this.system(`${this.people.get(publicId).name} adds ${Math.floor(amount)} chips`);
     this.maybeStartHand();
     this.touch();
   }
+
+  setStraddle(publicId, value) {
+    const seat = this.table.seatOf(publicId);
+    if (seat === -1) throw new Error('You are not seated');
+    if (!this.table.config.straddle) throw new Error('Straddling is off at this table');
+    this.table.seats[seat].straddleNext = Boolean(value);
+    this.touch();
+  }
+
+  // Dealer's choice: the game this player picks for when they're next left of the big blind.
+  chooseGame(publicId, variant) {
+    const seat = this.table.seatOf(publicId);
+    if (seat === -1) throw new Error('You are not seated');
+    if (!this.table.config.dealersChoice) throw new Error("This table isn't playing dealer's choice");
+    if (variant !== null && !VARIANTS[variant]) throw new Error('Unknown game');
+    this.table.seats[seat].choice = variant;
+    this.touch();
+  }
+
+  markRulesSeen(publicId, variants) {
+    const person = this.people.get(publicId);
+    for (const v of variants || []) {
+      if (!VARIANTS[v]) continue;
+      person.rulesSeen.add(v);
+      if (this.rulesGate?.variant === v) this.rulesGate.waiting.delete(publicId);
+    }
+    this.checkRulesGate();
+    this.touch();
+  }
+
+  // ------------------------------------------------------------ actions
 
   act(publicId, action, amount) {
     const seat = this.table.seatOf(publicId);
@@ -164,6 +288,10 @@ export class Room {
   sendChat(publicId, text) {
     const t = clean(text, 300);
     if (!t) return;
+    const seated = this.table.seatOf(publicId) !== -1;
+    if (!this.settings.spectatorChat && !seated && publicId !== this.hostId) {
+      throw new Error('Only players at the table can chat here');
+    }
     this.chat.push({ from: this.people.get(publicId)?.name || '?', fromId: publicId, text: t, at: this.now() });
     if (this.chat.length > 100) this.chat.shift();
     this.touch();
@@ -191,21 +319,15 @@ export class Room {
     this.touch();
   }
 
-  updateSettings(publicId, patch) {
+  updateSettings(publicId, patch = {}) {
     this.assertHost(publicId);
-    const { actionSeconds, roomName, ...config } = patch || {};
-    if (this.table.hand && !this.table.hand.ended) {
-      // Settings apply to the next hand; the engine snapshots config per hand.
-    }
+    const { roomName, actionSeconds, timeBank, seatApproval, spectatorChat, ...config } = patch;
     this.table.updateConfig(config);
-    if (actionSeconds !== undefined) {
-      const s = Math.floor(Number(actionSeconds));
-      if (!(s >= 5 && s <= 300)) throw new Error('Action time must be 5 to 300 seconds');
-      this.actionSeconds = s;
-    }
+    this.applySettings({ actionSeconds, timeBank, seatApproval, spectatorChat });
     if (roomName !== undefined) this.name = clean(roomName, 40) || this.name;
-    const v = VARIANTS[this.table.config.variant];
-    this.system(`Next hand: ${v.name} ${this.table.config.smallBlind}/${this.table.config.bigBlind}`);
+    const c = this.table.config;
+    const game = c.dealersChoice ? "dealer's choice" : VARIANTS[c.variant].name;
+    this.system(`Settings updated: ${game}, ${c.smallBlind}/${c.bigBlind}${c.ante ? `, ante ${c.ante}` : ''}`);
     this.touch();
   }
 
@@ -228,13 +350,88 @@ export class Room {
 
   // ------------------------------------------------------------ flow
 
+  /** What the next hand will be, and who picked it. */
+  nextHandPlan() {
+    const t = this.table;
+    const pos = t.previewPositions();
+    if (!pos) return null;
+    const c = t.config;
+    const bomb = c.bombPotEvery > 0 && (t.handNumber + 1) % c.bombPotEvery === 0;
+    let variant = c.variant;
+    let chooser = -1;
+    if (c.dealersChoice) {
+      chooser = pos.utg;
+      variant = t.seats[chooser]?.choice || DEFAULT_VARIANT;
+    }
+    const players = t.eligibleSeats().length;
+    const boards = bomb && c.bombPotDoubleBoard ? 2 : undefined;
+    if (players > maxPlayersFor(variant, { boards })) variant = DEFAULT_VARIANT;
+    return { ...pos, variant, chooser, bomb: bomb && !VARIANTS[variant].kind };
+  }
+
   maybeStartHand() {
     const t = this.table;
     if (!this.running || this.timers.nextHand) return;
     if (t.hand && !t.hand.ended) return;
-    if (!t.canStartHand()) return;
-    t.startHand();
+    if (!t.canStartHand()) {
+      // All but one player is sitting out (or gone): clear the felt and wait.
+      if (t.hand) {
+        t.hand = null;
+        this.touch();
+      }
+      return;
+    }
+    const plan = this.nextHandPlan();
+
+    // First time someone is dealt a game: wait for them to read the rules.
+    const waiting = new Set(
+      t.eligibleSeats()
+        .map((i) => t.seats[i].playerId)
+        .filter((id) => this.isConnected(id) && !this.people.get(id)?.rulesSeen.has(plan.variant)),
+    );
+    if (waiting.size) {
+      if (this.rulesGate?.variant !== plan.variant) {
+        clearTimeout(this.timers.rules);
+        this.rulesGate = { variant: plan.variant, waiting };
+        this.timers.rules = setTimeout(() => {
+          this.rulesGate = null;
+          this.forceStart = true;
+          this.maybeStartHand();
+        }, RULES_WAIT_MS);
+        this.touch();
+        return;
+      }
+      if (!this.forceStart) {
+        this.rulesGate.waiting = waiting;
+        return;
+      }
+    }
+    clearTimeout(this.timers.rules);
+    this.rulesGate = null;
+    this.forceStart = false;
+
+    t.startHand({ variant: plan.variant, bomb: plan.bomb });
+    if (plan.chooser !== -1 && t.seats[plan.chooser]) t.seats[plan.chooser].choice = null; // pick played
+    if (t.hand.note) this.system(t.hand.note);
+    for (const i of t.hand.players.keys()) if (t.seats[i]) t.seats[i].straddleNext = false;
     this.afterTableChange();
+  }
+
+  checkRulesGate() {
+    if (this.rulesGate && this.rulesGate.waiting.size === 0) {
+      clearTimeout(this.timers.rules);
+      this.rulesGate = null;
+      this.maybeStartHand();
+    }
+  }
+
+  // Charge the time bank for whoever just used it.
+  settleTimeBank() {
+    const b = this.bankInUse;
+    if (!b) return;
+    const s = this.table.seats[b.seat];
+    if (s) s.timeBank = Math.max(0, Math.round(b.bank - (this.now() - b.start) / 1000));
+    this.bankInUse = null;
   }
 
   // Call after anything that can move the hand forward.
@@ -244,17 +441,28 @@ export class Room {
     clearTimeout(this.timers.action);
     this.timers.action = null;
     this.actionDeadline = null;
+    this.settleTimeBank();
 
-    if (h && !h.ended && h.toAct !== -1) {
-      const seat = h.toAct;
-      const handNo = h.number;
-      const ms = this.actionSeconds * 1000;
+    if (h && !h.ended && h.phase === 'discard') {
+      const ms = this.settings.actionSeconds * 1000;
+      const key = `${h.number}-${h.street}-discard`;
       this.actionDeadline = this.now() + ms;
-      this.timers.action = setTimeout(() => this.onTimeout(seat, handNo), ms);
+      this.timers.action = setTimeout(() => {
+        if (t.hand !== h || h.ended || h.phase !== 'discard' || `${h.number}-${h.street}-discard` !== key) return;
+        for (const seat of [...h.pendingDiscard]) if (!h.ended && h.phase === 'discard') t.autoDiscard(seat);
+        this.afterTableChange();
+      }, ms);
+    } else if (h && !h.ended && h.toAct !== -1) {
+      const seat = h.toAct;
+      const token = h.log.length;
+      const ms = this.settings.actionSeconds * 1000;
+      this.actionDeadline = this.now() + ms;
+      this.timers.action = setTimeout(() => this.onTimeout(seat, h, token), ms);
     } else if (h && h.ended && !h.archived) {
       h.archived = true;
       this.history.push({ number: h.number, log: h.log.slice(), endedAt: h.endedAt });
       if (this.history.length > 200) this.history.shift();
+      if (h.results.bounty) this.system(`${t.seats[h.results.bounty.seat]?.name || 'A player'} won with 7-2 and collects ${h.results.bounty.amount}`);
       // Players who ran out of chips sit out until they add more.
       t.seats.forEach((s) => {
         if (s && s.stack === 0) {
@@ -262,25 +470,44 @@ export class Room {
           s.bustedOut = true;
         }
       });
-      if (this.running) {
-        const delay = h.results.showdown ? SHOWDOWN_DELAY_MS : NEXT_HAND_DELAY_MS;
-        this.timers.nextHand = setTimeout(() => {
-          this.timers.nextHand = null;
-          this.maybeStartHand();
-          this.touch();
-        }, delay);
-      }
+      // Same pause whether or not another hand can start; then deal or clear.
+      const delay = h.results.showdown ? SHOWDOWN_DELAY_MS : NEXT_HAND_DELAY_MS;
+      this.timers.nextHand = setTimeout(() => {
+        this.timers.nextHand = null;
+        if (this.running) this.maybeStartHand();
+        else if (!t.canStartHand() && t.hand?.ended) t.hand = null;
+        this.touch();
+      }, delay);
     }
     this.touch();
   }
 
-  onTimeout(seat, handNo) {
-    const h = this.table.hand;
-    if (!h || h.ended || h.number !== handNo || h.toAct !== seat) return;
-    const legal = this.table.legalActions(seat);
-    this.table.autoAct(seat);
-    if (!legal.canCheck) {
-      const s = this.table.seats[seat];
+  onTimeout(seat, hand, token) {
+    const t = this.table;
+    if (t.hand !== hand || hand.ended || hand.toAct !== seat || hand.log.length !== token) return;
+    const s = t.seats[seat];
+    if (s && s.timeBank > 0 && !this.bankInUse) {
+      // Normal clock is out: start using the time bank.
+      this.bankInUse = { seat, start: this.now(), bank: s.timeBank };
+      this.actionDeadline = this.now() + s.timeBank * 1000;
+      this.timers.action = setTimeout(() => {
+        if (t.hand !== hand || hand.ended || hand.toAct !== seat || hand.log.length !== token) return;
+        this.bankInUse = null;
+        s.timeBank = 0;
+        this.timeOut(seat);
+      }, s.timeBank * 1000);
+      this.touch();
+      return;
+    }
+    this.timeOut(seat);
+  }
+
+  timeOut(seat) {
+    const t = this.table;
+    const legal = t.legalActions(seat);
+    t.autoAct(seat);
+    if (legal && !legal.canCheck) {
+      const s = t.seats[seat];
       if (s) {
         s.sittingOut = true;
         this.system(`${s.name} ran out of time and is sitting out`);
@@ -305,19 +532,27 @@ export class Room {
     const h = t.hand;
     const live = h && !h.ended;
     const mySeat = t.seatOf(publicId);
+    const plan = !live ? this.nextHandPlan() : null;
     const seats = [];
     for (let i = 0; i < t.config.maxSeats; i++) {
       const s = t.seats[i];
       if (!s) {
-        seats.push({ index: i, empty: true });
+        seats.push({ index: i, empty: true, requested: [...this.requests.values()].some((r) => r.seat === i) });
         continue;
       }
       const hp = h?.players.get(i);
       let cards = null;
       if (hp) {
         const shown = h.ended && h.results?.shown[i];
-        if (i === mySeat || shown) cards = hp.hole;
-        else if (!hp.folded) cards = hp.hole.map(() => null); // face down
+        const revealed = h.revealed && !hp.folded; // all-in and nobody can bet: cards face up
+        if (h.variant.kind) {
+          // Sheets and Blackjack are played face up; the dealer's hole card waits.
+          const hidden = h.side.kind === 'blackjack' && i === h.side.banker && !h.side.revealed;
+          if (h.side.kind === 'guts') cards = i === mySeat || hp.shownDeal ? hp.hole : hp.hole.map(() => null);
+          else cards = hp.hole.map((c, j) => (hidden && j === 1 ? null : c));
+        } else if (i === mySeat || shown || revealed) cards = hp.hole;
+        else if (hp.folded && h.variant.naked) cards = hp.hole; // Naked Hold'em: folds are face up
+        else if (!hp.folded) cards = hp.hole.map((c, j) => (j === hp.exposed ? c : null)); // face down, Pirate shows one
       }
       seats.push({
         index: i,
@@ -333,7 +568,12 @@ export class Room {
         allIn: Boolean(hp?.allIn),
         bet: live ? hp?.streetBet || 0 : 0,
         lastAction: live ? hp?.lastAction || null : null,
+        discarding: Boolean(live && h.phase === 'discard' && h.pendingDiscard.has(i)),
+        straddleNext: s.straddleNext,
+        timeBank: s.timeBank ?? 0,
+        choice: s.choice,
         cards,
+        exposed: hp?.exposed ?? null,
       });
     }
 
@@ -344,15 +584,22 @@ export class Room {
       hand = {
         number: h.number,
         variant: h.variantId,
+        bomb: h.bomb,
         street: h.street,
-        board: h.board,
+        phase: h.phase,
+        board: h.boards[0],
+        boards: h.boards,
+        burns: h.variant.naked ? h.burns : null,
+        side: h.side ? sideView(h) : null,
         button: h.button,
         sb: h.sb,
         bb: h.bb,
+        straddle: h.straddle,
         pot: live ? t.potTotal() - streetBets : 0,
         totalPot: live ? t.potTotal() : 0,
         toAct: live ? h.toAct : -1,
         actionDeadline: live ? this.actionDeadline : null,
+        usingTimeBank: Boolean(live && this.bankInUse && this.bankInUse.seat === h.toAct),
         currentBet: live ? h.currentBet : 0,
         ended: h.ended,
         results: h.ended ? h.results : null,
@@ -362,29 +609,61 @@ export class Room {
       };
     }
 
+    const isHost = publicId === this.hostId;
     const me = this.people.get(publicId);
+    const myRequest = this.requests.get(publicId);
+    const gate = this.rulesGate;
+    const chooserSeat = plan && plan.chooser !== -1 ? t.seats[plan.chooser] : null;
     return {
       id: this.id,
       name: this.name,
-      you: { id: publicId, name: me?.name, seat: mySeat, isHost: publicId === this.hostId },
+      you: { id: publicId, name: me?.name, seat: mySeat, isHost, rulesSeen: [...(me?.rulesSeen || [])] },
       hostId: this.hostId,
       running: this.running,
-      waitingForPlayers: this.running && (!h || h.ended) && !this.timers.nextHand && !t.canStartHand(),
+      waitingForPlayers: this.running && !live && !this.timers.nextHand && !t.canStartHand(),
       config: t.config,
-      actionSeconds: this.actionSeconds,
-      serverNow: this.now(),
+      settings: this.settings,
       seats,
       hand,
       legal: mySeat !== -1 ? t.legalActions(mySeat) : null,
+      nextGame: plan && {
+        variant: plan.variant,
+        bomb: plan.bomb,
+        chooserSeat: plan.chooser,
+        chooserName: chooserSeat?.name || null,
+      },
+      rulesPrompt: gate && gate.waiting.has(publicId) ? gate.variant : null,
+      waitingOnRules: gate ? [...gate.waiting].map((id) => this.people.get(id)?.name).filter(Boolean) : [],
+      requests: isHost ? [...this.requests.entries()].map(([id, r]) => ({ id, ...r })) : [],
+      myRequest: myRequest ? { seat: myRequest.seat, buyIn: myRequest.buyIn } : null,
       chat: this.chat.slice(-50),
       spectators: [...this.people.entries()]
         .filter(([id, p]) => p.sockets.size && t.seatOf(id) === -1)
         .map(([id, p]) => ({ id, name: p.name })),
       handCount: this.history.length,
+      serverNow: this.now(),
     };
   }
 }
 
 export function variantList() {
-  return Object.entries(VARIANTS).map(([id, v]) => ({ id, ...v, maxSeats: maxSeatsFor(id) }));
+  return Object.entries(VARIANTS).map(([id, v]) => ({ id, ...v, maxPlayers: maxPlayersFor(id) }));
+}
+
+// What everyone may see of a Sheets or Blackjack game.
+const bjTotalOf = (cards) => bjTotalRaw(cards).total;
+
+function sideView(h) {
+  const s = h.side;
+  if (s.kind === 'sheets') {
+    return { kind: 'sheets', pot: s.pot, ante: s.ante, last: s.last, round: Math.min(3, Math.floor((s.turns - 1) / s.order.length) + 1) };
+  }
+  if (s.kind === 'guts') return { kind: 'guts', pot: s.pot, deal: s.deal, cap: s.cap, last: s.last };
+  const totals = {};
+  for (const seat of s.order) {
+    const p = h.players.get(seat);
+    if (p.hole.length) totals[seat] = bjTotalOf(p.hole);
+  }
+  if (s.revealed) totals[s.banker] = bjTotalOf(s.dealer);
+  return { kind: 'blackjack', banker: s.banker, phase: s.phase, cap: s.cap, revealed: s.revealed, totals, outcomes: s.outcomes };
 }

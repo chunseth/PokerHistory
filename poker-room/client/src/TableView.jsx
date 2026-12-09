@@ -62,7 +62,7 @@ function useNow(active) {
   return now;
 }
 
-export default function TableView({ state, clockOffset, onSit, onKick }) {
+export default function TableView({ state, clockOffset, onSit, onKick, onPickGame, variants = {} }) {
   const { seats, hand, you } = state;
   const n = seats.length;
   const anchor = you.seat === -1 ? 0 : you.seat; // you sit at the bottom
@@ -77,17 +77,37 @@ export default function TableView({ state, clockOffset, onSit, onKick }) {
         if (w.side === 'return') continue;
         won[w.seat] = won[w.seat] || { amount: 0, labels: [] };
         won[w.seat].amount += w.amount;
+        if (w.side === 'bounty') continue;
         if (w.hand && !won[w.seat].labels.includes(w.hand)) won[w.seat].labels.push(w.hand);
       }
     }
   }
-  const winningCards = new Set();
+  if (hand?.ended && hand.results?.bounty) {
+    const b = hand.results.bounty;
+    won[b.seat] = won[b.seat] || { amount: 0, labels: [] };
+    won[b.seat].amount += b.amount;
+    won[b.seat].labels.push('7-2 bounty');
+  }
+  // Cards that made each winning hand, per board.
+  const nBoards = hand?.boards?.length || 1;
+  const winningCards = Array.from({ length: nBoards }, () => new Set());
+  const winningHole = new Set();
   if (hand?.ended && hand.results?.showdown) {
-    for (const seat of Object.keys(won)) {
-      const shown = hand.results.shown[seat];
-      shown?.hiCards?.forEach((c) => winningCards.add(c));
+    for (const pot of hand.results.pots) {
+      for (const w of pot.winners) {
+        if (w.side !== 'hi' && w.side !== 'lo') continue;
+        const b = w.board || 0;
+        const sh = hand.results.shown[w.seat]?.boards?.[b];
+        const cards = w.side === 'lo' ? sh?.loCards : sh?.hiCards;
+        cards?.forEach((c) => {
+          winningCards[b].add(c);
+          winningHole.add(c);
+        });
+      }
     }
   }
+  const anyWin = winningCards.some((x) => x.size > 0);
+  const chooser = state.config.dealersChoice && (!live) ? state.nextGame?.chooserSeat : -1;
 
   const portrait = usePortrait();
   const W = portrait ? 0.62 : 2.1; // felt aspect ratio, see .felt in CSS
@@ -102,15 +122,45 @@ export default function TableView({ state, clockOffset, onSit, onKick }) {
       <div className={`felt ${portrait ? 'portrait' : ''}`}>
         <div className="felt-inner" />
         <div className="center">
-          <div className="board">
-            {[0, 1, 2, 3, 4].map((i) =>
-              hand?.board[i] ? (
-                <Card key={i} card={hand.board[i]} size="lg" highlight={winningCards.has(hand.board[i])} dim={winningCards.size > 0 && !winningCards.has(hand.board[i])} />
-              ) : (
-                <div key={i} className="card slot lg" />
-              ),
-            )}
-          </div>
+          {hand?.side && <SideCenter side={hand.side} seats={seats} live={live} />}
+          {!hand?.side && variants[hand?.variant]?.grid && (
+            <div className="grid-board">
+              {variants[hand.variant].grid.map((bi, cell) => {
+                const c = hand.board[bi];
+                return c ? (
+                  <Card key={cell} card={c} size="md" highlight={winningCards[0].has(c)} dim={anyWin && !winningCards[0].has(c)} />
+                ) : (
+                  <div key={cell} className="card slot md" />
+                );
+              })}
+            </div>
+          )}
+          {!hand?.side && !variants[hand?.variant]?.grid && (hand?.boards || [[]]).map((board, b) => (
+            <div key={b} className={`board ${nBoards > 1 ? 'multi' : ''}`}>
+              {[...Array(Math.max(5, board.length)).keys()].map((i) =>
+                board[i] ? (
+                  <Card
+                    key={i}
+                    card={board[i]}
+                    size={nBoards > 1 || board.length > 5 ? 'md' : 'lg'}
+                    highlight={winningCards[b].has(board[i])}
+                    dim={anyWin && !winningCards[b].has(board[i])}
+                  />
+                ) : (
+                  <div key={i} className={`card slot ${nBoards > 1 || board.length > 5 ? 'md' : 'lg'}`} />
+                ),
+              )}
+            </div>
+          ))}
+          {hand?.burns?.length > 0 && (
+            <div className="burns" title="Burn cards (Naked Hold'em shows them)">
+              <span className="faint small">Burned</span>
+              {hand.burns.map((c, i) => (
+                <Card key={i} card={c} size="sm" />
+              ))}
+            </div>
+          )}
+          {live && hand.phase === 'discard' && <div className="pot">Discarding…</div>}
           {live && (
             <div className="pot mono">
               Pot {fmt(hand.totalPot)}
@@ -124,7 +174,10 @@ export default function TableView({ state, clockOffset, onSit, onKick }) {
                   <div key={i} className="result-line">
                     <span className="muted">{p.label}</span>{' '}
                     {p.winners
-                      .map((w) => `${seats[w.seat]?.name || 'Seat ' + (w.seat + 1)} ${fmt(w.amount)}${w.side === 'lo' ? ' (low)' : w.side === 'hi' && p.winners.some((x) => x.side === 'lo') ? ' (high)' : ''}`)
+                      .map(
+                        (w) =>
+                          `${seats[w.seat]?.name || 'Seat ' + (w.seat + 1)} ${fmt(w.amount)}${w.board !== undefined ? ` (board ${w.board + 1}${w.side === 'lo' ? ' low' : ''})` : w.side === 'lo' ? ' (low)' : w.side === 'hi' && p.winners.some((x) => x.side === 'lo') ? ' (high)' : ''}`,
+                      )
                       .join(', ')}
                   </div>
                 ))}
@@ -134,8 +187,9 @@ export default function TableView({ state, clockOffset, onSit, onKick }) {
 
         {seats.map((s) => {
           const isTurn = live && hand.toAct === s.index;
-          const timeLeft = isTurn && hand.actionDeadline ? Math.max(0, hand.actionDeadline - now) : 0;
-          const totalTime = state.actionSeconds * 1000;
+          const discarding = s.discarding;
+          const timeLeft = (isTurn || discarding) && hand.actionDeadline ? Math.max(0, hand.actionDeadline - now) : 0;
+          const totalTime = (isTurn && hand.usingTimeBank ? s.timeBank : state.settings.actionSeconds) * 1000;
           const shown = hand?.ended && hand.results?.shown[s.index];
           const w = won[s.index];
           if (s.empty) {
@@ -159,7 +213,9 @@ export default function TableView({ state, clockOffset, onSit, onKick }) {
               >
                 <div className={`hole n${s.cards?.length || 0}`}>
                   {s.cards?.map((c, i) => (
-                    <Card key={i} card={c} size={s.cards.length > 4 ? 'sm' : s.index === you.seat && s.cards.length <= 2 ? 'lg' : 'md'} highlight={winningCards.has(c)} />
+                    <span key={i} className={i === s.exposed && live ? 'exposed' : undefined} title={i === s.exposed && live ? 'Shown to the table' : undefined}>
+                      <Card card={c} size={s.cards.length > 4 ? 'sm' : s.index === you.seat && s.cards.length <= 2 ? 'lg' : 'md'} highlight={winningHole.has(c)} />
+                    </span>
                   ))}
                 </div>
                 <div className="plate">
@@ -169,9 +225,9 @@ export default function TableView({ state, clockOffset, onSit, onKick }) {
                     {s.isHost && <span className="host-tag">host</span>}
                   </div>
                   <div className="pstack mono">{s.allIn && live ? 'ALL IN' : fmt(s.stack)}</div>
-                  {isTurn && (
-                    <div className="timer">
-                      <div className="timer-fill" style={{ width: `${(timeLeft / totalTime) * 100}%` }} />
+                  {(isTurn || discarding) && (
+                    <div className={`timer ${isTurn && hand.usingTimeBank ? 'bank' : ''}`}>
+                      <div className="timer-fill" style={{ width: `${Math.min(100, (timeLeft / totalTime) * 100)}%` }} />
                     </div>
                   )}
                 </div>
@@ -182,10 +238,26 @@ export default function TableView({ state, clockOffset, onSit, onKick }) {
                     <span>{shown.hi}{shown.lo ? ` · ${shown.lo}` : ''}</span>
                   ) : s.sittingOut ? (
                     <span className="muted">sitting out</span>
+                  ) : discarding ? (
+                    <span className="muted">discarding</span>
                   ) : live && s.lastAction ? (
                     <span className={`act act-${s.lastAction}`}>{s.lastAction}</span>
                   ) : null}
                 </div>
+                {hand?.side?.kind === 'blackjack' && hand.side.banker === s.index && <div className="chooser-tag">dealer</div>}
+                {hand?.side?.kind === 'blackjack' && hand.side.totals?.[s.index] != null && (
+                  <div className="bj-total mono" title="Hand total">{hand.side.totals[s.index]}</div>
+                )}
+                {chooser === s.index && (
+                  <div className="chooser-tag" title="Picks the next game">
+                    picks: {variants[state.nextGame.variant]?.short || 'NLH'}
+                  </div>
+                )}
+                {state.config.dealersChoice && s.index === you.seat && onPickGame && (
+                  <button className="pick-game" onClick={onPickGame} title="Pick your game for dealer's choice" aria-label="Pick your game">
+                    {variants[s.choice || 'nlh']?.short || 'NLH'} ▾
+                  </button>
+                )}
                 {onKick && s.index !== you.seat && (
                   <button className="kick" title={`Remove ${s.name}`} onClick={() => confirm(`Remove ${s.name} from the table?`) && onKick(s.index)}>
                     ×
@@ -197,6 +269,11 @@ export default function TableView({ state, clockOffset, onSit, onKick }) {
                   D
                 </div>
               )}
+              {live && hand.straddle === s.index && hand.street === 'preflop' && (
+                <div className="straddle-tag" style={pos(s.index, 0.74, -0.5 / n / 2.5)}>
+                  S
+                </div>
+              )}
               {live && s.bet > 0 && (
                 <div className="bet mono" style={pos(s.index, 0.6)}>
                   {fmt(s.bet)}
@@ -205,6 +282,76 @@ export default function TableView({ state, clockOffset, onSit, onKick }) {
             </React.Fragment>
           );
         })}
+      </div>
+    </div>
+  );
+}
+
+const OUTCOME = { win: 'in between', lose: 'outside', post: 'hit the post', pass: 'passed', nogap: 'no gap, passed' };
+
+// Middle of the felt for Sheets and Blackjack.
+function SideCenter({ side, seats, live }) {
+  const name = (i) => seats[i]?.name || `Seat ${i + 1}`;
+  if (side.kind === 'sheets') {
+    const l = side.last;
+    return (
+      <div className="side-center">
+        <div className="side-title">Sheets{live ? ` · round ${side.round} of 3` : ''}</div>
+        {l && (
+          <div className="side-last">
+            <span className="muted">{name(l.seat)}</span>
+            <div className="side-cards">
+              <Card card={l.cards[0]} size="md" />
+              <Card card={l.cards[1]} size="md" />
+              {l.third && <span className="side-arrow">→</span>}
+              {l.third && <Card card={l.third} size="md" highlight={l.outcome === 'win'} />}
+            </div>
+            <span className={`side-outcome ${l.outcome}`}>
+              {OUTCOME[l.outcome]}
+              {l.outcome === 'win' ? `, takes ${l.amount}` : l.amount ? `, pays ${l.amount}` : ''}
+            </span>
+          </div>
+        )}
+      </div>
+    );
+  }
+  if (side.kind === 'guts') {
+    const l = side.last;
+    return (
+      <div className="side-center">
+        <div className="side-title">3-Card Guts · deal {side.deal} of 5</div>
+        {l && (
+          <div className="side-last">
+            {l.ins.length === 0 ? (
+              <span className="muted small">Deal {l.deal}: everyone dropped</span>
+            ) : (
+              l.ins.map((x) => {
+                const w = l.winners.find((y) => y.seat === x.seat);
+                const pay = l.payments.find((y) => y.seat === x.seat);
+                return (
+                  <div key={x.seat} className="guts-row">
+                    <span className="muted">{name(x.seat)}</span>
+                    {x.cards.map((c) => (
+                      <Card key={c} card={c} size="sm" />
+                    ))}
+                    <span className={`side-outcome ${w ? 'win' : 'lose'}`}>
+                      {x.hand}
+                      {w ? `, wins ${w.amount}` : pay ? `, pays ${pay.amount}` : ''}
+                    </span>
+                  </div>
+                );
+              })
+            )}
+          </div>
+        )}
+      </div>
+    );
+  }
+  return (
+    <div className="side-center">
+      <div className="side-title">Blackjack · {name(side.banker)} deals</div>
+      <div className="muted small">
+        {side.phase === 'bet' ? `Bets up to ${side.cap}` : side.revealed ? `Dealer ${side.totals?.[side.banker] > 21 ? 'busts' : `has ${side.totals?.[side.banker]}`}` : 'Dealer stands on 17'}
       </div>
     </div>
   );

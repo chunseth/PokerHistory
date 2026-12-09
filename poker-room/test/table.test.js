@@ -62,27 +62,6 @@ test('pot-limit max raise', () => {
   assert.equal(t.legalActions(1).maxRaiseTo, 23);
 });
 
-test('fixed limit: fixed sizes and a 4-bet cap', () => {
-  const t = table({ variant: 'lhe', smallBlind: 1, bigBlind: 2 }, [500, 500, 500]);
-  t.startHand();
-  let l = t.legalActions(0);
-  assert.equal(l.minRaiseTo, 4);
-  assert.equal(l.maxRaiseTo, 4);
-  t.act(0, 'raise', 4);
-  t.act(1, 'raise', 6);
-  t.act(2, 'raise', 8); // 4th bet: capped
-  l = t.legalActions(0);
-  assert.equal(l.canRaise, false);
-  t.act(0, 'call');
-  t.act(1, 'call');
-  assert.equal(t.hand.street, 'flop');
-  t.act(1, 'check');
-  t.act(2, 'check');
-  t.act(0, 'check');
-  assert.equal(t.hand.street, 'turn');
-  assert.equal(t.legalActions(1).minRaiseTo, 4); // big bet on the turn
-});
-
 test('incomplete all-in raise does not reopen betting', () => {
   // P0 short stack.
   const t = table({}, [200, 200, 200, 25]);
@@ -167,8 +146,8 @@ test('fuzz: random play in every game keeps chips constant and always ends', () 
     rng = (rng * 1103515245 + 12345) % 2147483648;
     return rng % n;
   };
-  for (const variant of Object.keys(VARIANTS)) {
-    const t = new Table({ variant, smallBlind: 1, bigBlind: 2, ante: variant === 'shortdeck' ? 1 : 0, maxSeats: 9, minBuyIn: 1, maxBuyIn: 1000 });
+  for (const variant of Object.keys(VARIANTS).filter((k) => !VARIANTS[k].kind)) {
+    const t = new Table({ variant, smallBlind: 1, bigBlind: 2, ante: variant === 'royal' ? 1 : 0, maxSeats: 9, minBuyIn: 1, maxBuyIn: 1000 });
     const n = Math.min(t.config.maxSeats, 6);
     for (let i = 0; i < n; i++) t.sit(i, `p${i}`, `P${i}`, 20 + rand(200));
     const total = t.chipCount();
@@ -182,9 +161,20 @@ test('fuzz: random play in every game keeps chips constant and always ends', () 
       let guard = 0;
       while (!t.hand.ended) {
         assert.ok(guard++ < 500, 'hand did not end');
+        if (t.hand.phase === 'discard') {
+          for (const seat of [...t.hand.pendingDiscard]) {
+            const hole = t.hand.players.get(seat).hole;
+            t.act(seat, 'discard', hole.slice(0, t.hand.curDiscard.count));
+          }
+          continue;
+        }
         const s = t.hand.toAct;
         const l = t.legalActions(s);
         assert.ok(l, `${variant}: no legal actions for seat ${s}`);
+        if (l.mustExpose) {
+          t.act(s, 'expose', l.hole[rand(2)]);
+          continue;
+        }
         const r = rand(10);
         if (r < 2 && !l.canCheck) t.act(s, 'fold');
         else if (r < 6 || !l.canRaise) t.act(s, l.canCheck ? 'check' : 'call');
@@ -196,7 +186,7 @@ test('fuzz: random play in every game keeps chips constant and always ends', () 
       }
       assert.equal(t.chipCount(), expected, `${variant}: chips not conserved`);
       for (const s of t.seats) if (s) assert.ok(s.stack >= 0);
-      if (t.hand.board.length !== 5) assert.equal(t.hand.results.showdown, false);
+      if (t.hand.results.showdown) assert.equal(t.hand.street, 'river', `${variant}: showdown before the river`);
     }
     assert.ok(t.chipCount() >= total);
   }

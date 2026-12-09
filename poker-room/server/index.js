@@ -5,7 +5,6 @@ import path from 'node:path';
 import fs from 'node:fs';
 import { Server } from 'socket.io';
 import { Room, newRoomId, publicIdFor, variantList } from './room.js';
-import { VARIANTS } from './engine/variants.js';
 
 const PORT = Number(process.env.PORT ?? 3001);
 const ROOM_IDLE_MS = 3 * 60 * 60_000;
@@ -54,34 +53,46 @@ function scheduleBroadcast(room) {
   });
 }
 
-function createRoom({ name, config, actionSeconds }) {
+function createRoom({ name, config, settings, hostId }) {
   if (rooms.size >= MAX_ROOMS) throw new Error('The server is full. Try again later.');
   let id;
   do id = newRoomId(); while (rooms.has(id));
-  const room = new Room({ id, name, config, actionSeconds, onChange: scheduleBroadcast });
-  room.table.updateConfig(config || {}); // validates
+  const room = new Room({ id, name, config, settings, hostId, onChange: scheduleBroadcast });
   rooms.set(id, room);
   return room;
 }
 
 app.get('/api/variants', (_req, res) => res.json(variantList()));
 
+// Create a table. The creator's player token makes them the host.
 app.post('/api/rooms', (req, res) => {
   try {
-    const { name, variant = 'nlhe', smallBlind = 1, bigBlind = 2, ante = 0, minBuyIn, maxBuyIn, maxSeats = 9, actionSeconds = 30 } = req.body || {};
-    if (!VARIANTS[variant]) throw new Error('Unknown game');
-    const bb = Math.floor(Number(bigBlind));
+    const b = req.body || {};
+    const bb = Math.floor(Number(b.bigBlind ?? 2));
     const config = {
-      variant,
-      smallBlind,
-      bigBlind,
-      ante,
-      maxSeats,
-      minBuyIn: minBuyIn ?? bb * 20,
-      maxBuyIn: maxBuyIn ?? bb * 100,
+      variant: b.variant ?? 'nlh',
+      dealersChoice: b.dealersChoice ?? true,
+      smallBlind: b.smallBlind ?? 1,
+      bigBlind: bb,
+      ante: b.ante ?? 0,
+      straddle: b.straddle ?? false,
+      maxSeats: b.maxSeats ?? 9,
+      minBuyIn: b.minBuyIn ?? bb * 20,
+      maxBuyIn: b.maxBuyIn ?? bb * 200,
+      runItTwice: b.runItTwice ?? false,
+      bombPotEvery: b.bombPotEvery ?? 0,
+      bombPotBB: b.bombPotBB ?? 2,
+      bombPotDoubleBoard: b.bombPotDoubleBoard ?? false,
+      sevenDeuce: b.sevenDeuce ?? 0,
     };
-    const secs = Math.floor(Number(actionSeconds));
-    const room = createRoom({ name, config, actionSeconds: secs >= 5 && secs <= 300 ? secs : 30 });
+    const settings = {
+      actionSeconds: b.actionSeconds ?? 30,
+      timeBank: b.timeBank ?? 60,
+      seatApproval: b.seatApproval ?? true,
+      spectatorChat: b.spectatorChat ?? true,
+    };
+    const hostId = typeof b.token === 'string' && b.token.length >= 16 ? publicIdFor(b.token) : null;
+    const room = createRoom({ name: b.name, config, settings, hostId });
     res.json({ id: room.id });
   } catch (e) {
     res.status(400).json({ error: e.message });
@@ -125,7 +136,7 @@ io.on('connection', (socket) => {
       }
     });
 
-  on('join', ({ roomId, token, name }) => {
+  on('join', ({ roomId, token, name, rulesSeen }) => {
     const room = rooms.get(String(roomId));
     if (!room) throw new Error('This room does not exist or has closed');
     if (typeof token !== 'string' || token.length < 16 || token.length > 100) throw new Error('Bad player token');
@@ -137,13 +148,19 @@ io.on('connection', (socket) => {
     socket.data.roomId = room.id;
     socket.data.publicId = publicId;
     socket.join(room.id);
-    room.connect(publicId, name, socket.id);
+    room.connect(publicId, name, socket.id, Array.isArray(rulesSeen) ? rulesSeen.slice(0, 50) : []);
     return { publicId };
   });
 
   const me = () => socket.data.publicId;
   on('setName', ({ name }, room) => room.setName(me(), name));
-  on('sit', ({ seat, buyIn }, room) => room.sit(me(), seat, buyIn));
+  on('requestSeat', ({ seat, name, buyIn }, room) => room.requestSeat(me(), { seat, name, buyIn }));
+  on('cancelRequest', (_p, room) => room.cancelRequest(me()));
+  on('approveSeat', ({ id }, room) => room.approveSeat(me(), String(id)));
+  on('denySeat', ({ id }, room) => room.denySeat(me(), String(id)));
+  on('rulesSeen', ({ variants }, room) => room.markRulesSeen(me(), Array.isArray(variants) ? variants.slice(0, 50) : []));
+  on('chooseGame', ({ variant }, room) => room.chooseGame(me(), variant ?? null));
+  on('straddle', ({ value }, room) => room.setStraddle(me(), value));
   on('stand', (_p, room) => room.stand(me()));
   on('sitOut', ({ value }, room) => room.sitOut(me(), value));
   on('addChips', ({ amount }, room) => room.addChips(me(), amount));

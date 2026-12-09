@@ -1,11 +1,19 @@
 import test, { mock } from 'node:test';
 import assert from 'node:assert/strict';
 import { Room } from '../server/room.js';
+import { VARIANTS } from '../server/engine/variants.js';
+
+const ALL = Object.keys(VARIANTS);
 
 function room(actionSeconds = 10) {
   mock.timers.enable({ apis: ['setTimeout', 'Date'] });
-  const r = new Room({ id: 'x', name: 't', actionSeconds, config: { minBuyIn: 1, maxBuyIn: 1000 } });
-  for (const id of ['a', 'b', 'c']) r.connect(id, id.toUpperCase(), `s-${id}`);
+  const r = new Room({ id: 'x', name: 't', settings: { actionSeconds, timeBank: 0 }, config: { minBuyIn: 1, maxBuyIn: 1000, dealersChoice: false } });
+  for (const id of ['a', 'b', 'c']) r.connect(id, id.toUpperCase(), `s-${id}`, ALL);
+  // Old-style helper: ask for a seat and have the host approve it.
+  r.sit = (id, seat, buyIn) => {
+    const res = r.requestSeat(id, { seat, name: id.toUpperCase(), buyIn });
+    if (res.pending) r.approveSeat('a', id);
+  };
   return r;
 }
 
@@ -36,10 +44,11 @@ test('busted player sits out, and adding chips deals them back in', () => {
   if (loser === -1) return mock.timers.reset(); // chopped
   assert.equal(r.table.seats[loser].sittingOut, true);
   mock.timers.tick(8000);
-  assert.ok(r.table.hand.number === h.number, 'no new hand with one player');
+  assert.equal(r.table.hand, null, 'after the usual pause the felt is cleared: only one player can play');
+  assert.ok(r.viewFor('a').waitingForPlayers);
   r.addChips(loser === 0 ? 'a' : 'b', 100);
   assert.equal(r.table.seats[loser].sittingOut, false);
-  assert.ok(r.table.hand.number === h.number + 1 || r.timers.nextHand, 'next hand starts');
+  assert.equal(r.table.hand.number, h.number + 1, 'next hand starts');
   mock.timers.reset();
 });
 
@@ -87,5 +96,109 @@ test('viewFor never includes other players\' live hole cards', () => {
   assert.ok(v.seats[1].cards.every((c) => c === null));
   const spec = r.viewFor('c');
   assert.ok(spec.seats[0].cards.every((c) => c === null));
+  mock.timers.reset();
+});
+
+test('seat requests: host approves or declines; host and no-approval rooms sit at once', () => {
+  const r = room();
+  assert.deepEqual(r.requestSeat('a', { seat: 0, name: 'Host', buyIn: 100 }), { seated: true });
+  assert.deepEqual(r.requestSeat('b', { seat: 1, name: 'Bea', buyIn: 100 }), { pending: true });
+  assert.equal(r.viewFor('a').requests.length, 1);
+  assert.equal(r.viewFor('b').requests.length, 0);
+  assert.deepEqual(r.viewFor('b').myRequest, { seat: 1, buyIn: 100 });
+  assert.ok(r.viewFor('c').seats[1].requested);
+  assert.throws(() => r.approveSeat('b', 'b'), /host/);
+  r.denySeat('a', 'b');
+  assert.equal(r.table.seats[1], null);
+  r.requestSeat('b', { seat: 1, name: 'Bea', buyIn: 100 });
+  r.approveSeat('a', 'b');
+  assert.equal(r.table.seats[1].name, 'Bea');
+  r.updateSettings('a', { seatApproval: false });
+  assert.deepEqual(r.requestSeat('c', { seat: 2, name: 'Cy', buyIn: 100 }), { seated: true });
+  assert.throws(() => r.requestSeat('c', { seat: 3, name: 'Cy', buyIn: 100 }), /already seated/);
+  mock.timers.reset();
+});
+
+test('watching needs no name: a viewer is a guest until they ask for a seat', () => {
+  const r = room();
+  r.connect('z', undefined, 's-z');
+  assert.equal(r.viewFor('z').you.name, 'Guest');
+  assert.equal(r.viewFor('z').you.seat, -1);
+  mock.timers.reset();
+});
+
+test("rules pop-up: a new game waits until first-timers close the rules", () => {
+  mock.timers.enable({ apis: ['setTimeout', 'Date'] });
+  const r = new Room({ id: 'y', name: 't', config: { minBuyIn: 1, maxBuyIn: 1000, dealersChoice: false, variant: 'pineapple' } });
+  r.connect('a', 'A', 's-a', ['nlh']);
+  r.connect('b', 'B', 's-b', ['nlh', 'pineapple']);
+  r.requestSeat('a', { seat: 0, name: 'A', buyIn: 100 });
+  r.updateSettings('a', { seatApproval: false });
+  r.requestSeat('b', { seat: 1, name: 'B', buyIn: 100 });
+  r.start('a');
+  assert.equal(r.table.hand, null, 'not dealt yet');
+  assert.equal(r.viewFor('a').rulesPrompt, 'pineapple');
+  assert.equal(r.viewFor('b').rulesPrompt, null);
+  assert.deepEqual(r.viewFor('b').waitingOnRules, ['A']);
+  r.markRulesSeen('a', ['pineapple']);
+  assert.equal(r.table.hand.variantId, 'pineapple');
+  mock.timers.reset();
+});
+
+test("dealer's choice: the player left of the big blind picks, default NLH, pick resets once played", () => {
+  mock.timers.enable({ apis: ['setTimeout', 'Date'] });
+  const r = new Room({ id: 'z', name: 't', settings: { seatApproval: false }, config: { minBuyIn: 1, maxBuyIn: 1000 } });
+  for (const id of ['a', 'b', 'c']) r.connect(id, id, `s-${id}`, ALL);
+  r.requestSeat('a', { seat: 0, name: 'A', buyIn: 100 });
+  r.requestSeat('b', { seat: 1, name: 'B', buyIn: 100 });
+  r.requestSeat('c', { seat: 2, name: 'C', buyIn: 100 });
+  // Hand 1: button 0, sb 1, bb 2 -> seat 0 (left of BB) chooses.
+  assert.equal(r.viewFor('a').nextGame.chooserSeat, 0);
+  r.chooseGame('a', 'plo');
+  assert.equal(r.viewFor('c').nextGame.variant, 'plo');
+  r.start('a');
+  assert.equal(r.table.hand.variantId, 'plo');
+  assert.equal(r.table.seats[0].choice, null, 'pick used up');
+  // Seat 1 picks ahead of time for when it's their turn; next chooser is seat 1.
+  r.chooseGame('b', 'pineapple');
+  r.act('a', 'fold');
+  r.act('b', 'fold');
+  assert.equal(r.viewFor('a').nextGame.chooserSeat, 1);
+  mock.timers.tick(5000);
+  assert.equal(r.table.hand.variantId, 'pineapple');
+  r.act('b', 'fold'); // utg this time
+  r.act('c', 'fold');
+  // Seat 2 never picked: NLH.
+  mock.timers.tick(5000);
+  assert.equal(r.table.hand.variantId, 'nlh');
+  mock.timers.reset();
+});
+
+test('time bank kicks in after the decision clock and is charged for what was used', () => {
+  mock.timers.enable({ apis: ['setTimeout', 'Date'] });
+  const r = new Room({ id: 'tb', name: 't', settings: { seatApproval: false, actionSeconds: 10, timeBank: 20 }, config: { minBuyIn: 1, maxBuyIn: 1000, dealersChoice: false } });
+  for (const id of ['a', 'b']) r.connect(id, id, `s-${id}`, ALL);
+  r.requestSeat('a', { seat: 0, name: 'A', buyIn: 100 });
+  r.requestSeat('b', { seat: 1, name: 'B', buyIn: 100 });
+  r.start('a');
+  mock.timers.tick(10_000);
+  assert.ok(!r.table.hand.ended, 'time bank running');
+  assert.ok(r.viewFor('b').hand.usingTimeBank);
+  mock.timers.tick(5_000);
+  r.act('a', 'call');
+  assert.equal(r.table.seats[0].timeBank, 15);
+  mock.timers.reset();
+});
+
+test('sitting out folds right away; after the hand the felt clears if only one player is left', () => {
+  const r = room();
+  r.sit('a', 0, 100);
+  r.sit('b', 1, 100);
+  r.start('a');
+  const h = r.table.hand;
+  r.sitOut('b', true);
+  assert.ok(h.ended, 'b folded, hand over');
+  mock.timers.tick(4000);
+  assert.equal(r.table.hand, null);
   mock.timers.reset();
 });

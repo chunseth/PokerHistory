@@ -414,3 +414,89 @@ legend { color: var(--muted); font-size: 0.88rem; font-weight: 500; padding: 0 6
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition: none !important; animation: none !important; }
 }
+
+/* ---------- table settings (create + host) ---------- */
+.settings { display: flex; flex-direction: column; gap: 18px; }
+.settings-section { display: flex; flex-direction: column; gap: 12px; padding-top: 14px; border-top: 1px solid var(--line-soft); }
+.settings-section:first-child { border-top: 0; padding-top: 0; }
+.settings-section h4 { margin: 0; font-size: 0.75rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.row2 { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.num-input { display: flex; align-items: center; gap: 8px; }
+.num-input input { flex: 1; min-width: 0; }
+.setting { display: flex; flex-direction: column; gap: 10px; }
+.switch-row { flex-direction: row; align-items: center; justify-content: space-between; gap: 16px; cursor: pointer; color: var(--text); }
+.setting-text { display: flex; flex-direction: column; gap: 2px; }
+.setting-more { display: flex; flex-direction: column; gap: 10px; padding-left: 12px; border-left: 2px solid var(--line); }
+.switch { position: relative; flex: none; width: 40px; height: 24px; }
+.switch input { position: absolute; inset: 0; opacity: 0; margin: 0; cursor: pointer; }
+.switch-track { position: absolute; inset: 0; border-radius: 999px; background: var(--graphite-2); border: 1px solid var(--line); transition: background 0.15s; }
+.switch-track::after { content: ''; position: absolute; top: 3px; left: 3px; width: 16px; height: 16px; border-radius: 50%; background: var(--muted); transition: transform 0.15s, background 0.15s; }
+.switch input:checked + .switch-track { background: var(--rose); border-color: var(--rose); }
+.switch input:checked + .switch-track::after { transform: translateX(16px); background: var(--rose-ink); }
+.switch input:focus-visible + .switch-track { outline: 2px solid var(--rose); outline-offset: 2px; }
+.small-seg button { padding: 8px 12px; font-size: 0.9rem; }
+.sticky-actions { position: sticky; bottom: -24px; background: var(--graphite); padding: 12px 0; margin-bottom: -12px; }
+
+/* ---------- table additions ---------- */
+.game-line .text-btn { padding: 0; font-size: inherit; color: var(--text); text-decoration: underline dotted var(--faint); text-underline-offset: 3px; }
+.banner.request { justify-content: space-between; border-color: var(--rose); }
+.request-actions { display: flex; gap: 8px; }
+.rules-list { margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 10px; line-height: 1.45; }
+.board.multi + .board.multi { margin-top: 4px; }
+.chooser-tag { position: absolute; top: -10px; left: 50%; transform: translate(-50%, -100%); white-space: nowrap; font-size: 0.7rem; font-weight: 600; color: var(--rose); background: rgba(0, 0, 0, 0.55); border: 1px solid var(--rose-deep); border-radius: 999px; padding: 1px 8px; }
+.pick-game { margin-top: 4px; padding: 2px 10px; font-size: 0.75rem; font-weight: 600; border-radius: 999px; background: var(--graphite-2); border: 1px solid var(--rose-deep); color: var(--rose); }
+.pick-game:hover { background: var(--rose); color: var(--rose-ink); }
+.straddle-tag { position: absolute; transform: translate(-50%, -50%); width: 22px; height: 22px; border-radius: 50%; background: var(--rose); color: var(--rose-ink); font-weight: 800; font-size: 11px; display: grid; place-items: center; z-index: 1; }
+.timer.bank .timer-fill { background: var(--warn); }
+.discard-bar { align-items: center; }
+.discard-cards { display: flex; gap: 8px; }
+.discard-card { padding: 0; background: none; border-radius: 10px; transition: transform 0.12s, opacity 0.12s; }
+.discard-card.picked { transform: translateY(6px) rotate(-3deg); opacity: 0.45; outline: 2px solid var(--rose); outline-offset: 2px; }
+.game-picker .game-group { display: flex; flex-direction: column; gap: 6px; }
+.pill:disabled { opacity: 0.35; cursor: not-allowed; }
+.pill .pill-amt { opacity: .7; font-size: .85em; margin-left: .25em; }
+
+/* ---------- polish for the round-2 pieces ---------- */
+.settings-section h4 { font-size: 0.92rem; letter-spacing: 0; text-transform: none; color: var(--text); }
+.presets { flex-wrap: nowrap; }
+.action-bar .sizing { flex: 1 1 100%; order: 3; }
+.action-bar .seat-controls { order: 2; }
+.presets .pill { display: inline-flex; flex-direction: column; align-items: center; justify-content: center; gap: 1px; min-width: 46px; padding: 5px 9px; border-radius: 10px; line-height: 1.1; white-space: nowrap; }
+.presets .pill .pill-amt { margin-left: 0; font-size: 0.72rem; font-weight: 500; }
+/* Chips and the dealer button sit above hole cards so bets stay readable. */
+.bet, .dealer, .straddle-tag { z-index: 3; }
+@media (max-width: 700px) {
+  .room-title { flex: 1 1 150px; }
+  .room-title .muted.small { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .head-actions { width: 100%; }
+  .head-actions .ghost { flex: 1; }
+  .felt-wrap { padding-bottom: 64px; }
+}
+
+/* Pirate Poker: the card a player has shown */
+.hole .exposed { position: relative; }
+.hole .exposed::after { content: ''; position: absolute; inset: -2px; border-radius: 8px; box-shadow: 0 0 0 2px var(--rose); pointer-events: none; }
+/* Naked Hold'em: burn cards face up; folded hands stay readable */
+.burns { display: flex; align-items: center; gap: 6px; justify-content: center; opacity: .85; }
+.seat.folded .hole { opacity: 0.55; }
+/* Red River: extra river cards */
+.burns > span { margin-right: 6px; white-space: nowrap; flex: none; }
+.burns .card { flex: none; }
+
+/* Sheets and Blackjack */
+.side-center { display: flex; flex-direction: column; align-items: center; gap: 8px; text-align: center; }
+.side-title { font-weight: 600; letter-spacing: .01em; }
+.side-last { display: flex; flex-direction: column; align-items: center; gap: 6px; }
+.side-cards { display: flex; align-items: center; gap: 6px; }
+.side-arrow { color: var(--muted); font-size: 18px; }
+.side-outcome { font-size: 13px; }
+.side-outcome.win { color: var(--mint); }
+.side-outcome.lose, .side-outcome.post { color: var(--rose); }
+.bj-total { position: absolute; top: -14px; right: -10px; background: var(--graphite-2); border: 1px solid var(--line); border-radius: 999px; padding: 1px 7px; font-size: 12px; z-index: 3; }
+.side-hole { display: inline-flex; gap: 4px; vertical-align: middle; margin-left: 6px; }
+.your-turn .card { vertical-align: middle; }
+/* Tic Tac Toe: 3 by 3 board */
+.grid-board { display: grid; grid-template-columns: repeat(3, auto); gap: 5px; }
+.guts-row { display: flex; align-items: center; gap: 5px; }
+.center:has(.grid-board) { top: 46%; gap: 8px; }
+.grid-board { gap: 4px; }

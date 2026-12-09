@@ -1,8 +1,10 @@
 import React, { useEffect, useState } from 'react';
+import Card from './Card.jsx';
 
 const fmt = (n) => Number(n || 0).toLocaleString();
 
 export default function ActionBar({ state, mySeat, send, onAddChips }) {
+  const [picked, setPicked] = useState([]);
   const legal = state.legal;
   const hand = state.hand;
   const [raiseTo, setRaiseTo] = useState(0);
@@ -11,6 +13,11 @@ export default function ActionBar({ state, mySeat, send, onAddChips }) {
   useEffect(() => {
     if (legal?.canRaise) setRaiseTo(legal.minRaiseTo);
   }, [legal?.minRaiseTo, legal?.canRaise, hand?.number, hand?.street]);
+  useEffect(() => setPicked([]), [hand?.number, hand?.street, legal?.discard]);
+  const [sideBet, setSideBet] = useState(0);
+  useEffect(() => {
+    if (legal?.minBet != null) setSideBet(legal.minBet);
+  }, [legal?.minBet, legal?.maxBet, legal?.seat, hand?.side?.last?.cards?.join(), legal?.phase]);
 
   const act = async (action, amount) => {
     setBusy(true);
@@ -20,7 +27,7 @@ export default function ActionBar({ state, mySeat, send, onAddChips }) {
 
   // Keyboard: F fold, C check/call, R raise.
   useEffect(() => {
-    if (!legal) return undefined;
+    if (!legal || legal.discard || legal.mustExpose || legal.sheets || legal.blackjack || legal.guts) return undefined;
     const onKey = (e) => {
       if (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA') return;
       const k = e.key.toLowerCase();
@@ -38,6 +45,13 @@ export default function ActionBar({ state, mySeat, send, onAddChips }) {
         <input type="checkbox" checked={mySeat.sittingOut} onChange={(e) => send('sitOut', { value: e.target.checked })} />
         Sit out
       </label>
+      {state.config.straddle && (
+        <label className="check" title="Post 2× the big blind when you're left of the big blind">
+          <input type="checkbox" checked={mySeat.straddleNext} onChange={(e) => send('straddle', { value: e.target.checked })} />
+          Straddle
+        </label>
+      )}
+      {state.settings.timeBank > 0 && <span className="faint small mono" title="Time bank">⏱ {mySeat.timeBank}s</span>}
       <button className="ghost small" onClick={onAddChips} disabled={mySeat.stack + (mySeat.pendingChips || 0) >= state.config.maxBuyIn}>
         Add chips
       </button>
@@ -64,18 +78,132 @@ export default function ActionBar({ state, mySeat, send, onAddChips }) {
     );
   }
 
-  const potAfterCall = hand.totalPot + legal.callAmount;
-  const presets = [];
-  if (legal.canRaise && legal.structure !== 'fl') {
-    const add = (label, to) => {
-      const v = Math.round(Math.min(legal.maxRaiseTo, Math.max(legal.minRaiseTo, to)));
-      if (!presets.some((p) => p.v === v)) presets.push({ label, v });
-    };
-    add('Min', legal.minRaiseTo);
-    [['⅓', 1 / 3], ['½', 1 / 2], ['¾', 3 / 4], ['Pot', 1]].forEach(([l, f]) => add(l, hand.currentBet + f * potAfterCall));
-    if (legal.structure === 'nl') add('All in', legal.maxRaiseTo);
-    else if (legal.maxRaiseTo === legal.potRaiseTo) add('Pot', legal.maxRaiseTo);
+  // Sheets: bet on the next card landing between your two.
+  // Blackjack: bet first, then hit, stand or double.
+  if (legal.sheets || (legal.blackjack && legal.phase === 'bet')) {
+    const clamp = (v) => Math.max(legal.minBet, Math.min(legal.maxBet, Number(v) || 0));
+    return (
+      <div className="action-bar">
+        <div className="your-turn">
+          {legal.sheets ? (
+            <>
+              In between? <span className="side-hole">{legal.hole.map((c) => <Card key={c} card={c} size="sm" />)}</span>
+            </>
+          ) : (
+            'Place your bet'
+          )}
+        </div>
+        <div className="buttons">
+          <button className="act-btn fold" disabled={busy} onClick={() => act('pass')}>
+            {legal.sheets ? 'Pass' : 'Sit out this round'}
+          </button>
+          <button className="act-btn raise" disabled={busy} onClick={() => act('bet', sideBet)}>
+            Bet {fmt(sideBet)}
+          </button>
+        </div>
+        {legal.maxBet > legal.minBet && (
+          <div className="sizing">
+            <div className="presets">
+              {legal.sizes.map((p) => (
+                <button key={p.label} className={`pill ${sideBet === p.to ? 'on' : ''}`} onClick={() => setSideBet(p.to)}>
+                  {p.label} <span className="pill-amt mono">{fmt(p.to)}</span>
+                </button>
+              ))}
+            </div>
+            <input type="range" min={legal.minBet} max={legal.maxBet} value={sideBet} onChange={(e) => setSideBet(clamp(e.target.value))} />
+            <input className="mono amount" type="number" min={legal.minBet} max={legal.maxBet} value={sideBet} onChange={(e) => setSideBet(Number(e.target.value))} onBlur={(e) => setSideBet(clamp(e.target.value))} />
+          </div>
+        )}
+        {seatControls}
+      </div>
+    );
   }
+  if (legal.guts) {
+    return (
+      <div className="action-bar">
+        <div className="your-turn">
+          {legal.hand} · in or out? <span className="faint small">(nobody sees your choice until everyone has decided)</span>
+        </div>
+        <div className="buttons">
+          <button className="act-btn fold" disabled={busy} onClick={() => act('out')}>
+            Out
+          </button>
+          <button className="act-btn raise" disabled={busy} onClick={() => act('in')}>
+            In <span className="faint small">win {fmt(legal.pot)} · risk {fmt(legal.risk)}</span>
+          </button>
+        </div>
+        {seatControls}
+      </div>
+    );
+  }
+  if (legal.blackjack) {
+    return (
+      <div className="action-bar">
+        <div className="your-turn">
+          You have {legal.soft && legal.total < 21 ? `soft ${legal.total}` : legal.total} · dealer shows <Card card={legal.dealerUp} size="sm" />
+        </div>
+        <div className="buttons">
+          <button className="act-btn call" disabled={busy} onClick={() => act('hit')}>
+            Hit
+          </button>
+          <button className="act-btn fold" disabled={busy} onClick={() => act('stand')}>
+            Stand
+          </button>
+          {legal.canDouble && (
+            <button className="act-btn raise" disabled={busy} onClick={() => act('double')}>
+              Double {fmt(legal.bet * 2)}
+            </button>
+          )}
+        </div>
+        {seatControls}
+      </div>
+    );
+  }
+
+  // Pirate Poker: turn one card face up before your first preflop action.
+  if (legal.mustExpose) {
+    return (
+      <div className="action-bar discard-bar">
+        <div className="your-turn">Show one card to the table</div>
+        <div className="discard-cards">
+          {legal.hole.map((c) => (
+            <button key={c} className="discard-card" disabled={busy} onClick={() => act('expose', c)} title="Turn this card face up">
+              <Card card={c} size="lg" />
+            </button>
+          ))}
+        </div>
+        <button className="act-btn fold" disabled={busy} onClick={() => act('fold')}>
+          Fold
+        </button>
+        {seatControls}
+      </div>
+    );
+  }
+
+  // Discard round (Pineapple and friends): pick the cards to throw away.
+  if (legal.discard) {
+    const n = legal.discard;
+    const toggle = (c) => setPicked((p) => (p.includes(c) ? p.filter((x) => x !== c) : p.length < n ? [...p, c] : [...p.slice(1), c]));
+    return (
+      <div className="action-bar discard-bar">
+        <div className="your-turn">Throw away {n === 1 ? 'one card' : `${n} cards`}</div>
+        <div className="discard-cards">
+          {legal.hole.map((c) => (
+            <button key={c} className={`discard-card ${picked.includes(c) ? 'picked' : ''}`} onClick={() => toggle(c)} aria-pressed={picked.includes(c)}>
+              <Card card={c} size="lg" />
+            </button>
+          ))}
+        </div>
+        <button className="act-btn raise" disabled={busy || picked.length !== n} onClick={() => act('discard', picked)}>
+          Discard
+        </button>
+        {seatControls}
+      </div>
+    );
+  }
+
+  // Sizes come from the server: pot fractions count your call first.
+  const presets = legal.canRaise ? legal.sizes.map((x) => ({ label: x.label, v: x.to })) : [];
   const raiseWord = legal.isBet ? 'Bet' : 'Raise to';
   const allInRaise = legal.canRaise && raiseTo >= mySeat.stack + mySeat.bet;
 
@@ -105,8 +233,8 @@ export default function ActionBar({ state, mySeat, send, onAddChips }) {
         <div className="sizing">
           <div className="presets">
             {presets.map((p) => (
-              <button key={p.label + p.v} className={`pill ${raiseTo === p.v ? 'on' : ''}`} onClick={() => setRaiseTo(p.v)}>
-                {p.label}
+              <button key={p.label + p.v} className={`pill ${raiseTo === p.v ? 'on' : ''}`} onClick={() => setRaiseTo(p.v)} title={`${p.label}: ${raiseWord.toLowerCase()} ${p.v}`}>
+                {p.label} <span className="pill-amt mono">{fmt(p.v)}</span>
               </button>
             ))}
           </div>
