@@ -592,8 +592,16 @@ export class Table {
 
   dealStreet(street) {
     const h = this.hand;
+    if (street === 'river' && h.variant.personalRiver) {
+      // Rivers: each live player gets their own river as a hole card.
+      h.burns.push(h.deck.pop());
+      for (const p of this.livePlayers()) p.hole.push(h.deck.pop());
+      h.log.push('*** RIVER *** everyone still in gets their own river card');
+      return;
+    }
+    const sizes = h.variant.boardSizes || BOARD_SIZE;
     for (const board of h.boards) {
-      const need = BOARD_SIZE[street] - board.length;
+      const need = sizes[street] - board.length;
       if (need <= 0) continue;
       h.burns.push(h.deck.pop()); // burn
       const b = h.boards.indexOf(board);
@@ -660,7 +668,7 @@ export class Table {
   // All-in with cards to come and run it twice on: deal the rest twice.
   tryRunItTwice() {
     const h = this.hand;
-    if (!h.cfg.runItTwice || h.boards.length !== 1 || h.street === 'river') return false;
+    if (!h.cfg.runItTwice || h.boards.length !== 1 || h.street === 'river' || h.variant.noRunItTwice) return false;
     if (h.variant.discard && !h.discardDone) return false;
     const common = h.boards[0].slice();
     const need = (5 - common.length) * 2 + 3 * 2;
@@ -743,7 +751,7 @@ export class Table {
     const nBoards = h.boards.length;
 
     if (showdown) {
-      const opts = { use: h.variant.use, family: h.variant.family };
+      const opts = { use: h.variant.use, family: h.variant.family, lines: h.variant.lines };
       // evals[seat][board] = { hi, lo }
       const evals = new Map();
       for (const p of live) {

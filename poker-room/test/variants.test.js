@@ -309,6 +309,34 @@ test("Naked Hold'em: burn cards are recorded", () => {
   assert.equal(t.hand.burns.length, 3);
 });
 
+test('Rivers: no shared river, everyone still in gets a third hole card', () => {
+  const t = table([1000, 1000, 1000], { variant: 'rivers' });
+  t.startHand();
+  t.applyRig({ holes: { 0: ['Ah', 'Kh'], 1: ['2c', '2d'], 2: ['9s', '9d'] }, board: ['Qh', 'Jh', '3c', '4d'] });
+  checkDown(t);
+  assert.equal(t.hand.boards[0].length, 4);
+  for (const p of t.hand.players.values()) assert.equal(p.hole.length, 3);
+  assert.ok(t.hand.results.showdown);
+});
+
+test('Tic Tac Toe: rows come out 3 at a time; hands are 2 hole cards plus a line', () => {
+  const t = table([1000, 1000], { variant: 'tictactoe' });
+  t.startHand();
+  // deal order: top row, bottom row, middle row
+  // grid:  Ah Kd 2c / 7s Qs 3d / 8c Js 4h ; seat 0 holds Ts 9s: column 2 (Kd Qs Js) + T9 = straight K-high
+  t.applyRig({ holes: { 0: ['Ts', '9s'], 1: ['Ac', 'Ad'] }, board: ['Ah', 'Kd', '2c', '8c', 'Js', '4h', '7s', 'Qs', '3d'] });
+  t.act(t.hand.toAct, 'call');
+  t.act(t.hand.toAct, 'check');
+  assert.equal(t.hand.board.length, 3);
+  t.act(t.hand.toAct, 'check');
+  t.act(t.hand.toAct, 'check');
+  assert.equal(t.hand.board.length, 6);
+  checkDown(t);
+  assert.equal(t.hand.board.length, 9);
+  const w = t.hand.results.pots[0].winners;
+  assert.deepEqual(w.map((x) => x.seat), [0], 'the straight down the middle column beats trip aces');
+});
+
 test('fuzz: every variant with run it twice, bomb pots, straddles and bounties keeps chips constant', () => {
   let rng = 99;
   const rand = (n) => {

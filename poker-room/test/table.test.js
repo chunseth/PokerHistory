@@ -186,7 +186,7 @@ test('fuzz: random play in every game keeps chips constant and always ends', () 
       }
       assert.equal(t.chipCount(), expected, `${variant}: chips not conserved`);
       for (const s of t.seats) if (s) assert.ok(s.stack >= 0);
-      if (t.hand.board.length < 5) assert.equal(t.hand.results.showdown, false);
+      if (t.hand.results.showdown) assert.equal(t.hand.street, 'river', `${variant}: showdown before the river`);
     }
     assert.ok(t.chipCount() >= total);
   }

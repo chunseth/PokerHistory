@@ -123,7 +123,19 @@ export default function TableView({ state, clockOffset, onSit, onKick, onPickGam
         <div className="felt-inner" />
         <div className="center">
           {hand?.side && <SideCenter side={hand.side} seats={seats} live={live} />}
-          {!hand?.side && (hand?.boards || [[]]).map((board, b) => (
+          {!hand?.side && variants[hand?.variant]?.grid && (
+            <div className="grid-board">
+              {variants[hand.variant].grid.map((bi, cell) => {
+                const c = hand.board[bi];
+                return c ? (
+                  <Card key={cell} card={c} size="md" highlight={winningCards[0].has(c)} dim={anyWin && !winningCards[0].has(c)} />
+                ) : (
+                  <div key={cell} className="card slot md" />
+                );
+              })}
+            </div>
+          )}
+          {!hand?.side && !variants[hand?.variant]?.grid && (hand?.boards || [[]]).map((board, b) => (
             <div key={b} className={`board ${nBoards > 1 ? 'multi' : ''}`}>
               {[...Array(Math.max(5, board.length)).keys()].map((i) =>
                 board[i] ? (
@@ -298,6 +310,38 @@ function SideCenter({ side, seats, live }) {
               {OUTCOME[l.outcome]}
               {l.outcome === 'win' ? `, takes ${l.amount}` : l.amount ? `, pays ${l.amount}` : ''}
             </span>
+          </div>
+        )}
+      </div>
+    );
+  }
+  if (side.kind === 'guts') {
+    const l = side.last;
+    return (
+      <div className="side-center">
+        <div className="side-title">3-Card Guts · deal {side.deal} of 5</div>
+        {l && (
+          <div className="side-last">
+            {l.ins.length === 0 ? (
+              <span className="muted small">Deal {l.deal}: everyone dropped</span>
+            ) : (
+              l.ins.map((x) => {
+                const w = l.winners.find((y) => y.seat === x.seat);
+                const pay = l.payments.find((y) => y.seat === x.seat);
+                return (
+                  <div key={x.seat} className="guts-row">
+                    <span className="muted">{name(x.seat)}</span>
+                    {x.cards.map((c) => (
+                      <Card key={c} card={c} size="sm" />
+                    ))}
+                    <span className={`side-outcome ${w ? 'win' : 'lose'}`}>
+                      {x.hand}
+                      {w ? `, wins ${w.amount}` : pay ? `, pays ${pay.amount}` : ''}
+                    </span>
+                  </div>
+                );
+              })
+            )}
           </div>
         )}
       </div>

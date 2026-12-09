@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { Table } from '../server/engine/table.js';
-import { bjTotal } from '../server/engine/sidegames.js';
+import { bjTotal, gutsEval } from '../server/engine/sidegames.js';
 
 function table(stacks, cfg = {}) {
   const t = new Table({ minBuyIn: 1, maxBuyIn: 100000, smallBlind: 1, bigBlind: 2, ...cfg });
@@ -104,7 +104,7 @@ test('Side games: random play conserves chips over many rounds', () => {
     seed = (seed * 16807) % 2147483647;
     return seed % n;
   };
-  for (const variant of ['sheets', 'blackjack']) {
+  for (const variant of ['sheets', 'blackjack', 'guts']) {
     const t = table([150, 80, 300, 40], { variant, ante: variant === 'sheets' ? 3 : 0 });
     const total = t.chipCount();
     for (let n = 0; n < 200; n++) {
@@ -118,7 +118,8 @@ test('Side games: random play conserves chips over many rounds', () => {
         const l = t.legalActions(s);
         assert.ok(l, `${variant}: no legal actions`);
         if (rand(8) === 0) t.stand !== undefined && t.setSittingOut(s, false);
-        if (l.sheets) t.act(s, rand(3) ? 'bet' : 'pass', l.sizes[rand(l.sizes.length)].to);
+        if (l.guts) t.act(s, rand(2) ? 'in' : 'out');
+        else if (l.sheets) t.act(s, rand(3) ? 'bet' : 'pass', l.sizes[rand(l.sizes.length)].to);
         else if (l.phase === 'bet') t.act(s, rand(4) ? 'bet' : 'pass', l.sizes[rand(3)].to);
         else t.act(s, ['hit', 'stand', l.canDouble ? 'double' : 'hit'][rand(3)]);
         assert.equal(t.chipCount(), before, `${variant}: chips changed mid-game`);
@@ -128,4 +129,41 @@ test('Side games: random play conserves chips over many rounds', () => {
     }
     assert.ok(t.chipCount() >= total);
   }
+});
+
+test('Guts: hand ranks (trips > straight flush > straight > flush > pair)', () => {
+  const r = (c) => gutsEval(c).score;
+  assert.ok(r(['2c', '2d', '2h']) > r(['Qs', 'Ks', 'As']));
+  assert.ok(r(['Qs', 'Ks', 'As']) > r(['Qd', 'Ks', 'As']));
+  assert.ok(r(['Ad', '2s', '3c']) > r(['As', 'Ks', '9s']));
+  assert.ok(r(['As', 'Ks', '9s']) > r(['Ac', 'Ad', 'Kh']));
+  assert.ok(r(['Ac', 'Ad', 'Kh']) > r(['Kc', 'Kd', 'Ah']));
+  assert.ok(r(['Kc', 'Kd', '2h']) > r(['Ac', 'Qd', 'Jh']));
+  assert.equal(gutsEval(['Ad', '2s', '3c']).name, 'Straight');
+});
+
+test('Guts: the lone player in takes the pot; losers match the pot and it re-deals', () => {
+  const t = table([100, 100, 100], { variant: 'guts', ante: 5 });
+  t.startHand();
+  const h = t.hand;
+  assert.equal(h.side.pot, 15);
+  const [a, b, c] = h.side.inDeal;
+  // a and b in, c out
+  h.players.get(a).hole = ['Ac', 'Ad', 'Ah'];
+  h.players.get(b).hole = ['2c', '7d', '9h'];
+  t.act(a, 'in');
+  t.act(b, 'in');
+  t.act(c, 'out');
+  assert.equal(t.seats[a].stack, 110);
+  assert.equal(t.seats[b].stack, 80); // paid 15
+  assert.equal(h.side.pot, 15);
+  assert.equal(h.side.deal, 2);
+  assert.equal(t.chipCount(), 300);
+  // deal 2: only b goes in
+  t.act(h.toAct, h.toAct === b ? 'in' : 'out');
+  t.act(h.toAct, h.toAct === b ? 'in' : 'out');
+  t.act(h.toAct, h.toAct === b ? 'in' : 'out');
+  assert.ok(h.ended);
+  assert.equal(t.seats[b].stack, 95);
+  assert.equal(t.chipCount(), 300);
 });

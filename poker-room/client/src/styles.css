@@ -495,3 +495,8 @@ legend { color: var(--muted); font-size: 0.88rem; font-weight: 500; padding: 0 6
 .bj-total { position: absolute; top: -14px; right: -10px; background: var(--graphite-2); border: 1px solid var(--line); border-radius: 999px; padding: 1px 7px; font-size: 12px; z-index: 3; }
 .side-hole { display: inline-flex; gap: 4px; vertical-align: middle; margin-left: 6px; }
 .your-turn .card { vertical-align: middle; }
+/* Tic Tac Toe: 3 by 3 board */
+.grid-board { display: grid; grid-template-columns: repeat(3, auto); gap: 5px; }
+.guts-row { display: flex; align-items: center; gap: 5px; }
+.center:has(.grid-board) { top: 46%; gap: 8px; }
+.grid-board { gap: 4px; }

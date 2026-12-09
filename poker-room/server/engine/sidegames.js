@@ -36,6 +36,7 @@ export function startSideGame(t) {
   if (t.rig?.queue) h.rigQueue = t.rig.queue.slice();
   t.rig = null;
   if (h.variant.kind === 'sheets') startSheets(t);
+  else if (h.variant.kind === 'guts') startGuts(t);
   else startBlackjack(t);
 }
 
@@ -170,6 +171,186 @@ function finishSheets(t) {
     if (net > 0) winners.push({ seat: p.seat, amount: net, side: 'sheets' });
   }
   endSideGame(t, { pots: winners.length ? [{ label: 'Sheets', amount: winners.reduce((a, w) => a + w.amount, 0), winners }] : [], refund: Object.fromEntries(refund) });
+}
+
+
+// ------------------------------------------------------------------- guts
+
+const GUTS_DEALS = 5;
+const GUTS_CAP_BB = 20;
+
+const GUTS_NAMES = ['High card', 'Pair', 'Flush', 'Straight', 'Straight flush', 'Three of a kind'];
+export function gutsEval(cards) {
+  const v = cards.map(rankValue).sort((a, b) => b - a);
+  const flush = cards.every((c) => c[1] === cards[0][1]);
+  let straightTop = 0;
+  if (v[0] - v[1] === 1 && v[1] - v[2] === 1) straightTop = v[0];
+  if (v[0] === 14 && v[1] === 3 && v[2] === 2) straightTop = 3; // A-2-3
+  let cat;
+  let ks;
+  if (v[0] === v[2]) {
+    cat = 5;
+    ks = [v[0]];
+  } else if (straightTop && flush) {
+    cat = 4;
+    ks = [straightTop];
+  } else if (straightTop) {
+    cat = 3;
+    ks = [straightTop];
+  } else if (flush) {
+    cat = 2;
+    ks = v;
+  } else if (v[0] === v[1] || v[1] === v[2]) {
+    cat = 1;
+    const pair = v[1];
+    ks = [pair, v[0] === v[1] ? v[2] : v[0]];
+  } else {
+    cat = 0;
+    ks = v;
+  }
+  let score = cat;
+  for (let i = 0; i < 3; i++) score = score * 15 + (ks[i] || 0);
+  return { score, name: GUTS_NAMES[cat] };
+}
+
+function startGuts(t) {
+  const h = t.hand;
+  const ante = h.cfg.ante > 0 ? h.cfg.ante : h.cfg.bigBlind;
+  const order = playerOrder(t, h.button);
+  h.side = { kind: 'guts', ante, pot: 0, order, deal: 0, cap: h.cfg.bigBlind * GUTS_CAP_BB, turn: -1, last: null, deciding: false };
+  for (const seat of order) {
+    const p = h.players.get(seat);
+    const amt = Math.min(ante, t.seats[seat].stack);
+    t.seats[seat].stack -= amt;
+    p.totalBet = amt;
+    h.side.pot += amt;
+    h.log.push(`${p.name} antes ${amt}`);
+  }
+  newGutsDeal(t);
+}
+
+function gutsPlayers(t) {
+  const h = t.hand;
+  return h.side.order.filter((seat) => !h.players.get(seat).folded && t.seats[seat]?.stack > 0);
+}
+
+function newGutsDeal(t) {
+  const h = t.hand;
+  const s = h.side;
+  const players = gutsPlayers(t);
+  if (s.pot <= 0) return finishGuts(t);
+  if (s.deal >= GUTS_DEALS || players.length < 2) return finishGuts(t);
+  s.deal += 1;
+  h.deck = shuffle(makeDeck({}), t.rng);
+  s.inDeal = players;
+  for (const seat of s.order) {
+    const p = h.players.get(seat);
+    p.hole = [];
+    p.declare = null;
+    p.shownDeal = false;
+    p.lastAction = null;
+  }
+  for (let r = 0; r < 3; r++) for (const seat of players) h.players.get(seat).hole.push(draw(t));
+  h.log.push(`Deal ${s.deal}: pot ${s.pot}`);
+  s.turn = -1;
+  nextGutsTurn(t);
+}
+
+function nextGutsTurn(t) {
+  const h = t.hand;
+  const s = h.side;
+  for (;;) {
+    s.turn += 1;
+    if (s.turn >= s.inDeal.length) return revealGuts(t);
+    const seat = s.inDeal[s.turn];
+    if (h.players.get(seat).folded) continue;
+    h.toAct = seat;
+    return;
+  }
+}
+
+function gutsLegal(t, seatIdx) {
+  const h = t.hand;
+  const s = h.side;
+  const p = h.players.get(seatIdx);
+  return { seat: seatIdx, guts: true, hole: p.hole, pot: s.pot, risk: Math.min(s.pot, s.cap, t.seats[seatIdx].stack), deal: s.deal, hand: gutsEval(p.hole).name };
+}
+
+function gutsAct(t, seatIdx, action) {
+  const h = t.hand;
+  const p = h.players.get(seatIdx);
+  if (action === 'fold' || action === 'check' || action === 'pass') action = 'out';
+  if (action === 'call' || action === 'bet') action = 'in';
+  if (action !== 'in' && action !== 'out') throw new Error('In or out');
+  p.declare = action === 'in';
+  p.lastAction = 'decided';
+  h.toAct = -1;
+  nextGutsTurn(t);
+}
+
+function revealGuts(t) {
+  const h = t.hand;
+  const s = h.side;
+  h.toAct = -1;
+  const ins = s.inDeal.filter((seat) => h.players.get(seat).declare && !h.players.get(seat).folded);
+  for (const seat of s.inDeal) {
+    const p = h.players.get(seat);
+    p.lastAction = p.declare ? 'in' : 'out';
+  }
+  const reveal = { deal: s.deal, ins: ins.map((seat) => ({ seat, cards: h.players.get(seat).hole.slice(), hand: gutsEval(h.players.get(seat).hole).name })), winners: [], payments: [] };
+  s.last = reveal;
+  if (ins.length === 0) {
+    h.log.push('Everyone drops: the pot stays');
+    return newGutsDeal(t);
+  }
+  for (const seat of ins) h.players.get(seat).shownDeal = true;
+  if (ins.length === 1) {
+    const seat = ins[0];
+    t.seats[seat].stack += s.pot;
+    reveal.winners.push({ seat, amount: s.pot });
+    h.log.push(`${h.players.get(seat).name} is the only one in and takes ${s.pot}`);
+    s.pot = 0;
+    return finishGuts(t);
+  }
+  const scores = ins.map((seat) => ({ seat, e: gutsEval(h.players.get(seat).hole) }));
+  for (const x of scores) h.log.push(`${h.players.get(x.seat).name} shows [${h.players.get(x.seat).hole.join(' ')}] ${x.e.name}`);
+  const best = Math.max(...scores.map((x) => x.e.score));
+  const winners = scores.filter((x) => x.e.score === best).map((x) => x.seat);
+  const losers = scores.filter((x) => x.e.score !== best).map((x) => x.seat);
+  const potBefore = s.pot;
+  for (const w of t.split(potBefore, winners)) {
+    t.seats[w.seat].stack += w.amount;
+    reveal.winners.push(w);
+    h.log.push(`${h.players.get(w.seat).name} wins ${w.amount}`);
+  }
+  s.pot = 0;
+  for (const seat of losers) {
+    const pay = Math.min(potBefore, s.cap, t.seats[seat].stack);
+    t.seats[seat].stack -= pay;
+    s.pot += pay;
+    reveal.payments.push({ seat, amount: pay });
+    h.log.push(`${h.players.get(seat).name} loses and matches the pot: ${pay}`);
+  }
+  if (s.pot === 0) return finishGuts(t);
+  return newGutsDeal(t);
+}
+
+function finishGuts(t) {
+  const h = t.hand;
+  const s = h.side;
+  h.toAct = -1;
+  if (s.pot > 0) {
+    const share = t.split(s.pot, s.order.filter((seat) => t.seats[seat]));
+    for (const { seat, amount } of share) t.seats[seat].stack += amount;
+    h.log.push(`${s.pot} is left after ${s.deal} deals; it's split back to the players`);
+    s.pot = 0;
+  }
+  const winners = [];
+  for (const p of h.players.values()) {
+    const net = (t.seats[p.seat]?.stack ?? 0) - p.startStack;
+    if (net > 0) winners.push({ seat: p.seat, amount: net, side: 'guts' });
+  }
+  endSideGame(t, { pots: winners.length ? [{ label: 'Guts', amount: winners.reduce((a, w) => a + w.amount, 0), winners }] : [] });
 }
 
 // -------------------------------------------------------------- blackjack
@@ -405,12 +586,14 @@ function endSideGame(t, { pots, refund }) {
 export function sideLegal(t, seatIdx) {
   const h = t.hand;
   if (h.toAct !== seatIdx) return null;
+  if (h.side.kind === 'guts') return gutsLegal(t, seatIdx);
   return h.side.kind === 'sheets' ? sheetsLegal(t, seatIdx) : bjLegal(t, seatIdx);
 }
 
 export function sideAct(t, seatIdx, action, amount) {
   const h = t.hand;
   if (h.toAct !== seatIdx) throw new Error('It is not your turn');
+  if (h.side.kind === 'guts') return gutsAct(t, seatIdx, action);
   return h.side.kind === 'sheets' ? sheetsAct(t, seatIdx, action, amount) : bjAct(t, seatIdx, action, amount);
 }
 
@@ -419,6 +602,7 @@ export function sideAuto(t, seatIdx) {
   const h = t.hand;
   if (h.toAct !== seatIdx) return;
   if (h.side.kind === 'sheets') return sheetsAct(t, seatIdx, 'pass');
+  if (h.side.kind === 'guts') return gutsAct(t, seatIdx, 'out');
   return bjAct(t, seatIdx, h.side.phase === 'bet' ? 'pass' : 'stand');
 }
 
@@ -434,7 +618,7 @@ export function sideLeave(t, seatIdx) {
 }
 
 export function sidePot(h) {
-  if (h.side.kind === 'sheets') return h.side.pot;
+  if (h.side.kind === 'sheets' || h.side.kind === 'guts') return h.side.pot;
   let t = 0;
   for (const p of h.players.values()) t += p.streetBet;
   return t;

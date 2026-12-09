@@ -27,7 +27,7 @@ export default function ActionBar({ state, mySeat, send, onAddChips }) {
 
   // Keyboard: F fold, C check/call, R raise.
   useEffect(() => {
-    if (!legal || legal.discard || legal.mustExpose || legal.sheets || legal.blackjack) return undefined;
+    if (!legal || legal.discard || legal.mustExpose || legal.sheets || legal.blackjack || legal.guts) return undefined;
     const onKey = (e) => {
       if (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA') return;
       const k = e.key.toLowerCase();
@@ -114,6 +114,24 @@ export default function ActionBar({ state, mySeat, send, onAddChips }) {
             <input className="mono amount" type="number" min={legal.minBet} max={legal.maxBet} value={sideBet} onChange={(e) => setSideBet(Number(e.target.value))} onBlur={(e) => setSideBet(clamp(e.target.value))} />
           </div>
         )}
+        {seatControls}
+      </div>
+    );
+  }
+  if (legal.guts) {
+    return (
+      <div className="action-bar">
+        <div className="your-turn">
+          {legal.hand} · in or out? <span className="faint small">(nobody sees your choice until everyone has decided)</span>
+        </div>
+        <div className="buttons">
+          <button className="act-btn fold" disabled={busy} onClick={() => act('out')}>
+            Out
+          </button>
+          <button className="act-btn raise" disabled={busy} onClick={() => act('in')}>
+            In <span className="faint small">win {fmt(legal.pot)} · risk {fmt(legal.risk)}</span>
+          </button>
+        </div>
         {seatControls}
       </div>
     );

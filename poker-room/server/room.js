@@ -548,7 +548,8 @@ export class Room {
         if (h.variant.kind) {
           // Sheets and Blackjack are played face up; the dealer's hole card waits.
           const hidden = h.side.kind === 'blackjack' && i === h.side.banker && !h.side.revealed;
-          cards = hp.hole.map((c, j) => (hidden && j === 1 ? null : c));
+          if (h.side.kind === 'guts') cards = i === mySeat || hp.shownDeal ? hp.hole : hp.hole.map(() => null);
+          else cards = hp.hole.map((c, j) => (hidden && j === 1 ? null : c));
         } else if (i === mySeat || shown || revealed) cards = hp.hole;
         else if (hp.folded && h.variant.naked) cards = hp.hole; // Naked Hold'em: folds are face up
         else if (!hp.folded) cards = hp.hole.map((c, j) => (j === hp.exposed ? c : null)); // face down, Pirate shows one
@@ -657,6 +658,7 @@ function sideView(h) {
   if (s.kind === 'sheets') {
     return { kind: 'sheets', pot: s.pot, ante: s.ante, last: s.last, round: Math.min(3, Math.floor((s.turns - 1) / s.order.length) + 1) };
   }
+  if (s.kind === 'guts') return { kind: 'guts', pot: s.pot, deal: s.deal, cap: s.cap, last: s.last };
   const totals = {};
   for (const seat of s.order) {
     const p = h.players.get(seat);

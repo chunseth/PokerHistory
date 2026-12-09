@@ -269,6 +269,66 @@ export const VARIANTS = {
       'Pot-limit betting.',
     ],
   },
+  doubleboardplo5: {
+    name: 'Double Board PLO5',
+    short: 'PLO5 2B',
+    family: 'omaha',
+    holeCards: 5,
+    structure: 'pl',
+    use: [2, 2],
+    boards: 2,
+    rules: [
+      '5-card Omaha with two boards: use exactly 2 of your 5 cards with 3 from each board.',
+      'Half the pot goes to the best hand on each board. Win both to scoop.',
+      'Pot-limit betting.',
+    ],
+  },
+  doubleboardplo6: {
+    name: 'Double Board PLO6',
+    short: 'PLO6 2B',
+    family: 'omaha',
+    holeCards: 6,
+    structure: 'pl',
+    use: [2, 2],
+    boards: 2,
+    rules: [
+      '6-card Omaha with two boards: use exactly 2 of your 6 cards with 3 from each board.',
+      'Half the pot goes to the best hand on each board. Win both to scoop.',
+      'Pot-limit betting.',
+    ],
+  },
+  rivers: {
+    name: "Rivers Hold'em",
+    short: 'Rivers',
+    family: 'holdem',
+    holeCards: 2,
+    structure: 'nl',
+    use: [0, 3],
+    personalRiver: true,
+    noRunItTwice: true,
+    rules: [
+      "No-Limit Hold'em through the turn: 2 cards each, a 3-card flop and a turn.",
+      'There is no shared river. Instead, everyone still in gets their own river card, face down, as a third hole card.',
+      'Make your best five-card hand from your 3 cards and the 4 on the board.',
+    ],
+  },
+  tictactoe: {
+    name: 'Tic Tac Toe (Fiesta)',
+    short: 'Tic Tac Toe',
+    family: 'holdem',
+    holeCards: 2,
+    structure: 'nl',
+    use: [2, 2],
+    boardSizes: { preflop: 0, flop: 3, turn: 6, river: 9 },
+    grid: [0, 1, 2, 6, 7, 8, 3, 4, 5],
+    lines: [[0, 1, 2], [6, 7, 8], [3, 4, 5], [0, 6, 3], [1, 7, 4], [2, 8, 5], [0, 7, 5], [2, 7, 3]],
+    noRunItTwice: true,
+    rules: [
+      'You get 2 cards, and nine community cards are laid out in a 3 by 3 grid.',
+      'The grid fills in three rows with a round of betting after each: the top row, then the bottom row, then the middle row.',
+      'Your hand is both of your cards plus any one full row, column or diagonal of the grid. Best hand wins.',
+    ],
+  },
   sheets: {
     name: 'Sheets',
     short: 'Sheets',
@@ -280,6 +340,19 @@ export const VARIANTS = {
       'Everyone antes (the ante, or the big blind if there is no ante) into the pot. Then, one at a time, each player gets two cards face up.',
       'Look at the spread and bet any amount from the ante up to the whole pot, or pass. Then a third card is turned over. Strictly between your two cards: take your bet out of the pot. Outside them: put your bet in. Matching one (hitting the post): pay double your bet.',
       'Aces are high. Two cards with no gap (a pair or back-to-back ranks) pass automatically. Play goes around up to three times or until the pot is empty; anything left is split back to the players.',
+    ],
+  },
+  guts: {
+    name: '3-Card Guts',
+    short: 'Guts',
+    family: 'other',
+    kind: 'guts',
+    holeCards: 3,
+    structure: 'nl',
+    rules: [
+      'Everyone antes (the ante, or the big blind if there is no ante) and gets 3 cards. Each player secretly declares in or out; choices are revealed together.',
+      'If only one player is in, they take the pot. If more are in, the best hand takes the pot and every other player who was in pays the size of the pot (up to 20 big blinds) into a new pot, and it is dealt again.',
+      'Hands rank: three of a kind, straight flush, straight, flush, pair, high card (A-2-3 is a straight). The game ends when the pot is won outright, or after 5 deals with any leftover split back.',
     ],
   },
   blackjack: {
@@ -309,5 +382,7 @@ export function maxPlayersFor(variantId, { boards } = {}) {
   const v = VARIANTS[variantId];
   if (v.kind) return 10; // Sheets and Blackjack reshuffle when the deck runs out
   const b = boards || v.boards || 1;
+  if (v.grid) return Math.min(10, Math.floor((deckSizeFor(variantId) - 9 - 3) / v.holeCards));
+  if (v.personalRiver) return Math.min(10, Math.floor((deckSizeFor(variantId) - 4 - 3) / (v.holeCards + 1)));
   return Math.min(10, Math.floor((deckSizeFor(variantId) - b * 8) / v.holeCards));
 }

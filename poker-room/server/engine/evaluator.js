@@ -128,9 +128,18 @@ export function describeLow({ ranks }) {
 
 // All 5-card hands a player may make. `use` is [min, max] hole cards that
 // may play: Hold'em [0, 2], Omaha [2, 2], Super Hold'em [0, 3].
-function candidateHands(hole, board, use) {
+function candidateHands(hole, board, use, lines) {
   const [min, max] = use;
   const out = [];
+  if (lines) {
+    // Tic Tac Toe: hole cards plus one full row, column or diagonal.
+    for (const line of lines) {
+      if (line.some((i) => i >= board.length)) continue;
+      const cards = line.map((i) => board[i]);
+      for (const h of combinations(hole, 5 - cards.length)) out.push([...h, ...cards]);
+    }
+    return out;
+  }
   for (let k = min; k <= Math.min(max, hole.length, 5); k++) {
     if (5 - k > board.length) continue;
     const holeCombos = combinations(hole, k);
@@ -144,7 +153,7 @@ const useFor = ({ family, use }) => use || (family === 'omaha' ? [2, 2] : [0, 2]
 
 export function bestHigh(hole, board, opts = {}) {
   let best = null;
-  for (const five of candidateHands(hole, board, useFor(opts))) {
+  for (const five of candidateHands(hole, board, useFor(opts), opts.lines)) {
     const e = eval5(five, { shortDeck: opts.shortDeck });
     if (!best || e.score > best.score) best = { ...e, cards: five };
   }
@@ -153,7 +162,7 @@ export function bestHigh(hole, board, opts = {}) {
 
 export function bestLow(hole, board, opts = {}) {
   let best = null;
-  for (const five of candidateHands(hole, board, useFor(opts))) {
+  for (const five of candidateHands(hole, board, useFor(opts), opts.lines)) {
     const e = evalLow8(five);
     if (e && (!best || e.score < best.score)) best = { ...e, cards: five };
   }
