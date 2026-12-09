@@ -67,16 +67,17 @@ export default function Home() {
   }
 
   return (
+    <>
+    <nav className="home-nav">
+      <a href={import.meta.env.BASE_URL} className="brand" aria-label="Felt home">
+        <span className="brand-mark" aria-hidden="true">
+          <Card card="Ah" size="sm" className="mark-1" />
+          <Card card="Ks" size="sm" className="mark-2" />
+        </span>
+        <span className="logo small">Felt</span>
+      </a>
+    </nav>
     <div className="home">
-      <header className="home-head">
-        <div className="hero-hand" aria-hidden="true">
-          <Card card={null} size="xl" className="fan-1" />
-          <Card card="Ah" size="xl" className="fan-2" />
-          <Card card="Ks" size="xl" className="fan-3" />
-        </div>
-        <h1 className="logo">Felt</h1>
-        <p>Private poker tables for friends. Start one, send the link, deal.</p>
-      </header>
 
       <div className="segmented" role="tablist">
         <button type="button" role="tab" aria-selected={mode === 'create'} className={mode === 'create' ? 'on' : ''} onClick={() => setMode('create')}>
@@ -128,5 +129,6 @@ export default function Home() {
       </button>
       {showBacks && <CardBackPicker onClose={() => setShowBacks(false)} />}
     </div>
+    </>
   );
 }

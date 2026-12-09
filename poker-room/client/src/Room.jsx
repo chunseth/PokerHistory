@@ -247,6 +247,7 @@ export default function Room() {
       {state.rulesPrompt && vById[state.rulesPrompt] && (
         <RulesModal
           gate
+          config={state.config}
           variant={vById[state.rulesPrompt]}
           onClose={() => {
             addRulesSeen(state.rulesPrompt);
@@ -254,7 +255,7 @@ export default function Room() {
           }}
         />
       )}
-      {!state.rulesPrompt && showRules && vById[showRules] && <RulesModal variant={vById[showRules]} onClose={() => setShowRules(null)} />}
+      {!state.rulesPrompt && showRules && vById[showRules] && <RulesModal config={state.config} variant={vById[showRules]} onClose={() => setShowRules(null)} />}
       {showPicker && mySeat && (
         <GamePicker
           variants={variants}

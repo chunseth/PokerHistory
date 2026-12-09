@@ -135,7 +135,27 @@ export default function TableView({ state, clockOffset, onSit, onKick, onPickGam
               })}
             </div>
           )}
-          {!hand?.side && !variants[hand?.variant]?.grid && (hand?.boards || [[]]).map((board, b) => (
+          {!hand?.side && variants[hand?.variant]?.layout && (
+            <div className="rows-board">
+              {variants[hand.variant].layout.map((row, r) => (
+                <div key={r} className="rows-board-row">
+                  {row.map((group, g) => (
+                    <div key={g} className="rows-board-group">
+                      {group.map((bi) => {
+                        const c = hand.board[bi];
+                        return c ? (
+                          <Card key={bi} card={c} size="sm" highlight={winningCards[0].has(c)} dim={anyWin && !winningCards[0].has(c)} />
+                        ) : (
+                          <div key={bi} className="card slot sm" />
+                        );
+                      })}
+                    </div>
+                  ))}
+                </div>
+              ))}
+            </div>
+          )}
+          {!hand?.side && !variants[hand?.variant]?.grid && !variants[hand?.variant]?.layout && (hand?.boards || [[]]).map((board, b) => (
             <div key={b} className={`board ${nBoards > 1 ? 'multi' : ''}`}>
               {[...Array(Math.max(5, board.length)).keys()].map((i) =>
                 board[i] ? (

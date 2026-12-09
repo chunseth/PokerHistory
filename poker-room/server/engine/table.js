@@ -9,7 +9,7 @@ const STREETS = ['preflop', 'flop', 'turn', 'river'];
 // Discard rounds of a variant: one ({ discard }) or several ({ discards: [] }).
 const discardsOf = (v) => v.discards || (v.discard ? [v.discard] : []);
 const BOARD_SIZE = { preflop: 0, flop: 3, turn: 4, river: 5 };
-export const MAX_SEATS = 10;
+export const MAX_SEATS = 9;
 
 export const DEFAULT_CONFIG = {
   variant: DEFAULT_VARIANT,
@@ -758,7 +758,7 @@ export class Table {
     const nBoards = h.boards.length;
 
     if (showdown) {
-      const opts = { use: h.variant.use, family: h.variant.family, lines: h.variant.lines };
+      const opts = { use: h.variant.use, family: h.variant.family, lines: h.variant.lines, boardSets: h.variant.boardSets };
       // evals[seat][board] = { hi, lo }
       const evals = new Map();
       for (const p of live) {

@@ -153,7 +153,7 @@ export default function TableSettingsForm({ f, setF, variants, lockCents }) {
       <section className="settings-section">
         <h4>Table</h4>
         <div className="row2">
-          <Num label="Seats" value={f.maxSeats} onChange={set('maxSeats')} min={2} max={10} />
+          <Num label="Seats" value={f.maxSeats} onChange={set('maxSeats')} min={2} max={9} />
         </div>
         <div className="row2">
           <Num label="Decision time" value={f.actionSeconds} onChange={set('actionSeconds')} min={5} max={300} suffix="sec" />

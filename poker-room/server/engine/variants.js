@@ -41,7 +41,7 @@ export const VARIANTS = {
   },
   crazypineapple: {
     name: 'Crazy Pineapple',
-    short: 'Crazy Pine',
+    short: 'Crazy Pineapple',
     family: 'holdem',
     holeCards: 3,
     structure: 'nl',
@@ -55,7 +55,7 @@ export const VARIANTS = {
   },
   lazypineapple: {
     name: 'Lazy Pineapple',
-    short: 'Lazy Pine',
+    short: 'Lazy Pineapple',
     family: 'holdem',
     holeCards: 3,
     structure: 'nl',
@@ -78,19 +78,6 @@ export const VARIANTS = {
       'You get 4 cards, like Omaha, and keep all 4 through the flop betting.',
       "After the flop betting, everyone throws away 2. The turn and river play like Hold'em.",
       'Pot-limit betting: the most you can bet or raise is the size of the pot.',
-    ],
-  },
-  superholdem: {
-    name: "Super Hold'em",
-    short: 'Super',
-    family: 'holdem',
-    holeCards: 3,
-    structure: 'nl',
-    use: [0, 3],
-    rules: [
-      'You get 3 cards and keep them all.',
-      'Make the best five-card hand from any of your 3 cards and the board, in any mix.',
-      'No-limit betting.',
     ],
   },
   royal: {
@@ -186,9 +173,13 @@ export const VARIANTS = {
     use: [2, 2],
     hiLo: true,
     rules: [
-      'Omaha rules: 4 cards, use exactly 2 of them with 3 from the board.',
-      'The pot is split between the best high hand and the best low hand. A low needs five different cards of 8 or lower (aces count low), e.g. A-2-3-4-5.',
-      "If nobody has a qualifying low, the best high hand takes it all. Pot-limit betting.",
+      'You get 4 cards. Your hand must use exactly 2 of them plus exactly 3 from the board, for both high and low.',
+      'The pot is split in half: one half for the best high hand, the other half for the best low hand.',
+      'A low hand is five cards of different ranks, all 8 or lower. Aces count as low (and still high for the high hand). Straights and flushes do not hurt a low: A-2-3-4-5 is the best low, called the wheel, and can also be a straight for high.',
+      'Lows are compared from the top card down: any 6-low beats any 7-low, and 7-4-3-2-A beats 7-5-4-3-2 because its second card is lower.',
+      'If nobody can make a qualifying low (fewer than three different cards 8 or lower on the board means no low is possible), the best high hand wins the whole pot.',
+      'You can win both halves with one hand (a scoop), or use different pairs of your cards for high and low. Ties split their half; an odd chip goes to the high side.',
+      'Pot-limit betting: the most you can bet or raise is the size of the pot.',
     ],
   },
   plo5: {
@@ -214,9 +205,13 @@ export const VARIANTS = {
     use: [2, 2],
     hiLo: true,
     rules: [
-      'You get 5 cards; use exactly 2 of them with 3 from the board.',
-      'The pot splits between the best high and the best 8-or-better low (five different cards 8 or lower, aces low).',
-      'No qualifying low: high takes it all. Pot-limit betting.',
+      'You get 5 cards. Your hand must use exactly 2 of them plus exactly 3 from the board, for both high and low.',
+      'The pot is split in half: one half for the best high hand, the other half for the best low hand.',
+      'A low hand is five cards of different ranks, all 8 or lower. Aces count as low (and still high for the high hand). Straights and flushes do not hurt a low: A-2-3-4-5 is the best low, called the wheel, and can also be a straight for high.',
+      'Lows are compared from the top card down: any 6-low beats any 7-low, and 7-4-3-2-A beats 7-5-4-3-2 because its second card is lower.',
+      'If nobody can make a qualifying low (fewer than three different cards 8 or lower on the board means no low is possible), the best high hand wins the whole pot.',
+      'You can win both halves with one hand (a scoop), or use different pairs of your cards for high and low. Ties split their half; an odd chip goes to the high side.',
+      'Pot-limit betting: the most you can bet or raise is the size of the pot.',
     ],
   },
   plo6: {
@@ -230,7 +225,7 @@ export const VARIANTS = {
     rules: [
       'You get 6 cards.',
       'Your hand must use exactly 2 of them and exactly 3 from the board.',
-      'Pot-limit betting. Up to 7 players.',
+      'Pot-limit betting.',
     ],
   },
   courchevel: {
@@ -245,18 +240,6 @@ export const VARIANTS = {
       'You get 5 cards, and the first card of the flop is turned face up before anyone bets.',
       'Your hand must use exactly 2 of your cards and exactly 3 from the board.',
       'Pot-limit betting.',
-    ],
-  },
-  nlo: {
-    name: 'No-Limit Omaha',
-    short: 'NLO',
-    family: 'omaha',
-    holeCards: 4,
-    structure: 'nl',
-    use: [2, 2],
-    rules: [
-      'You get 4 cards; use exactly 2 of them with exactly 3 from the board.',
-      'No-limit: you can bet your whole stack at any time.',
     ],
   },
   doubleboardplo: {
@@ -316,9 +299,12 @@ export const VARIANTS = {
       { count: 1, after: 'turn' },
     ],
     rules: [
-      "No-Limit Hold'em, but you start with 4 cards.",
-      'After the flop betting, everyone throws away 1 card. After the turn betting, everyone throws away 1 more.',
-      'You play the river with 2 cards: make your best five-card hand from them and the board.',
+      "You're dealt 4 cards instead of 2. Bet preflop and on the flop holding all 4.",
+      'After the flop betting ends, everyone still in throws away 1 card face down (you now hold 3). The turn comes.',
+      "After the turn betting ends, everyone throws away 1 more card (you now hold 2). The river comes and you play the last round like regular Hold'em.",
+      'At showdown, make the best five-card hand from your 2 remaining cards and the 5 board cards, using any combination (both, one, or none of yours).',
+      'Tip: on the flop you see 7 of your possible cards. Keep cards that work together and with the board, and throw away the ones that only make weak pairs or dead draws.',
+      'No-limit betting.',
     ],
   },
   rivers: {
@@ -327,13 +313,17 @@ export const VARIANTS = {
     family: 'holdem',
     holeCards: 2,
     structure: 'nl',
-    use: [0, 3],
-    personalRiver: true,
+    use: [0, 2],
     noRunItTwice: true,
+    boardSizes: { preflop: 0, flop: 9, turn: 11, river: 12 },
+    boardSets: [[0, 1, 2, 9, 11], [0, 1, 2, 10, 11], [3, 4, 5, 9, 11], [3, 4, 5, 10, 11], [6, 7, 8, 9, 11], [6, 7, 8, 10, 11]],
+    layout: [[[0, 1, 2], [3, 4, 5], [6, 7, 8]], [[9], [10]], [[11]]], // rows of card groups on the felt
     rules: [
-      "No-Limit Hold'em through the turn: 2 cards each, a 3-card flop and a turn.",
-      'There is no shared river. Instead, everyone still in gets their own river card, face down, as a third hole card.',
-      'Make your best five-card hand from your 3 cards and the 4 on the board.',
+      "You get 2 cards, like Hold'em. Instead of one board there are three flops, two turns and one river.",
+      'Three separate flops of 3 cards come out together, then a betting round. Then two turn cards, then a betting round. Then one river, shared by everyone, and a final round.',
+      'Your board is any one flop, plus either turn, plus the river: 5 cards. Pick whichever combination is best for you (there are 6 to choose from).',
+      'Make the best five-card hand from your 2 cards and the board you pick, using both, one, or none of your cards.',
+      'No-limit betting.',
     ],
   },
   tictactoe: {
@@ -396,6 +386,9 @@ export const VARIANTS = {
 
 export const DEFAULT_VARIANT = 'nlh';
 
+// The table seats 9.
+export const MAX_PLAYERS = 9;
+
 export function deckSizeFor(variantId) {
   return VARIANTS[variantId].deck === 'royal' ? 20 : 52;
 }
@@ -404,9 +397,8 @@ export function deckSizeFor(variantId) {
 // cards and three burns, has to come out of one deck.
 export function maxPlayersFor(variantId, { boards } = {}) {
   const v = VARIANTS[variantId];
-  if (v.kind) return 10; // Sheets and Blackjack reshuffle when the deck runs out
+  if (v.kind) return MAX_PLAYERS; // side games reshuffle when the deck runs out
   const b = boards || v.boards || 1;
-  if (v.grid) return Math.min(10, Math.floor((deckSizeFor(variantId) - 9 - 3) / v.holeCards));
-  if (v.personalRiver) return Math.min(10, Math.floor((deckSizeFor(variantId) - 4 - 3) / (v.holeCards + 1)));
-  return Math.min(10, Math.floor((deckSizeFor(variantId) - b * 8) / v.holeCards));
+    if (v.boardSizes) return Math.min(MAX_PLAYERS, Math.floor((deckSizeFor(variantId) - v.boardSizes.river - 3) / v.holeCards));
+  return Math.min(MAX_PLAYERS, Math.floor((deckSizeFor(variantId) - b * 8) / v.holeCards));
 }
