@@ -177,7 +177,7 @@ export class Room {
       return { seated: true };
     }
     this.requests.set(publicId, { seat, name, buyIn, at: this.now() });
-    this.system(`${name} asked to sit in seat ${seat + 1} with ${buyIn}`);
+    this.system(`${name} asked to sit in seat ${seat + 1} with ${this.table.money(buyIn)}`);
     this.touch();
     return { pending: true };
   }
@@ -187,7 +187,7 @@ export class Room {
     this.table.sit(seat, publicId, person.name, buyIn);
     this.table.seats[seat].timeBank = this.settings.timeBank;
     this.requests.delete(publicId);
-    this.system(`${person.name} sits in seat ${seat + 1} with ${buyIn}`);
+    this.system(`${person.name} sits in seat ${seat + 1} with ${this.table.money(buyIn)}`);
     this.maybeStartHand();
     this.touch();
   }
@@ -242,7 +242,7 @@ export class Room {
       s.sittingOut = false;
       s.bustedOut = false;
     }
-    this.system(`${this.people.get(publicId).name} adds ${Math.floor(amount)} chips`);
+    this.system(`${this.people.get(publicId).name} adds ${this.table.money(Math.floor(amount))} chips`);
     this.maybeStartHand();
     this.touch();
   }
@@ -255,13 +255,19 @@ export class Room {
     this.touch();
   }
 
-  // Dealer's choice: the game this player picks for when they're next left of the big blind.
-  chooseGame(publicId, variant) {
+  // Dealer's choice: the game this player deals when they're next on the
+  // button, and whether it's a bomb pot (NLH and Omaha games only). On a
+  // one-game table the button can still call a bomb pot.
+  chooseGame(publicId, variant, bomb) {
     const seat = this.table.seatOf(publicId);
     if (seat === -1) throw new Error('You are not seated');
-    if (!this.table.config.dealersChoice) throw new Error("This table isn't playing dealer's choice");
-    if (variant !== null && !VARIANTS[variant]) throw new Error('Unknown game');
-    this.table.seats[seat].choice = variant;
+    const s = this.table.seats[seat];
+    if (variant !== undefined) {
+      if (!this.table.config.dealersChoice) throw new Error("This table isn't playing dealer's choice");
+      if (variant !== null && !VARIANTS[variant]) throw new Error('Unknown game');
+      s.choice = variant;
+    }
+    if (bomb !== undefined) s.bomb = Boolean(bomb);
     this.touch();
   }
 
@@ -321,13 +327,14 @@ export class Room {
 
   updateSettings(publicId, patch = {}) {
     this.assertHost(publicId);
-    const { roomName, actionSeconds, timeBank, seatApproval, spectatorChat, ...config } = patch;
+    // Cents can't change once chips are on the table: every stack would change value.
+    const { roomName, actionSeconds, timeBank, seatApproval, spectatorChat, cents, ...config } = patch;
     this.table.updateConfig(config);
     this.applySettings({ actionSeconds, timeBank, seatApproval, spectatorChat });
     if (roomName !== undefined) this.name = clean(roomName, 40) || this.name;
     const c = this.table.config;
     const game = c.dealersChoice ? "dealer's choice" : VARIANTS[c.variant].name;
-    this.system(`Settings updated: ${game}, ${c.smallBlind}/${c.bigBlind}${c.ante ? `, ante ${c.ante}` : ''}`);
+    this.system(`Settings updated: ${game}, ${this.table.money(c.smallBlind)}/${this.table.money(c.bigBlind)}${c.ante ? `, ante ${this.table.money(c.ante)}` : ''}`);
     this.touch();
   }
 
@@ -356,17 +363,16 @@ export class Room {
     const pos = t.previewPositions();
     if (!pos) return null;
     const c = t.config;
-    const bomb = c.bombPotEvery > 0 && (t.handNumber + 1) % c.bombPotEvery === 0;
+    // The player on the button picks the game (and can call a bomb pot).
+    const chooser = pos.button;
     let variant = c.variant;
-    let chooser = -1;
-    if (c.dealersChoice) {
-      chooser = pos.utg;
-      variant = t.seats[chooser]?.choice || DEFAULT_VARIANT;
-    }
+    if (c.dealersChoice) variant = t.seats[chooser]?.choice || DEFAULT_VARIANT;
+    const bombEvery = c.bombPotEvery > 0 && (t.handNumber + 1) % c.bombPotEvery === 0;
+    const bomb = (bombEvery || Boolean(t.seats[chooser]?.bomb)) && Boolean(VARIANTS[variant].bombOk);
     const players = t.eligibleSeats().length;
     const boards = bomb && c.bombPotDoubleBoard ? 2 : undefined;
     if (players > maxPlayersFor(variant, { boards })) variant = DEFAULT_VARIANT;
-    return { ...pos, variant, chooser, bomb: bomb && !VARIANTS[variant].kind };
+    return { ...pos, variant, chooser, bomb: bomb && Boolean(VARIANTS[variant].bombOk) };
   }
 
   maybeStartHand() {
@@ -411,7 +417,11 @@ export class Room {
     this.forceStart = false;
 
     t.startHand({ variant: plan.variant, bomb: plan.bomb });
-    if (plan.chooser !== -1 && t.seats[plan.chooser]) t.seats[plan.chooser].choice = null; // pick played
+    if (plan.chooser !== -1 && t.seats[plan.chooser]) {
+      // Pick played: back to NLH, no bomb pot, until they choose again.
+      if (t.config.dealersChoice) t.seats[plan.chooser].choice = null;
+      t.seats[plan.chooser].bomb = false;
+    }
     if (t.hand.note) this.system(t.hand.note);
     for (const i of t.hand.players.keys()) if (t.seats[i]) t.seats[i].straddleNext = false;
     this.afterTableChange();
@@ -462,7 +472,7 @@ export class Room {
       h.archived = true;
       this.history.push({ number: h.number, log: h.log.slice(), endedAt: h.endedAt });
       if (this.history.length > 200) this.history.shift();
-      if (h.results.bounty) this.system(`${t.seats[h.results.bounty.seat]?.name || 'A player'} won with 7-2 and collects ${h.results.bounty.amount}`);
+      if (h.results.bounty) this.system(`${t.seats[h.results.bounty.seat]?.name || 'A player'} won with 7-2 and collects ${t.money(h.results.bounty.amount)}`);
       // Players who ran out of chips sit out until they add more.
       t.seats.forEach((s) => {
         if (s && s.stack === 0) {
@@ -572,6 +582,7 @@ export class Room {
         straddleNext: s.straddleNext,
         timeBank: s.timeBank ?? 0,
         choice: s.choice,
+        bombChoice: Boolean(s.bomb),
         cards,
         exposed: hp?.exposed ?? null,
       });

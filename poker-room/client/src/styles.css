@@ -500,3 +500,13 @@ legend { color: var(--muted); font-size: 0.88rem; font-weight: 500; padding: 0 6
 .guts-row { display: flex; align-items: center; gap: 5px; }
 .center:has(.grid-board) { top: 46%; gap: 8px; }
 .grid-board { gap: 4px; }
+
+/* Settings form: number fields never push past the card */
+.row2 > *, .row3 > * { min-width: 0; }
+.num-input { display: flex; align-items: center; gap: 6px; min-width: 0; }
+.num-input input { width: 100%; min-width: 0; }
+.settings label { min-width: 0; }
+.bomb-check { margin-top: 6px; }
+.bomb-check.disabled { opacity: .55; }
+.check.bomb-check { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; }
+.check.bomb-check .faint { flex-basis: 100%; padding-left: 26px; }

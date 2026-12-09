@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from 'react';
 import Card from './Card.jsx';
+import { fmt, toInput, fromInput, inputStep } from './money.js';
 
-const fmt = (n) => Number(n || 0).toLocaleString();
 
 export default function ActionBar({ state, mySeat, send, onAddChips }) {
   const [picked, setPicked] = useState([]);
@@ -111,7 +111,7 @@ export default function ActionBar({ state, mySeat, send, onAddChips }) {
               ))}
             </div>
             <input type="range" min={legal.minBet} max={legal.maxBet} value={sideBet} onChange={(e) => setSideBet(clamp(e.target.value))} />
-            <input className="mono amount" type="number" min={legal.minBet} max={legal.maxBet} value={sideBet} onChange={(e) => setSideBet(Number(e.target.value))} onBlur={(e) => setSideBet(clamp(e.target.value))} />
+            <input className="mono amount" type="number" step={inputStep()} min={toInput(legal.minBet)} max={toInput(legal.maxBet)} value={toInput(sideBet)} onChange={(e) => setSideBet(fromInput(e.target.value))} onBlur={(e) => setSideBet(clamp(fromInput(e.target.value)))} />
           </div>
         )}
         {seatControls}
@@ -248,10 +248,11 @@ export default function ActionBar({ state, mySeat, send, onAddChips }) {
           <input
             className="mono amount"
             type="number"
-            min={legal.minRaiseTo}
-            max={legal.maxRaiseTo}
-            value={raiseTo}
-            onChange={(e) => setRaiseTo(Number(e.target.value))}
+            step={inputStep()}
+            min={toInput(legal.minRaiseTo)}
+            max={toInput(legal.maxRaiseTo)}
+            value={toInput(raiseTo)}
+            onChange={(e) => setRaiseTo(fromInput(e.target.value))}
           />
         </div>
       )}

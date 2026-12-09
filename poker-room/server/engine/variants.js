@@ -12,6 +12,7 @@
 //   preflopBoardCards  board cards dealt face up before preflop betting
 export const VARIANTS = {
   nlh: {
+    bombOk: true,
     name: "No-Limit Hold'em",
     short: 'NLH',
     family: 'holdem',
@@ -163,6 +164,7 @@ export const VARIANTS = {
     ],
   },
   plo: {
+    bombOk: true,
     name: 'Pot-Limit Omaha',
     short: 'PLO',
     family: 'omaha',
@@ -190,6 +192,7 @@ export const VARIANTS = {
     ],
   },
   plo5: {
+    bombOk: true,
     name: '5-Card PLO',
     short: 'PLO5',
     family: 'omaha',
@@ -217,6 +220,7 @@ export const VARIANTS = {
     ],
   },
   plo6: {
+    bombOk: true,
     name: '6-Card PLO',
     short: 'PLO6',
     family: 'omaha',
@@ -256,6 +260,7 @@ export const VARIANTS = {
     ],
   },
   doubleboardplo: {
+    bombOk: true,
     name: 'Double Board PLO',
     short: 'PLO 2B',
     family: 'omaha',
@@ -270,6 +275,7 @@ export const VARIANTS = {
     ],
   },
   doubleboardplo5: {
+    bombOk: true,
     name: 'Double Board PLO5',
     short: 'PLO5 2B',
     family: 'omaha',
@@ -284,6 +290,7 @@ export const VARIANTS = {
     ],
   },
   doubleboardplo6: {
+    bombOk: true,
     name: 'Double Board PLO6',
     short: 'PLO6 2B',
     family: 'omaha',

@@ -84,6 +84,7 @@ app.post('/api/rooms', (req, res) => {
       bombPotBB: b.bombPotBB ?? 2,
       bombPotDoubleBoard: b.bombPotDoubleBoard ?? false,
       sevenDeuce: b.sevenDeuce ?? 0,
+      cents: b.cents ?? false,
     };
     const settings = {
       actionSeconds: b.actionSeconds ?? 30,
@@ -159,7 +160,7 @@ io.on('connection', (socket) => {
   on('approveSeat', ({ id }, room) => room.approveSeat(me(), String(id)));
   on('denySeat', ({ id }, room) => room.denySeat(me(), String(id)));
   on('rulesSeen', ({ variants }, room) => room.markRulesSeen(me(), Array.isArray(variants) ? variants.slice(0, 50) : []));
-  on('chooseGame', ({ variant }, room) => room.chooseGame(me(), variant ?? null));
+  on('chooseGame', ({ variant, bomb }, room) => room.chooseGame(me(), variant, bomb));
   on('straddle', ({ value }, room) => room.setStraddle(me(), value));
   on('stand', (_p, room) => room.stand(me()));
   on('sitOut', ({ value }, room) => room.sitOut(me(), value));
