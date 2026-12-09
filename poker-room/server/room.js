@@ -1,3 +1,4 @@
+import { bjTotal as bjTotalRaw } from './engine/sidegames.js';
 import { createHash, randomBytes } from 'node:crypto';
 import { Table } from './engine/table.js';
 import { VARIANTS, DEFAULT_VARIANT, maxPlayersFor } from './engine/variants.js';
@@ -365,7 +366,7 @@ export class Room {
     const players = t.eligibleSeats().length;
     const boards = bomb && c.bombPotDoubleBoard ? 2 : undefined;
     if (players > maxPlayersFor(variant, { boards })) variant = DEFAULT_VARIANT;
-    return { ...pos, variant, chooser, bomb };
+    return { ...pos, variant, chooser, bomb: bomb && !VARIANTS[variant].kind };
   }
 
   maybeStartHand() {
@@ -544,7 +545,11 @@ export class Room {
       if (hp) {
         const shown = h.ended && h.results?.shown[i];
         const revealed = h.revealed && !hp.folded; // all-in and nobody can bet: cards face up
-        if (i === mySeat || shown || revealed) cards = hp.hole;
+        if (h.variant.kind) {
+          // Sheets and Blackjack are played face up; the dealer's hole card waits.
+          const hidden = h.side.kind === 'blackjack' && i === h.side.banker && !h.side.revealed;
+          cards = hp.hole.map((c, j) => (hidden && j === 1 ? null : c));
+        } else if (i === mySeat || shown || revealed) cards = hp.hole;
         else if (hp.folded && h.variant.naked) cards = hp.hole; // Naked Hold'em: folds are face up
         else if (!hp.folded) cards = hp.hole.map((c, j) => (j === hp.exposed ? c : null)); // face down, Pirate shows one
       }
@@ -584,6 +589,7 @@ export class Room {
         board: h.boards[0],
         boards: h.boards,
         burns: h.variant.naked ? h.burns : null,
+        side: h.side ? sideView(h) : null,
         button: h.button,
         sb: h.sb,
         bb: h.bb,
@@ -641,4 +647,21 @@ export class Room {
 
 export function variantList() {
   return Object.entries(VARIANTS).map(([id, v]) => ({ id, ...v, maxPlayers: maxPlayersFor(id) }));
+}
+
+// What everyone may see of a Sheets or Blackjack game.
+const bjTotalOf = (cards) => bjTotalRaw(cards).total;
+
+function sideView(h) {
+  const s = h.side;
+  if (s.kind === 'sheets') {
+    return { kind: 'sheets', pot: s.pot, ante: s.ante, last: s.last, round: Math.min(3, Math.floor((s.turns - 1) / s.order.length) + 1) };
+  }
+  const totals = {};
+  for (const seat of s.order) {
+    const p = h.players.get(seat);
+    if (p.hole.length) totals[seat] = bjTotalOf(p.hole);
+  }
+  if (s.revealed) totals[s.banker] = bjTotalOf(s.dealer);
+  return { kind: 'blackjack', banker: s.banker, phase: s.phase, cap: s.cap, revealed: s.revealed, totals, outcomes: s.outcomes };
 }

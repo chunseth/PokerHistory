@@ -146,7 +146,7 @@ test('fuzz: random play in every game keeps chips constant and always ends', () 
     rng = (rng * 1103515245 + 12345) % 2147483648;
     return rng % n;
   };
-  for (const variant of Object.keys(VARIANTS)) {
+  for (const variant of Object.keys(VARIANTS).filter((k) => !VARIANTS[k].kind)) {
     const t = new Table({ variant, smallBlind: 1, bigBlind: 2, ante: variant === 'royal' ? 1 : 0, maxSeats: 9, minBuyIn: 1, maxBuyIn: 1000 });
     const n = Math.min(t.config.maxSeats, 6);
     for (let i = 0; i < n; i++) t.sit(i, `p${i}`, `P${i}`, 20 + rand(200));

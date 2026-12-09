@@ -269,6 +269,32 @@ export const VARIANTS = {
       'Pot-limit betting.',
     ],
   },
+  sheets: {
+    name: 'Sheets',
+    short: 'Sheets',
+    family: 'other',
+    kind: 'sheets',
+    holeCards: 2,
+    structure: 'nl',
+    rules: [
+      'Everyone antes (the ante, or the big blind if there is no ante) into the pot. Then, one at a time, each player gets two cards face up.',
+      'Look at the spread and bet any amount from the ante up to the whole pot, or pass. Then a third card is turned over. Strictly between your two cards: take your bet out of the pot. Outside them: put your bet in. Matching one (hitting the post): pay double your bet.',
+      'Aces are high. Two cards with no gap (a pair or back-to-back ranks) pass automatically. Play goes around up to three times or until the pot is empty; anything left is split back to the players.',
+    ],
+  },
+  blackjack: {
+    name: 'Blackjack (one round)',
+    short: 'Blackjack',
+    family: 'other',
+    kind: 'blackjack',
+    holeCards: 2,
+    structure: 'nl',
+    rules: [
+      'The player on the button is the dealer and banks the round. Everyone else bets from the big blind up to the max shown (what the dealer can cover), or sits it out.',
+      'You get two cards face up and the dealer shows one. Hit, stand, or double down on your first two cards. Go over 21 and you lose. Aces count 1 or 11, face cards 10.',
+      'The dealer draws to 17 and stands on all 17s. Beat the dealer to win even money; blackjack pays 3 to 2; ties push. One round, then the rotation moves on.',
+    ],
+  },
 };
 
 export const DEFAULT_VARIANT = 'nlh';
@@ -281,6 +307,7 @@ export function deckSizeFor(variantId) {
 // cards and three burns, has to come out of one deck.
 export function maxPlayersFor(variantId, { boards } = {}) {
   const v = VARIANTS[variantId];
+  if (v.kind) return 10; // Sheets and Blackjack reshuffle when the deck runs out
   const b = boards || v.boards || 1;
   return Math.min(10, Math.floor((deckSizeFor(variantId) - b * 8) / v.holeCards));
 }

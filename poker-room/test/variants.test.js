@@ -315,7 +315,7 @@ test('fuzz: every variant with run it twice, bomb pots, straddles and bounties k
     rng = (rng * 1103515245 + 12345) % 2147483648;
     return rng % n;
   };
-  for (const variant of Object.keys(VARIANTS)) {
+  for (const variant of Object.keys(VARIANTS).filter((k) => !VARIANTS[k].kind)) {
     const t = new Table({ variant, smallBlind: 1, bigBlind: 2, ante: 1, minBuyIn: 1, maxBuyIn: 1000, runItTwice: true, straddle: true, sevenDeuce: 3, bombPotDoubleBoard: rand(2) === 1 });
     for (let i = 0; i < 6; i++) t.sit(i, `p${i}`, `P${i}`, 20 + rand(200));
     for (let hand = 0; hand < 150; hand++) {

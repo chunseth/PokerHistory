@@ -122,7 +122,8 @@ export default function TableView({ state, clockOffset, onSit, onKick, onPickGam
       <div className={`felt ${portrait ? 'portrait' : ''}`}>
         <div className="felt-inner" />
         <div className="center">
-          {(hand?.boards || [[]]).map((board, b) => (
+          {hand?.side && <SideCenter side={hand.side} seats={seats} live={live} />}
+          {!hand?.side && (hand?.boards || [[]]).map((board, b) => (
             <div key={b} className={`board ${nBoards > 1 ? 'multi' : ''}`}>
               {[...Array(Math.max(5, board.length)).keys()].map((i) =>
                 board[i] ? (
@@ -231,6 +232,10 @@ export default function TableView({ state, clockOffset, onSit, onKick, onPickGam
                     <span className={`act act-${s.lastAction}`}>{s.lastAction}</span>
                   ) : null}
                 </div>
+                {hand?.side?.kind === 'blackjack' && hand.side.banker === s.index && <div className="chooser-tag">dealer</div>}
+                {hand?.side?.kind === 'blackjack' && hand.side.totals?.[s.index] != null && (
+                  <div className="bj-total mono" title="Hand total">{hand.side.totals[s.index]}</div>
+                )}
                 {chooser === s.index && (
                   <div className="chooser-tag" title="Picks the next game">
                     picks: {variants[state.nextGame.variant]?.short || 'NLH'}
@@ -265,6 +270,44 @@ export default function TableView({ state, clockOffset, onSit, onKick, onPickGam
             </React.Fragment>
           );
         })}
+      </div>
+    </div>
+  );
+}
+
+const OUTCOME = { win: 'in between', lose: 'outside', post: 'hit the post', pass: 'passed', nogap: 'no gap, passed' };
+
+// Middle of the felt for Sheets and Blackjack.
+function SideCenter({ side, seats, live }) {
+  const name = (i) => seats[i]?.name || `Seat ${i + 1}`;
+  if (side.kind === 'sheets') {
+    const l = side.last;
+    return (
+      <div className="side-center">
+        <div className="side-title">Sheets{live ? ` · round ${side.round} of 3` : ''}</div>
+        {l && (
+          <div className="side-last">
+            <span className="muted">{name(l.seat)}</span>
+            <div className="side-cards">
+              <Card card={l.cards[0]} size="md" />
+              <Card card={l.cards[1]} size="md" />
+              {l.third && <span className="side-arrow">→</span>}
+              {l.third && <Card card={l.third} size="md" highlight={l.outcome === 'win'} />}
+            </div>
+            <span className={`side-outcome ${l.outcome}`}>
+              {OUTCOME[l.outcome]}
+              {l.outcome === 'win' ? `, takes ${l.amount}` : l.amount ? `, pays ${l.amount}` : ''}
+            </span>
+          </div>
+        )}
+      </div>
+    );
+  }
+  return (
+    <div className="side-center">
+      <div className="side-title">Blackjack · {name(side.banker)} deals</div>
+      <div className="muted small">
+        {side.phase === 'bet' ? `Bets up to ${side.cap}` : side.revealed ? `Dealer ${side.totals?.[side.banker] > 21 ? 'busts' : `has ${side.totals?.[side.banker]}`}` : 'Dealer stands on 17'}
       </div>
     </div>
   );

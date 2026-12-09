@@ -3,6 +3,7 @@ import { makeDeck, shuffle, suitOf } from './cards.js';
 const isRed = (card) => card && (suitOf(card) === 'h' || suitOf(card) === 'd');
 import { bestHigh, bestLow } from './evaluator.js';
 import { VARIANTS, DEFAULT_VARIANT, maxPlayersFor } from './variants.js';
+import { startSideGame, sideLegal, sideAct, sideAuto, sideLeave, sidePot } from './sidegames.js';
 
 const STREETS = ['preflop', 'flop', 'turn', 'river'];
 const BOARD_SIZE = { preflop: 0, flop: 3, turn: 4, river: 5 };
@@ -228,6 +229,12 @@ export class Table {
     h.board = h.boards[0];
     h.log.push(`Hand #${h.number}: ${v.name}${bomb ? ' (bomb pot)' : ''} ${cfg.smallBlind}/${cfg.bigBlind}${cfg.ante ? ` ante ${cfg.ante}` : ''}`);
     if (note) h.log.push(note);
+    if (v.kind) {
+      // Sheets / Blackjack: not poker, run by sidegames.js.
+      h.bomb = false;
+      startSideGame(this);
+      return true;
+    }
 
     const forced = (seatIdx, amount, label, live) => {
       const hp = players.get(seatIdx);
@@ -343,6 +350,7 @@ export class Table {
   }
 
   potTotal() {
+    if (this.hand.variant.kind) return sidePot(this.hand);
     let t = 0;
     for (const p of this.hand.players.values()) t += p.totalBet;
     return t;
@@ -358,6 +366,7 @@ export class Table {
   legalActions(seatIdx) {
     const h = this.hand;
     if (!h || h.ended) return null;
+    if (h.variant.kind) return sideLegal(this, seatIdx);
     if (h.phase === 'discard') {
       if (!h.pendingDiscard.has(seatIdx)) return null;
       return { seat: seatIdx, discard: h.variant.discard.count, hole: h.players.get(seatIdx).hole };
@@ -425,6 +434,7 @@ export class Table {
   act(seatIdx, action, amount) {
     const h = this.hand;
     if (!h || h.ended) throw new Error('No hand in progress');
+    if (h.variant.kind) return sideAct(this, seatIdx, String(action), amount);
     if (h.phase === 'discard') {
       if (action === 'fold') return this.foldOutOfTurn(seatIdx);
       if (action !== 'discard') throw new Error('Choose cards to discard first');
@@ -537,6 +547,7 @@ export class Table {
   // Fold a player who isn't necessarily the one to act (leaving, sitting out).
   foldOutOfTurn(seatIdx) {
     const h = this.hand;
+    if (h.variant.kind) return sideLeave(this, seatIdx);
     const p = h.players.get(seatIdx);
     if (!p || p.folded) return;
     if (h.phase === 'betting' && h.toAct === seatIdx) {
@@ -557,6 +568,7 @@ export class Table {
 
   // Timeout: check if free, otherwise fold. Discard rounds discard for you.
   autoAct(seatIdx) {
+    if (this.hand?.variant.kind) return sideAuto(this, seatIdx);
     const legal = this.legalActions(seatIdx);
     if (!legal) return;
     if (legal.discard) return this.autoDiscard(seatIdx);
@@ -837,7 +849,11 @@ export class Table {
     h.endedAt = Date.now();
     h.results = { pots: potResults, shown, showdown, bounty, runItTwice: Boolean(h.runItTwice) };
 
-    // Housekeeping between hands.
+    this.housekeeping();
+  }
+
+  // Between hands: chips added mid-hand land, leavers' seats free up.
+  housekeeping() {
     for (let i = 0; i < this.seats.length; i++) {
       const s = this.seats[i];
       if (!s) continue;

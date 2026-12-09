@@ -67,4 +67,5 @@ export const GAME_GROUPS = [
   { label: "Hold'em", ids: ['nlh', 'pirate', 'naked', 'redriver', 'pineapple', 'crazypineapple', 'lazypineapple', 'irish', 'superholdem', 'royal', 'doubleboard'] },
   { label: 'Omaha', ids: ['plo', 'plo5', 'plo6', 'courchevel', 'nlo', 'doubleboardplo'] },
   { label: 'Omaha Hi-Lo', ids: ['plo8', 'plo58'] },
+  { label: 'Other games', ids: ['sheets', 'blackjack'] },
 ];
