@@ -20,9 +20,9 @@ const over = await M.evaluate(() => {
 ok('no input pokes out of the card on a phone', over === 0, over);
 const sameLine = await M.evaluate(() => {
   const find = (t) => [...document.querySelectorAll('.settings label')].find((l) => l.textContent.startsWith(t)).getBoundingClientRect().top;
-  return Math.abs(find('Decision time') - find('Time bank')) < 2;
+  return Math.abs(find('Decision time') - find('Seats')) < 2;
 });
-ok('decision time and time bank share a line', sameLine);
+ok('seats and decision time share a line', sameLine);
 ok('no bomb pot setting on the create form', (await M.locator('text=Bomb pots').count()) === 0);
 // Desktop create a cents table
 const ctx = await browser.newContext({ viewport: { width: 1300, height: 900 } });

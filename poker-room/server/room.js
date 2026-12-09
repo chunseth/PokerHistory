@@ -61,7 +61,12 @@ export class Room {
     if (s.timeBank !== undefined) {
       const v = Math.floor(Number(s.timeBank));
       if (!(v >= 0 && v <= 600)) throw new Error('Time bank must be 0 to 600 seconds');
+      const was = this.settings.timeBank;
       this.settings.timeBank = v;
+      // Switching the bank on fills everyone's; switching it off empties them.
+      if (this.table && (was === 0 || v === 0) && was !== v) {
+        for (const seat of this.table.seats) if (seat) seat.timeBank = v;
+      }
     }
     if (s.seatApproval !== undefined) this.settings.seatApproval = Boolean(s.seatApproval);
     if (s.spectatorChat !== undefined) this.settings.spectatorChat = Boolean(s.spectatorChat);
@@ -236,19 +241,31 @@ export class Room {
     if (!value) this.maybeStartHand();
   }
 
-  addChips(publicId, amount) {
-    const seat = this.table.seatOf(publicId);
-    if (seat === -1) throw new Error('You are not seated');
-    this.table.addChips(seat, Number(amount));
+  // Only the host changes stacks: add, remove, or set to a value, for any seat.
+  adjustChips(publicId, seat, kind, amount) {
+    this.assertHost(publicId);
+    seat = Number(seat);
     const s = this.table.seats[seat];
-    if (s.bustedOut && s.stack > 0) {
+    if (!s) throw new Error('Nobody is in that seat');
+    const { pending } = this.table.adjustChips(seat, kind, amount);
+    const m = this.table.money(Math.floor(Number(amount)));
+    const what = kind === 'add' ? `adds ${m} to` : kind === 'remove' ? `removes ${m} from` : `sets`;
+    this.system(`The host ${what} ${s.name}'s stack${kind === 'set' ? ` to ${m}` : ''}${pending ? ' (after this hand)' : ''}`);
+    if (!pending && s.bustedOut && s.stack > 0) {
       s.sittingOut = false;
       s.bustedOut = false;
     }
-    this.system(`${this.people.get(publicId).name} adds ${this.table.money(Math.floor(amount))} chips`);
     this.maybeStartHand();
     this.touch();
+    return { pending };
   }
+
+  addChips(publicId, amount) {
+    const seat = this.table.seatOf(publicId);
+    if (seat === -1) throw new Error('You are not seated');
+    this.adjustChips(publicId, seat, 'add', amount);
+  }
+
 
   setStraddle(publicId, value) {
     const seat = this.table.seatOf(publicId);
@@ -301,6 +318,7 @@ export class Room {
   // ------------------------------------------------------------ actions
 
   act(publicId, action, amount) {
+    if (this.paused) throw new Error('The game is paused');
     const seat = this.table.seatOf(publicId);
     if (seat === -1) throw new Error('You are not seated');
     this.table.act(seat, String(action), amount);
@@ -332,12 +350,47 @@ export class Room {
     this.touch();
   }
 
-  pause(publicId) {
+  // Pause freezes the table right now (no clocks, no actions); resume picks up.
+  pause(publicId, value = !this.paused) {
     this.assertHost(publicId);
-    this.running = false;
-    clearTimeout(this.timers.nextHand);
-    this.timers.nextHand = null;
-    this.system('The host paused the game. It stops after this hand.');
+    this.paused = Boolean(value);
+    if (this.paused) {
+      for (const k of ['action', 'nextHand', 'optIn']) {
+        clearTimeout(this.timers[k]);
+        this.timers[k] = null;
+      }
+      this.settleTimeBank();
+      this.actionDeadline = null;
+      this.system('The host paused the game');
+    } else {
+      this.system('The host resumed the game');
+      const h = this.table.hand;
+      if (h && !h.ended) this.afterTableChange();
+      else this.maybeStartHand();
+      if (this.optIn && !this.optIn.done) {
+        // Give everyone a fresh 5 seconds to answer.
+        this.optIn.key = null;
+        this.optIn = null;
+        this.maybeStartHand();
+      }
+    }
+    this.touch();
+  }
+
+  // Stop dealing once the current hand is over.
+  stopAfterHand(publicId, value = true) {
+    this.assertHost(publicId);
+    this.stopping = Boolean(value);
+    const h = this.table.hand;
+    if (this.stopping && (!h || h.ended)) {
+      this.running = false;
+      this.stopping = false;
+      clearTimeout(this.timers.nextHand);
+      this.timers.nextHand = null;
+      this.system('The host stopped the game');
+    } else {
+      this.system(this.stopping ? 'The host will stop the game after this hand' : 'The game keeps going');
+    }
     this.touch();
   }
 
@@ -393,7 +446,7 @@ export class Room {
 
   maybeStartHand() {
     const t = this.table;
-    if (!this.running || this.timers.nextHand) return;
+    if (!this.running || this.paused || this.timers.nextHand) return;
     if (t.hand && !t.hand.ended) return;
     if (!t.canStartHand()) {
       // All but one player is sitting out (or gone): clear the felt and wait.
@@ -542,6 +595,11 @@ export class Room {
           s.bustedOut = true;
         }
       });
+      if (this.stopping) {
+        this.stopping = false;
+        this.running = false;
+        this.system('The game is stopped. The host can deal again any time.');
+      }
       // Same pause whether or not another hand can start; then deal or clear.
       const delay = h.results.showdown ? SHOWDOWN_DELAY_MS : NEXT_HAND_DELAY_MS;
       this.timers.nextHand = setTimeout(() => {
@@ -632,6 +690,7 @@ export class Room {
         name: s.name,
         stack: s.stack,
         pendingChips: s.pendingChips,
+        chipOps: s.chipOps || [],
         sittingOut: s.sittingOut,
         connected: this.isConnected(s.playerId),
         isHost: s.playerId === this.hostId,
@@ -673,6 +732,7 @@ export class Room {
         toAct: live ? h.toAct : -1,
         actionDeadline: live ? this.actionDeadline : null,
         usingTimeBank: Boolean(live && this.bankInUse && this.bankInUse.seat === h.toAct),
+        bankSeconds: live && this.bankInUse ? this.bankInUse.bank : 0,
         currentBet: live ? h.currentBet : 0,
         ended: h.ended,
         results: h.ended ? h.results : null,
@@ -693,12 +753,14 @@ export class Room {
       you: { id: publicId, name: me?.name, seat: mySeat, isHost, rulesSeen: [...(me?.rulesSeen || [])] },
       hostId: this.hostId,
       running: this.running,
+      paused: Boolean(this.paused),
+      stopping: Boolean(this.stopping),
       waitingForPlayers: this.running && !live && !this.timers.nextHand && !t.canStartHand(),
       config: t.config,
       settings: this.settings,
       seats,
       hand,
-      legal: mySeat !== -1 ? t.legalActions(mySeat) : null,
+      legal: mySeat !== -1 && !this.paused ? t.legalActions(mySeat) : null,
       nextGame: plan && {
         variant: plan.variant,
         bomb: plan.bomb,

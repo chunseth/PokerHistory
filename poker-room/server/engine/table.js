@@ -103,6 +103,31 @@ export class Table {
     if (seat.sittingOut && this.inHand(seatIdx)) this.foldOutOfTurn(seatIdx);
   }
 
+  // Host chip tools: add, remove or set a stack. Right away between hands;
+  // for a player in a live hand it happens when the hand ends.
+  adjustChips(seatIdx, kind, amount) {
+    const seat = this.seats[seatIdx];
+    if (!seat) throw new Error('Nobody is in that seat');
+    amount = Math.floor(Number(amount));
+    if (!(amount >= 0)) throw new Error('Enter an amount');
+    if (!['add', 'remove', 'set'].includes(kind)) throw new Error('Add, remove or set');
+    const inHand = this.hand && !this.hand.ended && this.hand.players.has(seatIdx);
+    if (inHand) {
+      seat.chipOps = [...(seat.chipOps || []), { kind, amount }];
+      return { pending: true };
+    }
+    this.applyChipOp(seat, { kind, amount });
+    return { pending: false };
+  }
+
+  applyChipOp(seat, { kind, amount }) {
+    const before = seat.stack;
+    if (kind === 'add') seat.stack += amount;
+    else if (kind === 'remove') seat.stack = Math.max(0, seat.stack - amount);
+    else seat.stack = amount;
+    seat.buyIns = (seat.buyIns || 0) + (seat.stack - before);
+  }
+
   // Add chips. Applied right away between hands, otherwise after the hand.
   addChips(seatIdx, amount) {
     const seat = this.seats[seatIdx];
@@ -879,6 +904,10 @@ export class Table {
       if (s.pendingChips) {
         s.stack += s.pendingChips;
         s.pendingChips = 0;
+      }
+      if (s.chipOps?.length) {
+        for (const op of s.chipOps) this.applyChipOp(s, op);
+        s.chipOps = [];
       }
       if (s.leaving) this.seats[i] = null;
     }

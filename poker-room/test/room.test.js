@@ -46,7 +46,8 @@ test('busted player sits out, and adding chips deals them back in', () => {
   mock.timers.tick(8000);
   assert.equal(r.table.hand, null, 'after the usual pause the felt is cleared: only one player can play');
   assert.ok(r.viewFor('a').waitingForPlayers);
-  r.addChips(loser === 0 ? 'a' : 'b', 100);
+  assert.throws(() => r.adjustChips('b', loser, 'add', 100), /host/);
+  r.adjustChips('a', loser, 'add', 100);
   assert.equal(r.table.seats[loser].sittingOut, false);
   assert.equal(r.table.hand.number, h.number + 1, 'next hand starts');
   mock.timers.reset();
@@ -269,5 +270,44 @@ test('sitting out folds right away; after the hand the felt clears if only one p
   assert.ok(h.ended, 'b folded, hand over');
   mock.timers.tick(4000);
   assert.equal(r.table.hand, null);
+  mock.timers.reset();
+});
+
+test('host chip tools: set and remove, queued during a hand', () => {
+  const r = room();
+  r.sit('a', 0, 100);
+  r.sit('b', 1, 100);
+  r.start('a');
+  r.adjustChips('a', 1, 'set', 500);
+  assert.equal(r.table.seats[1].stack <= 100, true, 'queued while in a hand');
+  r.act('a', 'fold');
+  assert.equal(r.table.seats[1].stack, 500);
+  mock.timers.tick(8000);
+  r.act(r.table.hand.toAct === 0 ? 'a' : 'b', 'fold');
+  const before = r.table.seats[0].stack;
+  r.adjustChips('a', 0, 'remove', 10);
+  assert.equal(r.table.seats[0].stack, before - 10);
+  r.adjustChips('a', 0, 'remove', 100000);
+  assert.equal(r.table.seats[0].stack, 0);
+  mock.timers.reset();
+});
+
+test('pause stops actions and stop-after-hand ends the game', () => {
+  const r = room();
+  r.sit('a', 0, 100);
+  r.sit('b', 1, 100);
+  r.start('a');
+  assert.throws(() => r.pause('b', true), /host/);
+  r.pause('a', true);
+  assert.ok(r.viewFor('b').paused);
+  const who = r.table.hand.toAct === 0 ? 'a' : 'b';
+  assert.throws(() => r.act(who, 'fold'), /paused/);
+  mock.timers.tick(60_000);
+  assert.equal(r.table.hand.ended, false, 'no timeouts while paused');
+  r.pause('a', false);
+  r.stopAfterHand('a', true);
+  r.act(who, 'fold');
+  mock.timers.tick(10_000);
+  assert.equal(r.running, false);
   mock.timers.reset();
 });

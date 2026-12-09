@@ -154,11 +154,14 @@ export default function TableSettingsForm({ f, setF, variants, lockCents }) {
         <h4>Table</h4>
         <div className="row2">
           <Num label="Seats" value={f.maxSeats} onChange={set('maxSeats')} min={2} max={9} />
-        </div>
-        <div className="row2">
           <Num label="Decision time" value={f.actionSeconds} onChange={set('actionSeconds')} min={5} max={300} suffix="sec" />
-          <Num label="Time bank" value={f.timeBank} onChange={set('timeBank')} min={0} max={600} suffix="sec" />
         </div>
+        <Toggle
+          label="Time bank"
+          hint="When a player's decision time runs out, a red bar starts and spends their extra time before they're folded"
+          checked={Number(f.timeBank) > 0}
+          onChange={(on) => setF((x) => ({ ...x, timeBank: on ? 60 : 0 }))}
+        />
         <Toggle label="Approve players" hint="You confirm each person who asks for a seat" checked={f.seatApproval} onChange={set('seatApproval')} />
         <Toggle label="Spectator chat" hint="People watching can use the chat" checked={f.spectatorChat} onChange={set('spectatorChat')} />
       </section>

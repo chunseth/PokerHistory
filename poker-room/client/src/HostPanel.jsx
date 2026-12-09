@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import TableSettingsForm, { settingsFromState, settingsPayload } from './TableSettingsForm.jsx';
 
-export default function HostPanel({ state, variants, send, onClose }) {
+export default function HostPanel({ state, variants, send, onClose, onCardBack }) {
   const [f, setF] = useState(() => settingsFromState(state));
   const [roomName, setRoomName] = useState(state.name);
   const [msg, setMsg] = useState('');
@@ -17,16 +17,17 @@ export default function HostPanel({ state, variants, send, onClose }) {
     <div className="modal-back" onClick={onClose}>
       <form className="panel wide" onClick={(e) => e.stopPropagation()} onSubmit={save}>
         <div className="panel-head">
-          <h3>Host settings</h3>
-          {state.running ? (
-            <button type="button" className="ghost" onClick={() => send('pause')}>
-              Pause after this hand
+          <h3>Settings</h3>
+          <span className="panel-head-actions">
+            <button type="button" className="ghost" onClick={onCardBack}>
+              Card back
             </button>
-          ) : (
-            <button type="button" className="primary" onClick={() => send('start')}>
-              Start dealing
-            </button>
-          )}
+            {!state.running && (
+              <button type="button" className="primary" onClick={() => send('start')}>
+                Start dealing
+              </button>
+            )}
+          </span>
         </div>
         <label>
           Table name

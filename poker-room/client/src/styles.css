@@ -540,3 +540,58 @@ legend { color: var(--muted); font-size: 0.88rem; font-weight: 500; padding: 0 6
 .optin-title { font-size: 1rem; }
 .optin-actions { display: flex; align-items: center; gap: 8px; }
 .optin-timer { margin-left: auto; color: var(--rose); font-weight: 700; }
+
+/* Header: settings, then seat and host controls underneath */
+.head-actions { flex-wrap: wrap; justify-content: flex-end; max-width: 560px; }
+.seat-actions { flex-basis: 100%; display: flex; flex-wrap: wrap; gap: 6px; justify-content: flex-end; }
+.seat-actions button { padding: 5px 10px; font-size: 0.8rem; }
+.panel-head-actions { display: flex; gap: 8px; }
+.settings-list { display: flex; flex-direction: column; gap: 8px; margin: 10px 0 14px; }
+.settings-list button { text-align: left; }
+/* Messages that belong on the felt */
+.felt-notice { position: absolute; left: 50%; top: 27%; transform: translate(-50%, -50%); z-index: 4; max-width: 78%; text-align: center; padding: 8px 16px; border-radius: 12px; background: rgba(10, 16, 14, 0.78); border: 1px solid rgba(255, 255, 255, 0.1); font-size: 0.9rem; font-weight: 500; color: var(--text); }
+/* Your own dealer button sits beside your plate, never on your cards */
+.plate .dealer.in-seat { position: absolute; left: -32px; top: 50%; transform: translateY(-50%); z-index: 3; }
+/* Host taps a name to manage chips */
+.plate.clickable { cursor: pointer; }
+.plate.clickable:hover, .plate.clickable:focus-visible { border-color: var(--rose-deep); outline: none; }
+.player-modal .buyin-amount { margin: 6px 0 10px; }
+.chip-ops { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 12px 0; }
+.ghost.danger { color: #f4b7c6; border-color: rgba(244, 183, 198, 0.35); margin-right: auto; }
+/* Second clock: the time bank, in red, after the normal time is gone */
+.timer.bank { margin-top: 3px; }
+.timer.bank .timer-fill { background: #e5484d; }
+/* First-hand tip pointing at the game picker */
+.pick-wrap { position: relative; display: inline-flex; }
+.coach { position: absolute; left: calc(100% + 12px); bottom: -8px; width: 170px; z-index: 6; display: flex; flex-direction: column; gap: 8px; align-items: flex-start; padding: 10px 12px; border-radius: 12px; background: var(--paper); color: var(--spade); font-size: 0.82rem; line-height: 1.35; font-weight: 500; box-shadow: 0 10px 28px rgba(0, 0, 0, 0.5); text-align: left; }
+.coach::before { content: ''; position: absolute; left: -7px; bottom: 12px; width: 14px; height: 14px; background: var(--paper); transform: rotate(45deg); }
+.coach .primary.small { padding: 5px 12px; font-size: 0.8rem; }
+@media (prefers-reduced-motion: no-preference) {
+  .coach { animation: coach-in 0.35s ease-out; }
+  @keyframes coach-in { from { opacity: 0; transform: translateX(6px); } to { opacity: 1; transform: none; } }
+}
+
+/* Phones: one screen, no scrolling, no side panel */
+@media (max-width: 700px) {
+  html:has(.room), body:has(.room) { overflow: hidden; height: 100%; overscroll-behavior: none; }
+  .room { height: 100vh; height: 100dvh; min-height: 0; overflow: hidden; }
+  .room-main { flex: 1; min-height: 0; }
+  .room-main > .side { display: none; }
+  .table-area { flex: 1; min-height: 0; overflow: hidden; }
+  .felt-wrap { flex: 1 1 auto; min-height: 0; padding: 40px 40px 40px; container-type: size; }
+  .felt.portrait { height: min(100cqh, calc(100cqw / 0.62)); width: auto; max-height: none; }
+  .under-table { flex: none; }
+  .head-actions { max-width: none; }
+  .seat-actions { justify-content: stretch; }
+  .seat-actions button { flex: 1; padding: 5px 6px; font-size: 0.75rem; }
+  .felt-notice { font-size: 0.8rem; padding: 6px 10px; top: 30%; }
+  .coach { width: 128px; left: calc(100% + 8px); font-size: 0.75rem; }
+  .plate .dealer.in-seat { left: -26px; width: 20px; height: 20px; font-size: 11px; }
+}
+.narrow-only { display: none; }
+@media (max-width: 700px) {
+  .wide-only { display: none; }
+  .narrow-only { display: inline; }
+  .seat-actions button { white-space: nowrap; padding: 4px 4px; font-size: 0.72rem; }
+  .head-actions .ghost { padding: 5px 8px; }
+}

@@ -89,7 +89,7 @@ test('three players play 40 hands of PLO over sockets without seeing each other\
     // Top up anyone who busted.
     for (const p of players) {
       const seat = p.state?.seats.find((x) => x.playerId === p.state.you.id);
-      if (seat && seat.stack === 0 && !seat.inHand) await p.emit('addChips', { amount: 100 });
+      if (seat && seat.stack === 0 && !seat.inHand) await players[0].emit('adjustChips', { seat: seat.index, kind: 'add', amount: 100 });
     }
   }
   assert.ok(hands >= 40, `only ${hands} hands played`);
