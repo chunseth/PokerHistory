@@ -171,6 +171,10 @@ test('fuzz: random play in every game keeps chips constant and always ends', () 
         const s = t.hand.toAct;
         const l = t.legalActions(s);
         assert.ok(l, `${variant}: no legal actions for seat ${s}`);
+        if (l.mustExpose) {
+          t.act(s, 'expose', l.hole[rand(2)]);
+          continue;
+        }
         const r = rand(10);
         if (r < 2 && !l.canCheck) t.act(s, 'fold');
         else if (r < 6 || !l.canRaise) t.act(s, l.canCheck ? 'check' : 'call');
@@ -182,7 +186,7 @@ test('fuzz: random play in every game keeps chips constant and always ends', () 
       }
       assert.equal(t.chipCount(), expected, `${variant}: chips not conserved`);
       for (const s of t.seats) if (s) assert.ok(s.stack >= 0);
-      if (t.hand.board.length !== 5) assert.equal(t.hand.results.showdown, false);
+      if (t.hand.board.length < 5) assert.equal(t.hand.results.showdown, false);
     }
     assert.ok(t.chipCount() >= total);
   }

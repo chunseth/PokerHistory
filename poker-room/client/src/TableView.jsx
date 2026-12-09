@@ -124,21 +124,29 @@ export default function TableView({ state, clockOffset, onSit, onKick, onPickGam
         <div className="center">
           {(hand?.boards || [[]]).map((board, b) => (
             <div key={b} className={`board ${nBoards > 1 ? 'multi' : ''}`}>
-              {[0, 1, 2, 3, 4].map((i) =>
+              {[...Array(Math.max(5, board.length)).keys()].map((i) =>
                 board[i] ? (
                   <Card
                     key={i}
                     card={board[i]}
-                    size={nBoards > 1 ? 'md' : 'lg'}
+                    size={nBoards > 1 || board.length > 5 ? 'md' : 'lg'}
                     highlight={winningCards[b].has(board[i])}
                     dim={anyWin && !winningCards[b].has(board[i])}
                   />
                 ) : (
-                  <div key={i} className={`card slot ${nBoards > 1 ? 'md' : 'lg'}`} />
+                  <div key={i} className={`card slot ${nBoards > 1 || board.length > 5 ? 'md' : 'lg'}`} />
                 ),
               )}
             </div>
           ))}
+          {hand?.burns?.length > 0 && (
+            <div className="burns" title="Burn cards (Naked Hold'em shows them)">
+              <span className="faint small">Burned</span>
+              {hand.burns.map((c, i) => (
+                <Card key={i} card={c} size="sm" />
+              ))}
+            </div>
+          )}
           {live && hand.phase === 'discard' && <div className="pot">Discarding…</div>}
           {live && (
             <div className="pot mono">
@@ -192,7 +200,9 @@ export default function TableView({ state, clockOffset, onSit, onKick, onPickGam
               >
                 <div className={`hole n${s.cards?.length || 0}`}>
                   {s.cards?.map((c, i) => (
-                    <Card key={i} card={c} size={s.cards.length > 4 ? 'sm' : s.index === you.seat && s.cards.length <= 2 ? 'lg' : 'md'} highlight={winningHole.has(c)} />
+                    <span key={i} className={i === s.exposed && live ? 'exposed' : undefined} title={i === s.exposed && live ? 'Shown to the table' : undefined}>
+                      <Card card={c} size={s.cards.length > 4 ? 'sm' : s.index === you.seat && s.cards.length <= 2 ? 'lg' : 'md'} highlight={winningHole.has(c)} />
+                    </span>
                   ))}
                 </div>
                 <div className="plate">

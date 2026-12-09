@@ -23,7 +23,7 @@ export default function ActionBar({ state, mySeat, send, onAddChips }) {
 
   // Keyboard: F fold, C check/call, R raise.
   useEffect(() => {
-    if (!legal || legal.discard) return undefined;
+    if (!legal || legal.discard || legal.mustExpose) return undefined;
     const onKey = (e) => {
       if (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA') return;
       const k = e.key.toLowerCase();
@@ -69,6 +69,26 @@ export default function ActionBar({ state, mySeat, send, onAddChips }) {
     return (
       <div className="action-bar idle">
         <div className="muted">{msg}</div>
+        {seatControls}
+      </div>
+    );
+  }
+
+  // Pirate Poker: turn one card face up before your first preflop action.
+  if (legal.mustExpose) {
+    return (
+      <div className="action-bar discard-bar">
+        <div className="your-turn">Show one card to the table</div>
+        <div className="discard-cards">
+          {legal.hole.map((c) => (
+            <button key={c} className="discard-card" disabled={busy} onClick={() => act('expose', c)} title="Turn this card face up">
+              <Card card={c} size="lg" />
+            </button>
+          ))}
+        </div>
+        <button className="act-btn fold" disabled={busy} onClick={() => act('fold')}>
+          Fold
+        </button>
         {seatControls}
       </div>
     );

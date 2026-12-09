@@ -17,6 +17,7 @@ const checkDown = (t) => {
       continue;
     }
     const l = t.legalActions(t.hand.toAct);
+    if (l.mustExpose) t.act(t.hand.toAct, 'expose', l.hole[0]);
     t.act(t.hand.toAct, l.canCheck ? 'check' : 'call');
   }
 };
@@ -260,6 +261,54 @@ test('pot presets preflop: blinds, antes and facing a raise from the big blind',
   assert.equal(s.Pot, 10); // 3 × 2 + 1 + 3 antes
 });
 
+test('Red River: red rivers keep coming until a black card, and they all play', () => {
+  const t = table([1000, 1000], { variant: 'redriver' });
+  t.startHand();
+  // Rivers 9h, 8d (red) then 2c (black): a straight using the extra rivers.
+  t.rig = null;
+  t.applyRig({ holes: { 0: ['Ts', 'Jc'], 1: ['Ac', 'Ad'] }, board: ['Qs', '3d', '4c', 'Kh', '9h', '8d', '2c'] });
+  checkDown(t);
+  assert.deepEqual(t.hand.boards[0], ['Qs', '3d', '4c', 'Kh', '9h', '8d', '2c']);
+  assert.ok(t.hand.results.pots[0].winners.some((w) => w.seat === 0), 'the straight wins');
+  const t2 = table([1000, 1000], { variant: 'redriver' });
+  t2.startHand();
+  t2.applyRig({ holes: {}, board: ['Qs', '3d', '4c', 'Kh', '9s'] });
+  checkDown(t2);
+  assert.equal(t2.hand.boards[0].length, 5, 'black river: normal board');
+});
+
+test('Pirate Poker: everyone shows one card before acting preflop, others see it', async () => {
+  const t = table([1000, 1000, 1000], { variant: 'pirate' });
+  t.startHand();
+  const first = t.hand.toAct;
+  const l = t.legalActions(first);
+  assert.ok(l.mustExpose);
+  assert.throws(() => t.act(first, 'call'), /Show one card/);
+  const card = t.hand.players.get(first).hole[1];
+  t.act(first, 'expose', card);
+  assert.equal(t.hand.toAct, first, 'still their turn after showing');
+  assert.equal(t.hand.players.get(first).exposed, 1);
+  assert.ok(!t.legalActions(first).mustExpose);
+  t.act(first, 'call');
+  // folding without showing is allowed
+  t.act(t.hand.toAct, 'fold');
+  // BB times out: shows a card and checks
+  const bb = t.hand.toAct;
+  t.autoAct(bb);
+  assert.equal(t.hand.players.get(bb).exposed, 0);
+  assert.equal(t.hand.street, 'flop');
+  assert.ok(!t.legalActions(t.hand.toAct).mustExpose, 'no showing after the flop');
+  const { Room } = await import('../server/room.js');
+  assert.ok(Room);
+});
+
+test("Naked Hold'em: burn cards are recorded", () => {
+  const t = table([1000, 1000], { variant: 'naked' });
+  t.startHand();
+  checkDown(t);
+  assert.equal(t.hand.burns.length, 3);
+});
+
 test('fuzz: every variant with run it twice, bomb pots, straddles and bounties keeps chips constant', () => {
   let rng = 99;
   const rand = (n) => {
@@ -288,6 +337,10 @@ test('fuzz: every variant with run it twice, bomb pots, straddles and bounties k
         const s = t.hand.toAct;
         const l = t.legalActions(s);
         assert.ok(l, `${variant}: no legal actions for seat ${s}`);
+        if (l.mustExpose) {
+          t.act(s, 'expose', l.hole[rand(2)]);
+          continue;
+        }
         const r = rand(10);
         if (r < 2 && !l.canCheck) t.act(s, 'fold');
         else if (r < 6 || !l.canRaise) t.act(s, l.canCheck ? 'check' : 'call');

@@ -472,3 +472,13 @@ legend { color: var(--muted); font-size: 0.88rem; font-weight: 500; padding: 0 6
   .head-actions .ghost { flex: 1; }
   .felt-wrap { padding-bottom: 64px; }
 }
+
+/* Pirate Poker: the card a player has shown */
+.hole .exposed { position: relative; }
+.hole .exposed::after { content: ''; position: absolute; inset: -2px; border-radius: 8px; box-shadow: 0 0 0 2px var(--rose); pointer-events: none; }
+/* Naked Hold'em: burn cards face up; folded hands stay readable */
+.burns { display: flex; align-items: center; gap: 6px; justify-content: center; opacity: .85; }
+.seat.folded .hole { opacity: 0.55; }
+/* Red River: extra river cards */
+.burns > span { margin-right: 6px; white-space: nowrap; flex: none; }
+.burns .card { flex: none; }

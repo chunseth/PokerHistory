@@ -1,4 +1,6 @@
-import { makeDeck, shuffle } from './cards.js';
+import { makeDeck, shuffle, suitOf } from './cards.js';
+
+const isRed = (card) => card && (suitOf(card) === 'h' || suitOf(card) === 'd');
 import { bestHigh, bestLow } from './evaluator.js';
 import { VARIANTS, DEFAULT_VARIANT, maxPlayersFor } from './variants.js';
 
@@ -206,6 +208,7 @@ export class Table {
       boards: Array.from({ length: nBoards }, () => []),
       street: 'preflop',
       phase: 'betting', // betting | discard
+      burns: [],
       pendingDiscard: new Set(),
       discardDone: false,
       button: this.button,
@@ -267,7 +270,7 @@ export class Table {
     }
     // Courchevel: part of the flop shows before anyone bets.
     if (v.preflopBoardCards) {
-      h.deck.pop(); // burn
+      h.burns.push(h.deck.pop()); // burn
       for (let c = 0; c < v.preflopBoardCards; c++) h.boards[0].push(h.deck.pop());
     }
 
@@ -334,6 +337,11 @@ export class Table {
     return -1;
   }
 
+  mustExpose(p) {
+    const h = this.hand;
+    return Boolean(h.variant.expose && h.street === 'preflop' && !h.bomb && !p.folded && p.exposed == null);
+  }
+
   potTotal() {
     let t = 0;
     for (const p of this.hand.players.values()) t += p.totalBet;
@@ -373,6 +381,11 @@ export class Table {
       pot: this.potTotal(),
       sizes: [],
     };
+    // Pirate Poker: show one card on your first preflop action.
+    if (this.mustExpose(p)) {
+      out.mustExpose = true;
+      out.hole = p.hole;
+    }
 
     const othersCanRespond = this.activePlayers().some((o) => o.seat !== seatIdx);
     if (stack > toCall && !p.actedSinceFullRaise && othersCanRespond) {
@@ -421,6 +434,16 @@ export class Table {
     if (!legal) throw new Error('It is not your turn');
     const p = h.players.get(seatIdx);
     const seat = this.seats[seatIdx];
+    if (action === 'expose') {
+      if (!legal.mustExpose) throw new Error('Nothing to show');
+      const card = Array.isArray(amount) ? amount[0] : amount;
+      const idx = p.hole.indexOf(card);
+      if (idx === -1) throw new Error('Pick one of your cards');
+      p.exposed = idx;
+      h.log.push(`${p.name} shows ${card}`);
+      return; // still their turn
+    }
+    if (legal.mustExpose && action !== 'fold') throw new Error('Show one card first');
     if (action === 'bet') action = 'raise';
     if (action === 'allin') {
       if (legal.canRaise && legal.maxRaiseTo === p.streetBet + seat.stack) {
@@ -537,6 +560,7 @@ export class Table {
     const legal = this.legalActions(seatIdx);
     if (!legal) return;
     if (legal.discard) return this.autoDiscard(seatIdx);
+    if (legal.mustExpose && legal.canCheck) this.act(seatIdx, 'expose', legal.hole[0]);
     this.act(seatIdx, legal.canCheck ? 'check' : 'fold');
   }
 
@@ -559,9 +583,15 @@ export class Table {
     for (const board of h.boards) {
       const need = BOARD_SIZE[street] - board.length;
       if (need <= 0) continue;
-      h.deck.pop(); // burn
+      h.burns.push(h.deck.pop()); // burn
       const b = h.boards.indexOf(board);
       for (let c = 0; c < need; c++) board.push(h.rigBoards?.[b]?.[board.length] || h.deck.pop());
+      // Red River: a red river card brings another river, until one is black.
+      if (street === 'river' && h.variant.redRiver) {
+        while (isRed(board[board.length - 1]) && h.deck.length > 0) {
+          board.push(h.rigBoards?.[b]?.[board.length] || h.deck.pop());
+        }
+      }
     }
     h.log.push(`*** ${street.toUpperCase()} *** ${h.boards.map((b) => `[${b.join(' ')}]`).join(' ')}`);
   }

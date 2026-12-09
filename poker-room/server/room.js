@@ -545,7 +545,8 @@ export class Room {
         const shown = h.ended && h.results?.shown[i];
         const revealed = h.revealed && !hp.folded; // all-in and nobody can bet: cards face up
         if (i === mySeat || shown || revealed) cards = hp.hole;
-        else if (!hp.folded) cards = hp.hole.map(() => null); // face down
+        else if (hp.folded && h.variant.naked) cards = hp.hole; // Naked Hold'em: folds are face up
+        else if (!hp.folded) cards = hp.hole.map((c, j) => (j === hp.exposed ? c : null)); // face down, Pirate shows one
       }
       seats.push({
         index: i,
@@ -566,6 +567,7 @@ export class Room {
         timeBank: s.timeBank ?? 0,
         choice: s.choice,
         cards,
+        exposed: hp?.exposed ?? null,
       });
     }
 
@@ -581,6 +583,7 @@ export class Room {
         phase: h.phase,
         board: h.boards[0],
         boards: h.boards,
+        burns: h.variant.naked ? h.burns : null,
         button: h.button,
         sb: h.sb,
         bb: h.bb,
