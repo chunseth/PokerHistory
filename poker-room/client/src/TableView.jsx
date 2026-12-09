@@ -159,7 +159,7 @@ export default function TableView({ state, clockOffset, onSit, onKick }) {
               >
                 <div className={`hole n${s.cards?.length || 0}`}>
                   {s.cards?.map((c, i) => (
-                    <Card key={i} card={c} size={s.cards.length > 4 ? 'sm' : 'md'} highlight={winningCards.has(c)} />
+                    <Card key={i} card={c} size={s.cards.length > 4 ? 'sm' : s.index === you.seat && s.cards.length <= 2 ? 'lg' : 'md'} highlight={winningCards.has(c)} />
                   ))}
                 </div>
                 <div className="plate">
