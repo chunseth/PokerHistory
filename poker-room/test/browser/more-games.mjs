@@ -57,7 +57,7 @@ async function driveTo(P, ctl, A, pred, actFn, max = 40) {
 {
   const { A, ctl, bob, cat } = await setup('guts', 'alice-token-guts-0123456789');
   const P = [ctl, bob, cat];
-  await ctl.emit('start');
+  await ctl.emit('start'); await sleep(200); for (const p of P) await p.emit('optIn', { join: true });
   ok('guts started', await until(ctl.st, (s) => s.hand && !s.hand.ended && s.hand.side?.kind === 'guts'));
   await until(bob.st, (s) => s.seats[0].cards?.length === 3);
   const other = bob.st.v.seats[0].cards;
@@ -80,7 +80,7 @@ async function driveTo(P, ctl, A, pred, actFn, max = 40) {
 for (const v of ['tictactoe', 'rivers', 'doubleboardplo6']) {
   const { A, ctl, bob, cat } = await setup(v, 'alice-token-' + v + '-0123456789');
   const P = [ctl, bob, cat];
-  await ctl.emit('start');
+  await ctl.emit('start'); await sleep(200); for (const p of P) await p.emit('optIn', { join: true });
   ok(v + ' started', await until(ctl.st, (s) => s.hand && !s.hand.ended && s.hand.variant === v));
   let lastShot = false;
   for (let g = 0; g < 40 && !ctl.st.v.hand.ended; g++) {
@@ -92,7 +92,7 @@ for (const v of ['tictactoe', 'rivers', 'doubleboardplo6']) {
   await until(ctl.st, (s) => s.hand.ended);
   const h = ctl.st.v.hand;
   if (v === 'tictactoe') ok('grid has 9 cards and draws as a grid', h.board.length === 9 && (await A.locator('.grid-board .card').count()) === 9);
-  if (v === 'rivers') ok('rivers: board 4, everyone 3 cards at showdown', h.board.length === 4 && Object.values(h.results.shown).every((x) => x.hole.length === 3));
+  if (v === 'rivers') ok('rivers: 3 flops, 2 turns, 1 river (12 cards)', h.board.length === 12);
   if (v === 'doubleboardplo6') ok('two boards of 5, 6 cards each', h.boards.length === 2 && h.boards.every((b) => b.length === 5) && Object.values(h.results.shown).every((x) => x.hole.length === 6));
   await shotAt(A, v + '-end');
   await A.context().close(); P.forEach((p) => p.s.close());

@@ -163,7 +163,11 @@ export class Table {
    */
   startHand(opts = {}) {
     if (!this.canStartHand()) return false;
-    const eligible = this.eligibleSeats();
+    // opts.only: the players who opted in (bomb pots, Sheets, Guts). The
+    // button still moves as if everyone were dealt in.
+    const allEligible = this.eligibleSeats();
+    const eligible = opts.only ? allEligible.filter((i) => opts.only.has(i)) : allEligible;
+    if (eligible.length < 2) return false;
     const cfg = { ...this.config };
     const bomb = Boolean(opts.bomb);
     const boardsWanted = bomb && cfg.bombPotDoubleBoard ? 2 : null;
@@ -177,7 +181,7 @@ export class Table {
     const v = VARIANTS[variantId];
     const nBoards = boardsWanted || v.boards || 1;
 
-    const pos = this.previewPositions(eligible);
+    const pos = this.previewPositions(allEligible);
     this.button = pos.button;
     const { sb, bb } = pos;
 

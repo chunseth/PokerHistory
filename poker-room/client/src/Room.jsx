@@ -4,6 +4,7 @@ import { addRulesSeen, connect, emit, fetchVariants, playerToken, rulesSeen, sav
 import RulesModal from './RulesModal.jsx';
 import SeatRequest from './SeatRequest.jsx';
 import GamePicker from './GamePicker.jsx';
+import OptIn from './OptIn.jsx';
 import { fmt, setCents } from './money.js';
 import TableView from './TableView.jsx';
 import ActionBar from './ActionBar.jsx';
@@ -188,6 +189,14 @@ export default function Room() {
                   </span>
                 </div>
               ))}
+            {state.optIn && state.you.seat !== -1 && (
+              <OptIn
+                optIn={state.optIn}
+                variant={vById[state.optIn.variant]}
+                clockOffset={clockOffset}
+                onAnswer={(join) => send('optIn', { join })}
+              />
+            )}
             {state.myRequest && (
               <div className="banner subtle">
                 Waiting for the host to approve you for seat {state.myRequest.seat + 1}.

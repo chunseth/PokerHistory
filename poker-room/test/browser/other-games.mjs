@@ -56,7 +56,7 @@ async function driveTo(P, ctl, A, pred, actFn, max = 40) {
 {
   const { A, ctl, bob, cat } = await setup('sheets', 'alice-token-sheets-01234567');
   const P = [ctl, bob, cat];
-  await ctl.emit('start');
+  await ctl.emit('start'); await sleep(200); for (const p of P) await p.emit('optIn', { join: true });
   ok('sheets started', await until(ctl.st, (s) => s.hand && !s.hand.ended && s.hand.side?.kind === 'sheets'));
   ok('pot holds the antes (3 × 2)', ctl.st.v.hand.side.pot === 6, ctl.st.v.hand.side.pot);
   // Let others bet min until it's Alice's turn
@@ -79,7 +79,7 @@ async function driveTo(P, ctl, A, pred, actFn, max = 40) {
 {
   const { A, ctl, bob, cat } = await setup('blackjack', 'alice-token-blackjack-0123456');
   const P = [ctl, bob, cat];
-  await ctl.emit('start');
+  await ctl.emit('start'); await sleep(200); for (const p of P) await p.emit('optIn', { join: true });
   ok('blackjack started', await until(ctl.st, (s) => s.hand && !s.hand.ended && s.hand.side?.kind === 'blackjack'));
   const banker = ctl.st.v.hand.side.banker;
   console.log('banker seat', banker);

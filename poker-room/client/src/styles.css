@@ -535,3 +535,8 @@ legend { color: var(--muted); font-size: 0.88rem; font-weight: 500; padding: 0 6
 .brand-mark .card.sm { --w: 22px; top: 4px; }
 .brand-mark .mark-2 { left: 11px; }
 .home-nav .brand { gap: 8px; }
+/* Opt in to a bomb pot / Sheets / Guts */
+.optin { display: flex; flex-direction: column; gap: 6px; padding: 12px 14px; border: 1px solid var(--rose-deep); border-radius: 12px; background: var(--graphite); }
+.optin-title { font-size: 1rem; }
+.optin-actions { display: flex; align-items: center; gap: 8px; }
+.optin-timer { margin-left: auto; color: var(--rose); font-weight: 700; }
