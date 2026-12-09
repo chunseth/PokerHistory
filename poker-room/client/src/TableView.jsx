@@ -62,7 +62,7 @@ function useNow(active) {
   return now;
 }
 
-export default function TableView({ state, clockOffset, onSit, onKick, onPickGame, variants = {} }) {
+export default function TableView({ state, clockOffset, onSit, onPlayer, onPickGame, coach, onCoachDone, notice, variants = {} }) {
   const { seats, hand, you } = state;
   const n = seats.length;
   const anchor = you.seat === -1 ? 0 : you.seat; // you sit at the bottom
@@ -121,6 +121,7 @@ export default function TableView({ state, clockOffset, onSit, onKick, onPickGam
     <div className="felt-wrap">
       <div className={`felt ${portrait ? 'portrait' : ''}`}>
         <div className="felt-inner" />
+        {notice && <div className="felt-notice">{notice}</div>}
         <div className="center">
           {hand?.side && <SideCenter side={hand.side} seats={seats} live={live} />}
           {!hand?.side && variants[hand?.variant]?.grid && (
@@ -209,7 +210,8 @@ export default function TableView({ state, clockOffset, onSit, onKick, onPickGam
           const isTurn = live && hand.toAct === s.index;
           const discarding = s.discarding;
           const timeLeft = (isTurn || discarding) && hand.actionDeadline ? Math.max(0, hand.actionDeadline - now) : 0;
-          const totalTime = (isTurn && hand.usingTimeBank ? s.timeBank : state.settings.actionSeconds) * 1000;
+          const banking = isTurn && hand.usingTimeBank;
+          const totalTime = (banking ? hand.bankSeconds || 1 : state.settings.actionSeconds) * 1000;
           const shown = hand?.ended && hand.results?.shown[s.index];
           const w = won[s.index];
           if (s.empty) {
@@ -238,7 +240,15 @@ export default function TableView({ state, clockOffset, onSit, onKick, onPickGam
                     </span>
                   ))}
                 </div>
-                <div className="plate">
+                <div
+                  className={`plate ${onPlayer ? 'clickable' : ''}`}
+                  onClick={onPlayer ? () => onPlayer(s.index) : undefined}
+                  role={onPlayer ? 'button' : undefined}
+                  tabIndex={onPlayer ? 0 : undefined}
+                  onKeyDown={onPlayer ? (e) => (e.key === 'Enter' || e.key === ' ') && onPlayer(s.index) : undefined}
+                  title={onPlayer ? `Chips and seat for ${s.name}` : undefined}
+                >
+                  {hand && hand.button === s.index && s.index === you.seat && <div className="dealer in-seat">D</div>}
                   <div className="pname">
                     {!s.connected && <span className="dot off" title="Disconnected" />}
                     {s.name}
@@ -246,7 +256,12 @@ export default function TableView({ state, clockOffset, onSit, onKick, onPickGam
                   </div>
                   <div className="pstack mono">{s.allIn && live ? 'ALL IN' : fmt(s.stack)}</div>
                   {(isTurn || discarding) && (
-                    <div className={`timer ${isTurn && hand.usingTimeBank ? 'bank' : ''}`}>
+                    <div className="timer">
+                      <div className="timer-fill" style={{ width: banking ? 0 : `${Math.min(100, (timeLeft / totalTime) * 100)}%` }} />
+                    </div>
+                  )}
+                  {banking && (
+                    <div className="timer bank" title="Time bank">
                       <div className="timer-fill" style={{ width: `${Math.min(100, (timeLeft / totalTime) * 100)}%` }} />
                     </div>
                   )}
@@ -275,18 +290,27 @@ export default function TableView({ state, clockOffset, onSit, onKick, onPickGam
                   </div>
                 )}
                 {s.index === you.seat && onPickGame && (state.config.dealersChoice || variants[state.config.variant]?.bombOk) && (
-                  <button className="pick-game" onClick={onPickGame} title="Pick your game for when you're on the button" aria-label="Pick your game">
+                  <span className="pick-wrap">
+                  <button className="pick-game" onClick={() => { onCoachDone?.(); onPickGame(); }} title="Pick your game for when you're on the button" aria-label="Pick your game">
                     {state.config.dealersChoice ? variants[s.choice || 'nlh']?.short || 'NLH' : 'Button'}
                     {s.bombChoice ? ' · bomb' : ''} ▾
                   </button>
-                )}
-                {onKick && s.index !== you.seat && (
-                  <button className="kick" title={`Remove ${s.name}`} onClick={() => confirm(`Remove ${s.name} from the table?`) && onKick(s.index)}>
-                    ×
-                  </button>
+                    {coach && (
+                  <div className="coach" role="dialog" aria-label="Tip">
+                    <div>
+                      {state.config.dealersChoice
+                        ? 'Tap here to pick the game you deal when the button reaches you.'
+                        : 'Tap here to call a bomb pot when the button reaches you.'}
+                    </div>
+                    <button className="primary small" onClick={onCoachDone}>
+                      Got it
+                    </button>
+                  </div>
+                    )}
+                  </span>
                 )}
               </div>
-              {hand && hand.button === s.index && (
+              {hand && hand.button === s.index && s.index !== you.seat && (
                 <div className="dealer" style={pos(s.index, 0.74, 0.5 / n / 2.5)}>
                   D
                 </div>

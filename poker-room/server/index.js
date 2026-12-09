@@ -169,7 +169,9 @@ io.on('connection', (socket) => {
   on('chat', ({ text }, room) => room.sendChat(me(), text));
   on('optIn', ({ join }, room) => room.answerOptIn(me(), Boolean(join)));
   on('start', (_p, room) => room.start(me()));
-  on('pause', (_p, room) => room.pause(me()));
+  on('pause', ({ value } = {}, room) => room.pause(me(), value));
+  on('stop', ({ value } = {}, room) => room.stopAfterHand(me(), value ?? true));
+  on('adjustChips', ({ seat, kind, amount }, room) => room.adjustChips(me(), seat, kind, amount));
   on('settings', (patch, room) => room.updateSettings(me(), patch));
   on('kick', ({ seat }, room) => room.kick(me(), seat));
   on('transferHost', ({ to }, room) => room.transferHost(me(), to));

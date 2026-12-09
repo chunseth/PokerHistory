@@ -3,7 +3,7 @@ import Card from './Card.jsx';
 import { fmt, toInput, fromInput, inputStep } from './money.js';
 
 
-export default function ActionBar({ state, mySeat, send, onAddChips }) {
+export default function ActionBar({ state, mySeat, send }) {
   const [picked, setPicked] = useState([]);
   const legal = state.legal;
   const hand = state.hand;
@@ -39,37 +39,27 @@ export default function ActionBar({ state, mySeat, send, onAddChips }) {
     return () => window.removeEventListener('keydown', onKey);
   }); // eslint-disable-line react-hooks/exhaustive-deps
 
-  const seatControls = (
+  // Sit out, leave seat and chips live in the header; only straddle stays here.
+  const seatControls = state.config.straddle ? (
     <div className="seat-controls">
-      <label className="check">
-        <input type="checkbox" checked={mySeat.sittingOut} onChange={(e) => send('sitOut', { value: e.target.checked })} />
-        Sit out
+      <label className="check" title="Post 2× the big blind when you're left of the big blind">
+        <input type="checkbox" checked={mySeat.straddleNext} onChange={(e) => send('straddle', { value: e.target.checked })} />
+        Straddle
       </label>
-      {state.config.straddle && (
-        <label className="check" title="Post 2× the big blind when you're left of the big blind">
-          <input type="checkbox" checked={mySeat.straddleNext} onChange={(e) => send('straddle', { value: e.target.checked })} />
-          Straddle
-        </label>
-      )}
-      {state.settings.timeBank > 0 && <span className="faint small mono" title="Time bank">⏱ {mySeat.timeBank}s</span>}
-      <button className="ghost small" onClick={onAddChips} disabled={mySeat.stack + (mySeat.pendingChips || 0) >= state.config.maxBuyIn}>
-        Add chips
-      </button>
-      <button className="ghost small" onClick={() => send('stand')}>
-        Leave seat
-      </button>
     </div>
-  );
+  ) : null;
 
   if (!legal) {
     let msg = '';
     const liveInHand = hand && !hand.ended && mySeat.inHand && !mySeat.folded;
-    if (mySeat.stack === 0 && !liveInHand) msg = "You're out of chips. Add more to keep playing.";
-    else if (mySeat.sittingOut) msg = "You're sitting out. Untick Sit out to be dealt in.";
+    if (mySeat.stack === 0 && !liveInHand) msg = state.you.isHost ? "You're out of chips. Tap your name to add more." : "You're out of chips. Ask the host for more.";
+    else if (mySeat.sittingOut) msg = "You're sitting out. Tap I'm back to be dealt in.";
+    else if (state.paused) msg = 'The host paused the game.';
     else if (hand && !hand.ended && !mySeat.inHand) msg = "You'll be dealt in next hand.";
     else if (hand && !hand.ended && mySeat.folded) msg = 'Folded.';
     else if (liveInHand && mySeat.allIn) msg = "You're all in.";
     else if (hand && !hand.ended) msg = `Waiting for ${state.seats[hand.toAct]?.name || 'the board'}…`;
+    if (!msg && !seatControls) return null;
     return (
       <div className="action-bar idle">
         <div className="muted">{msg}</div>

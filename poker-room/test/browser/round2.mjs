@@ -32,7 +32,6 @@ await A.click('.switch-row:has-text("Straddle") .switch');
 await A.click('.switch-row:has-text("7-2 bounty") .switch');
 await A.fill('label:has-text("Bounty per player") input', '5');
 await A.fill('label:has-text("Decision time") input', '20');
-await A.fill('label:has-text("Time bank") input', '10');
 const seatsVal = await A.locator('label:has-text("Seats") input').inputValue();
 ok('seats default to 9', seatsVal === '9', seatsVal);
 await A.screenshot({ path: `${OUT}/v2-create-full.png`, fullPage: true });
@@ -53,7 +52,7 @@ const until = async (fn, ms = 8000, label = '') => {
 };
 await until((s) => s.config, 5000, 'director state');
 ok('table created with ante 1, straddle, 7-2 bounty 5, 9 seats, dealer\'s choice',
-  S.config.ante === 1 && S.config.straddle && S.config.sevenDeuce === 5 && S.config.maxSeats === 9 && S.config.dealersChoice && S.settings.timeBank === 10);
+  S.config.ante === 1 && S.config.straddle && S.config.sevenDeuce === 5 && S.config.maxSeats === 9 && S.config.dealersChoice && S.settings.timeBank === 60);
 
 // 2. Alice (host) sits straight away
 await A.waitForSelector('.seat.empty.can-sit');
@@ -129,13 +128,13 @@ ok('pot re-raise = bet + (pot + bet + call): 6 + 6+6+6 = 24', reraise === 24, St
 // 6. Sitting out folds immediately; table clears after the hand
 const folder = p === A ? Bp : A; // the one not to act
 const folderName = folder === A ? 'Alice' : 'Bob';
-await folder.click('.seat-controls input[type=checkbox] >> nth=0');
+await folder.getByRole('button', { name: 'Sit out', exact: true }).click();
 await until((s) => s.hand.ended, 3000, 'hand ended by sit out');
 ok('sitting out folds your hand right away', S.hand.ended && S.seats.find((x) => x.name === folderName).sittingOut);
 await until((s) => !s.hand, 8000, 'table clears');
 ok('after the usual pause the felt clears and waits for players', !S.hand && S.waitingForPlayers);
 await shot(A, 'cleared');
-await folder.click('.seat-controls input[type=checkbox] >> nth=0');
+await folder.getByRole('button', { name: "I'm back", exact: true }).click();
 
 // 7. Dealer's choice: chooser picks Pineapple, rules gate again, discard round
 await until((s) => s.hand && !s.hand.ended, 8000, 'hand 2');

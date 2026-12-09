@@ -11,6 +11,9 @@ import ActionBar from './ActionBar.jsx';
 import HostPanel from './HostPanel.jsx';
 import SidePanel from './SidePanel.jsx';
 import CardBackPicker from './CardBackPicker.jsx';
+import PlayerModal from './PlayerModal.jsx';
+
+const COACH_KEY = 'felt.coach.picker';
 
 export default function Room() {
   const { roomId } = useParams();
@@ -20,7 +23,23 @@ export default function Room() {
   const [toast, setToast] = useState('');
   const [buyInSeat, setBuyInSeat] = useState(null);
   const [showHost, setShowHost] = useState(false);
-  const [showAddChips, setShowAddChips] = useState(false);
+  const [showSettings, setShowSettings] = useState(false);
+  const [playerSeat, setPlayerSeat] = useState(null);
+  const [coachDone, setCoachDone] = useState(() => {
+    try {
+      return localStorage.getItem(COACH_KEY) === '1';
+    } catch {
+      return false;
+    }
+  });
+  const finishCoach = useCallback(() => {
+    setCoachDone(true);
+    try {
+      localStorage.setItem(COACH_KEY, '1');
+    } catch {
+      /* private mode */
+    }
+  }, []);
   const [showBacks, setShowBacks] = useState(false);
   const [variants, setVariants] = useState([]);
   const [clockOffset, setClockOffset] = useState(0);
@@ -130,15 +149,34 @@ export default function Room() {
           >
             Copy invite link
           </button>
-          <button className="ghost" onClick={() => setShowBacks(true)}>
-            Card back
+          <button className="ghost" onClick={() => (state.you.isHost ? setShowHost(true) : setShowSettings(true))}>
+            Settings
           </button>
-          {state.you.isHost && (
-            <button className="ghost" onClick={() => setShowHost(true)}>
-              Host settings
-            </button>
-          )}
           {status !== 'live' && <span className="badge warn">{status}…</span>}
+          {(mySeat || state.you.isHost) && (
+            <div className="seat-actions">
+              {mySeat && (
+                <button className={mySeat.sittingOut ? 'primary small' : 'ghost small'} onClick={() => send('sitOut', { value: !mySeat.sittingOut })}>
+                  {mySeat.sittingOut ? "I'm back" : 'Sit out'}
+                </button>
+              )}
+              {mySeat && (
+                <button className="ghost small" onClick={() => send('stand')}>
+                  Leave seat
+                </button>
+              )}
+              {state.you.isHost && state.running && (
+                <button className={state.paused ? 'primary small' : 'ghost small'} aria-label={state.paused ? 'Resume' : 'Pause game'} onClick={() => send('pause', { value: !state.paused })}>
+                  {state.paused ? 'Resume' : <><span className="wide-only">Pause game</span><span className="narrow-only">Pause</span></>}
+                </button>
+              )}
+              {state.you.isHost && state.running && (
+                <button className={state.stopping ? 'primary small' : 'ghost small'} aria-label={state.stopping ? 'Keep dealing' : 'Stop after this hand'} onClick={() => send('stop', { value: !state.stopping })}>
+                  {state.stopping ? 'Keep dealing' : <><span className="wide-only">Stop after this hand</span><span className="narrow-only">Stop after hand</span></>}
+                </button>
+              )}
+            </div>
+          )}
         </div>
       </header>
 
@@ -150,7 +188,18 @@ export default function Room() {
             onSit={(seat) => (state.you.seat === -1 && !state.myRequest ? setBuyInSeat(seat) : null)}
             onPickGame={() => setShowPicker(true)}
             variants={vById}
-            onKick={state.you.isHost ? (seat) => send('kick', { seat }) : null}
+            onPlayer={state.you.isHost ? setPlayerSeat : null}
+            coach={Boolean(!coachDone && mySeat && hand && mySeat.inHand)}
+            onCoachDone={finishCoach}
+            notice={
+              state.paused
+                ? 'The host paused the game.'
+                : state.running && state.waitingForPlayers
+                  ? "Waiting for at least two players with chips who aren't sitting out."
+                  : state.stopping && hand && !hand.ended
+                    ? 'The game stops after this hand.'
+                    : null
+            }
           />
           <div className="under-table">
             {!state.running && (
@@ -166,9 +215,6 @@ export default function Room() {
                   'Waiting for the host to start the game.'
                 )}
               </div>
-            )}
-            {state.running && state.waitingForPlayers && (
-              <div className="banner">Waiting for at least two players with chips who aren't sitting out.</div>
             )}
             {state.waitingOnRules.length > 0 && !state.rulesPrompt && (
               <div className="banner subtle">Waiting for {state.waitingOnRules.join(', ')} to read the rules for {vById[state.nextGame?.variant]?.name}.</div>
@@ -213,7 +259,6 @@ export default function Room() {
                 mySeat={mySeat}
                 send={send}
                 variant={variant}
-                onAddChips={() => setShowAddChips(true)}
                 onPickGame={() => setShowPicker(true)}
                 vById={vById}
               />
@@ -237,21 +282,45 @@ export default function Room() {
           }}
         />
       )}
-      {showAddChips && mySeat && (
-        <BuyIn
-          title="Add chips"
-          min={1}
-          max={Math.max(1, state.config.maxBuyIn - mySeat.stack - (mySeat.pendingChips || 0))}
-          cta="Add chips"
-          note={hand && !hand.ended && mySeat.inHand ? 'Chips are added when this hand ends.' : null}
-          onCancel={() => setShowAddChips(false)}
-          onConfirm={async (amount) => {
-            const res = await send('addChips', { amount });
-            if (!res?.error) setShowAddChips(false);
+      {playerSeat !== null && state.you.isHost && <PlayerModal state={state} seatIndex={playerSeat} send={send} onClose={() => setPlayerSeat(null)} />}
+      {showHost && (
+        <HostPanel
+          state={state}
+          variants={variants}
+          send={send}
+          onCardBack={() => {
+            setShowHost(false);
+            setShowBacks(true);
           }}
+          onClose={() => setShowHost(false)}
         />
       )}
-      {showHost && <HostPanel state={state} variants={variants} send={send} onClose={() => setShowHost(false)} />}
+      {showSettings && (
+        <div className="modal-back" onClick={() => setShowSettings(false)}>
+          <div className="panel narrow" onClick={(e) => e.stopPropagation()}>
+            <h3>Settings</h3>
+            <div className="settings-list">
+              <button
+                className="ghost"
+                onClick={() => {
+                  setShowSettings(false);
+                  setShowBacks(true);
+                }}
+              >
+                Card back
+              </button>
+              <button className="ghost" onClick={() => { setShowSettings(false); setShowRules(variant?.id); }}>
+                How to play {variant?.name || ''}
+              </button>
+            </div>
+            <div className="modal-actions">
+              <button className="ghost" onClick={() => setShowSettings(false)}>
+                Close
+              </button>
+            </div>
+          </div>
+        </div>
+      )}
       {showBacks && <CardBackPicker onClose={() => setShowBacks(false)} />}
       {state.rulesPrompt && vById[state.rulesPrompt] && (
         <RulesModal
@@ -283,37 +352,6 @@ export default function Room() {
         />
       )}
       {toast && <div className="toast" role="status">{toast}</div>}
-    </div>
-  );
-}
-
-function BuyIn({ title, min, max, cta, note, onCancel, onConfirm }) {
-  const [amount, setAmount] = useState(max);
-  return (
-    <div className="modal-back" onClick={onCancel}>
-      <form
-        className="panel narrow"
-        onClick={(e) => e.stopPropagation()}
-        onSubmit={(e) => {
-          e.preventDefault();
-          onConfirm(Number(amount));
-        }}
-      >
-        <h3>{title}</h3>
-        <div className="buyin-amount mono">{fmt(amount)}</div>
-        <input type="range" min={min} max={max} value={amount} onChange={(e) => setAmount(e.target.value)} />
-        <div className="range-ends muted small">
-          <span>{fmt(min)}</span>
-          <span>{fmt(max)}</span>
-        </div>
-        {note && <p className="muted small">{note}</p>}
-        <div className="modal-actions">
-          <button type="button" className="ghost" onClick={onCancel}>
-            Cancel
-          </button>
-          <button className="primary">{cta}</button>
-        </div>
-      </form>
     </div>
   );
 }
