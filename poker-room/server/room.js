@@ -19,6 +19,7 @@ const clean = (s, max) => String(s ?? '').replace(/\s+/g, ' ').trim().slice(0, m
 export const ROOM_DEFAULTS = {
   actionSeconds: 30,
   timeBank: 60, // extra seconds per player, used once the normal clock runs out
+  timeBankHands: 10, // the bank fills back up after this many hands dealt in
   seatApproval: true, // host approves anyone who asks for a seat
   spectatorChat: true,
 };
@@ -60,13 +61,21 @@ export class Room {
     }
     if (s.timeBank !== undefined) {
       const v = Math.floor(Number(s.timeBank));
-      if (!(v >= 0 && v <= 600)) throw new Error('Time bank must be 0 to 600 seconds');
+      if (!(v >= 0 && v <= 600)) throw new Error('Time bank must be 5 to 600 seconds');
       const was = this.settings.timeBank;
       this.settings.timeBank = v;
-      // Switching the bank on fills everyone's; switching it off empties them.
-      if (this.table && (was === 0 || v === 0) && was !== v) {
-        for (const seat of this.table.seats) if (seat) seat.timeBank = v;
+      // A new bank size applies to everyone right away, as a fresh bank.
+      if (this.table && was !== v) {
+        for (const seat of this.table.seats) if (seat) {
+          seat.timeBank = v;
+          seat.bankHands = 0;
+        }
       }
+    }
+    if (s.timeBankHands !== undefined) {
+      const v = Math.floor(Number(s.timeBankHands));
+      if (!(v >= 1 && v <= 100)) throw new Error('Time bank refill must be every 1 to 100 hands');
+      this.settings.timeBankHands = v;
     }
     if (s.seatApproval !== undefined) this.settings.seatApproval = Boolean(s.seatApproval);
     if (s.spectatorChat !== undefined) this.settings.spectatorChat = Boolean(s.spectatorChat);
@@ -397,9 +406,9 @@ export class Room {
   updateSettings(publicId, patch = {}) {
     this.assertHost(publicId);
     // Cents can't change once chips are on the table: every stack would change value.
-    const { roomName, actionSeconds, timeBank, seatApproval, spectatorChat, cents, ...config } = patch;
+    const { roomName, actionSeconds, timeBank, timeBankHands, seatApproval, spectatorChat, cents, ...config } = patch;
     this.table.updateConfig(config);
-    this.applySettings({ actionSeconds, timeBank, seatApproval, spectatorChat });
+    this.applySettings({ actionSeconds, timeBank, timeBankHands, seatApproval, spectatorChat });
     if (roomName !== undefined) this.name = clean(roomName, 40) || this.name;
     const c = this.table.config;
     const game = c.dealersChoice ? "dealer's choice" : VARIANTS[c.variant].name;
@@ -588,6 +597,16 @@ export class Room {
       this.history.push({ number: h.number, log: h.log.slice(), endedAt: h.endedAt });
       if (this.history.length > 200) this.history.shift();
       if (h.results.bounty) this.system(`${t.seats[h.results.bounty.seat]?.name || 'A player'} won with 7-2 and collects ${t.money(h.results.bounty.amount)}`);
+      // Time banks fill back up every few hands a player is dealt in.
+      for (const i of h.players?.keys?.() || []) {
+        const s = t.seats[i];
+        if (!s) continue;
+        s.bankHands = (s.bankHands || 0) + 1;
+        if (s.bankHands >= this.settings.timeBankHands) {
+          s.bankHands = 0;
+          s.timeBank = this.settings.timeBank;
+        }
+      }
       // Players who ran out of chips sit out until they add more.
       t.seats.forEach((s) => {
         if (s && s.stack === 0) {

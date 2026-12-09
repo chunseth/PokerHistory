@@ -16,6 +16,7 @@ export const DEFAULT_SETTINGS = {
   maxSeats: 9,
   actionSeconds: 30,
   timeBank: 60,
+  timeBankHands: 10,
   runItTwice: false,
   cents: false,
   sevenDeuceOn: false,
@@ -40,7 +41,8 @@ export function settingsFromState(state) {
     sevenDeuceOn: c.sevenDeuce > 0,
     sevenDeuce: c.sevenDeuce || DEFAULT_SETTINGS.sevenDeuce,
     actionSeconds: s.actionSeconds,
-    timeBank: s.timeBank,
+    timeBank: s.timeBank || 60,
+    timeBankHands: s.timeBankHands || 10,
     seatApproval: s.seatApproval,
     spectatorChat: s.spectatorChat,
   };
@@ -63,6 +65,7 @@ export function settingsPayload(f) {
     maxSeats: n(f.maxSeats),
     actionSeconds: n(f.actionSeconds),
     timeBank: n(f.timeBank),
+    timeBankHands: n(f.timeBankHands),
     runItTwice: f.runItTwice,
     bombPotEvery: 0, // bomb pots are called by the button, not on a schedule
     sevenDeuce: f.sevenDeuceOn ? m(f.sevenDeuce) : 0,
@@ -156,12 +159,11 @@ export default function TableSettingsForm({ f, setF, variants, lockCents }) {
           <Num label="Seats" value={f.maxSeats} onChange={set('maxSeats')} min={2} max={9} />
           <Num label="Decision time" value={f.actionSeconds} onChange={set('actionSeconds')} min={5} max={300} suffix="sec" />
         </div>
-        <Toggle
-          label="Time bank"
-          hint="When a player's decision time runs out, a red bar starts and spends their extra time before they're folded"
-          checked={Number(f.timeBank) > 0}
-          onChange={(on) => setF((x) => ({ ...x, timeBank: on ? 60 : 0 }))}
-        />
+        <div className="row2">
+          <Num label="Time bank" value={f.timeBank} onChange={set('timeBank')} min={5} max={600} suffix="sec" />
+          <Num label="Refill bank every" value={f.timeBankHands} onChange={set('timeBankHands')} min={1} max={100} suffix="hands" />
+        </div>
+        <p className="faint small setting-note">When a player's decision time runs out, a red bar spends their time bank. It fills back up after they've been dealt in for that many hands.</p>
         <Toggle label="Approve players" hint="You confirm each person who asks for a seat" checked={f.seatApproval} onChange={set('seatApproval')} />
         <Toggle label="Spectator chat" hint="People watching can use the chat" checked={f.spectatorChat} onChange={set('spectatorChat')} />
       </section>

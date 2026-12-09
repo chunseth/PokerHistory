@@ -1,0 +1,36 @@
+import { chromium } from 'playwright-core';
+const B = process.env.BASE || 'http://localhost:3002';
+const SH = process.env.SHOTS || '/tmp/shots';
+const res = [];
+const ok = (n, c, d = '') => { res.push(c); console.log(c ? 'PASS' : 'FAIL', n, d); };
+const browser = await chromium.launch({ executablePath: process.env.CHROME || '/usr/bin/google-chrome', args: ['--no-sandbox'] });
+const errors = [];
+for (const vp of [{ width: 390, height: 844 }, { width: 1300, height: 900 }]) {
+  const ctx = await browser.newContext({ viewport: vp });
+  const A = await ctx.newPage();
+  A.on('pageerror', (e) => errors.push(e.message));
+  await A.goto(B);
+  await A.fill('input[placeholder="e.g. Seth"]', 'Alice');
+  ok('no time bank on/off switch', (await A.locator('.switch-row:has-text("Time bank")').count()) === 0);
+  const bank = A.locator('label:has-text("Time bank") input');
+  const hands = A.locator('label:has-text("Refill bank every") input');
+  ok('bank defaults to 60', (await bank.inputValue()) === '60');
+  ok('refill defaults to 10 hands', (await hands.inputValue()) === '10');
+  await bank.fill('45');
+  await hands.fill('5');
+  await A.locator('label:has-text("Refill bank every")').scrollIntoViewIfNeeded();
+  await A.screenshot({ path: `${SH}/tb-create-${vp.width}.png` });
+  const over = await A.evaluate(() => [...document.querySelectorAll('.settings input')].filter((i) => i.getBoundingClientRect().right > i.closest('.panel, form').getBoundingClientRect().right + 1).length);
+  ok('fields fit the card', over === 0, String(over));
+  await A.click('button:has-text("Create table")');
+  await A.waitForURL(/\/r\//);
+  const id = A.url().split('/r/')[1];
+  await A.getByRole('button', { name: 'Settings', exact: true }).click();
+  await A.waitForSelector('label:has-text("Refill bank every") input');
+  ok('host settings show 45 sec', (await A.locator('label:has-text("Time bank") input').inputValue()) === '45');
+  ok('host settings show 5 hands', (await A.locator('label:has-text("Refill bank every") input').inputValue()) === '5');
+  await ctx.close();
+}
+ok('no page errors', errors.length === 0, errors.join(' | '));
+await browser.close();
+console.log(res.filter(Boolean).length + '/' + res.length);
