@@ -595,3 +595,4 @@ legend { color: var(--muted); font-size: 0.88rem; font-weight: 500; padding: 0 6
   .seat-actions button { white-space: nowrap; padding: 4px 4px; font-size: 0.72rem; }
   .head-actions .ghost { padding: 5px 8px; }
 }
+.setting-note { margin: -2px 0 6px; line-height: 1.4; }

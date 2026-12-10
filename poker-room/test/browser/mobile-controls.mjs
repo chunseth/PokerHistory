@@ -95,7 +95,7 @@ const phone = { viewport: { width: 390, height: 844 }, deviceScaleFactor: 1, isM
   await A.getByRole('button', { name: 'Settings', exact: true }).click();
   ok('card back is in settings', await A.getByRole('button', { name: 'Card back', exact: true }).isVisible());
   await A.screenshot({ path: SH + '/m-settings.png' });
-  ok('time bank is a toggle', await A.locator('.switch-row:has-text("Time bank") input[role=switch]').isChecked());
+  ok('time bank seconds and refill hands in settings', (await A.locator('label:has-text("Time bank") input').inputValue()) === '60' && (await A.locator('label:has-text("Refill bank every") input').inputValue()) === '10');
   // Bob (non-host) cannot adjust
   ok('non-host cannot adjust chips', /host/.test((await bob.emit('adjustChips', { seat: 3, kind: 'add', amount: 10 })).error || ''));
 }

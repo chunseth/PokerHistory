@@ -311,3 +311,24 @@ test('pause stops actions and stop-after-hand ends the game', () => {
   assert.equal(r.running, false);
   mock.timers.reset();
 });
+
+test('time bank refills after the set number of hands', () => {
+  mock.timers.enable({ apis: ['setTimeout', 'Date'] });
+  const r = new Room({ id: 'y', name: 't', settings: { actionSeconds: 10, timeBank: 30, timeBankHands: 2 }, config: { minBuyIn: 1, maxBuyIn: 1000, dealersChoice: false } });
+  for (const id of ['a', 'b']) r.connect(id, id.toUpperCase(), `s-${id}`, ALL);
+  r.requestSeat('a', { seat: 0, name: 'A', buyIn: 100 });
+  r.requestSeat('b', { seat: 1, name: 'B', buyIn: 100 });
+  r.approveSeat('a', 'b');
+  r.start('a');
+  const first = r.table.hand.toAct;
+  mock.timers.tick(10_000); // normal clock runs out
+  mock.timers.tick(5_000); // then 5s of bank
+  r.act(first === 0 ? 'a' : 'b', 'fold');
+  assert.equal(r.table.seats[first].timeBank, 25, 'bank spent');
+  mock.timers.tick(10_000);
+  const p = r.table.hand.toAct;
+  r.act(p === 0 ? 'a' : 'b', 'fold');
+  assert.equal(r.table.seats[first].timeBank, 30, 'full again after 2 hands');
+  assert.throws(() => r.updateSettings('a', { timeBankHands: 0 }), /1 to 100/);
+  mock.timers.reset();
+});

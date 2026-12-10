@@ -89,6 +89,7 @@ app.post('/api/rooms', (req, res) => {
     const settings = {
       actionSeconds: b.actionSeconds ?? 30,
       timeBank: b.timeBank ?? 60,
+      timeBankHands: b.timeBankHands ?? 10,
       seatApproval: b.seatApproval ?? true,
       spectatorChat: b.spectatorChat ?? true,
     };
