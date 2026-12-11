@@ -1,15 +1,17 @@
 import React from 'react';
-import { useCardBack } from './cardBack.js';
+import { backImage, skinId, useCardBack } from './cardBack.js';
 
 const SUIT = { s: '♠', h: '♥', d: '♦', c: '♣' };
 const SUIT_NAME = { s: 'spades', h: 'hearts', d: 'diamonds', c: 'clubs' };
 
 export function CardBack({ size = 'md', image, className = '' }) {
   const saved = useCardBack();
-  const src = image === undefined ? saved : image;
+  const value = image === undefined ? saved : image;
+  const src = backImage(value);
+  const skin = skinId(value);
   return (
-    <div className={`card back ${size} ${src ? 'custom' : ''} ${className}`} aria-label="Face-down card">
-      <div className="back-art" style={src ? { backgroundImage: `url(${src})` } : undefined} />
+    <div className={`card back ${size} ${src ? 'custom' : ''} ${skin ? `skin skin-${skin}` : ''} ${className}`} aria-label="Face-down card">
+      <div className="back-art" style={src ? { backgroundImage: `url("${src}")` } : undefined} />
     </div>
   );
 }
