@@ -332,3 +332,20 @@ test('time bank refills after the set number of hands', () => {
   assert.throws(() => r.updateSettings('a', { timeBankHands: 0 }), /1 to 100/);
   mock.timers.reset();
 });
+
+test('card backs: a player\'s chosen design is shown to the whole table, and unknown ones are dropped', () => {
+  const r = room();
+  r.sit('a', 0, 100);
+  r.sit('b', 1, 100);
+  r.setBack('b', 'koi');
+  assert.equal(r.viewFor('a').seats[1].back, 'koi');
+  assert.equal(r.viewFor('c').seats[1].back, 'koi');
+  assert.equal(r.viewFor('a').seats[0].back, '');
+  r.setBack('b', 'data:image/png;base64,xyz');
+  assert.equal(r.viewFor('a').seats[1].back, '');
+  r.connect('a', 'A', 's-a2', [], 'holo');
+  assert.equal(r.viewFor('b').seats[0].back, 'holo');
+  r.connect('a', 'A', 's-a3', []);
+  assert.equal(r.viewFor('b').seats[0].back, 'holo', 'a rejoin without a design keeps the old one');
+  mock.timers.reset();
+});

@@ -1,6 +1,6 @@
 import React, { useRef, useState } from 'react';
 import { CardBack } from './Card.jsx';
-import { prepareCardBack, saveCardBack, useCardBack } from './cardBack.js';
+import { CARD_SKINS, prepareCardBack, saveCardBack, skinValue, useCardBack } from './cardBack.js';
 
 // Pick the picture shown on everyone else's face-down cards.
 export default function CardBackPicker({ onClose }) {
@@ -31,7 +31,7 @@ export default function CardBackPicker({ onClose }) {
     <div className="modal-back" onClick={onClose}>
       <div className="panel narrow back-picker" role="dialog" aria-label="Card back" onClick={(e) => e.stopPropagation()}>
         <h3>Card back</h3>
-        <p className="muted small">Shown on other players' face-down cards. Only you see your choice.</p>
+        <p className="muted small">Everyone at the table sees the design you pick on your face-down cards. Every design is free. A picture you upload is only shown to you, on players who haven't picked a design.</p>
         <div
           className="back-stage"
           onDragOver={(e) => e.preventDefault()}
@@ -42,6 +42,35 @@ export default function CardBackPicker({ onClose }) {
         >
           <CardBack size="xl" image={preview} className="tilt-l" />
           <CardBack size="xl" image={preview} className="tilt-r" />
+        </div>
+        <div className="skin-grid" role="radiogroup" aria-label="Card designs">
+          <button
+            type="button"
+            role="radio"
+            aria-checked={!preview}
+            className={`skin-choice ${!preview ? 'on' : ''}`}
+            onClick={() => setPreview('')}
+          >
+            <CardBack size="sm" image="" />
+            <span>House</span>
+          </button>
+          {CARD_SKINS.map((skin) => {
+            const value = skinValue(skin.id);
+            const on = preview === value;
+            return (
+              <button
+                key={skin.id}
+                type="button"
+                role="radio"
+                aria-checked={on}
+                className={`skin-choice ${on ? 'on' : ''}`}
+                onClick={() => setPreview(value)}
+              >
+                <CardBack size="sm" image={value} />
+                <span>{skin.name}</span>
+              </button>
+            );
+          })}
         </div>
         <input
           ref={fileRef}
@@ -57,11 +86,7 @@ export default function CardBackPicker({ onClose }) {
           <button type="button" className="ghost" onClick={() => fileRef.current?.click()}>
             Upload image
           </button>
-          {preview && (
-            <button type="button" className="text-btn" onClick={() => setPreview('')}>
-              Use the house design
-            </button>
-          )}
+          <span className="muted small">or use your own picture</span>
         </div>
         {error && <div className="error small">{error}</div>}
         <div className="modal-actions">

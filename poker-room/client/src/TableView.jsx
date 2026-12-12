@@ -236,7 +236,7 @@ export default function TableView({ state, clockOffset, onSit, onPlayer, onPickG
                 <div className={`hole n${s.cards?.length || 0}`}>
                   {s.cards?.map((c, i) => (
                     <span key={i} className={i === s.exposed && live ? 'exposed' : undefined} title={i === s.exposed && live ? 'Shown to the table' : undefined}>
-                      <Card card={c} size={s.cards.length > 4 ? 'sm' : s.index === you.seat && s.cards.length <= 2 ? 'lg' : 'md'} highlight={winningHole.has(c)} />
+                      <Card card={c} back={s.back} size={s.cards.length > 4 ? 'sm' : s.index === you.seat && s.cards.length <= 2 ? 'lg' : 'md'} highlight={winningHole.has(c)} />
                     </span>
                   ))}
                 </div>

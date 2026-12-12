@@ -138,7 +138,7 @@ io.on('connection', (socket) => {
       }
     });
 
-  on('join', ({ roomId, token, name, rulesSeen }) => {
+  on('join', ({ roomId, token, name, rulesSeen, back }) => {
     const room = rooms.get(String(roomId));
     if (!room) throw new Error('This room does not exist or has closed');
     if (typeof token !== 'string' || token.length < 16 || token.length > 100) throw new Error('Bad player token');
@@ -150,12 +150,13 @@ io.on('connection', (socket) => {
     socket.data.roomId = room.id;
     socket.data.publicId = publicId;
     socket.join(room.id);
-    room.connect(publicId, name, socket.id, Array.isArray(rulesSeen) ? rulesSeen.slice(0, 50) : []);
+    room.connect(publicId, name, socket.id, Array.isArray(rulesSeen) ? rulesSeen.slice(0, 50) : [], typeof back === 'string' ? back : undefined);
     return { publicId };
   });
 
   const me = () => socket.data.publicId;
   on('setName', ({ name }, room) => room.setName(me(), name));
+  on('setBack', ({ back } = {}, room) => room.setBack(me(), String(back ?? '')));
   on('requestSeat', ({ seat, name, buyIn }, room) => room.requestSeat(me(), { seat, name, buyIn }));
   on('cancelRequest', (_p, room) => room.cancelRequest(me()));
   on('approveSeat', ({ id }, room) => room.approveSeat(me(), String(id)));

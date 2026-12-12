@@ -7,6 +7,7 @@ import GamePicker from './GamePicker.jsx';
 import OptIn from './OptIn.jsx';
 import { fmt, setCents } from './money.js';
 import TableView from './TableView.jsx';
+import { loadCardBack, skinId, useCardBack } from './cardBack.js';
 import ActionBar from './ActionBar.jsx';
 import HostPanel from './HostPanel.jsx';
 import SidePanel from './SidePanel.jsx';
@@ -56,7 +57,7 @@ export default function Room() {
     const socket = connect();
     socketRef.current = socket;
     const join = async () => {
-      const res = await emit(socket, 'join', { roomId, token: playerToken(), name: savedName() || undefined, rulesSeen: rulesSeen() });
+      const res = await emit(socket, 'join', { roomId, token: playerToken(), name: savedName() || undefined, rulesSeen: rulesSeen(), back: skinId(loadCardBack()) });
       if (res.error) {
         setFatal(res.error);
         setStatus('error');
@@ -70,6 +71,20 @@ export default function Room() {
     });
     return () => socket.close();
   }, [roomId]);
+
+  // Tell the table when this player picks a different card design.
+  const myBack = skinId(useCardBack());
+  const sentBack = useRef(null);
+  useEffect(() => {
+    if (status !== 'live') return;
+    if (sentBack.current === null) {
+      sentBack.current = myBack; // sent with 'join'
+      return;
+    }
+    if (sentBack.current === myBack) return;
+    sentBack.current = myBack;
+    emit(socketRef.current, 'setBack', { back: myBack });
+  }, [myBack, status]);
 
   const send = useCallback(async (event, payload) => {
     const res = await emit(socketRef.current, event, payload);
