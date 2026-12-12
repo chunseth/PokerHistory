@@ -14,6 +14,9 @@ const RULES_WAIT_MS = 60_000;
 export const publicIdFor = (token) => createHash('sha256').update(String(token)).digest('hex').slice(0, 12);
 export const newRoomId = () => randomBytes(6).toString('base64url');
 
+// Card Room designs a player can show on their face-down cards (client/public/backs).
+export const CARD_SKIN_IDS = new Set(['red', 'blue', 'green', 'plaid', 'camo', 'denim', 'wreath', 'stained', 'botanical', 'circuit', 'mosaic', 'checker', 'marble', 'orange', 'night', 'knit', 'koi', 'gold', 'sakura', 'meadow', 'iris', 'garden', 'holo']);
+const skinOrNone = (id) => (CARD_SKIN_IDS.has(id) ? id : '');
 const clean = (s, max) => String(s ?? '').replace(/\s+/g, ' ').trim().slice(0, max);
 
 export const ROOM_DEFAULTS = {
@@ -87,15 +90,16 @@ export class Room {
     return this.people.get(publicId);
   }
 
-  connect(publicId, name, socketId, rulesSeen = []) {
+  connect(publicId, name, socketId, rulesSeen = [], back) {
     let person = this.people.get(publicId);
     if (!person) {
-      person = { name: clean(name, 20) || 'Guest', sockets: new Set(), lastSeen: this.now(), rulesSeen: new Set() };
+      person = { name: clean(name, 20) || 'Guest', sockets: new Set(), lastSeen: this.now(), rulesSeen: new Set(), back: '' };
       this.people.set(publicId, person);
     } else if (name) {
       person.name = clean(name, 20) || person.name;
     }
     for (const v of rulesSeen || []) if (VARIANTS[v]) person.rulesSeen.add(v);
+    if (back !== undefined) person.back = skinOrNone(back);
     person.sockets.add(socketId);
     person.lastSeen = this.now();
     if (!this.hostId) this.hostId = publicId;
@@ -162,6 +166,13 @@ export class Room {
 
   assertHost(publicId) {
     if (publicId !== this.hostId) throw new Error('Only the host can do that');
+  }
+
+  // The design everyone at the table sees on this player's face-down cards.
+  setBack(publicId, id) {
+    const person = this.people.get(publicId);
+    person.back = skinOrNone(id);
+    this.touch();
   }
 
   setName(publicId, name) {
@@ -707,6 +718,7 @@ export class Room {
         index: i,
         playerId: s.playerId,
         name: s.name,
+        back: this.people.get(s.playerId)?.back || '',
         stack: s.stack,
         pendingChips: s.pendingChips,
         chipOps: s.chipOps || [],

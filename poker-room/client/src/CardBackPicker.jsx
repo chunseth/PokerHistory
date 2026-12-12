@@ -31,7 +31,7 @@ export default function CardBackPicker({ onClose }) {
     <div className="modal-back" onClick={onClose}>
       <div className="panel narrow back-picker" role="dialog" aria-label="Card back" onClick={(e) => e.stopPropagation()}>
         <h3>Card back</h3>
-        <p className="muted small">Shown on other players' face-down cards. Only you see your choice. Every design is free.</p>
+        <p className="muted small">Everyone at the table sees the design you pick on your face-down cards. Every design is free. A picture you upload is only shown to you, on players who haven't picked a design.</p>
         <div
           className="back-stage"
           onDragOver={(e) => e.preventDefault()}

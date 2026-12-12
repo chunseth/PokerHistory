@@ -37,6 +37,11 @@ for (const vp of [{ width: 390, height: 844 }, { width: 1300, height: 900 }]) {
   await sleep(800);
   ok(`${tag}: house back before a pick`, (await A.locator('.card.back:not(.custom)').count()) > 0);
 
+  // Bob picks Sakura on his own device: Alice sees it on Bob's cards without picking anything.
+  await bob.emit('setBack', { back: 'sakura' });
+  await sleep(300);
+  ok(`${tag}: Bob's pick shows on his cards for Alice`, (await A.locator('.felt .card.back.skin-sakura').count()) === 2);
+
   await A.getByRole('button', { name: 'Settings', exact: true }).click();
   await A.locator('.modal-back button:text-is("Card back")').click();
   await A.waitForSelector('.skin-grid');
@@ -49,7 +54,11 @@ for (const vp of [{ width: 390, height: 844 }, { width: 1300, height: 900 }]) {
   await A.click('button:has-text("Save card back")');
   await sleep(400);
   ok(`${tag}: saved as skin`, (await A.evaluate(() => localStorage.getItem('felt.cardBack'))) === 'skin:koi');
-  ok(`${tag}: table shows koi backs`, (await A.locator('.felt .card.back.skin-koi').count()) > 0);
+  ok(`${tag}: Alice's pick reaches the table`, host.st.v.seats.find((x) => x?.index === 0)?.back === 'koi', JSON.stringify(host.st.v.seats.map((x) => x?.back)));
+  ok(`${tag}: Bob keeps his own design`, (await A.locator('.felt .card.back.skin-sakura').count()) === 2);
+  await bob.emit('setBack', { back: '' });
+  await sleep(300);
+  ok(`${tag}: player with no design shows Alice's pick`, (await A.locator('.felt .card.back.skin-koi').count()) > 0);
   const loaded = await A.evaluate(async () => {
     const el = document.querySelector('.felt .card.back.skin-koi .back-art');
     const url = getComputedStyle(el).backgroundImage.match(/url\("?(.*?)"?\)/)[1];
@@ -70,7 +79,7 @@ for (const vp of [{ width: 390, height: 844 }, { width: 1300, height: 900 }]) {
   await A.locator('.skin-choice:has-text("House")').click();
   await A.click('button:has-text("Save card back")');
   await sleep(300);
-  ok(`${tag}: house restored`, (await A.evaluate(() => localStorage.getItem('felt.cardBack'))) === null && (await A.locator('.felt .card.back.skin').count()) === 0);
+  ok(`${tag}: house restored`, (await A.evaluate(() => localStorage.getItem('felt.cardBack'))) === null && (await A.locator('.felt .card.back.skin').count()) === 0 && host.st.v.seats.find((x) => x?.index === 0)?.back === '');
   host.s.close(); bob.s.close();
   await ctx.close();
 }

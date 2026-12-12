@@ -1,5 +1,5 @@
 import React from 'react';
-import { backImage, skinId, useCardBack } from './cardBack.js';
+import { backImage, skinId, skinValue, useCardBack } from './cardBack.js';
 
 const SUIT = { s: '♠', h: '♥', d: '♦', c: '♣' };
 const SUIT_NAME = { s: 'spades', h: 'hearts', d: 'diamonds', c: 'clubs' };
@@ -16,8 +16,9 @@ export function CardBack({ size = 'md', image, className = '' }) {
   );
 }
 
-export default function Card({ card, size = 'md', dim = false, highlight = false, className = '' }) {
-  if (card === null || card === undefined) return <CardBack size={size} className={className} />;
+export default function Card({ card, back, size = 'md', dim = false, highlight = false, className = '' }) {
+  // A seat's own design (shared with the table) wins; otherwise the viewer's pick.
+  if (card === null || card === undefined) return <CardBack size={size} className={className} image={back ? skinValue(back) : undefined} />;
   const rank = card[0] === 'T' ? '10' : card[0];
   const suit = card[1];
   return (
