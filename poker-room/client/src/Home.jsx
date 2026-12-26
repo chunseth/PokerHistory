@@ -1,5 +1,4 @@
 import React, { useEffect, useState } from 'react';
-import { useNavigate } from 'react-router-dom';
 import { SERVER, createRoom, fetchVariants, playerToken, saveName, savedName } from './api.js';
 import TableSettingsForm, { DEFAULT_SETTINGS, settingsPayload } from './TableSettingsForm.jsx';
 import Card from './Card.jsx';
@@ -12,8 +11,13 @@ function roomCode(input) {
   return (m ? m[1] : t).replace(/[^A-Za-z0-9_-]/g, '');
 }
 
+// Load the same document as an invite link. The table locks scrolling on
+// phones, so it must not inherit the long setup form's scroll position.
+function openRoom(id) {
+  window.location.assign(import.meta.env.BASE_URL + 'r/' + encodeURIComponent(id));
+}
+
 export default function Home() {
-  const nav = useNavigate();
   const [variants, setVariants] = useState([]);
   const [form, setForm] = useState({ name: savedName(), roomName: '' });
   const [settings, setSettings] = useState(DEFAULT_SETTINGS);
@@ -25,7 +29,11 @@ export default function Home() {
   const [showBacks, setShowBacks] = useState(false);
 
   useEffect(() => {
+    // Back can restore the form from the browser cache mid-submit.
+    const restoreForm = (event) => { if (event.persisted) setBusy(false); };
+    window.addEventListener('pageshow', restoreForm);
     fetchVariants().then(setVariants).catch(() => setError('Cannot reach the server'));
+    return () => window.removeEventListener('pageshow', restoreForm);
   }, []);
 
   const set = (k) => (e) => setForm({ ...form, [k]: e.target.value });
@@ -42,7 +50,7 @@ export default function Home() {
         token: playerToken(), // makes you the host
         ...settingsPayload(settings),
       });
-      nav(`/r/${id}`);
+      openRoom(id);
     } catch (err) {
       setError(err.message);
       setBusy(false);
@@ -59,7 +67,7 @@ export default function Home() {
       const r = await fetch(`${SERVER}/api/rooms/${encodeURIComponent(code)}`);
       if (r.status === 404) throw new Error('No open table has that code. Check the link with whoever invited you.');
       if (!r.ok) throw new Error('Cannot reach the server');
-      nav(`/r/${code}`);
+      openRoom(code);
     } catch (err) {
       setJoinError(err.message === 'Failed to fetch' ? 'Cannot reach the server' : err.message);
       setBusy(false);

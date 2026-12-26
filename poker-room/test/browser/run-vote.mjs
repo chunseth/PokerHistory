@@ -21,12 +21,15 @@ try {
   const button = (name) => page.getByRole('button', { name, exact: true });
   await button('Ask players').tap();
   assert.equal(await button('Ask players').getAttribute('aria-pressed'), 'true');
-  const response = await fetch(base + '/api/rooms', {
-    method: 'POST', headers: { 'content-type': 'application/json' },
-    body: JSON.stringify({ token, runItTwice: true, seatApproval: false, dealersChoice: false, variant: 'nlh' }),
-  });
-  const { id } = await response.json();
-  await page.goto(base + '/r/' + id);
+  await page.getByPlaceholder('e.g. Seth').fill('Host');
+  await page.getByText('Approve players', { exact: true }).tap();
+  await button('One game').tap();
+  await button('Create table').tap();
+  await page.waitForURL('**/r/*');
+  const id = new URL(page.url()).pathname.split('/').pop();
+  await page.locator('.felt').waitFor();
+  assert.equal(await page.evaluate(() => window.scrollY), 0);
+  assert.ok(await page.locator('.room-head').evaluate((el) => el.getBoundingClientRect().top >= 0));
   const cdp = await page.context().newCDPSession(page);
   await cdp.send('Emulation.setSafeAreaInsetsOverride', { insets: { top: 47, bottom: 34 } });
   assert.equal((await page.locator('.room-head').boundingBox()).y, 47);
@@ -35,6 +38,7 @@ try {
   assert.equal(await field.evaluate((el) => document.activeElement === el), false);
   assert.ok(await field.evaluate((el) => parseFloat(getComputedStyle(el).fontSize) >= 16));
   await field.tap();
+  await field.selectText();
   await page.keyboard.type('Ada');
   assert.equal(await field.inputValue(), 'Ada');
   await button('Sit down').tap();
