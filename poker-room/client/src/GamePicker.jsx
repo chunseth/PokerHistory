@@ -7,12 +7,12 @@ export default function GamePicker({ variants, current, bomb, dealersChoice, tab
   const picked = dealersChoice ? current || 'nlh' : tableVariant;
   const pv = variants.find((x) => x.id === picked);
   return (
-    <div className="modal-back" onClick={onClose}>
-      <div className="panel narrow game-picker" onClick={(e) => e.stopPropagation()}>
-        <h3>{dealersChoice ? 'Your game' : 'Your button'}</h3>
+    <div className="modal-back game-overlay" onClick={onClose}>
+      <div role="dialog" aria-label="My game" className="panel narrow game-picker" onClick={(e) => e.stopPropagation()}>
+        <h3>{dealersChoice ? 'My game' : 'Your button'}</h3>
         <p className="muted small">
           {dealersChoice
-            ? "It's dealt the next time you're on the button. If you don't pick, it's No-Limit Hold'em."
+            ? "Your pick is saved for every turn on the button."
             : 'When you have the button, you can make the next hand a bomb pot.'}
         </p>
         {dealersChoice &&
@@ -29,6 +29,7 @@ export default function GamePicker({ variants, current, bomb, dealersChoice, tab
                       key={id}
                       type="button"
                       className={`pill ${picked === id ? 'on' : ''}`}
+                      aria-pressed={picked === id}
                       disabled={tooMany}
                       title={tooMany ? `Up to ${v.maxPlayers} players` : v.name}
                       onClick={() => onPick(id)}
@@ -42,7 +43,7 @@ export default function GamePicker({ variants, current, bomb, dealersChoice, tab
           ))}
         <label className={`check bomb-check ${pv?.bombOk ? '' : 'disabled'}`} title={pv?.bombOk ? '' : 'Bomb pots are for NLH and Omaha games'}>
           <input type="checkbox" checked={Boolean(bomb) && Boolean(pv?.bombOk)} disabled={!pv?.bombOk} onChange={(e) => onBomb(e.target.checked)} />
-          Make it a bomb pot
+          Bomb pot on my next deal
           <span className="faint small">{pv?.bombOk ? ' everyone puts in 2 big blinds and the hand starts on the flop' : ' (NLH and Omaha games only)'}</span>
         </label>
         <div className="modal-actions">

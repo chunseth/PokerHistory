@@ -57,7 +57,7 @@ const phone = { viewport: { width: 390, height: 844 }, deviceScaleFactor: 1, isM
   const scroll = await A.evaluate(() => ({ sh: document.scrollingElement.scrollHeight, ih: innerHeight, sw: document.scrollingElement.scrollWidth }));
   ok('mobile: no page scroll', scroll.sh <= scroll.ih + 1 && scroll.sw <= 391, JSON.stringify(scroll));
   ok('mobile: side panel hidden', !(await A.locator('.side').isVisible()));
-  ok('mobile: coach bubble shows', await A.locator('.coach').isVisible());
+  ok('mobile: game choice visible', await A.locator('.game-select').isVisible());
   if (host.st.v.hand.button === 0) {
     const d = await A.locator('.seat.me .dealer.in-seat').boundingBox();
     const cards = await A.locator('.seat.me .hole .card').first().boundingBox();
@@ -67,12 +67,9 @@ const phone = { viewport: { width: 390, height: 844 }, deviceScaleFactor: 1, isM
   // action bar fully visible
   const ab = await A.locator('.action-bar').boundingBox();
   ok('mobile: action bar on screen', ab && ab.y + ab.height <= 844, JSON.stringify(ab));
-  await A.click('.coach button');
-  ok('coach dismissed', !(await A.locator('.coach').isVisible()));
-  ok('coach remembered', await A.evaluate(() => localStorage.getItem('felt.coach.picker') === '1'));
   // Host buttons
-  for (const t of ['Settings', 'Sit out', 'Leave seat', 'Pause game', 'Stop after this hand']) ok('header has ' + t, await A.getByRole('button', { name: t, exact: true }).isVisible());
-  await A.getByRole('button', { name: 'Pause game', exact: true }).click();
+  for (const t of ['Options', 'Away', 'Leave seat', 'Pause', 'Stop after this hand']) ok('overlay has ' + t, await A.getByRole('button', { name: t, exact: true }).isVisible());
+  await A.getByRole('button', { name: 'Pause', exact: true }).click();
   await until(host.st, (s) => s.paused);
   await sleep(300);
   ok('paused notice on felt', (await A.locator('.felt .felt-notice').textContent()).includes('paused'));
@@ -92,8 +89,9 @@ const phone = { viewport: { width: 390, height: 844 }, deviceScaleFactor: 1, isM
   await A.keyboard.press('Escape');
   await A.mouse.click(5, 5);
   // Settings -> card back inside
-  await A.getByRole('button', { name: 'Settings', exact: true }).click();
+  await A.getByRole('button', { name: 'Options', exact: true }).click();
   ok('card back is in settings', await A.getByRole('button', { name: 'Card back', exact: true }).isVisible());
+  await A.getByRole('button', { name: 'Table settings' }).click();
   await A.screenshot({ path: SH + '/m-settings.png' });
   ok('time bank seconds and refill hands in settings', (await A.locator('label:has-text("Time bank") input').inputValue()) === '60' && (await A.locator('label:has-text("Refill bank every") input').inputValue()) === '10');
   // Bob (non-host) cannot adjust
@@ -131,4 +129,4 @@ const phone = { viewport: { width: 390, height: 844 }, deviceScaleFactor: 1, isM
 ok('no page errors', errors.length === 0, errors.join(' | '));
 await browser.close();
 console.log(res.filter(Boolean).length + '/' + res.length);
-process.exit(0);
+process.exit(res.every(Boolean) ? 0 : 1);

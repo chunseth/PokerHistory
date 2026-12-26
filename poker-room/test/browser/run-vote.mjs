@@ -23,17 +23,17 @@ try {
   assert.equal(await button('Ask players').getAttribute('aria-pressed'), 'true');
   await page.getByPlaceholder('e.g. Seth').fill('Host');
   await page.getByText('Approve players', { exact: true }).tap();
-  await button('One game').tap();
+
   await button('Create table').tap();
   await page.waitForURL('**/r/*');
   const id = new URL(page.url()).pathname.split('/').pop();
   await page.locator('.felt').waitFor();
   assert.equal(await page.evaluate(() => window.scrollY), 0);
-  assert.ok(await page.locator('.room-head').evaluate((el) => el.getBoundingClientRect().top >= 0));
+  assert.equal(await page.locator('.room-head').count(), 0);
   const cdp = await page.context().newCDPSession(page);
   for (const top of [0, 47, 68]) {
     await cdp.send('Emulation.setSafeAreaInsetsOverride', { insets: { top, bottom: 34 } });
-    assert.equal((await page.locator('.room-head').boundingBox()).y, Math.max(60, top));
+    assert.equal((await page.locator('.table-tools').boundingBox()).y, Math.max(60, top));
     const share = await button('Share').boundingBox();
     assert.ok(share.y + share.height <= page.viewportSize().height - 34);
   }
@@ -46,6 +46,15 @@ try {
   await page.keyboard.type('Ada');
   assert.equal(await field.inputValue(), 'Ada');
   await button('Sit down').tap();
+  await page.locator('.game-select').tap();
+  await page.locator('.game-picker .pill').filter({hasText: /^PLO$/}).tap();
+  await page.waitForFunction(() => localStorage.getItem('felt.game') === 'plo');
+  await button('Done').tap();
+  await page.reload();
+  await page.locator('.game-select').filter({hasText:'PLO'}).tap();
+  await page.locator('.game-picker .pill').filter({hasText: /^NLH$/}).tap();
+  await page.waitForFunction(() => localStorage.getItem('felt.game') === 'nlh');
+  await button('Done').tap();
   await button('Share').tap();
   assert.equal(await page.evaluate(() => window.shared), page.url());
   console.log('PASS mobile focus, seat, share');
@@ -55,8 +64,15 @@ try {
   await emit('requestSeat', { name: 'Bob', seat: 3, buyIn: 200 });
   await button('Deal').tap();
   await page.waitForSelector('.act-btn');
+  const before = await page.locator('.felt').boundingBox();
+  await page.locator('.buttons .raise').tap();
+  await page.locator('.raise-panel').waitFor();
+  assert.deepEqual(await page.locator('.felt').boundingBox(), before);
+  await button('Close').tap();
+  assert.deepEqual(await page.locator('.felt').boundingBox(), before);
+  await page.locator('.buttons .raise').tap();
   await page.locator('.pill').filter({ hasText: 'All in' }).tap();
-  await page.locator('.act-btn.raise').tap();
+  await page.locator('.confirm').tap();
   const waitFor = async (check) => {
     for (let i = 0; i < 100; i++) {
       if (check()) return;

@@ -138,7 +138,7 @@ io.on('connection', (socket) => {
       }
     });
 
-  on('join', ({ roomId, token, name, rulesSeen, back }) => {
+  on('join', ({ roomId, token, name, rulesSeen, back, savedGame }) => {
     const room = rooms.get(String(roomId));
     if (!room) throw new Error('This room does not exist or has closed');
     if (typeof token !== 'string' || token.length < 16 || token.length > 100) throw new Error('Bad player token');
@@ -150,7 +150,7 @@ io.on('connection', (socket) => {
     socket.data.roomId = room.id;
     socket.data.publicId = publicId;
     socket.join(room.id);
-    room.connect(publicId, name, socket.id, Array.isArray(rulesSeen) ? rulesSeen.slice(0, 50) : [], typeof back === 'string' ? back : undefined);
+    room.connect(publicId, name, socket.id, Array.isArray(rulesSeen) ? rulesSeen.slice(0, 50) : [], typeof back === 'string' ? back : undefined, savedGame);
     return { publicId };
   });
 

@@ -56,8 +56,8 @@ console.log(await emit('requestSeat', { seat: 4, name: 'Bob', buyIn: 2000 }));
 await A.click('.banner.request button:has-text("Approve")').catch(() => {});
 await sleep(500);
 // Alice opens the picker (she is button for hand 1? check chooser)
-await A.waitForSelector('.pick-game');
-await A.click('.pick-game');
+await A.waitForSelector('.game-select');
+await A.click('.game-select');
 await A.click('.game-picker .pill:has-text("PLO")');
 await sleep(200);
 await A.click('.game-picker .bomb-check input');

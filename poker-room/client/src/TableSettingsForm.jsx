@@ -111,7 +111,7 @@ export default function TableSettingsForm({ f, setF, variants, lockCents }) {
         </div>
         {f.dealersChoice ? (
           <p className="muted small">
-            Each hand, the player on the button deals the game they picked with the arrow by their seat, and can make it a bomb pot in NLH or Omaha. No pick means No-Limit Hold'em.
+            The player on the button chooses the game. Use My game to save your pick. Bomb pots apply to one deal only.
           </p>
         ) : (
           <>

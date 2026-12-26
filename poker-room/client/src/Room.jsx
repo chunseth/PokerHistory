@@ -13,8 +13,7 @@ import HostPanel from './HostPanel.jsx';
 import SidePanel from './SidePanel.jsx';
 import CardBackPicker from './CardBackPicker.jsx';
 import PlayerModal from './PlayerModal.jsx';
-
-const COACH_KEY = 'felt.coach.picker';
+import TableTools from './TableTools.jsx';
 
 export default function Room() {
   const { roomId } = useParams();
@@ -26,21 +25,7 @@ export default function Room() {
   const [showHost, setShowHost] = useState(false);
   const [showSettings, setShowSettings] = useState(false);
   const [playerSeat, setPlayerSeat] = useState(null);
-  const [coachDone, setCoachDone] = useState(() => {
-    try {
-      return localStorage.getItem(COACH_KEY) === '1';
-    } catch {
-      return false;
-    }
-  });
-  const finishCoach = useCallback(() => {
-    setCoachDone(true);
-    try {
-      localStorage.setItem(COACH_KEY, '1');
-    } catch {
-      /* private mode */
-    }
-  }, []);
+  const [showActivity, setShowActivity] = useState(false);
   const [showBacks, setShowBacks] = useState(false);
   const [variants, setVariants] = useState([]);
   const [clockOffset, setClockOffset] = useState(0);
@@ -78,7 +63,7 @@ export default function Room() {
     const socket = connect();
     socketRef.current = socket;
     const join = async () => {
-      const res = await emit(socket, 'join', { roomId, token: playerToken(), name: savedName() || undefined, rulesSeen: rulesSeen(), back: skinId(loadCardBack()) });
+      const res = await emit(socket, 'join', { roomId, token: playerToken(), name: savedName() || undefined, savedGame: localStorage.getItem('felt.game'), rulesSeen: rulesSeen(), back: skinId(loadCardBack()) });
       if (res.error) {
         setFatal(res.error);
         setStatus('error');
@@ -174,63 +159,9 @@ export default function Room() {
         <RunVote deadline={state.runVote.deadline} clockOffset={clockOffset}
           onAnswer={(yes) => send('runVote', { number: state.runVote.number, yes })} />
       )}
-      <header className="room-head">
-        <Link to="/" className="logo small">
-          Felt
-        </Link>
-        <div className="room-title">
-          <div className="room-name">{state.name}</div>
-          <div className="muted small game-line">
-            <button className="text-btn" onClick={() => setShowRules(variant?.id)} title="How to play">
-              {hand && !hand.ended ? variant?.name : `Next: ${variant?.name || ''}`}
-              {hand && !hand.ended && hand.bomb ? ' · bomb pot' : ''}
-            </button>
-            {' · '}
-            {fmt(state.config.smallBlind)}/{fmt(state.config.bigBlind)}
-            {state.config.ante ? ` · ante ${fmt(state.config.ante)}` : ''}
-            {state.nextGame?.chooserName && (!hand || hand.ended) && (state.config.dealersChoice || state.nextGame.bomb) && (
-              <span>
-                {' · '}
-                {state.nextGame.chooserName}'s {state.config.dealersChoice ? 'pick' : 'button'}
-                {state.nextGame.bomb ? ' · bomb pot' : ''}
-              </span>
-            )}
-          </div>
-        </div>
-        <div className="head-actions">
-          <button className="ghost" onClick={() => invite(false)}>
-            Copy invite link
-          </button>
-          <button className="ghost" onClick={() => (state.you.isHost ? setShowHost(true) : setShowSettings(true))}>
-            Settings
-          </button>
-          {status !== 'live' && <span className="badge warn">{status}…</span>}
-          {(mySeat || state.you.isHost) && (
-            <div className="seat-actions">
-              {mySeat && (
-                <button className={mySeat.sittingOut ? 'primary small' : 'ghost small'} onClick={() => send('sitOut', { value: !mySeat.sittingOut })}>
-                  {mySeat.sittingOut ? "I'm back" : 'Sit out'}
-                </button>
-              )}
-              {mySeat && (
-                <button className="ghost small" onClick={() => send('stand')}>
-                  Leave seat
-                </button>
-              )}
-              {state.you.isHost && state.running && (
-                <button className={state.paused ? 'primary small' : 'ghost small'} aria-label={state.paused ? 'Resume' : 'Pause game'} onClick={() => send('pause', { value: !state.paused })}>
-                  {state.paused ? 'Resume' : <><span className="wide-only">Pause game</span><span className="narrow-only">Pause</span></>}
-                </button>
-              )}
-              {state.you.isHost && state.running && (
-                <button className={state.stopping ? 'primary small' : 'ghost small'} aria-label={state.stopping ? 'Keep dealing' : 'Stop after this hand'} onClick={() => send('stop', { value: !state.stopping })}>
-                  {state.stopping ? 'Keep dealing' : <><span className="wide-only">Stop after this hand</span><span className="narrow-only">Stop after hand</span></>}
-                </button>
-              )}
-            </div>
-          )}
-        </div>
-      </header>
+      <TableTools state={state} seat={mySeat} send={send} status={status}
+        onOptions={() => setShowSettings(true)} onGame={() => setShowPicker(true)}
+        game={vById[state.config.dealersChoice ? mySeat?.choice || 'nlh' : state.config.variant]} />
 
       <main className="room-main">
         <div className="table-area">
@@ -238,11 +169,10 @@ export default function Room() {
             state={state}
             clockOffset={clockOffset}
             onSit={(seat) => (state.you.seat === -1 && !state.myRequest ? setBuyInSeat(seat) : null)}
-            onPickGame={() => setShowPicker(true)}
+            onRules={() => setShowRules(variant?.id)}
+            variant={variant}
             variants={vById}
             onPlayer={state.you.isHost ? setPlayerSeat : null}
-            coach={Boolean(!coachDone && mySeat && hand && mySeat.inHand)}
-            onCoachDone={finishCoach}
             notice={
               state.paused
                 ? 'The host paused the game.'
@@ -274,22 +204,25 @@ export default function Room() {
             {state.waitingOnRules.length > 0 && !state.rulesPrompt && (
               <div className="banner subtle">Waiting for {state.waitingOnRules.join(', ')} to read the rules for {vById[state.nextGame?.variant]?.name}.</div>
             )}
-            {state.you.isHost &&
-              state.requests.map((r) => (
-                <div key={r.id} className="banner request">
-                  <span>
-                    <b>{r.name}</b> wants seat {r.seat + 1} with {fmt(r.buyIn)}
-                  </span>
-                  <span className="request-actions">
-                    <button className="ghost small" onClick={() => send('denySeat', { id: r.id })}>
-                      Decline
-                    </button>
-                    <button className="primary" onClick={() => send('approveSeat', { id: r.id })}>
-                      Approve
-                    </button>
-                  </span>
-                </div>
-              ))}
+            {state.you.isHost && state.requests.length > 0 && (
+              <div className="seat-requests">
+                {state.requests.map((r) => (
+                  <div key={r.id} className="banner request">
+                    <span>
+                      <b>{r.name}</b> wants seat {r.seat + 1} with {fmt(r.buyIn)}
+                    </span>
+                    <span className="request-actions">
+                      <button className="ghost small" onClick={() => send('denySeat', { id: r.id })}>
+                        Decline
+                      </button>
+                      <button className="primary" onClick={() => send('approveSeat', { id: r.id })}>
+                        Approve
+                      </button>
+                    </span>
+                  </div>
+                ))}
+              </div>
+            )}
             {state.optIn && state.you.seat !== -1 && (
               <OptIn
                 optIn={state.optIn}
@@ -306,23 +239,27 @@ export default function Room() {
                 </button>
               </div>
             )}
-            {state.you.seat === -1 && !state.myRequest && <div className="banner subtle">You're watching. Tap an empty seat to play.</div>}
+            {state.running && state.you.seat === -1 && !state.myRequest && <div className="banner subtle">You're watching. Tap an empty seat to play.</div>}
 
             {mySeat && (
               <ActionBar
                 state={state}
                 mySeat={mySeat}
                 send={send}
-                variant={variant}
-                onPickGame={() => setShowPicker(true)}
-                vById={vById}
               />
             )}
           </div>
         </div>
-        <SidePanel state={state} send={send} roomId={roomId} />
       </main>
 
+      {showActivity && (
+        <div className="modal-back" onClick={() => setShowActivity(false)}>
+          <div className="panel narrow activity" onClick={(e) => e.stopPropagation()}>
+            <SidePanel state={state} send={send} roomId={roomId} />
+            <button onClick={() => setShowActivity(false)}>Close</button>
+          </div>
+        </div>
+      )}
       {buyInSeat !== null && (
         <SeatRequest
           seat={buyInSeat}
@@ -353,8 +290,12 @@ export default function Room() {
       {showSettings && (
         <div className="modal-back" onClick={() => setShowSettings(false)}>
           <div className="panel narrow" onClick={(e) => e.stopPropagation()}>
-            <h3>Settings</h3>
+            <h3>Options</h3>
             <div className="settings-list">
+              {state.you.isHost && <button onClick={() => { setShowSettings(false); setShowHost(true); }}>Table settings</button>}
+              <button onClick={() => invite(true)}>Share table</button>
+              <button onClick={() => invite(false)}>Copy invite link</button>
+              <button onClick={() => { setShowSettings(false); setShowActivity(true); }}>Chat, history &amp; players</button>
               <button
                 className="ghost"
                 onClick={() => {
@@ -369,6 +310,7 @@ export default function Room() {
               </button>
             </div>
             <div className="modal-actions">
+              <Link to="/" className="text-btn">Felt home</Link>
               <button className="ghost" onClick={() => setShowSettings(false)}>
                 Close
               </button>
@@ -397,7 +339,10 @@ export default function Room() {
           dealersChoice={state.config.dealersChoice}
           tableVariant={state.config.variant}
           players={state.seats.filter((s) => !s.empty && !s.sittingOut).length}
-          onPick={(v) => send('chooseGame', { variant: v })}
+          onPick={async (v) => {
+            const result = await send('chooseGame', { variant: v });
+            if (result?.ok) localStorage.setItem('felt.game', v);
+          }}
           onBomb={(b) => send('chooseGame', { bomb: b })}
           onRules={(v) => {
             setShowPicker(false);

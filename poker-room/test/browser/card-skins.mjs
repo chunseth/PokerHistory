@@ -42,7 +42,7 @@ for (const vp of [{ width: 390, height: 844 }, { width: 1300, height: 900 }]) {
   await sleep(300);
   ok(`${tag}: Bob's pick shows on his cards for Alice`, (await A.locator('.felt .card.back.skin-sakura').count()) === 2);
 
-  await A.getByRole('button', { name: 'Settings', exact: true }).click();
+  await A.getByRole('button', { name: 'Options', exact: true }).click();
   await A.locator('.modal-back button:text-is("Card back")').click();
   await A.waitForSelector('.skin-grid');
   const tiles = await A.locator('.skin-choice').count();
@@ -68,13 +68,13 @@ for (const vp of [{ width: 390, height: 844 }, { width: 1300, height: 900 }]) {
   await A.screenshot({ path: `${SH}/skins-table-${tag}.png` });
 
   // Holo gets the sheen; house design clears the choice.
-  await A.getByRole('button', { name: 'Settings', exact: true }).click();
+  await A.getByRole('button', { name: 'Options', exact: true }).click();
   await A.locator('.modal-back button:text-is("Card back")').click();
   await A.locator('.skin-choice:has-text("Holo")').click();
   await A.click('button:has-text("Save card back")');
   await sleep(300);
   ok(`${tag}: holo applied`, (await A.locator('.felt .card.back.skin-holo').count()) > 0);
-  await A.getByRole('button', { name: 'Settings', exact: true }).click();
+  await A.getByRole('button', { name: 'Options', exact: true }).click();
   await A.locator('.modal-back button:text-is("Card back")').click();
   await A.locator('.skin-choice:has-text("House")').click();
   await A.click('button:has-text("Save card back")');

@@ -40,18 +40,6 @@ function stadium(t, w, h) {
   return { x: half - d, y: r };
 }
 
-function usePortrait() {
-  const q = '(max-width: 700px)';
-  const [m, setM] = useState(() => window.matchMedia(q).matches);
-  useEffect(() => {
-    const mq = window.matchMedia(q);
-    const on = () => setM(mq.matches);
-    mq.addEventListener('change', on);
-    return () => mq.removeEventListener('change', on);
-  }, []);
-  return m;
-}
-
 function useNow(active) {
   const [now, setNow] = useState(Date.now());
   useEffect(() => {
@@ -62,7 +50,7 @@ function useNow(active) {
   return now;
 }
 
-export default function TableView({ state, clockOffset, onSit, onPlayer, onPickGame, coach, onCoachDone, notice, variants = {} }) {
+export default function TableView({ state, clockOffset, onSit, onPlayer, onRules, variant, notice, variants = {} }) {
   const { seats, hand, you } = state;
   const n = seats.length;
   const anchor = you.seat === -1 ? 0 : you.seat; // you sit at the bottom
@@ -109,8 +97,18 @@ export default function TableView({ state, clockOffset, onSit, onPlayer, onPickG
   const anyWin = winningCards.some((x) => x.size > 0);
   const chooser = !live && (state.config.dealersChoice || state.nextGame?.bomb) ? state.nextGame?.chooserSeat : -1;
 
-  const portrait = usePortrait();
-  const W = portrait ? 0.62 : 2.1; // felt aspect ratio, see .felt in CSS
+  // Use the rail's actual dimensions so every seat follows the curve on resize.
+  const rail = React.useRef(null);
+  const [W, setRatio] = useState(1);
+  React.useLayoutEffect(() => {
+    const el = rail.current;
+    const measure = () => { if (el.offsetHeight) setRatio(el.offsetWidth / el.offsetHeight); };
+    measure();
+    const observer = new ResizeObserver(measure);
+    observer.observe(el);
+    return () => observer.disconnect();
+  }, []);
+  const portrait = W < 1;
   const H = 1;
   const pos = (i, scale = 1, dt = 0) => {
     const p = stadium((i - anchor) / n + dt, W * scale, H * scale);
@@ -119,10 +117,15 @@ export default function TableView({ state, clockOffset, onSit, onPlayer, onPickG
 
   return (
     <div className="felt-wrap">
-      <div className={`felt ${portrait ? 'portrait' : ''}`}>
+      <div ref={rail} className={`felt ${portrait ? 'portrait' : ''}`}>
         <div className="felt-inner" />
         {notice && <div className="felt-notice">{notice}</div>}
         <div className="center">
+          <button className="game-info" onClick={onRules} title="How to play">
+            {live ? '' : 'Next · '}{variant?.short} {live ? hand.bomb && '· Bomb' : state.nextGame?.bomb && '· Bomb'}
+            {' · '}{fmt(state.config.smallBlind)}/{fmt(state.config.bigBlind)}
+            {state.config.ante ? ' · Ante ' + fmt(state.config.ante) : ''}
+          </button>
           {hand?.side && <SideCenter side={hand.side} seats={seats} live={live} />}
           {!hand?.side && variants[hand?.variant]?.grid && (
             <div className="grid-board">
@@ -214,6 +217,9 @@ export default function TableView({ state, clockOffset, onSit, onPlayer, onPickG
           const totalTime = (banking ? hand.bankSeconds || 1 : state.settings.actionSeconds) * 1000;
           const shown = hand?.ended && hand.results?.shown[s.index];
           const w = won[s.index];
+          // Keep middle seats' bets off the community cards on narrow tables.
+          const bet = live && s.bet > 0 ? pos(s.index, 0.6) : null;
+          const inlineBet = bet && portrait && Math.abs(parseFloat(bet.top) - 50) < 17;
           if (s.empty) {
             return (
               <button
@@ -267,7 +273,9 @@ export default function TableView({ state, clockOffset, onSit, onPlayer, onPickG
                   )}
                 </div>
                 <div className="seat-note">
-                  {w ? (
+                  {inlineBet ? (
+                    <span className="bet mono">{s.lastAction || ''} {fmt(s.bet)}</span>
+                  ) : w ? (
                     <span className="win">+{fmt(w.amount)}{w.labels.length ? ` · ${w.labels.join(' / ')}` : ''}</span>
                   ) : shown ? (
                     <span>{shown.hi}{shown.lo ? ` · ${shown.lo}` : ''}</span>
@@ -289,26 +297,6 @@ export default function TableView({ state, clockOffset, onSit, onPlayer, onPickG
                     {state.nextGame.bomb ? ' · bomb' : ''}
                   </div>
                 )}
-                {s.index === you.seat && onPickGame && (state.config.dealersChoice || variants[state.config.variant]?.bombOk) && (
-                  <span className="pick-wrap">
-                  <button className="pick-game" onClick={() => { onCoachDone?.(); onPickGame(); }} title="Pick your game for when you're on the button" aria-label="Pick your game">
-                    {state.config.dealersChoice ? variants[s.choice || 'nlh']?.short || 'NLH' : 'Button'}
-                    {s.bombChoice ? ' · bomb' : ''} ▾
-                  </button>
-                    {coach && (
-                  <div className="coach" role="dialog" aria-label="Tip">
-                    <div>
-                      {state.config.dealersChoice
-                        ? 'Tap here to pick the game you deal when the button reaches you.'
-                        : 'Tap here to call a bomb pot when the button reaches you.'}
-                    </div>
-                    <button className="primary small" onClick={onCoachDone}>
-                      Got it
-                    </button>
-                  </div>
-                    )}
-                  </span>
-                )}
               </div>
               {hand && hand.button === s.index && s.index !== you.seat && (
                 <div className="dealer" style={pos(s.index, 0.74, 0.5 / n / 2.5)}>
@@ -320,8 +308,8 @@ export default function TableView({ state, clockOffset, onSit, onPlayer, onPickG
                   S
                 </div>
               )}
-              {live && s.bet > 0 && (
-                <div className="bet mono" style={pos(s.index, 0.6)}>
+              {bet && !inlineBet && (
+                <div className="bet mono" style={bet}>
                   {fmt(s.bet)}
                 </div>
               )}

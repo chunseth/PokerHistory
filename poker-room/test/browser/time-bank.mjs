@@ -25,7 +25,8 @@ for (const vp of [{ width: 390, height: 844 }, { width: 1300, height: 900 }]) {
   await A.click('button:has-text("Create table")');
   await A.waitForURL(/\/r\//);
   const id = A.url().split('/r/')[1];
-  await A.getByRole('button', { name: 'Settings', exact: true }).click();
+  await A.getByRole('button', { name: 'Options', exact: true }).click();
+  await A.getByRole('button', { name: 'Table settings' }).click();
   await A.waitForSelector('label:has-text("Refill bank every") input');
   ok('host settings show 45 sec', (await A.locator('label:has-text("Time bank") input').inputValue()) === '45');
   ok('host settings show 5 hands', (await A.locator('label:has-text("Refill bank every") input').inputValue()) === '5');

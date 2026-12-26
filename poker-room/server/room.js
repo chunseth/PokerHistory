@@ -91,10 +91,11 @@ export class Room {
     return this.people.get(publicId);
   }
 
-  connect(publicId, name, socketId, rulesSeen = [], back) {
+  connect(publicId, name, socketId, rulesSeen = [], back, savedGame) {
     let person = this.people.get(publicId);
     if (!person) {
       person = { name: clean(name, 20) || 'Guest', sockets: new Set(), lastSeen: this.now(), rulesSeen: new Set(), back: '' };
+      if (typeof savedGame === 'string' && Object.hasOwn(VARIANTS, savedGame)) person.game = savedGame;
       this.people.set(publicId, person);
     } else if (name) {
       person.name = clean(name, 20) || person.name;
@@ -214,6 +215,7 @@ export class Room {
   seatPlayer(publicId, seat, buyIn) {
     const person = this.people.get(publicId);
     this.table.sit(seat, publicId, person.name, buyIn);
+    this.table.seats[seat].choice = person.game ?? null;
     this.table.seats[seat].timeBank = this.settings.timeBank;
     this.requests.delete(publicId);
     this.system(`${person.name} sits in seat ${seat + 1} with ${this.table.money(buyIn)}`);
@@ -305,7 +307,8 @@ export class Room {
     const s = this.table.seats[seat];
     if (variant !== undefined) {
       if (!this.table.config.dealersChoice) throw new Error("This table isn't playing dealer's choice");
-      if (variant !== null && !VARIANTS[variant]) throw new Error('Unknown game');
+      if (variant !== null && (typeof variant !== 'string' || !Object.hasOwn(VARIANTS, variant))) throw new Error('Unknown game');
+      this.people.get(publicId).game = variant;
       s.choice = variant;
     }
     if (bomb !== undefined) s.bomb = Boolean(bomb);
@@ -562,8 +565,7 @@ export class Room {
 
     t.startHand({ variant, bomb, only });
     if (plan.chooser !== -1 && t.seats[plan.chooser]) {
-      // Pick played: back to NLH, no bomb pot, until they choose again.
-      if (t.config.dealersChoice) t.seats[plan.chooser].choice = null;
+      // Keep the dealer's game preference. A bomb pot is for one deal only.
       t.seats[plan.chooser].bomb = false;
     }
     if (t.hand.note) this.system(t.hand.note);

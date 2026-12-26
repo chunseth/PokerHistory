@@ -98,7 +98,7 @@ ok('ante posted', S.hand.log.some((l) => /posts ante 1/.test(l)));
 // 5. Pot-size presets
 const turnPage = () => (S.seats[S.hand.toAct]?.name === 'Alice' ? A : Bp);
 let p = turnPage();
-await p.waitForSelector('.your-turn');
+await p.click('.buttons .raise');
 // heads-up preflop: button SB to act, pot = 2 antes + 1 + 2 = 5, call 1 -> 6; pot raise to 2 + 6 = 8, half 2 + 3 = 5
 const pills = Object.fromEntries(await p.locator('.presets .pill').evaluateAll((els) => els.map((e) => [e.textContent, 0])));
 await p.click('.presets .pill:has-text("Pot")');
@@ -113,14 +113,15 @@ p = turnPage();
 await p.click('.act-btn.call'); // check
 await until((s) => s.hand.street === 'flop', 3000, 'flop');
 p = turnPage();
-await p.waitForSelector('.your-turn');
+await p.click('.buttons .raise');
 await p.click('.presets .pill:has-text("Pot")');
 const flopPot = Number(await p.locator('.sizing input.amount').inputValue());
 ok('flop pot bet equals the pot (6)', flopPot === S.hand.totalPot, `bet=${flopPot} pot=${S.hand.totalPot}`);
 await p.click('.presets .pill:has-text("Pot")');
-await p.click('.act-btn.raise');
+await p.click('.raise-panel .confirm');
 await sleep(200);
 p = turnPage();
+await p.click('.buttons .raise');
 await p.click('.presets .pill:has-text("Pot")');
 const reraise = Number(await p.locator('.sizing input.amount').inputValue());
 ok('pot re-raise = bet + (pot + bet + call): 6 + 6+6+6 = 24', reraise === 24, String(reraise));
@@ -128,13 +129,13 @@ ok('pot re-raise = bet + (pot + bet + call): 6 + 6+6+6 = 24', reraise === 24, St
 // 6. Sitting out folds immediately; table clears after the hand
 const folder = p === A ? Bp : A; // the one not to act
 const folderName = folder === A ? 'Alice' : 'Bob';
-await folder.getByRole('button', { name: 'Sit out', exact: true }).click();
+await folder.getByRole('button', { name: 'Away', exact: true }).click();
 await until((s) => s.hand.ended, 3000, 'hand ended by sit out');
 ok('sitting out folds your hand right away', S.hand.ended && S.seats.find((x) => x.name === folderName).sittingOut);
 await until((s) => !s.hand, 8000, 'table clears');
 ok('after the usual pause the felt clears and waits for players', !S.hand && S.waitingForPlayers);
 await shot(A, 'cleared');
-await folder.getByRole('button', { name: "I'm back", exact: true }).click();
+await folder.getByRole('button', { name: 'Back', exact: true }).click();
 
 // 7. Dealer's choice: chooser picks Pineapple, rules gate again, discard round
 await until((s) => s.hand && !s.hand.ended, 8000, 'hand 2');
@@ -151,7 +152,7 @@ await finishHand();
 await until((s) => s.hand?.ended && s.nextGame, 3000);
 const chooserName = S.nextGame.chooserName;
 const CP = chooserName === 'Alice' ? A : Bp;
-await CP.click('.pick-game');
+await CP.click('.game-select');
 await CP.click('.game-picker .pill:has-text("Pineapple") >> nth=0');
 await shot(CP, 'picker');
 await CP.click('.game-picker button:has-text("Done")');
@@ -166,7 +167,7 @@ await A.click('.rules button.primary');
 await Bp.click('.rules button.primary');
 await until((s) => s.hand && !s.hand.ended && s.hand.variant === 'pineapple', 5000, 'pineapple hand');
 ok('Pineapple deals 3 cards', (await A.locator('.seat.me .hole .card').count()) === 3);
-ok('pick resets to NLH once played', S.seats.find((x) => x.name === chooserName).choice === null);
+ok('pick is saved once played', S.seats.find((x) => x.name === chooserName).choice === 'pineapple');
 // preflop: call, check
 p = turnPage(); await p.click('.act-btn.call'); await sleep(200);
 p = turnPage(); await p.click('.act-btn.call');

@@ -146,7 +146,7 @@ test("rules pop-up: a new game waits until first-timers close the rules", () => 
   mock.timers.reset();
 });
 
-test("dealer's choice: the player on the button picks, default NLH, pick resets once played", () => {
+test("dealer's choice: the player on the button picks, default NLH, pick persists across orbits", () => {
   mock.timers.enable({ apis: ['setTimeout', 'Date'] });
   const r = new Room({ id: 'z', name: 't', settings: { seatApproval: false }, config: { minBuyIn: 1, maxBuyIn: 1000 } });
   for (const id of ['a', 'b', 'c']) r.connect(id, id, `s-${id}`, ALL);
@@ -159,7 +159,7 @@ test("dealer's choice: the player on the button picks, default NLH, pick resets 
   assert.equal(r.viewFor('c').nextGame.variant, 'plo');
   r.start('a');
   assert.equal(r.table.hand.variantId, 'plo');
-  assert.equal(r.table.seats[0].choice, null, 'pick used up');
+  assert.equal(r.table.seats[0].choice, 'plo');
   // Seat 1 picks ahead of time for when it's their turn; next chooser is seat 1.
   r.chooseGame('b', 'pineapple');
   r.act('a', 'fold');
@@ -172,6 +172,12 @@ test("dealer's choice: the player on the button picks, default NLH, pick resets 
   // Seat 2 never picked: NLH.
   mock.timers.tick(5000);
   assert.equal(r.table.hand.variantId, 'nlh');
+  r.act('c', 'fold');
+  r.act('a', 'fold');
+  mock.timers.tick(5000);
+  assert.equal(r.table.hand.variantId, 'plo');
+  r.chooseGame('a', 'nlh');
+  assert.equal(r.table.seats[0].choice, 'nlh');
   mock.timers.reset();
 });
 
@@ -382,3 +388,19 @@ for (const result of ['unanimous', 'no', 'timeout']) {
     assert.equal(r.table.chipCount(), 300);
   });
 }
+
+test('saved games are validated and survive leaving a seat', (ctx) => {
+  const r = new Room({ id: 'saved', name: 'test', settings: { seatApproval: false } });
+  ctx.after(() => r.destroy());
+  r.connect('a', 'Alice', 'socket-a', ALL, '', 'plo');
+  r.connect('b', 'Bob', 'socket-b', ALL, '', 'unknown');
+  const sit = (name, seat) => r.requestSeat(name, { name, seat, buyIn: 100 });
+  sit('a', 0);
+  sit('b', 1);
+  assert.equal(r.table.seats[0].choice, 'plo');
+  assert.equal(r.table.seats[1].choice, null);
+  r.chooseGame('a', 'pineapple');
+  r.stand('a');
+  sit('a', 2);
+  assert.equal(r.table.seats[2].choice, 'pineapple');
+});

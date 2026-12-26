@@ -8,9 +8,13 @@ export default function ActionBar({ state, mySeat, send }) {
   const legal = state.legal;
   const hand = state.hand;
   const [raiseTo, setRaiseTo] = useState(0);
+  const [preset, setPreset] = useState(null);
+  const [sizing, setSizing] = useState(false);
   const [busy, setBusy] = useState(false);
 
   useEffect(() => {
+    setSizing(false);
+    setPreset('Min');
     if (legal?.canRaise) setRaiseTo(legal.minRaiseTo);
   }, [legal?.minRaiseTo, legal?.canRaise, hand?.number, hand?.street]);
   useEffect(() => setPicked([]), [hand?.number, hand?.street, legal?.discard]);
@@ -20,6 +24,7 @@ export default function ActionBar({ state, mySeat, send }) {
   }, [legal?.minBet, legal?.maxBet, legal?.seat, hand?.side?.last?.cards?.join(), legal?.phase]);
 
   const act = async (action, amount) => {
+    setSizing(false);
     setBusy(true);
     await send('act', { action, amount });
     setBusy(false);
@@ -29,17 +34,19 @@ export default function ActionBar({ state, mySeat, send }) {
   useEffect(() => {
     if (!legal || legal.discard || legal.mustExpose || legal.sheets || legal.blackjack || legal.guts) return undefined;
     const onKey = (e) => {
+      if (e.key === 'Escape') setSizing(false);
+      if (busy || e.repeat || document.querySelector('.modal-back') || e.ctrlKey || e.metaKey || e.altKey) return;
       if (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA') return;
       const k = e.key.toLowerCase();
       if (k === 'f') act('fold');
       if (k === 'c') act(legal.canCheck ? 'check' : 'call');
-      if (k === 'r' && legal.canRaise) act('raise', raiseTo);
+      if (k === 'r' && legal.canRaise) setSizing(true);
     };
     window.addEventListener('keydown', onKey);
     return () => window.removeEventListener('keydown', onKey);
   }); // eslint-disable-line react-hooks/exhaustive-deps
 
-  // Sit out, leave seat and chips live in the header; only straddle stays here.
+  // Sit out, leave seat and chips live in the table overlay; only straddle stays here.
   const seatControls = state.config.straddle ? (
     <div className="seat-controls">
       <label className="check" title="Post 2× the big blind when you're left of the big blind">
@@ -53,7 +60,7 @@ export default function ActionBar({ state, mySeat, send }) {
     let msg = '';
     const liveInHand = hand && !hand.ended && mySeat.inHand && !mySeat.folded;
     if (mySeat.stack === 0 && !liveInHand) msg = state.you.isHost ? "You're out of chips. Tap your name to add more." : "You're out of chips. Ask the host for more.";
-    else if (mySeat.sittingOut) msg = "You're sitting out. Tap I'm back to be dealt in.";
+    else if (mySeat.sittingOut) msg = "You're sitting out. Tap Back to be dealt in.";
     else if (state.paused) msg = 'The host paused the game.';
     else if (hand && !hand.ended && !mySeat.inHand) msg = "You'll be dealt in next hand.";
     else if (hand && !hand.ended && mySeat.folded) msg = 'Folded.';
@@ -193,12 +200,10 @@ export default function ActionBar({ state, mySeat, send }) {
   }
 
   // Sizes come from the server: pot fractions count your call first.
-  const presets = legal.canRaise ? legal.sizes.map((x) => ({ label: x.label, v: x.to })) : [];
+  const presets = legal.canRaise ? legal.sizes : [];
   const raiseWord = legal.isBet ? 'Bet' : 'Raise to';
-  const allInRaise = legal.canRaise && raiseTo >= mySeat.stack + mySeat.bet;
-
   return (
-    <div className="action-bar">
+    <div className="action-bar betting">
       <div className="your-turn">Your turn</div>
       <div className="buttons">
         <button className="act-btn fold" disabled={busy} onClick={() => act('fold')}>
@@ -214,36 +219,46 @@ export default function ActionBar({ state, mySeat, send }) {
           </button>
         )}
         {legal.canRaise && (
-          <button className="act-btn raise" disabled={busy} onClick={() => act('raise', raiseTo)}>
-            {allInRaise ? 'All in' : raiseWord} {fmt(raiseTo)} <kbd>R</kbd>
+          <button className="act-btn raise" disabled={busy} aria-expanded={sizing} onClick={() => setSizing(!sizing)}>
+            {sizing ? 'Cancel' : legal.isBet ? 'Bet' : 'Raise'} <kbd>R</kbd>
           </button>
         )}
       </div>
-      {legal.canRaise && legal.minRaiseTo < legal.maxRaiseTo && (
-        <div className="sizing">
+      {legal.canRaise && sizing && (
+        <div className="sizing raise-panel" role="dialog" aria-label="Choose raise size">
+          <div className="size-title">
+            <strong>{raiseWord}</strong>
+            <button className="text-btn" onClick={() => setSizing(false)}>Close</button>
+          </div>
           <div className="presets">
             {presets.map((p) => (
-              <button key={p.label + p.v} className={`pill ${raiseTo === p.v ? 'on' : ''}`} onClick={() => setRaiseTo(p.v)} title={`${p.label}: ${raiseWord.toLowerCase()} ${p.v}`}>
-                {p.label} <span className="pill-amt mono">{fmt(p.v)}</span>
+              <button key={p.label + p.to} className={`pill ${preset === p.label ? 'on' : ''}`} onClick={() => { setPreset(p.label); setRaiseTo(p.to); }} title={`${p.label}: ${raiseWord.toLowerCase()} ${p.to}`}>
+                {p.label} <span className="pill-amt mono">{fmt(p.to)}</span>
               </button>
             ))}
           </div>
           <input
             type="range"
+            aria-label="Raise size"
             min={legal.minRaiseTo}
             max={legal.maxRaiseTo}
             value={raiseTo}
-            onChange={(e) => setRaiseTo(Number(e.target.value))}
+            onChange={(e) => { setPreset(null); setRaiseTo(Number(e.target.value)); }}
           />
           <input
             className="mono amount"
             type="number"
             step={inputStep()}
+            aria-label="Raise amount"
             min={toInput(legal.minRaiseTo)}
             max={toInput(legal.maxRaiseTo)}
-            value={toInput(raiseTo)}
-            onChange={(e) => setRaiseTo(fromInput(e.target.value))}
+            value={raiseTo ? toInput(raiseTo) : ''}
+            onChange={(e) => { setPreset(null); setRaiseTo(fromInput(e.target.value)); }}
           />
+          <button className="act-btn raise confirm" disabled={busy || raiseTo < legal.minRaiseTo || raiseTo > legal.maxRaiseTo}
+            onClick={() => act('raise', raiseTo)}>
+            {raiseTo >= mySeat.stack + mySeat.bet ? 'All in' : raiseWord} {fmt(raiseTo)}
+          </button>
         </div>
       )}
       {seatControls}
