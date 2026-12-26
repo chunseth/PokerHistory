@@ -170,7 +170,18 @@ export default function TableSettingsForm({ f, setF, variants, lockCents }) {
 
       <section className="settings-section">
         <h4>Extras</h4>
-        <Toggle label="Run it twice" hint="When players are all in before the river, the rest of the board is dealt twice and each pot is split" checked={f.runItTwice} onChange={set('runItTwice')} />
+        <div className="setting">
+          <span>Run it twice</span>
+          <div className="segmented small-seg" role="group" aria-label="Run it twice">
+            {[false, true].map((ask) => (
+              <button key={String(ask)} type="button" className={f.runItTwice === ask ? 'on' : ''}
+                aria-pressed={f.runItTwice === ask} onClick={() => set('runItTwice')(ask)}>
+                {ask ? 'Ask players' : 'No'}
+              </button>
+            ))}
+          </div>
+          {f.runItTwice && <span className="muted small">After an all-in, everyone still in the hand must say yes within 5 seconds. Otherwise the board runs once.</span>}
+        </div>
         <Toggle label="7-2 bounty" hint="Win a pot holding 7-2 offsuit and every other player dealt in pays you" checked={f.sevenDeuceOn} onChange={set('sevenDeuceOn')}>
           <Num label="Bounty per player" value={f.sevenDeuce} onChange={set('sevenDeuce')} min={f.cents ? 0.01 : 1} decimals={f.cents} />
         </Toggle>

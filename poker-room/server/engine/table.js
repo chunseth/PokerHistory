@@ -21,7 +21,7 @@ export const DEFAULT_CONFIG = {
   maxSeats: 9,
   minBuyIn: 40,
   maxBuyIn: 400,
-  runItTwice: false, // all-in before the river: deal the rest twice, split each pot
+  runItTwice: false, // ask remaining players before dealing two boards
   bombPotEvery: 0, // every N hands (0 = off)
   bombPotBB: 2, // each player puts in this many big blinds
   bombPotDoubleBoard: false,
@@ -240,7 +240,7 @@ export class Table {
       deck,
       boards: Array.from({ length: nBoards }, () => []),
       street: 'preflop',
-      phase: 'betting', // betting | discard
+      phase: 'betting', // betting | discard | runVote
       burns: [],
       pendingDiscard: new Set(),
       discardDone: false,
@@ -585,6 +585,8 @@ export class Table {
     if (h.variant.kind) return sideLeave(this, seatIdx);
     const p = h.players.get(seatIdx);
     if (!p || p.folded) return;
+    // Betting is locked. Leaving must not forfeit an all-in pot.
+    if (h.phase === 'runVote') return this.resolveRunVote(false);
     if (h.phase === 'betting' && h.toAct === seatIdx) {
       this.act(seatIdx, 'fold');
       return;
@@ -684,7 +686,7 @@ export class Table {
         h.runout = true;
         // Show everyone's cards once nobody can bet any more.
         h.revealed = true;
-        if (this.tryRunItTwice()) return;
+        if (this.offerRunVote()) return;
       }
 
       h.street = STREETS[idx + 1];
@@ -701,21 +703,36 @@ export class Table {
     }
   }
 
-  // All-in with cards to come and run it twice on: deal the rest twice.
-  tryRunItTwice() {
+  offerRunVote() {
     const h = this.hand;
     if (!h.cfg.runItTwice || h.boards.length !== 1 || h.street === 'river' || h.variant.noRunItTwice) return false;
     if (discardsOf(h.variant).length && !h.discardDone) return false;
     const common = h.boards[0].slice();
     const need = (5 - common.length) * 2 + 3 * 2;
     if (h.deck.length < need) return false;
-    h.boards.push(common.slice());
+    h.phase = 'runVote';
+    h.pendingVotes = new Set(this.livePlayers().map((p) => p.seat));
+    return true;
+  }
+
+  voteRunTwice(seat, yes) {
+    const h = this.hand;
+    if (h?.phase !== 'runVote' || !h.pendingVotes.delete(seat)) return;
+    if (!yes || !h.pendingVotes.size) this.resolveRunVote(yes);
+  }
+
+  resolveRunVote(twice) {
+    const h = this.hand;
+    if (h?.phase !== 'runVote') return;
+    h.phase = 'betting';
+    h.pendingVotes = null;
+    if (!twice) return this.endStreet(); // runout already set, so no second vote
+    h.boards.push(h.boards[0].slice());
     h.runItTwice = true;
     h.log.push('Running it twice');
     for (let i = STREETS.indexOf(h.street) + 1; i < STREETS.length; i++) this.dealStreet(STREETS[i]);
     h.street = 'river';
     this.finish();
-    return true;
   }
 
   /**

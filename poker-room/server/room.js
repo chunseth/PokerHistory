@@ -3,6 +3,7 @@ import { createHash, randomBytes } from 'node:crypto';
 import { Table } from './engine/table.js';
 import { VARIANTS, DEFAULT_VARIANT, maxPlayersFor } from './engine/variants.js';
 
+const RUN_VOTE_MS = 5000;
 const NEXT_HAND_DELAY_MS = 4000;
 const SHOWDOWN_DELAY_MS = 7000;
 const OPT_IN_MS = 5000; // bomb pots, Sheets, Guts: 5 seconds to say you're in
@@ -345,6 +346,14 @@ export class Room {
     this.afterTableChange();
   }
 
+  voteRunTwice(publicId, number, yes) {
+    const h = this.table.hand;
+    const seat = this.table.seatOf(publicId);
+    if (this.paused || h?.phase !== 'runVote' || h.number !== number || !h.pendingVotes.has(seat)) return;
+    this.table.voteRunTwice(seat, yes === true && this.now() < h.voteDeadline);
+    this.afterTableChange();
+  }
+
   sendChat(publicId, text) {
     const t = clean(text, 300);
     if (!t) return;
@@ -588,7 +597,17 @@ export class Room {
     this.actionDeadline = null;
     this.settleTimeBank();
 
-    if (h && !h.ended && h.phase === 'discard') {
+    if (h?.phase === 'runVote') {
+      // Never extend the deadline for an answer or a reconnect.
+      h.voteDeadline ??= this.now() + RUN_VOTE_MS;
+      if (!this.paused) {
+        this.timers.action = setTimeout(() => {
+          if (t.hand !== h || h.phase !== 'runVote') return;
+          t.resolveRunVote(false);
+          this.afterTableChange();
+        }, Math.max(0, h.voteDeadline - this.now()));
+      }
+    } else if (h && !h.ended && h.phase === 'discard') {
       const ms = this.settings.actionSeconds * 1000;
       const key = `${h.number}-${h.street}-discard`;
       this.actionDeadline = this.now() + ms;
@@ -799,6 +818,7 @@ export class Room {
         chooserName: chooserSeat?.name || null,
       },
       rulesPrompt: gate && gate.waiting.has(publicId) ? gate.variant : null,
+      runVote: !this.paused && h?.pendingVotes?.has(mySeat) ? { deadline: h.voteDeadline, number: h.number } : null,
       optIn: this.optIn && {
         variant: this.optIn.variant,
         bomb: this.optIn.bomb,

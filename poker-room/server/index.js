@@ -169,6 +169,7 @@ io.on('connection', (socket) => {
   on('addChips', ({ amount }, room) => room.addChips(me(), amount));
   on('act', ({ action, amount }, room) => room.act(me(), action, amount));
   on('chat', ({ text }, room) => room.sendChat(me(), text));
+  on('runVote', ({ number, yes }, room) => room.voteRunTwice(me(), number, yes));
   on('optIn', ({ join }, room) => room.answerOptIn(me(), Boolean(join)));
   on('start', (_p, room) => room.start(me()));
   on('pause', ({ value } = {}, room) => room.pause(me(), value));

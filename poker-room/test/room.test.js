@@ -349,3 +349,36 @@ test('card backs: a player\'s chosen design is shown to the whole table, and unk
   assert.equal(r.viewFor('b').seats[0].back, 'holo', 'a rejoin without a design keeps the old one');
   mock.timers.reset();
 });
+
+for (const result of ['unanimous', 'no', 'timeout']) {
+  test('run it twice vote: ' + result, (ctx) => {
+    const r = room();
+    ctx.after(() => mock.timers.reset());
+    r.table.config.runItTwice = true;
+    r.sit('a', 0, 100);
+    r.sit('b', 1, 100);
+    r.sit('c', 2, 100);
+    r.start('a');
+    r.act('a', 'fold');
+    r.act('b', 'allin');
+    r.act('c', 'call');
+    const h = r.table.hand;
+    assert.equal(r.viewFor('a').runVote, null);
+    assert.equal(r.viewFor('spectator').runVote, null);
+    assert.equal(r.viewFor('b').runVote.deadline, Date.now() + 5000);
+    r.voteRunTwice('a', h.number, false);
+    r.voteRunTwice('c', h.number - 1, false);
+    mock.timers.tick(3000);
+    r.voteRunTwice('b', h.number, true);
+    r.voteRunTwice('b', h.number, false);
+    assert.equal(r.viewFor('b').runVote, null);
+    assert.ok(r.viewFor('c').runVote);
+    mock.timers.tick(1999);
+    assert.ok(!h.ended);
+    if (result === 'timeout') mock.timers.tick(1);
+    else r.voteRunTwice('c', h.number, result === 'unanimous');
+    assert.ok(h.ended);
+    assert.equal(h.boards.length, result === 'unanimous' ? 2 : 1);
+    assert.equal(r.table.chipCount(), 300);
+  });
+}

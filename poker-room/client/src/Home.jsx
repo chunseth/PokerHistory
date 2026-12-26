@@ -93,7 +93,7 @@ export default function Home() {
           <p className="muted small">You can watch right away. Pick your name and stack when you take a seat.</p>
           <label>
             Invite link or table code
-            <input value={joinCode} onChange={(e) => setJoinCode(e.target.value)} placeholder="chunkford.us/poker/r/…" autoFocus spellCheck={false} />
+            <input value={joinCode} onChange={(e) => setJoinCode(e.target.value)} placeholder="chunkford.us/poker/r/…" autoFocus={window.matchMedia('(hover: hover) and (pointer: fine)').matches} spellCheck={false} />
           </label>
           {joinError && <div className="error">{joinError}</div>}
           <button className="primary big" disabled={busy}>
@@ -106,7 +106,7 @@ export default function Home() {
       <form className="panel create" onSubmit={submit}>
         <label>
           Your name
-          <input value={form.name} onChange={set('name')} maxLength={20} placeholder="e.g. Seth" autoFocus />
+          <input value={form.name} onChange={set('name')} maxLength={20} placeholder="e.g. Seth" autoFocus={window.matchMedia('(hover: hover) and (pointer: fine)').matches} />
         </label>
         <label>
           <span>

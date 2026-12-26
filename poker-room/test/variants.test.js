@@ -158,6 +158,10 @@ test('run it twice: all-in on the flop deals two turns and rivers', () => {
   t.act(1, 'allin');
   t.act(0, 'call');
   const h = t.hand;
+  assert.equal(h.phase, 'runVote');
+  t.voteRunTwice(0, true);
+  assert.ok(!h.ended);
+  t.voteRunTwice(1, true);
   assert.ok(h.ended && h.results.runItTwice);
   assert.deepEqual(h.boards[0], ['2c', '7d', '9h', 'Js', '3s']);
   assert.deepEqual(h.boards[1], ['2c', '7d', '9h', 'Kh', '4s']);
@@ -396,6 +400,10 @@ test('fuzz: every variant with run it twice, bomb pots, straddles and bounties k
       let guard = 0;
       while (!t.hand.ended) {
         assert.ok(guard++ < 500, `${variant}: hand did not end`);
+        if (t.hand.phase === 'runVote') {
+          t.voteRunTwice([...t.hand.pendingVotes][0], rand(4) !== 0);
+          continue;
+        }
         if (t.hand.phase === 'discard') {
           const s = [...t.hand.pendingDiscard][0];
           if (rand(10) === 0) t.setSittingOut(s, true);

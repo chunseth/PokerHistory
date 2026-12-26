@@ -4,7 +4,7 @@ import { addRulesSeen, connect, emit, fetchVariants, playerToken, rulesSeen, sav
 import RulesModal from './RulesModal.jsx';
 import SeatRequest from './SeatRequest.jsx';
 import GamePicker from './GamePicker.jsx';
-import OptIn from './OptIn.jsx';
+import OptIn, { RunVote } from './OptIn.jsx';
 import { fmt, setCents } from './money.js';
 import TableView from './TableView.jsx';
 import { loadCardBack, skinId, useCardBack } from './cardBack.js';
@@ -52,6 +52,27 @@ export default function Room() {
     fetchVariants().then(setVariants).catch(() => {});
   }, []);
 
+  // A phone keyboard can shrink the visual viewport without changing 100dvh.
+  useEffect(() => {
+    const viewport = window.visualViewport;
+    if (!viewport) return;
+    const style = document.documentElement.style;
+    function fitDialog() {
+      if (viewport.scale !== 1) return;
+      style.setProperty('--dialog-height', viewport.height + 'px');
+      style.setProperty('--dialog-top', viewport.offsetTop + 'px');
+    }
+    fitDialog();
+    viewport.addEventListener('resize', fitDialog);
+    viewport.addEventListener('scroll', fitDialog);
+    return () => {
+      viewport.removeEventListener('resize', fitDialog);
+      viewport.removeEventListener('scroll', fitDialog);
+      style.removeProperty('--dialog-height');
+      style.removeProperty('--dialog-top');
+    };
+  }, []);
+
   // Watch straight away, no name needed; rejoin automatically after reconnects.
   useEffect(() => {
     const socket = connect();
@@ -97,6 +118,25 @@ export default function Room() {
 
   const mySeat = state?.seats.find((s) => s.index === state.you.seat);
   const link = typeof window !== 'undefined' ? window.location.href : '';
+
+  async function invite(share) {
+    if (share && navigator.share) {
+      try {
+        await navigator.share({ title: state.name, url: link });
+        return;
+      } catch (error) {
+        if (error.name === 'AbortError') return;
+      }
+    }
+    try {
+      await navigator.clipboard.writeText(link);
+      setToast('Invite link copied.');
+      setTimeout(() => setToast(''), 3000);
+    } catch {
+      window.prompt('Copy this invite link', link);
+    }
+  }
+
   const vById = useMemo(() => Object.fromEntries(variants.map((v) => [v.id, v])), [variants]);
   const variant = vById[state?.hand && !state.hand.ended ? state.hand.variant : state?.nextGame?.variant || state?.config.variant];
 
@@ -130,6 +170,10 @@ export default function Room() {
 
   return (
     <div className="room">
+      {state.runVote && (
+        <RunVote deadline={state.runVote.deadline} clockOffset={clockOffset}
+          onAnswer={(yes) => send('runVote', { number: state.runVote.number, yes })} />
+      )}
       <header className="room-head">
         <Link to="/" className="logo small">
           Felt
@@ -154,14 +198,7 @@ export default function Room() {
           </div>
         </div>
         <div className="head-actions">
-          <button
-            className="ghost"
-            onClick={() => {
-              navigator.clipboard?.writeText(link);
-              setToast('Link copied. Send it to anyone you want at the table.');
-              setTimeout(() => setToast(''), 3000);
-            }}
-          >
+          <button className="ghost" onClick={() => invite(false)}>
             Copy invite link
           </button>
           <button className="ghost" onClick={() => (state.you.isHost ? setShowHost(true) : setShowSettings(true))}>
@@ -219,12 +256,15 @@ export default function Room() {
           <div className="under-table">
             {!state.running && (
               <div className="banner">
-                {state.you.isHost ? (
+                {seatedCount < 2 ? (
                   <>
-                    {seatedCount < 2 ? 'Share the invite link. You need at least two players seated.' : 'Everyone ready?'}
-                    <button className="primary" disabled={seatedCount < 2} onClick={() => send('start')}>
-                      Deal
-                    </button>
+                    Invite another player to deal.
+                    <button className="primary" onClick={() => invite(true)}>Share</button>
+                  </>
+                ) : state.you.isHost ? (
+                  <>
+                    Everyone ready?
+                    <button className="primary" onClick={() => send('start')}>Deal</button>
                   </>
                 ) : (
                   'Waiting for the host to start the game.'

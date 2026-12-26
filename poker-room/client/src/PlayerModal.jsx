@@ -40,7 +40,7 @@ export default function PlayerModal({ state, seatIndex, send, onClose }) {
         )}
         <label>
           Amount
-          <input className="mono" type="number" inputMode="decimal" min={0} step={inputStep()} value={amount} onChange={(e) => setAmount(e.target.value)} autoFocus />
+          <input className="mono" type="number" inputMode="decimal" min={0} step={inputStep()} value={amount} onChange={(e) => setAmount(e.target.value)} autoFocus={window.matchMedia('(hover: hover) and (pointer: fine)').matches} />
         </label>
         <div className="chip-ops">
           <button type="submit" className="primary">

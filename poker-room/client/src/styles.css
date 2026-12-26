@@ -613,3 +613,36 @@ legend { color: var(--muted); font-size: 0.88rem; font-weight: 500; padding: 0 6
   .head-actions .ghost { padding: 5px 8px; }
 }
 .setting-note { margin: -2px 0 6px; line-height: 1.4; }
+
+/* Keep controls inside the phone's visible area, including in landscape. */
+.room {
+  padding-top: env(safe-area-inset-top, 0px);
+  padding-inline: env(safe-area-inset-left, 0px) env(safe-area-inset-right, 0px);
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+.home-nav {
+  padding-top: env(safe-area-inset-top, 0px);
+  height: calc(56px + env(safe-area-inset-top, 0px));
+}
+.modal-back {
+  top: var(--dialog-top, 0px);
+  height: var(--dialog-height, 100dvh);
+  padding-top: max(16px, env(safe-area-inset-top));
+  padding-bottom: max(16px, env(safe-area-inset-bottom));
+  grid-template-rows: minmax(0, 1fr);
+}
+.modal-back > .panel { max-height: 100%; overflow-y: auto; }
+@media (any-pointer: coarse), (max-width: 700px) {
+  /* iOS zooms into controls with smaller text. */
+  input:not([type="range"]):not([type="checkbox"]), select, textarea { font-size: max(16px, 1rem); }
+}
+.run-vote {
+  position: fixed;
+  z-index: 65;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: min(288px, 92vw);
+  box-shadow: 0 8px 32px #0009;
+}
+.run-vote button { min-height: 44px; min-width: 76px; }

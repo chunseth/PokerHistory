@@ -22,7 +22,7 @@ export default function SeatRequest({ seat, config, defaultName, needsApproval, 
         <h3>Take seat {seat + 1}</h3>
         <label>
           Your name
-          <input value={name} onChange={(e) => setName(e.target.value)} maxLength={20} placeholder="e.g. Seth" autoFocus />
+          <input value={name} onChange={(e) => setName(e.target.value)} maxLength={20} placeholder="e.g. Seth" autoFocus={window.matchMedia('(hover: hover) and (pointer: fine)').matches} />
         </label>
         <label>
           Stack
