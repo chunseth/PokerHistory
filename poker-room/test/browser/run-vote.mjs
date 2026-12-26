@@ -31,8 +31,12 @@ try {
   assert.equal(await page.evaluate(() => window.scrollY), 0);
   assert.ok(await page.locator('.room-head').evaluate((el) => el.getBoundingClientRect().top >= 0));
   const cdp = await page.context().newCDPSession(page);
-  await cdp.send('Emulation.setSafeAreaInsetsOverride', { insets: { top: 47, bottom: 34 } });
-  assert.equal((await page.locator('.room-head').boundingBox()).y, 47);
+  for (const top of [0, 47, 68]) {
+    await cdp.send('Emulation.setSafeAreaInsetsOverride', { insets: { top, bottom: 34 } });
+    assert.equal((await page.locator('.room-head').boundingBox()).y, Math.max(60, top));
+    const share = await button('Share').boundingBox();
+    assert.ok(share.y + share.height <= page.viewportSize().height - 34);
+  }
   await page.locator('.can-sit').first().tap();
   const field = page.getByPlaceholder('e.g. Seth');
   assert.equal(await field.evaluate((el) => document.activeElement === el), false);
