@@ -149,7 +149,7 @@ legend { color: var(--muted); font-size: 0.88rem; font-weight: 500; padding: 0 6
 
 /* ---------- room ---------- */
 .room { height: 100vh; display: flex; flex-direction: column; }
-.room-head { display: flex; align-items: center; gap: 18px; padding: 10px 18px; border-bottom: 1px solid var(--line-soft); background: rgba(22, 27, 26, 0.8); }
+.room-head { display: flex; align-items: center; gap: 18px; padding: 10px 18px; border-bottom: 1px solid var(--line-soft); background: var(--ink); }
 .room-title { flex: 1; min-width: 0; }
 .room-name { font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .head-actions { display: flex; gap: 8px; align-items: center; }
@@ -529,7 +529,7 @@ legend { color: var(--muted); font-size: 0.88rem; font-weight: 500; padding: 0 6
 .check.bomb-check .faint { flex-basis: 100%; padding-left: 26px; }
 
 /* Home: brand in a top bar */
-.home-nav { position: sticky; top: 0; z-index: 5; display: flex; align-items: center; height: 56px; padding: 0 20px; background: color-mix(in srgb, var(--ink) 92%, transparent); border-bottom: 1px solid var(--line-soft); backdrop-filter: blur(6px); }
+.home-nav { position: sticky; top: 0; z-index: 5; display: flex; align-items: center; height: 56px; padding: 0 20px; background: var(--ink); border-bottom: 1px solid var(--line-soft); }
 .home-nav .brand { display: inline-flex; align-items: center; gap: 10px; color: var(--text); text-decoration: none; }
 .brand-mark { position: relative; width: 40px; height: 36px; display: inline-block; }
 .brand-mark .card { position: absolute; top: 0; transform-origin: 50% 110%; }
@@ -620,7 +620,8 @@ legend { color: var(--muted); font-size: 0.88rem; font-weight: 500; padding: 0 6
   :root { --safe-top: max(60px, env(safe-area-inset-top, 0px)); }
 }
 .room {
-  padding-top: var(--safe-top);
+  /* Extend the solid header color through the status bar. */
+  border-top: var(--safe-top) solid var(--ink);
   padding-inline: env(safe-area-inset-left, 0px) env(safe-area-inset-right, 0px);
   padding-bottom: env(safe-area-inset-bottom, 0px);
 }
